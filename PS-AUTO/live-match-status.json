@@ -9946,6 +9946,30 @@
       "observedLive": false,
       "checkedAt": "2026-11-28T20:38:27.000Z",
       "statusBasis": "Horaire publié, score non vérifié"
+    },
+    "recCal20261128P67682126": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "observedLive": false,
+      "statusBasis": "Horaire publié, score non vérifié"
+    },
+    "recCal20261128L92588": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "observedLive": false,
+      "statusBasis": "Horaire publié, score non vérifié"
+    },
+    "recCal20261128P76609956": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "observedLive": false,
+      "statusBasis": "Horaire publié, score non vérifié"
     }
   }
 }
