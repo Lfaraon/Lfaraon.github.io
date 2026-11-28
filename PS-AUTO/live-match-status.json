@@ -9781,44 +9781,49 @@
       "score": "3-0"
     },
     "recCal20261128L92569": {
-      "status": "En cours",
-      "provider": "SokaScore",
-      "sourceUrl": "https://sokascore.com/match/gualberto-villarroel-sj-vs-real-potosi-2026-11-28/",
-      "observedLive": true,
-      "checkedAt": "2026-11-28T20:45:00.000Z",
-      "statusBasis": "Direct observé à la 73e minute ; aucun résultat final"
+      "status": "Terminé",
+      "provider": "Flashscore — score final confirmé",
+      "sourceUrl": "https://www.flashscore.com/match/football/gv-san-jose-Ch7Q7a9K/real-potosi-YZkmwZZe/",
+      "observedLive": false,
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "2-3"
     },
     "recCal20261128L92309": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "LiveScore — score final confirmé",
+      "sourceUrl": "https://www.livescore.mobi/football/belgium/challenger-pro-league/ksc-lokeren-vs-beerschot/1810487/",
       "observedLive": false,
-      "checkedAt": "2026-11-28T19:34:00.000Z",
-      "statusBasis": "Horaire publié, score non vérifié"
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "2-4"
     },
     "recCal20261128L91870": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Sofascore — score final confirmé",
+      "sourceUrl": "https://www.sofascore.com/football/match/colombe-fc-rs-berkane/VhHsrQYb",
       "observedLive": false,
-      "checkedAt": "2026-11-28T19:34:00.000Z",
-      "statusBasis": "Horaire publié, score non vérifié"
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "4-1"
     },
     "recCal20261128P76735432": {
-      "status": "En cours",
-      "provider": "Footamateur / Ouest-France",
+      "status": "Terminé",
+      "provider": "Footamateur / Ouest-France — score final confirmé",
       "sourceUrl": "https://footamateur.ouest-france.fr/coupe-de-france-8e-tour-les-resultats-du-samedi-28-novembre-2026/",
-      "observedLive": true,
-      "checkedAt": "2026-11-28T20:45:00.000Z",
-      "statusBasis": "Résultat provisoire explicitement marqué en cours ; aucun résultat final"
+      "observedLive": false,
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "1-4"
     },
     "recCal20261128L91875": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Sofascore — score final confirmé",
+      "sourceUrl": "https://www.sofascore.com/football/match/motor-lublin-wisla-krakow/lmbspid",
       "observedLive": false,
-      "checkedAt": "2026-11-28T19:34:00.000Z",
-      "statusBasis": "Horaire publié, score non vérifié"
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "1-1"
     },
     "recCal20261128P76609954": {
       "status": "En cours",
@@ -9829,20 +9834,22 @@
       "statusBasis": "Fil de match et événements de première mi-temps observés ; aucun résultat final"
     },
     "recCal20261128L92095": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Fox Sports — score final confirmé",
+      "sourceUrl": "https://www.foxsports.com/soccer/swiss-super-league-servette-fc-vs-fc-lausanne-sport-nov-28-2026-game-boxscore-1013691",
       "observedLive": false,
-      "checkedAt": "2026-11-28T19:34:00.000Z",
-      "statusBasis": "Horaire publié, score non vérifié"
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "0-0"
     },
     "recCal20261128P72514012": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Soccerway — score final confirmé",
+      "sourceUrl": "https://ng.soccerway.com/match/hannover-dfNCCCzS/vfl-osnabruck-88Xgj1Y5/",
       "observedLive": false,
-      "checkedAt": "2026-11-28T19:34:00.000Z",
-      "statusBasis": "Horaire publié, score non vérifié"
+      "checkedAt": "2026-11-28T21:33:09.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "0-1"
     },
     "recCal20261128L91849": {
       "status": "En cours",
