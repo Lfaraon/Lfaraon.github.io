@@ -9952,36 +9952,79 @@
       "score": "2-2"
     },
     "recCal20261128P72531034": {
-      "status": "En cours",
-      "provider": "Flashscore",
+      "status": "Terminé",
+      "provider": "Flashscore — Finished",
       "sourceUrl": "https://www.flashscore.com/match/football/estrela-da-amadora-hrYABE5k/vitoria-guimaraes-pQYVZyD2/",
-      "observedLive": true,
-      "checkedAt": "2026-11-28T22:34:13.000Z",
-      "statusBasis": "Direct observé à 98:06 ; score final non vérifié"
+      "observedLive": false,
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "statusBasis": "Score final confirmé sur la fiche du match",
+      "score": "1-1"
     },
     "recCal20261128P67682126": {
-      "status": "En cours",
-      "provider": "Sofascore",
+      "status": "Terminé",
+      "provider": "Sofascore — FT",
       "sourceUrl": "https://www.sofascore.com/football/match/deportes-limache-coquimbo-unido/pnbsGxHc",
-      "checkedAt": "2026-11-28T22:34:13.000Z",
-      "observedLive": true,
-      "statusBasis": "Direct observé à 71:13 ; score final non vérifié"
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "observedLive": false,
+      "statusBasis": "Score final confirmé sur la fiche du match",
+      "score": "3-1"
     },
     "recCal20261128L92588": {
-      "status": "En cours",
-      "provider": "Scores24",
+      "status": "Terminé",
+      "provider": "Scores24 — Full-time",
       "sourceUrl": "https://scores24.live/en/soccer/m-28-11-2026-guabira-montero-universitario-de-vinto",
-      "checkedAt": "2026-11-28T22:34:13.000Z",
-      "observedLive": true,
-      "statusBasis": "Direct observé à 66:01 ; score final non vérifié"
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "observedLive": false,
+      "statusBasis": "Score final confirmé sur la fiche du match",
+      "score": "0-2"
     },
     "recCal20261128P76609956": {
       "status": "En cours",
       "provider": "Bleacher Report",
       "sourceUrl": "https://bleacherreport.com/game/philadelphia-union-vs-new-england-revolution-2026-11-28-16-30",
-      "checkedAt": "2026-11-28T22:34:13.000Z",
+      "checkedAt": "2026-11-28T23:30:08.000Z",
       "observedLive": true,
-      "statusBasis": "Mi-temps, actions observées à 45+4 ; score final non vérifié"
+      "statusBasis": "Direct à 90e minute, actions observées ; score final non vérifié"
+    },
+    "recCal20261129P76848810": {
+      "status": "En cours",
+      "provider": "r/futebol — suivi du match",
+      "sourceUrl": "https://www.reddit.com/r/futebol/comments/1y7xs1a/match_thread_campeonato_brasileiro_s%C3%A9rie_b/",
+      "observedLive": true,
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "statusBasis": "But à la 26e et direct à la 28e signalés par fil de match daté"
+    },
+    "recCal20261129L92491": {
+      "status": "En cours",
+      "provider": "Funstats",
+      "sourceUrl": "https://funstats.fyi/en/matches/2026-11-28-velez-sarsfield-vs-independiente-1651632",
+      "observedLive": true,
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "statusBasis": "Direct à la 31e minute ; score final non vérifié"
+    },
+    "recCal20261129L92560": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "statusBasis": "Statut présumé selon kickoff ; score non vérifié"
+    },
+    "recCal20261129P67682122": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "statusBasis": "Statut présumé selon kickoff ; score non vérifié"
+    },
+    "recCal20261129P76907550": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-28T23:30:08.000Z",
+      "statusBasis": "Statut présumé selon kickoff ; score non vérifié"
     }
   }
 }
