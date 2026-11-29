@@ -10160,44 +10160,110 @@
       "score": "1-4"
     },
     "recCal20261129L92115": {
-      "status": "En cours",
-      "provider": "Çağdaş Kocaeli — coup d’envoi confirmé",
-      "statusBasis": "Coup d’envoi confirmé par le commentaire minute 1 de Çağdaş Kocaeli ; score final non établi.",
-      "sourceUrl": "https://www.cagdaskocaeli.com.tr/haber/29245909/canli-corum-fk-kocaelispor-mac-anlatimi-corumda-gozler-kritik-mucadelede",
-      "checkedAt": "2026-11-29T11:34:44.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "OFStats — résultat final confirmé",
+      "statusBasis": "Tableau final Finished 0-1 et coup de sifflet final ; SportKorner 0-1 à 89e. Une ligne de commentaire 0-2 contredit le tableau, non retenue.",
+      "sourceUrl": "https://ofstats.com/matches/view/corum-fk-kocaelispor-2026-11-29",
+      "checkedAt": "2026-11-29T12:37:48.315Z",
+      "observedLive": false,
+      "score": "0-1"
     },
     "recCal20261129P72531696": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "statusBasis": "FotMob, Zerozero et Benfica officiel consultés : pas de jeu actuel confirmé.",
-      "checkedAt": "2026-11-29T11:34:44.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Zerozero — début confirmé",
+      "observedLive": true,
+      "statusBasis": "Actions de jeu jusqu’à la 11e et score 0-0 à la 13e ; extraction dynamique bloquée, score final non établi.",
+      "checkedAt": "2026-11-29T12:37:48.315Z",
+      "sourceUrl": "https://www.zerozero.gr/live-ao-minuto/2026-11-29-fc-penafiel-benfica/12278412"
     },
     "recCal20261129P72041266": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "statusBasis": "Sky Sports et matchcenter officiel ADO consultés : compositions, pas d’action actuelle confirmée.",
-      "checkedAt": "2026-11-29T11:34:44.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sky Sports — direct confirmé",
+      "observedLive": true,
+      "statusBasis": "Fiche dynamique : 2-4 après le but de Stepanov à la 54e ; score provisoire.",
+      "checkedAt": "2026-11-29T12:37:48.315Z",
+      "sourceUrl": "https://www.skysports.com/football/ado-den-haag-vs-fc-utrecht/live/556807"
     },
     "recCal20261129L92232": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "statusBasis": "FotMob, Viasport et Novsport consultés : pas d’action actuelle confirmée.",
-      "checkedAt": "2026-11-29T11:34:44.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Topsport — direct confirmé après retard",
+      "observedLive": true,
+      "statusBasis": "Fiche actualisée : 0-0 à la 25e, tirs et arrêts confirmés ; annonce initiale de décalage à 14h15 heure bulgare (13h15 suisse).",
+      "checkedAt": "2026-11-29T12:37:48.315Z",
+      "sourceUrl": "https://topsport.bg/parva-liga/arda-tsska-1948-sastavite-machat-shte-se-zabavi-s-edno-poluvreme.html",
+      "rescheduledKickoff": "2026-11-29T12:15:00.000Z"
     },
     "recCal20261129P71945442": {
       "status": "En cours",
+      "provider": "Sky Sport Italia — direct confirmé",
+      "observedLive": true,
+      "statusBasis": "Fiche dynamique : 1-0 à la mi-temps, but de Lovric à la 8e ; score provisoire.",
+      "checkedAt": "2026-11-29T12:37:48.315Z",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/udinese-fiorentina/risultato-gol"
+    },
+    "recCal20261129P72221418": {
+      "status": "En cours",
+      "provider": "The Guardian — direct confirmé",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+      "observedLive": true,
+      "statusBasis": "Fiche actualisée : 1-1 à la 33e, actions détaillées ; score provisoire.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
+    },
+    "recCal20261129L92108": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Virgilio et Sky Sport consultés : pas d’action actuelle confirmée.",
-      "checkedAt": "2026-11-29T11:34:44.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "statusBasis": "Slavia officiel, 7sport et iRozhlas consultés : compositions et horaire, aucune action de jeu actuelle accessible.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
+    },
+    "recCal20261129L92084": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Sky Sports dynamique : page du direct actualisée mais sans action de jeu ni score exploitable.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
+    },
+    "recCal20261129P72514006": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "DFB Datencenter, FotMob et Sky consultés ; aucune action de jeu actuelle confirmée.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
+    },
+    "recCal20261129P72514008": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "DFB Datencenter dynamique, Sofascore et Sky : pas de données de jeu actualisées.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
+    },
+    "recCal20261129P72680318": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "DFB Datencenter dynamique et Sky : pas de données de jeu actualisées.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
+    },
+    "recCal20261129P72514010": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "FotMob dynamique et Sky : compositions et horaire, aucune action de jeu actuelle confirmée.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
+    },
+    "recCal20261129L92119": {
+      "status": "En cours",
+      "provider": "Scoutarium — direct confirmé",
+      "sourceUrl": "https://scoutarium.be/nl/wedstrijden/1558696/live/",
+      "observedLive": true,
+      "statusBasis": "Fiche dynamique : 0-0 à la 5e et événement à la 3e ; score provisoire.",
+      "checkedAt": "2026-11-29T12:37:48.315Z"
     }
   }
 }
