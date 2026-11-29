@@ -9997,12 +9997,13 @@
       "score": "2-0"
     },
     "recCal20261129L92491": {
-      "status": "En cours",
-      "provider": "Funstats — fiche actuelle",
-      "sourceUrl": "https://funstats.fyi/en/matches/2026-11-28-velez-sarsfield-vs-independiente-1651632",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T01:34:14.000Z",
-      "statusBasis": "Tirs au but en cours après 1-1 en prolongation ; score final non vérifié"
+      "status": "Terminé",
+      "provider": "Noticiero 9 — compte rendu final",
+      "sourceUrl": "https://www.noticiero9.com.ar/36415-independiente-elimino-a-velez-por-penales-y-es-el-primer-semifinalista",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T02:36:40.000Z",
+      "statusBasis": "1-1 après 90 et 120 minutes ; Independiente gagne 3-1 aux tirs au but",
+      "score": "1-1"
     },
     "recCal20261129L92560": {
       "status": "Terminé",
@@ -10023,44 +10024,46 @@
       "score": "2-2"
     },
     "recCal20261129P76907550": {
-      "status": "En cours",
-      "provider": "FotMob — commentaire live",
+      "status": "Terminé",
+      "provider": "FotMob — fiche Full time",
       "sourceUrl": "https://www.fotmob.com/matches/fc-cincinnati-vs-nashville-sc/h4cat8m3",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T01:34:14.000Z",
-      "statusBasis": "90+2e, 1-0 provisoire ; score final non vérifié"
+      "observedLive": false,
+      "checkedAt": "2026-11-29T02:36:40.000Z",
+      "statusBasis": "Score final vérifié",
+      "score": "1-0"
     },
     "recCal20261129P66887200": {
-      "status": "En cours",
-      "provider": "FlashSport — événements de jeu",
-      "sourceUrl": "https://flashsportapp.com/pt/futebol/jogo/botafogo-bahia-2026-11-29-1492471/",
-      "statusBasis": "76e, 1-1 provisoire ; score final non vérifié",
-      "checkedAt": "2026-11-29T01:34:14.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/28/bahia-faz-no-fim-garante-libertadores-e-mantem-drama-do-botafogo-contra-z4.ghtm",
+      "statusBasis": "Score final vérifié",
+      "checkedAt": "2026-11-29T02:36:40.000Z",
+      "observedLive": false,
+      "score": "1-2"
     },
     "recCal20261129L92542": {
       "status": "En cours",
-      "provider": "AS México — direct",
+      "provider": "AS México — direct actualisé",
       "sourceUrl": "https://mexico.as.com/futbol/atlas-toluca-en-vivo-goles-y-resultado-cuartos-de-final-vuelta-en-liga-mx-2026-online-f202611-d/",
-      "checkedAt": "2026-11-29T01:34:14.000Z",
+      "checkedAt": "2026-11-29T02:36:40.000Z",
       "observedLive": true,
-      "statusBasis": "30e, 1-0 provisoire ; score final non vérifié"
+      "statusBasis": "67e, 2-0 provisoire ; score final non vérifié"
     },
     "recCal20261129L92607": {
       "status": "En cours",
-      "provider": "TyC Sports — direct",
-      "sourceUrl": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-instituto-vs-river-plate-llave-1-id773132.html",
-      "checkedAt": "2026-11-29T01:34:14.000Z",
+      "provider": "TyC Sports — direct actualisé",
+      "sourceUrl": "https://www.tycsports.com/liga-profesional-de-futbol/instituto-river-torneo-clausura-seguilo-en-vivo-id773132.html",
+      "checkedAt": "2026-11-29T02:36:40.000Z",
       "observedLive": true,
-      "statusBasis": "34e, 0-1 provisoire ; score final non vérifié"
+      "statusBasis": "72e, actions de jeu confirmées ; score final non vérifié"
     },
     "recCal20261129P76609958": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T01:34:14.000Z",
-      "observedLive": false,
-      "statusBasis": "Statut présumé selon kickoff; score non vérifié"
+      "provider": "MLS officielle — fiche dynamique actualisée",
+      "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/lafcvsstl-11-28-2026/",
+      "checkedAt": "2026-11-29T02:36:40.000Z",
+      "observedLive": true,
+      "statusBasis": "Mi-temps, 3-0 provisoire ; score final non vérifié"
     }
   }
 }
