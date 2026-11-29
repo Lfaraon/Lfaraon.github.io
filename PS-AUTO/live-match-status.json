@@ -10124,36 +10124,38 @@
       "score": "1-1"
     },
     "recCal20261129L92611": {
-      "status": "En cours",
-      "provider": "J.League officielle — direct confirmé",
+      "status": "Terminé",
+      "provider": "J.League officielle — résultat final confirmé",
       "sourceUrl": "https://www.jleague.jp/match/j1/2026/112928/live-commentary/",
-      "statusBasis": "Fiche dynamique : deuxième période, but de Juanpe et actions ultérieures.",
+      "statusBasis": "Fin confirmée (試合終了), Gamba vainqueur 1-2.",
       "observedLive": true,
-      "checkedAt": "2026-11-29T07:31:27.000Z"
+      "checkedAt": "2026-11-29T08:32:57.000Z",
+      "score": "1-2"
     },
     "recCal20261129L92610": {
-      "status": "En cours",
-      "provider": "J.League officielle — direct confirmé",
+      "status": "Terminé",
+      "provider": "J.League officielle — résultat final confirmé",
       "sourceUrl": "https://www.jleague.jp/match/j1/2026/112904/live-commentary/",
-      "statusBasis": "Fiche dynamique : 1-0 à la 72e minute, but d’Izumi à la 54e.",
+      "statusBasis": "Fin confirmée (試合終了), Nagoya vainqueur 1-0.",
       "observedLive": true,
-      "checkedAt": "2026-11-29T07:31:27.000Z"
+      "checkedAt": "2026-11-29T08:32:57.000Z",
+      "score": "1-0"
     },
     "recCal20261129L92762": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Horaire dépassé ; Sofascore bloqué, FotMob et J.League indexés sans actions récentes, tableau Reddit seul.",
-      "observedLive": false,
-      "checkedAt": "2026-11-29T07:31:27.000Z"
+      "provider": "TNT Sports — direct confirmé",
+      "sourceUrl": "https://www.tntsports.co.uk/football/meiji-yasuda-j1-100-year-vision-league/2026-2027/fc-machida-zelvia-tokyo-verdy_mtc21879442/live.shtml",
+      "statusBasis": "Deuxième période, 51e minute et 2-0, score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T08:32:57.000Z"
     },
     "recCal20261129L92190": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Horaire dépassé ; FotMob dynamique et portail K League sans action de jeu confirmée.",
-      "observedLive": false,
-      "checkedAt": "2026-11-29T07:31:27.000Z"
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/incheon-united-vs-gangwon-fc/khfpglp",
+      "statusBasis": "Penalty à la 42e (0-1) et carton à la 44e, score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T08:32:57.000Z"
     }
   }
 }
