@@ -10499,11 +10499,13 @@
     },
     "recCal20261129L92163": {
       "status": "Reporté",
-      "provider": "Ligue professionnelle bulgare — report officiel, nouvelle inspection lundi 30 novembre à 11h locale",
+      "provider": "Ligue professionnelle bulgare — report officiel; LoRo annonce le 30.11 à 15h00 suisse, horaire provisoire",
       "sourceUrl": "https://bpfl.bg/news/oficialno-dvuboiat-septemvri-levski-be-otlozen",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "checkedAt": "2026-11-29T19:43:20.668Z",
       "observedLive": false,
-      "kickoff": "2026-11-29T15:00:00.000Z"
+      "kickoff": "2026-11-30T14:00:00.000Z",
+      "rescheduledKickoff": "2026-11-30T14:00:00.000Z",
+      "statusBasis": "Inspection officielle le 30.11 à 10h00 suisse ; maintien Reporté jusqu à confirmation du match"
     },
     "recCal20261129L92160": {
       "status": "Terminé",

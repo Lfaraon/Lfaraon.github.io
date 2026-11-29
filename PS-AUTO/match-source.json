@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-11-28T20:39:25.736Z",
+  "snapshotAt": "2026-11-29T19:43:20.668Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -9273,8 +9273,8 @@
       "id": "recCal20261129L92163",
       "name": "FK Septemvri Sofia – Levski Sofia",
       "sport": "Football",
-      "kickoff": "2026-11-29T14:00:00.000Z",
-      "snapshotStatus": "À venir",
+      "kickoff": "2026-11-30T14:00:00.000Z",
+      "snapshotStatus": "Reporté",
       "competition": "Parva Liga Bulgarie"
     },
     {
@@ -9964,6 +9964,334 @@
       "kickoff": "2026-11-29T22:30:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Brazil - Brasileiro Serie A"
+    },
+    {
+      "id": "recCal20261130P67682132",
+      "name": "Audax Italiano – CD Palestino",
+      "sport": "Football",
+      "kickoff": "2026-11-29T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Chile - Primera Division"
+    },
+    {
+      "id": "recCal20261130L92567",
+      "name": "Blooming – San Antonio Bulo Bulo",
+      "sport": "Football",
+      "kickoff": "2026-11-29T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261130L92972",
+      "name": "Boca Juniors – Gimnasia Y Esgrima La Plata",
+      "sport": "Football",
+      "kickoff": "2026-11-29T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Profesional Argentine"
+    },
+    {
+      "id": "recCal20261130P67682130",
+      "name": "CD Everton Vina del Mar – CD O´Higgins",
+      "sport": "Football",
+      "kickoff": "2026-11-29T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Chile - Primera Division"
+    },
+    {
+      "id": "recCal20261130P67682128",
+      "name": "Deportes Union La Calera – Universidad de Concepcion",
+      "sport": "Football",
+      "kickoff": "2026-11-29T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Chile - Primera Division"
+    },
+    {
+      "id": "recCal20261130P67682134",
+      "name": "Nublense – Cobresal",
+      "sport": "Football",
+      "kickoff": "2026-11-29T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Chile - Primera Division"
+    },
+    {
+      "id": "recCal20261130L92553",
+      "name": "Guadalajara Chivas – CF Pachuca",
+      "sport": "Football",
+      "kickoff": "2026-11-30T01:07:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga MX"
+    },
+    {
+      "id": "recCal20261130P77284852",
+      "name": "de Stefano, Samira – Hodzic, Mina",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T08:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284854",
+      "name": "Tubello, Alice – Dodin, Oceane",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T08:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284868",
+      "name": "Dencheva, Rositsa – Falkowska, Weronika",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284876",
+      "name": "Encheva, Lidia – Minnen, Greet",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284860",
+      "name": "Falei, Aliona – Soulie, Alice",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284862",
+      "name": "Jacquemot, Elsa – Boulard, Liv",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284872",
+      "name": "Ngounoue, Clervie – Burel, Clara",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284870",
+      "name": "Podrez, Veronika – Bolkvadze, Mariam",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284858",
+      "name": "Pridankina, Elena – Ryser, Valentina",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284874",
+      "name": "Zavatska, Katarina – Martynov, Diana",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284850",
+      "name": "Iliev, Sarah – Lim, Jenny",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T11:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P77284848",
+      "name": "Astakhova, Darya – Zhang, Shuai",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130L93318",
+      "name": "Js El Biar – Aso Chlef",
+      "sport": "Football",
+      "kickoff": "2026-11-30T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20261130L93614",
+      "name": "US Biskra – MB Rouisset",
+      "sport": "Football",
+      "kickoff": "2026-11-30T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20261130L93317",
+      "name": "USM Khenchela – ES Setif",
+      "sport": "Football",
+      "kickoff": "2026-11-30T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20261130P77284856",
+      "name": "Friedsam, Anna-Lena – Pigato, Lisa",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130L92375",
+      "name": "Goztepe – Trabzonspor",
+      "sport": "Football",
+      "kickoff": "2026-11-30T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Super Lig"
+    },
+    {
+      "id": "recCal20261130P77284866",
+      "name": "Khomutsianskaya, Darya – Ponchet, Jessika",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P71945434",
+      "name": "US Lecce – Atalanta BC",
+      "sport": "Football",
+      "kickoff": "2026-11-30T17:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Serie A"
+    },
+    {
+      "id": "recCal20261130P72531682",
+      "name": "Academica de Coimbra – SCU Torreense",
+      "sport": "Football",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261130L92372",
+      "name": "Besiktas – Galatasaray",
+      "sport": "Football",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Super Lig"
+    },
+    {
+      "id": "recCal20261130L91143",
+      "name": "CS U Craiova – FC Dinamo Bucuresti 1948",
+      "sport": "Football",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga 1 Roumanie"
+    },
+    {
+      "id": "recCal20261130L92373",
+      "name": "Korona Kielce – KS Cracovia",
+      "sport": "Football",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ekstraklasa Pologne"
+    },
+    {
+      "id": "recCal20261130P67015488",
+      "name": "Lillestroem SK – HamKam",
+      "sport": "Football",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Norway - Eliteserien"
+    },
+    {
+      "id": "recCal20261130L92568",
+      "name": "Maccabi Netanya FC – H. Beer Sheva",
+      "sport": "Football",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al"
+    },
+    {
+      "id": "recCal20261130L92398",
+      "name": "Odense Boldklub – Nordsjaelland",
+      "sport": "Football",
+      "kickoff": "2026-11-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Superligaen Danemark"
+    },
+    {
+      "id": "recCal20261130P77284878",
+      "name": "Kartal, Sonay – Palicova, Barbora",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261130P72477644",
+      "name": "Real Oviedo – RC Celta Fortuna",
+      "sport": "Football",
+      "kickoff": "2026-11-30T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - LaLiga 2"
+    },
+    {
+      "id": "recCal20261130P73093166",
+      "name": "US Catanzaro – US Avellino",
+      "sport": "Football",
+      "kickoff": "2026-11-30T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Serie B"
+    },
+    {
+      "id": "recCal20261130P71945426",
+      "name": "Cagliari Calcio – AC Milan",
+      "sport": "Football",
+      "kickoff": "2026-11-30T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Serie A"
+    },
+    {
+      "id": "recCal20261130P72478734",
+      "name": "Espanyol Barcelona – Getafe CF",
+      "sport": "Football",
+      "kickoff": "2026-11-30T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - LaLiga"
+    },
+    {
+      "id": "recCal20261130P72531022",
+      "name": "Casa Pia Lisbon – SC Braga",
+      "sport": "Football",
+      "kickoff": "2026-11-30T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal"
+    },
+    {
+      "id": "recCal20261130P72531032",
+      "name": "SL Benfica – FC Famalicao",
+      "sport": "Football",
+      "kickoff": "2026-11-30T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal"
+    },
+    {
+      "id": "recCal20261130P77284864",
+      "name": "Leonard, Manon – Kostovic, Teodora",
+      "sport": "Tennis",
+      "kickoff": "2026-11-30T21:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
     }
   ]
 }
