@@ -11118,10 +11118,11 @@
     },
     "recCal20261129L92492": {
       "status": "Terminé",
-      "checkedAt": "2026-11-29T22:35:09.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-11-29T23:37:01.000Z",
+      "provider": "AFA — résultat final et tirs au but confirmés",
+      "sourceUrl": "https://www.afa.com.ar/es/posts/tras-la-igualdad-2-2-en-el-tiempo-reglamentario-rosario-central-vencio-en-los-penales-a-barracas-central-y-avanzo-a-semifinales",
+      "observedLive": false,
+      "score": "2-2 (TAB 3-2)"
     },
     "recCal20261129P72477628": {
       "status": "Terminé",
@@ -11133,52 +11134,57 @@
     },
     "recCal20261129P72531030": {
       "status": "Terminé",
-      "checkedAt": "2026-11-29T22:35:09.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-11-29T23:37:01.000Z",
+      "provider": "SPORT TV — résultat final confirmé",
+      "sourceUrl": "https://www.sporttv.pt/noticias/894041/leao-domado-na-visita-ao-dragao",
+      "observedLive": false,
+      "score": "2-0"
     },
     "recCal20261129P67682124": {
-      "status": "En cours",
-      "provider": "Champslig — but observé (20e)",
-      "sourceUrl": "https://champslig.com/fixtures/universidad-catolica-vs-huachipato-29112026",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T22:35:09.000Z"
+      "status": "Terminé",
+      "provider": "Fil de match détaillé r/Cruzados — FT et fin à 90+7, cohérent avec le direct Emol",
+      "sourceUrl": "https://www.reddit.com/r/Cruzados/comments/1y8jisu/match_thread_universidad_cat%C3%B3lica_vs_huachipato/",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z",
+      "score": "2-1"
     },
     "recCal20261129P67682136": {
-      "status": "En cours",
-      "provider": "Zerozero — actions de jeu observées",
-      "sourceUrl": "https://www.zerozero.cl/en-vivo/2026-11-29-deportes-concepcion-universidad-de-chile/11973428",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T22:35:09.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
     },
     "recCal20261129L92564": {
-      "status": "En cours",
-      "provider": "Scoremondo — but observé (22e)",
-      "sourceUrl": "https://scoremondo.com/es/partido/club-bolivar-always-ready-31650570",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T22:35:09.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
     },
     "recCal20261129P66887206": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/29/mirassol-athletico-brasileirao.ghtm",
       "observedLive": false,
-      "checkedAt": "2026-11-29T21:39:01.000Z"
+      "checkedAt": "2026-11-29T23:37:01.000Z",
+      "score": "3-0"
     },
     "recCal20261129P66887204": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/29/corinthians-x-gremio-brasileirao-2026.ghtm",
       "observedLive": false,
-      "checkedAt": "2026-11-29T21:39:01.000Z"
+      "checkedAt": "2026-11-29T23:37:01.000Z",
+      "score": "3-1"
     },
     "recCal20261129P66887210": {
-      "status": "En cours",
-      "provider": "Fichajes — but observé (9e)",
-      "sourceUrl": "https://www.fichajes.com/directo/2502952516559706253-internacional-vs-bragantino",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T22:35:09.000Z"
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/29/internacional-red-bull-bragantino-campeonato-brasileiro-rebaixamento.ghtm",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z",
+      "score": "1-0"
     },
     "recCal20261129P66887208": {
       "status": "En cours",
@@ -11186,6 +11192,48 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
       "checkedAt": "2026-11-29T22:35:09.000Z"
+    },
+    "recCal20261130P67682132": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
+    },
+    "recCal20261130L92567": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
+    },
+    "recCal20261130L92972": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
+    },
+    "recCal20261130P67682130": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
+    },
+    "recCal20261130P67682128": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
+    },
+    "recCal20261130P67682134": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T23:37:01.000Z"
     }
   }
 }
