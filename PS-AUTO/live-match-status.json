@@ -10088,52 +10088,72 @@
       "score": "2-2"
     },
     "recCal20261129L92927": {
-      "status": "En cours",
-      "provider": "Zerozero — statistiques de jeu et suivi en direct",
-      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-11-29-japao-brasil/12683264",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T06:30:25.000Z",
-      "statusBasis": "1-1 à la 44e sur Zerozero ; fil actualisé Reddit 1-2 à la 64e, aucun score final confirmé."
+      "status": "Terminé",
+      "provider": "UOL — résultat final confirmé",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/29/selecao-feminina-fica-no-empate-com-japao-em-amistoso-de-quatro-gols.ghtm",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T07:31:27.000Z",
+      "statusBasis": "Compte rendu final du 29/11 : 2-2.",
+      "score": "2-2"
     },
     "recCal20261129L92608": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "J.League officielle — résultat final confirmé",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/112902/live-commentary/",
       "observedLive": false,
-      "checkedAt": "2026-11-29T05:32:22.000Z",
-      "statusBasis": "Horaire dépassé ; Sofascore et ESPN sans suivi de jeu vérifiable."
+      "checkedAt": "2026-11-29T07:31:27.000Z",
+      "statusBasis": "Fiche dynamique : 試合終了。１－０で水戸が勝利.",
+      "score": "1-0"
     },
     "recCal20261129L92189": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Sports Chosun — compte rendu final",
+      "sourceUrl": "https://www.sportschosun.com/football/2026-11-29/202611290100180420016626",
       "observedLive": false,
-      "checkedAt": "2026-11-29T05:32:22.000Z",
-      "statusBasis": "iNDi365 indique première période 0-0 mais accès direct à la fiche indisponible ; statut horaire, aucun score final."
+      "checkedAt": "2026-11-29T07:31:27.000Z",
+      "statusBasis": "Victoire de Jeonbuk 2-1 en déplacement, 37e journée.",
+      "score": "1-2"
     },
     "recCal20261129L92609": {
-      "status": "En cours",
-      "provider": "Soccerzz — actions et statistiques de jeu",
-      "sourceUrl": "https://www.soccerzz.com/live/2026-11-29-yokohama-marinos-fc-tokyo/12250470",
-      "observedLive": true,
-      "checkedAt": "2026-11-29T06:30:25.000Z",
-      "statusBasis": "Début attesté par actions et tirs ; Stadiro indique 1-0 à la 13e, versions non synchronisées ; pas de score final."
+      "status": "Terminé",
+      "provider": "J.League officielle — résultat final confirmé",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/112903/live-commentary/",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T07:31:27.000Z",
+      "statusBasis": "Fiche dynamique : 試合終了。１－１で引き分けに終わった.",
+      "score": "1-1"
     },
     "recCal20261129L92611": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Horaire 06:00 UTC dépassé ; Sofascore et Stadiro sans actions actualisées ; tableau Reddit seul.",
-      "observedLive": false,
-      "checkedAt": "2026-11-29T06:30:25.000Z"
+      "provider": "J.League officielle — direct confirmé",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/112928/live-commentary/",
+      "statusBasis": "Fiche dynamique : deuxième période, but de Juanpe et actions ultérieures.",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T07:31:27.000Z"
     },
     "recCal20261129L92610": {
       "status": "En cours",
+      "provider": "J.League officielle — direct confirmé",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/112904/live-commentary/",
+      "statusBasis": "Fiche dynamique : 1-0 à la 72e minute, but d’Izumi à la 54e.",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T07:31:27.000Z"
+    },
+    "recCal20261129L92762": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Horaire 06:00 UTC dépassé ; J.League, Sofascore et Stadiro sans actions actualisées ; tableau Reddit seul.",
+      "statusBasis": "Horaire dépassé ; Sofascore bloqué, FotMob et J.League indexés sans actions récentes, tableau Reddit seul.",
       "observedLive": false,
-      "checkedAt": "2026-11-29T06:30:25.000Z"
+      "checkedAt": "2026-11-29T07:31:27.000Z"
+    },
+    "recCal20261129L92190": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Horaire dépassé ; FotMob dynamique et portail K League sans action de jeu confirmée.",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T07:31:27.000Z"
     }
   }
 }
