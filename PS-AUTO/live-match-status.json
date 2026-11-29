@@ -10142,20 +10142,22 @@
       "score": "1-0"
     },
     "recCal20261129L92762": {
-      "status": "En cours",
-      "provider": "TNT Sports — direct confirmé",
-      "sourceUrl": "https://www.tntsports.co.uk/football/meiji-yasuda-j1-100-year-vision-league/2026-2027/fc-machida-zelvia-tokyo-verdy_mtc21879442/live.shtml",
-      "statusBasis": "Deuxième période, 51e minute et 2-0, score provisoire.",
+      "status": "Terminé",
+      "provider": "J.League officielle — résultat final confirmé",
+      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/112927/",
+      "statusBasis": "Fiche officielle du 29/11, Full Time 4-1.",
       "observedLive": true,
-      "checkedAt": "2026-11-29T08:32:57.000Z"
+      "checkedAt": "2026-11-29T09:38:29.000Z",
+      "score": "4-1"
     },
     "recCal20261129L92190": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
-      "sourceUrl": "https://www.fotmob.com/matches/incheon-united-vs-gangwon-fc/khfpglp",
-      "statusBasis": "Penalty à la 42e (0-1) et carton à la 44e, score provisoire.",
+      "status": "Terminé",
+      "provider": "Gangwon FC officiel — résultat final confirmé",
+      "sourceUrl": "https://gangwon-fc.com/match/schedule?league=all&month=11",
+      "statusBasis": "Match Result du club, 29/11 à Incheon : 1-4 ; FotMob et Sofascore en retard.",
       "observedLive": true,
-      "checkedAt": "2026-11-29T08:32:57.000Z"
+      "checkedAt": "2026-11-29T09:38:29.000Z",
+      "score": "1-4"
     }
   }
 }
