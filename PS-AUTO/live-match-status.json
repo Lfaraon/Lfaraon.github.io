@@ -10069,21 +10069,54 @@
       "score": "4-1"
     },
     "recCal20261129L92541": {
-      "status": "En cours",
-      "provider": "AS México — direct actualisé",
-      "sourceUrl": "https://mexico.as.com/futbol/futbol-mexicano/america-vs-monterrey-en-vivo-hoy-goles-y-resultado-de-las-aguilas-en-liguilla-liga-mx-2026-en-directo-f202611-d/",
-      "checkedAt": "2026-11-29T04:39:17.000Z",
-      "observedLive": true,
-      "statusBasis": "Actions de jeu à la 65e, 0-0 provisoire ; score final non vérifié"
+      "status": "Terminé",
+      "provider": "Bleacher Report — score final confirmé",
+      "sourceUrl": "https://bleacherreport.com/game/america-de-mexico-vs-cf-monterrey-2026-11-28-21-00",
+      "checkedAt": "2026-11-29T05:32:22.000Z",
+      "observedLive": false,
+      "statusBasis": "Final : América 0–2 Monterrey",
+      "score": "0-2"
     },
     "recCal20261129P76609144": {
       "status": "En cours",
-      "provider": "MLS officielle — direct actualisé",
-      "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/porvsdal-11-28-2026/",
-      "checkedAt": "2026-11-29T04:39:17.000Z",
+      "provider": "Bleacher Report — direct, actions de jeu",
+      "sourceUrl": "https://bleacherreport.com/game/portland-timbers-vs-fc-dallas-2026-11-28-19-30",
+      "checkedAt": "2026-11-29T05:32:22.000Z",
       "observedLive": true,
-      "statusBasis": "Direct à la 44e, 0-1 provisoire, but à la 12e ; score final non vérifié",
+      "statusBasis": "Dernière action consultable à la 70e ; 0-1 provisoire, aucun résultat final confirmé.",
       "rescheduledKickoff": "2026-11-29T03:45:00.000Z"
+    },
+    "recCal20261129L92927": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T05:32:22.000Z",
+      "statusBasis": "Horaire JFA confirmé, suivi Reddit première période, mais pas de flux sportif suffisamment précis ; score final non vérifié."
+    },
+    "recCal20261129L92608": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T05:32:22.000Z",
+      "statusBasis": "Horaire dépassé ; Sofascore et ESPN sans suivi de jeu vérifiable."
+    },
+    "recCal20261129L92189": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T05:32:22.000Z",
+      "statusBasis": "iNDi365 indique première période 0-0 mais accès direct à la fiche indisponible ; statut horaire, aucun score final."
+    },
+    "recCal20261129L92609": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T05:32:22.000Z",
+      "statusBasis": "Horaire J.League confirmé ; fiche officielle et Yahoo Sports encore sans actions de jeu."
     }
   }
 }
