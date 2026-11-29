@@ -10158,6 +10158,14 @@
       "observedLive": true,
       "checkedAt": "2026-11-29T09:38:29.000Z",
       "score": "1-4"
+    },
+    "recCal20261129L92115": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 10:30 UTC dépassé ; Sofascore, FotMob, beIN et clubs consultés sans action de jeu confirmée.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T10:32:37.000Z",
+      "observedLive": false
     }
   }
 }
