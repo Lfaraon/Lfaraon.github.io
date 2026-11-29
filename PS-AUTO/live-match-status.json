@@ -10926,10 +10926,11 @@
     },
     "recCal20261129L92128": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "provider": "Escore — ended, protocole du match",
+      "sourceUrl": "https://escore.com/en/en/game/fk-spartak-trnava-as-trencin/550943/summary",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "1-0"
     },
     "recCal20261129L92144": {
       "status": "Terminé",
@@ -10941,86 +10942,94 @@
     },
     "recCal20261129L92233": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "provider": "TotalOdds — Full time",
+      "sourceUrl": "https://totalodds.co.uk/matches/silkeborg-vs-agf-aarhus-10338576",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "0-3"
     },
     "recCal20261129P72477630": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "provider": "Badiscore — Final, compte rendu",
+      "sourceUrl": "https://badiscore.com/es/matches/cadiz-vs-cordoba-11156",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "1-3"
     },
     "recCal20261129P72478728": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "provider": "Cadena SER — Final, compte rendu",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/11/29/celta-de-vigo-1-2-villarreal-resumen-resultado-y-goles-del-partido-de-la-jornada-14-de-laliga-cadena-ser/?outputType=amp",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "1-2"
     },
     "recCal20261129L92123": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "provider": "Headliner / Sporza — victoire confirmée",
+      "sourceUrl": "https://www.headliner.nl/item/live-zit-er-nog-een-straffe-remonte-in-club-brugge-herleidt-de-kloof-met-standard-tot-twee-sporza-231721",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "3-1"
     },
     "recCal20261129L91091": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Digi Sport — résultat final, entretien après-match",
+      "sourceUrl": "https://www.digisport.ro/fotbal/liga-1/andrei-miron-n-a-putut-sa-gaseasca-explicatii-dupa-rapid-fc-botosani-5-0-foarte-foarte-rau-4632941",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "5-0"
     },
     "recCal20261129P72531024": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Renascença — victoire confirmée",
+      "sourceUrl": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/11/29/gil-vicente-derrota-estoril/495584/",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "4-1"
     },
     "recCal20261129L92354": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "checkedAt": "2026-11-29T20:37:10Z",
       "observedLive": false
     },
     "recCal20261129L92106": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "checkedAt": "2026-11-29T20:37:10Z",
       "observedLive": false
     },
     "recCal20261129P67015496": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Stavanger Aftenblad — compte rendu final",
+      "sourceUrl": "https://www.aftenbladet.no/sport/i/0vKK6J/viking-med-maktdemonstrasjon-holder-liv-i-gulldroemmen",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "7-2"
     },
     "recCal20261129P72513328": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Welt — compte rendu final",
+      "sourceUrl": "https://www.welt.de/article6b0c8a82741a4ef94784cf5f",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "observedLive": false,
+      "score": "1-2"
     },
     "recCal20261129P72680320": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "checkedAt": "2026-11-29T20:37:10Z",
       "observedLive": false
     },
     "recCal20261129P73093160": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "checkedAt": "2026-11-29T20:37:10Z",
       "observedLive": false
     },
     "recCal20261129L89433": {
@@ -11070,6 +11079,48 @@
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-11-29T19:34:19.000Z",
+      "observedLive": false
+    },
+    "recCal20261129P71945428": {
+      "status": "En cours",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261129P72036320": {
+      "status": "En cours",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261129P72478742": {
+      "status": "En cours",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261129L92492": {
+      "status": "En cours",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261129P72477628": {
+      "status": "En cours",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261129P72531030": {
+      "status": "En cours",
+      "checkedAt": "2026-11-29T20:37:10Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false
     }
   }
