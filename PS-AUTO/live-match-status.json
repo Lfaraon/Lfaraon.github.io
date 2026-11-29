@@ -10072,17 +10072,17 @@
       "status": "En cours",
       "provider": "AS México — direct actualisé",
       "sourceUrl": "https://mexico.as.com/futbol/futbol-mexicano/america-vs-monterrey-en-vivo-hoy-goles-y-resultado-de-las-aguilas-en-liguilla-liga-mx-2026-en-directo-f202611-d/",
-      "checkedAt": "2026-11-29T03:34:35.000Z",
+      "checkedAt": "2026-11-29T04:39:17.000Z",
       "observedLive": true,
-      "statusBasis": "Actions de jeu à la 20e, score final non vérifié"
+      "statusBasis": "Actions de jeu à la 65e, 0-0 provisoire ; score final non vérifié"
     },
     "recCal20261129P76609144": {
-      "status": "À venir",
-      "provider": "MLS officielle — horaire actualisé",
+      "status": "En cours",
+      "provider": "MLS officielle — direct actualisé",
       "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/porvsdal-11-28-2026/",
-      "checkedAt": "2026-11-29T03:34:35.000Z",
-      "observedLive": false,
-      "statusBasis": "Nouveau kickoff 22h45 ET (04h45 suisse), non commencé",
+      "checkedAt": "2026-11-29T04:39:17.000Z",
+      "observedLive": true,
+      "statusBasis": "Direct à la 44e, 0-1 provisoire, but à la 12e ; score final non vérifié",
       "rescheduledKickoff": "2026-11-29T03:45:00.000Z"
     }
   }
