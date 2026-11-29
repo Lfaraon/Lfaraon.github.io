@@ -9979,52 +9979,61 @@
       "score": "0-2"
     },
     "recCal20261128P76609956": {
-      "status": "En cours",
-      "provider": "Bleacher Report",
-      "sourceUrl": "https://bleacherreport.com/game/philadelphia-union-vs-new-england-revolution-2026-11-28-16-30",
-      "checkedAt": "2026-11-28T23:30:08.000Z",
-      "observedLive": true,
-      "statusBasis": "Direct à 90e minute, actions observées ; score final non vérifié"
+      "status": "Terminé",
+      "provider": "MLS — fiche officielle, résultat final",
+      "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/phivsne-11-28-2026/",
+      "checkedAt": "2026-11-29T00:30:12.000Z",
+      "observedLive": false,
+      "statusBasis": "Score final confirmé 1-0",
+      "score": "1-0"
     },
     "recCal20261129P76848810": {
       "status": "En cours",
-      "provider": "r/futebol — suivi du match",
-      "sourceUrl": "https://www.reddit.com/r/futebol/comments/1y7xs1a/match_thread_campeonato_brasileiro_s%C3%A9rie_b/",
+      "provider": "FotMob — actions de jeu",
+      "sourceUrl": "https://www.fotmob.com/matches/criciuma-vs-fortaleza/24dbmv",
       "observedLive": true,
-      "checkedAt": "2026-11-28T23:30:08.000Z",
-      "statusBasis": "But à la 26e et direct à la 28e signalés par fil de match daté"
+      "checkedAt": "2026-11-29T00:30:12.000Z",
+      "statusBasis": "Direct 69e, 2-0 provisoire ; score final non vérifié"
     },
     "recCal20261129L92491": {
       "status": "En cours",
-      "provider": "Funstats",
+      "provider": "Funstats — fiche actuelle",
       "sourceUrl": "https://funstats.fyi/en/matches/2026-11-28-velez-sarsfield-vs-independiente-1651632",
       "observedLive": true,
-      "checkedAt": "2026-11-28T23:30:08.000Z",
-      "statusBasis": "Direct à la 31e minute ; score final non vérifié"
+      "checkedAt": "2026-11-29T00:30:12.000Z",
+      "statusBasis": "Direct 72e, 0-0 provisoire ; score final non vérifié"
     },
     "recCal20261129L92560": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-28T23:30:08.000Z",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié"
+      "provider": "FootballInfo — suivi auto-actualisé",
+      "sourceUrl": "https://footballinfo.net/Fixtures/Details/1645554",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T00:30:12.000Z",
+      "statusBasis": "Mi-temps, 1-0 provisoire ; score final non vérifié"
     },
     "recCal20261129P67682122": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-28T23:30:08.000Z",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié"
+      "provider": "Al Aire Libre — direct",
+      "sourceUrl": "https://www.alairelibre.cl/futbol/campeonato-nacional/colo-colo-vs-deportes-la-serena-en-vivo-minuto-a-minuto-liga-de-primera-2026/",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T00:30:12.000Z",
+      "statusBasis": "Mi-temps, 0-1 provisoire ; score final non vérifié"
     },
     "recCal20261129P76907550": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-28T23:30:08.000Z",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié"
+      "provider": "FotMob — commentaire live",
+      "sourceUrl": "https://www.fotmob.com/matches/fc-cincinnati-vs-nashville-sc/h4cat8m3",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T00:30:12.000Z",
+      "statusBasis": "Mi-temps, 0-0 provisoire ; score final non vérifié"
+    },
+    "recCal20261129P66887200": {
+      "status": "En cours",
+      "provider": "Globo ge — direct",
+      "sourceUrl": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/28-11-2026/botafogo-bahia.ghtml",
+      "statusBasis": "31e, 0-1 provisoire ; score final non vérifié",
+      "checkedAt": "2026-11-29T00:30:12.000Z",
+      "observedLive": true
     }
   }
 }
