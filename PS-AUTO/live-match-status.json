@@ -10161,11 +10161,43 @@
     },
     "recCal20261129L92115": {
       "status": "En cours",
+      "provider": "Çağdaş Kocaeli — coup d’envoi confirmé",
+      "statusBasis": "Coup d’envoi confirmé par le commentaire minute 1 de Çağdaş Kocaeli ; score final non établi.",
+      "sourceUrl": "https://www.cagdaskocaeli.com.tr/haber/29245909/canli-corum-fk-kocaelispor-mac-anlatimi-corumda-gozler-kritik-mucadelede",
+      "checkedAt": "2026-11-29T11:34:44.000Z",
+      "observedLive": true
+    },
+    "recCal20261129P72531696": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 10:30 UTC dépassé ; Sofascore, FotMob, beIN et clubs consultés sans action de jeu confirmée.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T10:32:37.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "statusBasis": "FotMob, Zerozero et Benfica officiel consultés : pas de jeu actuel confirmé.",
+      "checkedAt": "2026-11-29T11:34:44.000Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261129P72041266": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "Sky Sports et matchcenter officiel ADO consultés : compositions, pas d’action actuelle confirmée.",
+      "checkedAt": "2026-11-29T11:34:44.000Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261129L92232": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "FotMob, Viasport et Novsport consultés : pas d’action actuelle confirmée.",
+      "checkedAt": "2026-11-29T11:34:44.000Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261129P71945442": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "Virgilio et Sky Sport consultés : pas d’action actuelle confirmée.",
+      "checkedAt": "2026-11-29T11:34:44.000Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
