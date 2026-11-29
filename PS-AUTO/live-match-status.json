@@ -10990,17 +10990,19 @@
     },
     "recCal20261129L92354": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "observedLive": false
+      "provider": "Walfoot — compte rendu final",
+      "sourceUrl": "https://www.walfoot.be/news/2026-11-29/un-liege-rit-lautre-pleure-le-sporting-hasselt-decoupe-le-fc-liege",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "observedLive": false,
+      "score": "5-1"
     },
     "recCal20261129L92106": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "observedLive": false
+      "provider": "Matchcalendar — Full time",
+      "sourceUrl": "https://matchcalendar.football/competition/jupiler-pro-league/match/union-st-gilloise-vs-gent/",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "observedLive": false,
+      "score": "3-1"
     },
     "recCal20261129P67015496": {
       "status": "Terminé",
@@ -11020,80 +11022,85 @@
     },
     "recCal20261129P72680320": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "observedLive": false
+      "provider": "BR24 — compte rendu final",
+      "sourceUrl": "https://www.br.de/nachrichten/sport/fussball-3-liga-fc-ingolstadt-04-gegen-ssv-jahn-regensburg%2CVcMtfIA",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "observedLive": false,
+      "score": "1-1"
     },
     "recCal20261129P73093160": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "observedLive": false
+      "provider": "Qui News Pisa — compte rendu final",
+      "sourceUrl": "https://www.quinewspisa.it/arezzo-pisa.htm",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "observedLive": false,
+      "score": "1-0"
     },
     "recCal20261129L89433": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
       "observedLive": false
     },
     "recCal20261129L92971": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "OffsideScores — Final",
+      "sourceUrl": "https://offsidescores.com/br/futebol/jogo/al-hilal-sdn-horoya-ac-20261129/c47e809a-f6e6-4583-a150-2bb52283d457/detalhe",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "observedLive": false,
+      "score": "0-0"
     },
     "recCal20261129L92563": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
       "observedLive": false
     },
     "recCal20261129P66887212": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/29/brasileiro---coritiba-x-flamengo---como-foi-o-jogo.ghtm",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "observedLive": false,
+      "score": "2-2"
     },
     "recCal20261129P66887214": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/29/vitoria-e-santos-em-salvador.ghtm",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "observedLive": false,
+      "score": "2-3"
     },
     "recCal20261129P72041276": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
       "observedLive": false
     },
     "recCal20261129L92110": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
       "observedLive": false
     },
     "recCal20261129P71945428": {
       "status": "En cours",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "provider": "Juventus — mi-temps observée",
+      "sourceUrl": "https://www.juventus.com/it/squadre/prima-squadra-maschile/matchroom/como-juventus-serie-a-2026-2027/",
+      "observedLive": true
     },
     "recCal20261129P72036320": {
       "status": "En cours",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "provider": "Sky Sports — actions de jeu observées",
+      "sourceUrl": "https://www.skysports.com/football/lyon-vs-monaco/teams/557101",
+      "observedLive": true
     },
     "recCal20261129P72478742": {
       "status": "En cours",
@@ -11104,10 +11111,10 @@
     },
     "recCal20261129L92492": {
       "status": "En cours",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "provider": "DSports — buts observés",
+      "sourceUrl": "https://www.directvsports.com/amp/futbol/en-vivo-rosario-central-y-barracas-central-empatan-1-a-1-en-el-estadio-gigante-de-arroyito-20261126-0034.html",
+      "observedLive": true
     },
     "recCal20261129P72477628": {
       "status": "En cours",
@@ -11118,10 +11125,52 @@
     },
     "recCal20261129P72531030": {
       "status": "En cours",
-      "checkedAt": "2026-11-29T20:37:10Z",
+      "checkedAt": "2026-11-29T21:39:01.000Z",
+      "provider": "RTP — mi-temps signalée",
+      "sourceUrl": "https://www.rtp.pt/noticias/desporto/fc-porto-sporting-cp_e1782400",
+      "observedLive": true
+    },
+    "recCal20261129P67682124": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "observedLive": false,
+      "checkedAt": "2026-11-29T21:39:01.000Z"
+    },
+    "recCal20261129P67682136": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T21:39:01.000Z"
+    },
+    "recCal20261129L92564": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T21:39:01.000Z"
+    },
+    "recCal20261129P66887206": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T21:39:01.000Z"
+    },
+    "recCal20261129P66887204": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T21:39:01.000Z"
+    },
+    "recCal20261129P66887210": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T21:39:01.000Z"
     }
   }
 }
