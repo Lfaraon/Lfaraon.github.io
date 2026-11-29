@@ -10078,21 +10078,22 @@
       "score": "0-2"
     },
     "recCal20261129P76609144": {
-      "status": "En cours",
-      "provider": "Bleacher Report — direct, actions de jeu",
-      "sourceUrl": "https://bleacherreport.com/game/portland-timbers-vs-fc-dallas-2026-11-28-19-30",
-      "checkedAt": "2026-11-29T05:32:22.000Z",
+      "status": "Terminé",
+      "provider": "MLS officielle — résultat final confirmé",
+      "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/porvsdal-11-28-2026/",
+      "checkedAt": "2026-11-29T06:30:25.000Z",
       "observedLive": true,
-      "statusBasis": "Dernière action consultable à la 70e ; 0-1 provisoire, aucun résultat final confirmé.",
-      "rescheduledKickoff": "2026-11-29T03:45:00.000Z"
+      "statusBasis": "2-2 au terme du match, Dallas vainqueur 5-3 aux tirs au but.",
+      "rescheduledKickoff": "2026-11-29T03:45:00.000Z",
+      "score": "2-2"
     },
     "recCal20261129L92927": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-29T05:32:22.000Z",
-      "statusBasis": "Horaire JFA confirmé, suivi Reddit première période, mais pas de flux sportif suffisamment précis ; score final non vérifié."
+      "provider": "Zerozero — statistiques de jeu et suivi en direct",
+      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-11-29-japao-brasil/12683264",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T06:30:25.000Z",
+      "statusBasis": "1-1 à la 44e sur Zerozero ; fil actualisé Reddit 1-2 à la 64e, aucun score final confirmé."
     },
     "recCal20261129L92608": {
       "status": "En cours",
@@ -10112,11 +10113,27 @@
     },
     "recCal20261129L92609": {
       "status": "En cours",
+      "provider": "Soccerzz — actions et statistiques de jeu",
+      "sourceUrl": "https://www.soccerzz.com/live/2026-11-29-yokohama-marinos-fc-tokyo/12250470",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T06:30:25.000Z",
+      "statusBasis": "Début attesté par actions et tirs ; Stadiro indique 1-0 à la 13e, versions non synchronisées ; pas de score final."
+    },
+    "recCal20261129L92611": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Horaire 06:00 UTC dépassé ; Sofascore et Stadiro sans actions actualisées ; tableau Reddit seul.",
       "observedLive": false,
-      "checkedAt": "2026-11-29T05:32:22.000Z",
-      "statusBasis": "Horaire J.League confirmé ; fiche officielle et Yahoo Sports encore sans actions de jeu."
+      "checkedAt": "2026-11-29T06:30:25.000Z"
+    },
+    "recCal20261129L92610": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Horaire 06:00 UTC dépassé ; J.League, Sofascore et Stadiro sans actions actualisées ; tableau Reddit seul.",
+      "observedLive": false,
+      "checkedAt": "2026-11-29T06:30:25.000Z"
     }
   }
 }
