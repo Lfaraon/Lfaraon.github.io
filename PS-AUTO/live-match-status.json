@@ -9340,11 +9340,11 @@
       "score": "4-1"
     },
     "recCal20261128P76735436": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "reversed": false,
       "rescheduledKickoff": "2026-11-29T16:00:00.000Z",
       "statusBasis": "Report confirmé ; reprogrammé selon la carte PSF au 29/11 à 17h suisse, horaire non confirmé par l'article"
@@ -10482,10 +10482,11 @@
     },
     "recCal20261129P76735510": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
-      "observedLive": false
+      "provider": "Tableau Coupe de France — résultat du 29.11",
+      "sourceUrl": "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_2026-2027",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "2-1"
     },
     "recCal20261129P73093178": {
       "status": "Terminé",
@@ -10670,10 +10671,11 @@
     },
     "recCal20261129P77246022": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": false
+      "provider": "Tableau Coupe de France — résultat du 29.11",
+      "sourceUrl": "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_2026-2027",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "3-1"
     },
     "recCal20261129L89081": {
       "status": "Terminé",
@@ -10708,10 +10710,11 @@
     },
     "recCal20261129L89436": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": false
+      "provider": "Sport24 — compte rendu final",
+      "sourceUrl": "https://www.sport24.gr/football/ofi-levadeiakos-o-theodosoulakis-edose-ti-lisi-stous-kritikous-pou-paramenoun-se-troxia-pentadas/",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "1-0"
     },
     "recCal20261129L92336": {
       "status": "Terminé",
@@ -10729,10 +10732,11 @@
     },
     "recCal20261129L92317": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": false
+      "provider": "Watson — compte rendu final",
+      "sourceUrl": "https://www.watson.ch/sport/fcsg/442543255-essende-schiesst-yb-zum-sieg-in-sion-last-minute-thun-schlaegt-fcsg",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "0-1"
     },
     "recCal20261129P72680314": {
       "status": "Terminé",
@@ -10743,128 +10747,133 @@
     },
     "recCal20261129L92316": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": false
+      "provider": "Watson — compte rendu final",
+      "sourceUrl": "https://www.watson.ch/sport/fcsg/442543255-essende-schiesst-yb-zum-sieg-in-sion-last-minute-thun-schlaegt-fcsg",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "2-0"
     },
     "recCal20261129P72041278": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129P72044868": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L91987": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L92131": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Derbista — Full time",
+      "sourceUrl": "https://derbista.com/en/match/fenerbahce-vs-erzurumspor-fk-2026-11-29",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "3-0"
     },
     "recCal20261129P67015494": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L89211": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129P67015492": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L92318": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129P67015484": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L93487": {
-      "status": "En cours",
-      "provider": "Tennis Majors — direct, 6-4 2-3 (provisoire)",
+      "status": "Terminé",
+      "provider": "Tennis Majors — Ended, finale du 29.11",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/argentina-open/veronika-erjavec-vs-guiomar-maristany-zuleta-de-reales",
-      "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": true
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "sets": "6-4, 6-4"
     },
     "recCal20261129P73093176": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129P72036326": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129P72221412": {
-      "status": "En cours",
-      "provider": "The Guardian — actions de jeu confirmées",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "The Times — compte rendu final",
+      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-liverpool-everton-derby-manchester-city-arsenal-latest-news-bf698k5b8",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false,
+      "score": "2-2"
     },
     "recCal20261129L92535": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L92544": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L89221": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L92122": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     },
     "recCal20261129L89434": {
@@ -10928,6 +10937,62 @@
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-11-29T17:40:03.000Z",
+      "observedLive": false
+    },
+    "recCal20261129L91091": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261129P72531024": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261129L92354": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261129L92106": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261129P67015496": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261129P72513328": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261129P72680320": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261129P73093160": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-11-29T18:38:27.000Z",
       "observedLive": false
     }
   }
