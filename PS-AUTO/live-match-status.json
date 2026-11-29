@@ -10498,10 +10498,10 @@
       "score": "0-1"
     },
     "recCal20261129L92163": {
-      "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://bntnews.bg/news/septemvri-%E2%80%93-levski-shte-zakasnee-s-okolo-chas-zaradi-snega-1424823news.html",
-      "checkedAt": "2026-11-29T17:40:03.000Z",
+      "status": "Reporté",
+      "provider": "Ligue professionnelle bulgare — report officiel, nouvelle inspection lundi 30 novembre à 11h locale",
+      "sourceUrl": "https://bpfl.bg/news/oficialno-dvuboiat-septemvri-levski-be-otlozen",
+      "checkedAt": "2026-11-29T19:34:19.000Z",
       "observedLive": false,
       "kickoff": "2026-11-29T15:00:00.000Z"
     },
@@ -10747,10 +10747,11 @@
     },
     "recCal20261129P72680314": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": false
+      "provider": "NDR — résultat final",
+      "sourceUrl": "https://www.ndr.de/sport/fussball/meppen-spielt-ping-pong-und-trotz-wiesbaden-einen-punkt-ab%2Cmeppen-392.html",
+      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "observedLive": false,
+      "score": "1-1"
     },
     "recCal20261129L92316": {
       "status": "Terminé",
@@ -10818,10 +10819,11 @@
     },
     "recCal20261129L92318": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "provider": "FlashSport — Full time",
+      "sourceUrl": "https://flashsportapp.com/en/football/match/sekhukhune-united-siwelele-2026-11-29-1600384/",
+      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "observedLive": false,
+      "score": "0-0"
     },
     "recCal20261129P67015484": {
       "status": "Terminé",
@@ -10842,10 +10844,11 @@
     },
     "recCal20261129P73093176": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "provider": "Telenord — résultat final",
+      "sourceUrl": "https://telenord.it/sampdoria-basta-cuore-gioca-tutta-gara-dieci-va-sotto-111956",
+      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "observedLive": false,
+      "score": "1-2"
     },
     "recCal20261129P72036326": {
       "status": "Terminé",
@@ -10865,17 +10868,19 @@
     },
     "recCal20261129L92535": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "provider": "ScoreUpdate — résultat",
+      "sourceUrl": "https://www.scoreupdate.live/football/bosnia-and-herzegovina-premier-league/borac-banja-luka-vs-fk-sarajevo-2026-11-29",
+      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "observedLive": false,
+      "score": "3-2"
     },
     "recCal20261129L92544": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T18:38:27.000Z",
-      "observedLive": false
+      "provider": "Tipste — FT",
+      "sourceUrl": "https://tipste.com/en/schedule/match/fc-koper-vs-nk-celje",
+      "checkedAt": "2026-11-29T19:34:19.000Z",
+      "observedLive": false,
+      "score": "1-1"
     },
     "recCal20261129L89221": {
       "status": "Terminé",
@@ -10895,10 +10900,11 @@
     },
     "recCal20261129L89434": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Ta Nea — résultat final",
+      "sourceUrl": "https://www.tanea.gr/2026/11/29/sports/football/aris-olympiakos-0-2-me-protagonisti-ton-silva-oi-erythroleykoi-perasan-apo-to-kleanthis-vikelidis/",
       "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "0-2"
     },
     "recCal20261129P71945436": {
       "status": "Terminé",
@@ -10910,10 +10916,11 @@
     },
     "recCal20261129L92127": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Ruik — résultat final",
+      "sourceUrl": "https://www.ruik.cz/zlin-sparta-praha-03-sparta-s-deilou-zacala-povinnou-vyhrou-ve-zline-brunes-je-nejlepsim-strelcem-ligy/",
       "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "0-3"
     },
     "recCal20261129L92128": {
       "status": "Terminé",
@@ -10924,10 +10931,11 @@
     },
     "recCal20261129L92144": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Footaz — Full time",
+      "sourceUrl": "https://www.footaz.co.uk/match/hnk-hajduk-split-vs-rudes/",
       "checkedAt": "2026-11-29T19:34:19.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "4-1"
     },
     "recCal20261129L92233": {
       "status": "Terminé",
