@@ -11038,10 +11038,11 @@
     },
     "recCal20261129L89433": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "observedLive": false
+      "provider": "Sport24 — résultat final",
+      "sourceUrl": "https://www.sport24.gr/matchcenter/aek-paok-live-29-11-2026/6a5dd1553c73d448d7b46a08/",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "observedLive": false,
+      "score": "3-2"
     },
     "recCal20261129L92971": {
       "status": "Terminé",
@@ -11053,10 +11054,11 @@
     },
     "recCal20261129L92563": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "observedLive": false
+      "provider": "Endirect24 — FT",
+      "sourceUrl": "https://www.endirect24.com/match/2026/11/29/national/Bolivia/Liga-de-Futbol-Prof/2026/Aurora/vs/The-Strongest/",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "observedLive": false,
+      "score": "2-1"
     },
     "recCal20261129P66887212": {
       "status": "Terminé",
@@ -11076,80 +11078,86 @@
     },
     "recCal20261129P72041276": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "observedLive": false
+      "provider": "NEC — fin du match officielle",
+      "sourceUrl": "https://www.nec-nijmegen.nl/wedstrijden/wedstrijd/matchcenter-n.e.c.-fc-twente-29-11-2026.htm",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "observedLive": false,
+      "score": "0-1"
     },
     "recCal20261129L92110": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "observedLive": false
+      "provider": "PolskaPilka — résultat final",
+      "sourceUrl": "https://www.polskapilka.net/aktualnosci/57642/ekstraklasa-imaz-rozstrzygnal-mecz-w-bialymstoku-jaga-zagrala-z-radomiakiem/",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "observedLive": false,
+      "score": "2-1"
     },
     "recCal20261129P71945428": {
-      "status": "En cours",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "provider": "Juventus — mi-temps observée",
-      "sourceUrl": "https://www.juventus.com/it/squadre/prima-squadra-maschile/matchroom/como-juventus-serie-a-2026-2027/",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "provider": "ANSA — résultat final",
+      "sourceUrl": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/29/serie-a-como-juventus-3-0_e77d2c8b-4c0d-4026-9868-a5d438a01b05.html",
+      "observedLive": false,
+      "score": "3-0"
     },
     "recCal20261129P72036320": {
-      "status": "En cours",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "provider": "Sky Sports — actions de jeu observées",
-      "sourceUrl": "https://www.skysports.com/football/lyon-vs-monaco/teams/557101",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "provider": "Foot Mercato — résultat final",
+      "sourceUrl": "https://www.footmercato.net/live/6762942988726475913-lyon-vs-monaco",
+      "observedLive": false,
+      "score": "1-3"
     },
     "recCal20261129P72478742": {
-      "status": "En cours",
-      "checkedAt": "2026-11-29T20:37:10Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "status": "Terminé",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "provider": "Sofascore — Finished",
+      "sourceUrl": "https://www.sofascore.com/news/sevilla-beat-real-sociedad-4-2-as-felix-correia-sets-the-tone",
+      "observedLive": false,
+      "score": "2-4"
     },
     "recCal20261129L92492": {
-      "status": "En cours",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "provider": "DSports — buts observés",
-      "sourceUrl": "https://www.directvsports.com/amp/futbol/en-vivo-rosario-central-y-barracas-central-empatan-1-a-1-en-el-estadio-gigante-de-arroyito-20261126-0034.html",
-      "observedLive": true
-    },
-    "recCal20261129P72477628": {
-      "status": "En cours",
-      "checkedAt": "2026-11-29T20:37:10Z",
+      "status": "Terminé",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false
     },
+    "recCal20261129P72477628": {
+      "status": "Terminé",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "provider": "AS — compte rendu final",
+      "sourceUrl": "https://as.com/futbol/el-almeria-gana-sin-brillantez-a-un-batallador-sporting-y-sigue-lanzado-f202611-n/",
+      "observedLive": false,
+      "score": "1-0"
+    },
     "recCal20261129P72531030": {
-      "status": "En cours",
-      "checkedAt": "2026-11-29T21:39:01.000Z",
-      "provider": "RTP — mi-temps signalée",
-      "sourceUrl": "https://www.rtp.pt/noticias/desporto/fc-porto-sporting-cp_e1782400",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-11-29T22:35:09.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     },
     "recCal20261129P67682124": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-29T21:39:01.000Z"
+      "provider": "Champslig — but observé (20e)",
+      "sourceUrl": "https://champslig.com/fixtures/universidad-catolica-vs-huachipato-29112026",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T22:35:09.000Z"
     },
     "recCal20261129P67682136": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-29T21:39:01.000Z"
+      "provider": "Zerozero — actions de jeu observées",
+      "sourceUrl": "https://www.zerozero.cl/en-vivo/2026-11-29-deportes-concepcion-universidad-de-chile/11973428",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T22:35:09.000Z"
     },
     "recCal20261129L92564": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-29T21:39:01.000Z"
+      "provider": "Scoremondo — but observé (22e)",
+      "sourceUrl": "https://scoremondo.com/es/partido/club-bolivar-always-ready-31650570",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T22:35:09.000Z"
     },
     "recCal20261129P66887206": {
       "status": "En cours",
@@ -11167,10 +11175,17 @@
     },
     "recCal20261129P66887210": {
       "status": "En cours",
+      "provider": "Fichajes — but observé (9e)",
+      "sourceUrl": "https://www.fichajes.com/directo/2502952516559706253-internacional-vs-bragantino",
+      "observedLive": true,
+      "checkedAt": "2026-11-29T22:35:09.000Z"
+    },
+    "recCal20261129P66887208": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-11-29T21:39:01.000Z"
+      "checkedAt": "2026-11-29T22:35:09.000Z"
     }
   }
 }
