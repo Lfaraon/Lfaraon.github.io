@@ -10325,11 +10325,12 @@
     },
     "recCal20261129L92239": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "SoccerNews — Full-time",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-11-29T15:38:05.000Z",
-      "statusBasis": "Horaire prévu atteint ; début réel non vérifié."
+      "sourceUrl": "https://www.soccernews.com/matches/lyngby-bk-vs-viborg-ff-superliga-2026-27-559318/?tab=lineups",
+      "checkedAt": "2026-11-29T17:40:03.000Z",
+      "statusBasis": "Horaire prévu atteint ; début réel non vérifié.",
+      "score": "2-4"
     },
     "recCal20261129L92235": {
       "status": "Terminé",
@@ -10676,10 +10677,11 @@
     },
     "recCal20261129L89081": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "The Guardian — rapport final",
+      "sourceUrl": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
       "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "3-1"
     },
     "recCal20261129L92299": {
       "status": "Terminé",
@@ -10698,10 +10700,11 @@
     },
     "recCal20261129P72477642": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "LaLiga officielle — Finalizado",
+      "sourceUrl": "https://iaas-public-front-pro.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-rcd-mallorca-cd-castellon-16",
       "checkedAt": "2026-11-29T17:40:03.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "0-0"
     },
     "recCal20261129L89436": {
       "status": "Terminé",
@@ -10810,9 +10813,9 @@
     },
     "recCal20261129L93487": {
       "status": "En cours",
-      "provider": "Sofascorem — deuxième set indiqué sur la fiche du match",
-      "sourceUrl": "https://sofascorem.com/match/veronika-erjavec-vs-guiomar-maristany-zuleta-de-reales-1030031534",
-      "checkedAt": "2026-11-29T16:37:13.000Z",
+      "provider": "Tennis Majors — direct, 6-4 2-3 (provisoire)",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/argentina-open/veronika-erjavec-vs-guiomar-maristany-zuleta-de-reales",
+      "checkedAt": "2026-11-29T17:40:03.000Z",
       "observedLive": true
     },
     "recCal20261129P73093176": {
