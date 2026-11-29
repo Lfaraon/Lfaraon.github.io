@@ -10042,28 +10042,48 @@
       "score": "1-2"
     },
     "recCal20261129L92542": {
-      "status": "En cours",
-      "provider": "AS México — direct actualisé",
+      "status": "Terminé",
+      "provider": "AS México — fiche Final 2-2",
       "sourceUrl": "https://mexico.as.com/futbol/atlas-toluca-en-vivo-goles-y-resultado-cuartos-de-final-vuelta-en-liga-mx-2026-online-f202611-d/",
-      "checkedAt": "2026-11-29T02:36:40.000Z",
-      "observedLive": true,
-      "statusBasis": "67e, 2-0 provisoire ; score final non vérifié"
+      "checkedAt": "2026-11-29T03:34:35.000Z",
+      "observedLive": false,
+      "statusBasis": "Score final vérifié sur la fiche précise",
+      "score": "2-2"
     },
     "recCal20261129L92607": {
-      "status": "En cours",
-      "provider": "TyC Sports — direct actualisé",
-      "sourceUrl": "https://www.tycsports.com/liga-profesional-de-futbol/instituto-river-torneo-clausura-seguilo-en-vivo-id773132.html",
-      "checkedAt": "2026-11-29T02:36:40.000Z",
-      "observedLive": true,
-      "statusBasis": "72e, actions de jeu confirmées ; score final non vérifié"
+      "status": "Terminé",
+      "provider": "River Plate officiel — résumé après-match 0-1",
+      "sourceUrl": "https://www.riverplate.com/partidos/2026-11-28-liga-profesional-argentina-instituto-river-plate/post-partido/resumen-del-partido",
+      "checkedAt": "2026-11-29T03:34:35.000Z",
+      "observedLive": false,
+      "statusBasis": "Score final vérifié sur le résumé officiel",
+      "score": "0-1"
     },
     "recCal20261129P76609958": {
-      "status": "En cours",
-      "provider": "MLS officielle — fiche dynamique actualisée",
+      "status": "Terminé",
+      "provider": "MLS officielle — fiche dynamique Final 4-1",
       "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/lafcvsstl-11-28-2026/",
-      "checkedAt": "2026-11-29T02:36:40.000Z",
+      "checkedAt": "2026-11-29T03:34:35.000Z",
+      "observedLive": false,
+      "statusBasis": "Score final vérifié sur la fiche officielle dynamique",
+      "score": "4-1"
+    },
+    "recCal20261129L92541": {
+      "status": "En cours",
+      "provider": "AS México — direct actualisé",
+      "sourceUrl": "https://mexico.as.com/futbol/futbol-mexicano/america-vs-monterrey-en-vivo-hoy-goles-y-resultado-de-las-aguilas-en-liguilla-liga-mx-2026-en-directo-f202611-d/",
+      "checkedAt": "2026-11-29T03:34:35.000Z",
       "observedLive": true,
-      "statusBasis": "Mi-temps, 3-0 provisoire ; score final non vérifié"
+      "statusBasis": "Actions de jeu à la 20e, score final non vérifié"
+    },
+    "recCal20261129P76609144": {
+      "status": "À venir",
+      "provider": "MLS officielle — horaire actualisé",
+      "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/porvsdal-11-28-2026/",
+      "checkedAt": "2026-11-29T03:34:35.000Z",
+      "observedLive": false,
+      "statusBasis": "Nouveau kickoff 22h45 ET (04h45 suisse), non commencé",
+      "rescheduledKickoff": "2026-11-29T03:45:00.000Z"
     }
   }
 }
