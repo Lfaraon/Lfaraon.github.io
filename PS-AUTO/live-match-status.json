@@ -11343,12 +11343,22 @@
       "statusBasis": "Calendrier rectifié : mardi 1er décembre; horaire individuel provisoire, à confirmer par ordre de jeu officiel. Ne pas appliquer les seuils au créneau du 30 novembre."
     },
     "recCal20261130P77284858": {
-      "status": "En cours",
-      "provider": "AcesAPI — fiche 186854; Neurostats — deuxième set et suivi point par point",
-      "checkedAt": "2026-11-30T10:38:04.000Z",
+      "status": "Terminé",
+      "provider": "Tennis Majors — résultat final confirmé",
+      "checkedAt": "2026-11-30T11:36:42.000Z",
       "observedLive": true,
-      "sourceUrl": "https://neurostats.net/tennis/matches/12183359",
-      "statusBasis": "AcesAPI : 6-2, 5-0 en cours; Neurostats confirme le deuxième set (relevé 1-0), TennisLive point par point. Aucun score final."
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/elena-pridankina-vs-valentina-ryser",
+      "statusBasis": "Ended, 2-0 (6-2, 6-0), TennisTonic concordant.",
+      "score": "2-0",
+      "sets": "6-2, 6-0"
+    },
+    "recCal20261130P77284850": {
+      "status": "En cours",
+      "provider": "Tennis Majors — jeux effectivement disputés",
+      "checkedAt": "2026-11-30T11:36:42.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/sarah-iliev-vs-jenny-lim",
+      "statusBasis": "Live : 6-1, 5-4 au deuxième set ; AcesAPI et TennisLive encore programmés, données périmées. Aucun score final."
     }
   }
 }
