@@ -11364,11 +11364,43 @@
     },
     "recCal20261130P77284848": {
       "status": "En cours",
-      "checkedAt": "2026-11-30T12:38:01.000Z",
-      "provider": "Tennis Majors — jeux effectivement disputés",
+      "checkedAt": "2026-11-30T13:38:06.000Z",
+      "provider": "Tennis Majors — progression des jeux observée",
       "observedLive": true,
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/darya-astakhova-vs-shuai-zhang",
-      "statusBasis": "Début réel observé : 2-3 au premier set, avant le créneau du snapshot; Sofascore indique 12:00 UTC. Aucun score final."
+      "statusBasis": "Dernier relevé provisoire 2-6, 2-4 ; aucune fin confirmée. TennisLive/AcesAPI périmés. Le match suivant affiche aussi des jeux, incohérence de fraîcheur à réexaminer."
+    },
+    "recCal20261130L93318": {
+      "status": "En cours",
+      "sourceUrl": "https://sportnewsafrica.com/en/match.html?id=af-186-1611462",
+      "provider": "Sport News Africa — début confirmé par le tableau live du championnat (9e min, 13:10 UTC)",
+      "statusBasis": "Football : début réel attesté par https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/ ; fiche individuelle liée, score final non disponible.",
+      "checkedAt": "2026-11-30T13:38:06.000Z",
+      "observedLive": true
+    },
+    "recCal20261130L93614": {
+      "status": "En cours",
+      "sourceUrl": "https://sportnewsafrica.com/en/match.html?id=af-186-1611460",
+      "provider": "Sport News Africa — début confirmé par le tableau live du championnat (6e min, 13:10 UTC)",
+      "statusBasis": "Football : début réel attesté par https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/ ; fiche individuelle liée, score final non disponible.",
+      "checkedAt": "2026-11-30T13:38:06.000Z",
+      "observedLive": true
+    },
+    "recCal20261130L93317": {
+      "status": "En cours",
+      "sourceUrl": "https://sportnewsafrica.com/en/match.html?id=af-186-1611463",
+      "provider": "Sport News Africa — début confirmé par le tableau live du championnat (9e min, 13:10 UTC)",
+      "statusBasis": "Football : début réel attesté par https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/ ; fiche individuelle liée, score final non disponible.",
+      "checkedAt": "2026-11-30T13:38:06.000Z",
+      "observedLive": true
+    },
+    "recCal20261130P77284856": {
+      "status": "En cours",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/anna-lena-friedsam-vs-lisa-pigato",
+      "provider": "Tennis Majors — jeux effectivement disputés",
+      "statusBasis": "Début observé : 3-0 au premier set, avant créneau du snapshot ; autres flux AcesAPI/TennisLive encore programmés. Pas de score final. L'ordre de jeu central signale une possible divergence temporelle avec Astakhova–Zhang.",
+      "checkedAt": "2026-11-30T13:38:06.000Z",
+      "observedLive": true
     }
   }
 }
