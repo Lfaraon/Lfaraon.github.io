@@ -11353,12 +11353,22 @@
       "sets": "6-2, 6-0"
     },
     "recCal20261130P77284850": {
-      "status": "En cours",
-      "provider": "Tennis Majors — jeux effectivement disputés",
-      "checkedAt": "2026-11-30T11:36:42.000Z",
+      "status": "Terminé",
+      "provider": "Tennis Majors — résultat final confirmé",
+      "checkedAt": "2026-11-30T12:38:01.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/sarah-iliev-vs-jenny-lim",
-      "statusBasis": "Live : 6-1, 5-4 au deuxième set ; AcesAPI et TennisLive encore programmés, données périmées. Aucun score final."
+      "statusBasis": "Résultat final confirmé 6-1, 6-4; TennisTonic concordant.",
+      "score": "2-0",
+      "sets": "6-1, 6-4"
+    },
+    "recCal20261130P77284848": {
+      "status": "En cours",
+      "checkedAt": "2026-11-30T12:38:01.000Z",
+      "provider": "Tennis Majors — jeux effectivement disputés",
+      "observedLive": true,
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/darya-astakhova-vs-shuai-zhang",
+      "statusBasis": "Début réel observé : 2-3 au premier set, avant le créneau du snapshot; Sofascore indique 12:00 UTC. Aucun score final."
     }
   }
 }
