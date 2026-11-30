@@ -11198,52 +11198,58 @@
     },
     "recCal20261130P67682132": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "PrensaFútbol — résultat final confirmé",
+      "sourceUrl": "https://www.prensafutbol.cl/audax-vencio-palestino-casi-salvado-en-primera/",
       "observedLive": false,
-      "checkedAt": "2026-11-30T01:37:03.000Z"
+      "checkedAt": "2026-11-30T02:39:22.000Z",
+      "score": "2-1"
     },
     "recCal20261130L92567": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Visión 360 — résultat final confirmé",
+      "sourceUrl": "https://www.vision360.bo/noticias/2026/11/29/79554-blooming-le-gana-a-san-antonio-bulo-bulo-y-se-acerca-a-zona-de-clasificacion",
       "observedLive": false,
-      "checkedAt": "2026-11-30T01:37:03.000Z"
+      "checkedAt": "2026-11-30T02:39:22.000Z",
+      "score": "2-0"
     },
     "recCal20261130L92972": {
-      "status": "En cours",
-      "provider": "365Scores — prolongation signalée, score final non vérifié",
-      "sourceUrl": "https://www.365scores.com/es/news/boca-vs-gimnasia-resultado-en-vivo-hoy/",
+      "status": "Terminé",
+      "provider": "0264Noticias — résultat final après prolongation (0-0 à 90 min)",
+      "sourceUrl": "https://www.0264noticias.com.ar/noticias/2026/11/29/118971-valencia-adelanta-a-boca-que-le-gana-1-0-a-gimnasia-en-la-bombonera",
       "observedLive": true,
-      "checkedAt": "2026-11-30T01:37:03.000Z"
+      "checkedAt": "2026-11-30T02:39:22.000Z",
+      "score": "1-0"
     },
     "recCal20261130P67682130": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Spotip — FT confirmé",
+      "sourceUrl": "https://spotip.app/match/everton-cd-vs-o-higgins-k82rekhg0pd9rep",
       "observedLive": false,
-      "checkedAt": "2026-11-30T01:37:03.000Z"
+      "checkedAt": "2026-11-30T02:39:22.000Z",
+      "score": "2-2"
     },
     "recCal20261130P67682128": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Spotip — FT confirmé",
+      "sourceUrl": "https://spotip.app/match/union-la-calera-vs-universidad-de-concepcion-4wyrn4h6op1vq86",
       "observedLive": false,
-      "checkedAt": "2026-11-30T01:37:03.000Z"
+      "checkedAt": "2026-11-30T02:39:22.000Z",
+      "score": "2-1"
     },
     "recCal20261130P67682134": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Cooperativa — résultat final confirmé",
+      "sourceUrl": "https://www.cooperativa.cl/noticias/deportes/futbol/cobresal/cobresal-cayo-ante-nublense-y-sigue-sin-asegurar-su-permanencia-en/2026-11-29/224630.html",
       "observedLive": false,
-      "checkedAt": "2026-11-30T01:37:03.000Z"
+      "checkedAt": "2026-11-30T02:39:22.000Z",
+      "score": "2-0"
     },
     "recCal20261130L92553": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-11-30T01:37:03.000Z"
+      "provider": "365Scores — jeu confirmé, dernier score provisoire 2-0, fin non confirmée",
+      "sourceUrl": "https://www.365scores.com/es/news/ricardo-marin-remonta-chivas-vs-pachuca/",
+      "observedLive": true,
+      "checkedAt": "2026-11-30T02:39:22.000Z"
     }
   }
 }
