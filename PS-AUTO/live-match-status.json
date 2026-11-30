@@ -11245,11 +11245,12 @@
       "score": "2-0"
     },
     "recCal20261130L92553": {
-      "status": "En cours",
-      "provider": "365Scores — jeu confirmé, dernier score provisoire 2-0, fin non confirmée",
-      "sourceUrl": "https://www.365scores.com/es/news/ricardo-marin-remonta-chivas-vs-pachuca/",
-      "observedLive": true,
-      "checkedAt": "2026-11-30T02:39:22.000Z"
+      "status": "Terminé",
+      "provider": "Palco Noticias — résultat final confirmé (retour 4-1, cumul 5-3)",
+      "sourceUrl": "https://www.palcoquintanarroense.com.mx/chivas-vs-pachuca-resultado-vuelta-cuartos-de-final-liguilla-apertura-2026-semifinales/",
+      "observedLive": false,
+      "checkedAt": "2026-11-30T03:32:18.000Z",
+      "score": "4-1"
     }
   }
 }
