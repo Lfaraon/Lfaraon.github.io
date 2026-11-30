@@ -11527,20 +11527,23 @@
       "score": "2-0"
     },
     "recCal20261130P77284864": {
-      "status": "En cours",
-      "provider": "Tennis Majors — sets et jeux en direct",
+      "status": "Terminé",
+      "provider": "Tennis Majors — résultat final et point par point",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/manon-leonard-vs-teodora-kostovic",
-      "observedLive": true,
-      "statusBasis": "1-1 en manches, 4-6, 6-3, 1-4 au troisième set ; score provisoire.",
-      "checkedAt": "2026-11-30T21:38:33.000Z"
+      "observedLive": false,
+      "statusBasis": "Fiche Ended, 4-6, 6-3, 1-6 dans l’ordre Leonard–Kostovic.",
+      "checkedAt": "2026-11-30T22:31:15.000Z",
+      "score": "1-2",
+      "sets": "4-6, 6-3, 1-6"
     },
     "recCal20261130P71945426": {
-      "status": "En cours",
-      "provider": "FotMob — événements du match",
-      "sourceUrl": "https://www.fotmob.com/matches/cagliari-vs-milan/2ezhcz",
-      "observedLive": true,
-      "statusBasis": "Dernier relevé : 0-1 à la mi-temps ; données potentiellement retardées, fin non vérifiée.",
-      "checkedAt": "2026-11-30T21:38:33.000Z"
+      "status": "Terminé",
+      "provider": "TNT Sports — résultat final confirmé",
+      "sourceUrl": "https://www.tntsports.co.uk/football/serie-a/2026-2027/cagliari-ac-milan_mtc21874142/live.shtml",
+      "observedLive": false,
+      "statusBasis": "Fiche Finished du 30 novembre; score final 0-1.",
+      "checkedAt": "2026-11-30T22:31:15.000Z",
+      "score": "0-1"
     },
     "recCal20261130P72478734": {
       "status": "Terminé",
@@ -11552,20 +11555,22 @@
       "score": "0-0"
     },
     "recCal20261130P72531022": {
-      "status": "En cours",
-      "provider": "Zerozero — événements du match",
-      "sourceUrl": "https://www.zerozero.gr/live-ao-minuto/2026-11-30-casa-pia-ac-sc-braga/12278125",
-      "observedLive": true,
-      "statusBasis": "Dernier relevé : 0-0 à la 21e ; données retardées, fin non vérifiée.",
-      "checkedAt": "2026-11-30T21:38:33.000Z"
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "sourceUrl": "https://www.sofascore.com/pt/football/match/casa-pia-sporting-braga/ZjbspCo",
+      "observedLive": false,
+      "statusBasis": "Fiche Finalizado / FT 1-1, égalisation à 90+4.",
+      "checkedAt": "2026-11-30T22:31:15.000Z",
+      "score": "1-1"
     },
     "recCal20261130P72531032": {
-      "status": "En cours",
-      "provider": "Fussballheute — événements du match",
-      "sourceUrl": "https://www.fussballheute.de/livescore/4519498873971179065-benfica-lissabon-vs-famalicao",
-      "observedLive": true,
-      "statusBasis": "Dernier relevé : 1-0 à la 22e ; données retardées, fin non vérifiée.",
-      "checkedAt": "2026-11-30T21:38:33.000Z"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/benfica-vs-fc-famalicao/50001447-50002370",
+      "observedLive": false,
+      "statusBasis": "Fiche résultat 4-0 du 30 novembre; compte rendu AS concordant.",
+      "checkedAt": "2026-11-30T22:31:15.000Z",
+      "score": "4-0"
     }
   }
 }
