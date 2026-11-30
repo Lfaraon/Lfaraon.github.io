@@ -11344,11 +11344,11 @@
     },
     "recCal20261130P77284858": {
       "status": "En cours",
-      "provider": "Tennis Majors — premier set, jeux 0-1 observés",
-      "checkedAt": "2026-11-30T09:39:00.000Z",
+      "provider": "AcesAPI — fiche 186854; Neurostats — deuxième set et suivi point par point",
+      "checkedAt": "2026-11-30T10:38:04.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/elena-pridankina-vs-valentina-ryser",
-      "statusBasis": "Début réel observé (1er set : 0-1 en jeux), direct également signalé par News.de à 10h10; aucun score final."
+      "sourceUrl": "https://neurostats.net/tennis/matches/12183359",
+      "statusBasis": "AcesAPI : 6-2, 5-0 en cours; Neurostats confirme le deuxième set (relevé 1-0), TennisLive point par point. Aucun score final."
     }
   }
 }
