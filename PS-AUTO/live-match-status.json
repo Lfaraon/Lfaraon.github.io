@@ -11398,12 +11398,22 @@
       "score": "1-1"
     },
     "recCal20261130P77284856": {
+      "status": "Terminé",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/elena-pridankina-vs-lisa-pigato",
+      "provider": "Tennis Majors — résultat final dans les derniers résultats de Pigato",
+      "statusBasis": "Victoire de Pigato et trois sets complets dans ses derniers résultats du 30 novembre; la fiche directe affiche encore un relevé antérieur à 4-3 au troisième set.",
+      "checkedAt": "2026-11-30T16:37:24.000Z",
+      "observedLive": false,
+      "score": "1-2",
+      "sets": "6-7, 7-6, 4-6"
+    },
+    "recCal20261130L92375": {
       "status": "En cours",
-      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/anna-lena-friedsam-vs-lisa-pigato",
-      "provider": "Tennis Majors — progression des jeux observée",
-      "statusBasis": "Dernier relevé provisoire 6-7, 5-5 au deuxième set ; TennisLive affiche un relevé antérieur. Aucun score final.",
-      "checkedAt": "2026-11-30T15:34:06.000Z",
-      "observedLive": true
+      "provider": "Canlı Gaste — fiche de match en direct",
+      "sourceUrl": "https://www.canligaste.com/canli-goztepe-trabzonspor-maci-kadro-dizilis-h2h-canli-anlatim-ve-canli-skor-30-kasim-2026/960734/",
+      "statusBasis": "Début confirmé par fiche CANLI (0-0 provisoire) et flux All Football; aucun score final.",
+      "observedLive": true,
+      "checkedAt": "2026-11-30T16:37:24.000Z"
     }
   }
 }
