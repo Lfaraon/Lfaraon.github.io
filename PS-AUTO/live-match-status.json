@@ -11371,35 +11371,38 @@
       "sets": "2-6, 2-6"
     },
     "recCal20261130L93318": {
-      "status": "En cours",
-      "sourceUrl": "https://sportnewsafrica.com/en/match.html?id=af-186-1611462",
-      "provider": "Sport News Africa — relevé live du championnat à 14:10 UTC",
-      "statusBasis": "Mi-temps 2-0, non final. Fiche individuelle sans score textuel ; preuve : https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/",
-      "checkedAt": "2026-11-30T14:38:20.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "sourceUrl": "https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/",
+      "provider": "Sport News Africa — résultat final publié à 15:00 UTC",
+      "statusBasis": "Rubrique Latest results du 30 novembre ; fiche précise : https://sportnewsafrica.com/en/match.html?id=af-186-1611462 (sans score textuel).",
+      "checkedAt": "2026-11-30T15:34:06.000Z",
+      "observedLive": false,
+      "score": "2-0"
     },
     "recCal20261130L93614": {
-      "status": "En cours",
-      "sourceUrl": "https://sportnewsafrica.com/en/match.html?id=af-186-1611460",
-      "provider": "Sport News Africa — relevé live du championnat à 14:10 UTC",
-      "statusBasis": "Mi-temps 0-0, non final. Fiche individuelle sans score textuel ; preuve : https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/",
-      "checkedAt": "2026-11-30T14:38:20.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "sourceUrl": "https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/",
+      "provider": "Sport News Africa — résultat final publié à 15:00 UTC",
+      "statusBasis": "Rubrique Latest results du 30 novembre ; fiche précise : https://sportnewsafrica.com/en/match.html?id=af-186-1611460 (sans score textuel).",
+      "checkedAt": "2026-11-30T15:34:06.000Z",
+      "observedLive": false,
+      "score": "0-0"
     },
     "recCal20261130L93317": {
-      "status": "En cours",
-      "sourceUrl": "https://sportnewsafrica.com/en/match.html?id=af-186-1611463",
-      "provider": "Sport News Africa — relevé live du championnat à 14:10 UTC",
-      "statusBasis": "Mi-temps 0-1, non final. Fiche individuelle sans score textuel ; preuve : https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/",
-      "checkedAt": "2026-11-30T14:38:20.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "sourceUrl": "https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/",
+      "provider": "Sport News Africa — résultat final publié à 15:00 UTC",
+      "statusBasis": "Rubrique Latest results du 30 novembre ; fiche précise : https://sportnewsafrica.com/en/match.html?id=af-186-1611463 (sans score textuel).",
+      "checkedAt": "2026-11-30T15:34:06.000Z",
+      "observedLive": false,
+      "score": "1-1"
     },
     "recCal20261130P77284856": {
       "status": "En cours",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/anna-lena-friedsam-vs-lisa-pigato",
       "provider": "Tennis Majors — progression des jeux observée",
-      "statusBasis": "Dernier relevé provisoire 6-7, 1-2 au deuxième set ; AcesAPI encore programmé. Aucun score final.",
-      "checkedAt": "2026-11-30T14:38:20.000Z",
+      "statusBasis": "Dernier relevé provisoire 6-7, 5-5 au deuxième set ; TennisLive affiche un relevé antérieur. Aucun score final.",
+      "checkedAt": "2026-11-30T15:34:06.000Z",
       "observedLive": true
     }
   }
