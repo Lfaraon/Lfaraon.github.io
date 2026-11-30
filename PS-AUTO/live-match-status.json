@@ -11197,46 +11197,53 @@
       "score": "0-2"
     },
     "recCal20261130P67682132": {
-      "status": "En cours",
-      "provider": "AS Chile — début confirmé, 1-0 provisoire à 20h39 CLST",
-      "sourceUrl": "https://chile.as.com/futbol/tabla-de-posiciones-campeonato-nacional-2026-actualizada-hoy-29-de-noviembre-fecha-29-futbol-chileno-f202611-n/",
-      "observedLive": true,
-      "checkedAt": "2026-11-30T00:31:47.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-30T01:37:03.000Z"
     },
     "recCal20261130L92567": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-30T01:37:03.000Z"
+    },
+    "recCal20261130L92972": {
+      "status": "En cours",
+      "provider": "365Scores — prolongation signalée, score final non vérifié",
+      "sourceUrl": "https://www.365scores.com/es/news/boca-vs-gimnasia-resultado-en-vivo-hoy/",
+      "observedLive": true,
+      "checkedAt": "2026-11-30T01:37:03.000Z"
+    },
+    "recCal20261130P67682130": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-30T01:37:03.000Z"
+    },
+    "recCal20261130P67682128": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-30T01:37:03.000Z"
+    },
+    "recCal20261130P67682134": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-11-30T01:37:03.000Z"
+    },
+    "recCal20261130L92553": {
       "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-11-29T23:37:01.000Z"
-    },
-    "recCal20261130L92972": {
-      "status": "En cours",
-      "provider": "Zerozero — début confirmé, 0-0 à la 13e (provisoire)",
-      "sourceUrl": "https://www.zerozero.com.mx/en-vivo/2026-11-29-boca-juniors-gimnasia/12891541",
-      "observedLive": true,
-      "checkedAt": "2026-11-30T00:31:47.000Z"
-    },
-    "recCal20261130P67682130": {
-      "status": "En cours",
-      "provider": "AS Chile — début confirmé, 0-0 provisoire à 20h39 CLST",
-      "sourceUrl": "https://chile.as.com/futbol/tabla-de-posiciones-campeonato-nacional-2026-actualizada-hoy-29-de-noviembre-fecha-29-futbol-chileno-f202611-n/",
-      "observedLive": true,
-      "checkedAt": "2026-11-30T00:31:47.000Z"
-    },
-    "recCal20261130P67682128": {
-      "status": "En cours",
-      "provider": "PlanetSport — début confirmé, 1-0 après le but à la 22e (provisoire)",
-      "sourceUrl": "https://livesoccer.planetsport.com/live/soccer/match-detail/chile-primera-division-union-la-calera-vs-universidad-de-concepcion/2026-11-30/3200402/overview",
-      "observedLive": true,
-      "checkedAt": "2026-11-30T00:31:47.000Z"
-    },
-    "recCal20261130P67682134": {
-      "status": "En cours",
-      "provider": "LiveSporty — début confirmé, 1-0 à la 29e (provisoire)",
-      "sourceUrl": "https://www.livesporty.co/match/football/primera-division-chile/nublense-vs-cobresal/2026-11-29",
-      "observedLive": true,
-      "checkedAt": "2026-11-30T00:31:47.000Z"
+      "checkedAt": "2026-11-30T01:37:03.000Z"
     }
   }
 }
