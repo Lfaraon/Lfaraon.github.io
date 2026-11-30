@@ -11571,6 +11571,16 @@
       "statusBasis": "Fiche résultat 4-0 du 30 novembre; compte rendu AS concordant.",
       "checkedAt": "2026-11-30T22:31:15.000Z",
       "score": "4-0"
+    },
+    "recCal20261201P77321162": {
+      "status": "À venir",
+      "provider": "Sofascore — fiche du match (horaire indicatif), corroborée par SapphireBet",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/bianca-jolie-fernandez-ipek-oz/clXsVPAc",
+      "checkedAt": "2026-11-30T23:33:03.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T16:00:00.000Z",
+      "rescheduledKickoff": "2026-12-01T16:00:00.000Z",
+      "statusBasis": "Horaire du 1er décembre à 16h UTC (17h suisse), ancien créneau de 09h UTC remplacé. Horaire indicatif; début réel non observé."
     }
   }
 }
