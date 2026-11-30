@@ -11150,17 +11150,19 @@
     },
     "recCal20261129P67682136": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Atacama Noticias / BioBioChile — résultat final confirmé",
+      "sourceUrl": "https://www.atacamanoticias.cl/2026/11/29/un-tiempo-le-basto-la-u-goleo-a-deportes-concepcion-y-se-quedo-con-chile-2-de-copa-libertadores-2027/",
       "observedLive": false,
-      "checkedAt": "2026-11-29T23:37:01.000Z"
+      "checkedAt": "2026-11-30T00:31:47.000Z",
+      "score": "1-5"
     },
     "recCal20261129L92564": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Diez — résultat final confirmé",
+      "sourceUrl": "https://diez.bo/futbol/bolivar-y-always-ready-empataron-y-la-pelea-por-el-titulo-sigue-al-rojo-vivo_1795994616",
       "observedLive": false,
-      "checkedAt": "2026-11-29T23:37:01.000Z"
+      "checkedAt": "2026-11-30T00:31:47.000Z",
+      "score": "2-2"
     },
     "recCal20261129P66887206": {
       "status": "Terminé",
@@ -11187,11 +11189,12 @@
       "score": "1-0"
     },
     "recCal20261129P66887208": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Gazeta Esportiva — résultat final confirmé",
+      "sourceUrl": "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
       "observedLive": false,
-      "checkedAt": "2026-11-29T22:35:09.000Z"
+      "checkedAt": "2026-11-30T00:31:47.000Z",
+      "score": "0-2"
     },
     "recCal20261130P67682132": {
       "status": "En cours",
