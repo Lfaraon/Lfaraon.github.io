@@ -11251,14 +11251,16 @@
       "score": "4-1"
     },
     "recCal20261130P77284852": {
-      "status": "En cours",
-      "provider": "Tennis Majors — jeux observés au premier set",
-      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/samira-de-stefano-vs-mina-hodzic",
-      "checkedAt": "2026-12-01T09:33:49.000Z",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/de-stefano-hodzic-angers-2026/9571949/",
+      "checkedAt": "2026-12-01T10:34:00.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T09:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T09:00:00.000Z",
-      "statusBasis": "Début réel confirmé : premier set, jeux 1-2 affichés ; score final non établi."
+      "statusBasis": "Hodzic bat De Stefano 6-3, 6-2 ; résultat complet et vainqueur explicitement affichés dans l'ordre de jeu TennisTemple.",
+      "score": "0-2",
+      "sets": "3-6, 2-6"
     },
     "recCal20261130P77284854": {
       "status": "À venir",
@@ -11272,13 +11274,13 @@
     },
     "recCal20261130P77284868": {
       "status": "À venir",
-      "provider": "PSF + LoRo — nouvelle programmation du 01.12",
-      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93665",
-      "checkedAt": "2026-11-30T19:35:48.047Z",
+      "provider": "TennisTemple / Stadiro — horaire indicatif après le match précédent",
+      "sourceUrl": "https://en.tennistemple.com/match/dencheva-falkowska-angers-2026/9571941/",
+      "checkedAt": "2026-12-01T10:34:00.000Z",
       "observedLive": false,
-      "kickoff": "2026-12-01T10:10:00.000Z",
-      "rescheduledKickoff": "2026-12-01T10:10:00.000Z",
-      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
+      "kickoff": "2026-12-01T10:30:00.000Z",
+      "rescheduledKickoff": "2026-12-01T10:30:00.000Z",
+      "statusBasis": "Horaire indicatif 11h30 suisse ; ordre de jeu central après De Stefano–Hodzic, désormais terminé. Fiche individuelle à zéro partout ; Tennis Majors, TennisLive, Stadiro et 24score sans début établi. À revérifier."
     },
     "recCal20261130P77284876": {
       "status": "À venir",
@@ -11659,6 +11661,38 @@
       "checkedAt": "2026-12-01T09:33:49.000Z",
       "observedLive": false,
       "statusBasis": "Coup d'envoi prévu à 10h30 suisse, confirmé par US Lecce ; début réel non observé."
+    },
+    "recCal20261201L92585": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4621544",
+      "observedLive": true,
+      "statusBasis": "Fiche du 1er décembre : jeu en cours à 12e minute ; GOAL affiche également un direct. Score final non établi.",
+      "checkedAt": "2026-12-01T10:34:00.000Z"
+    },
+    "recCal20261201L92587": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4621477",
+      "observedLive": true,
+      "statusBasis": "Fiche du 1er décembre : jeu en cours à 13e minute ; GOAL affiche également un direct. Score final non établi.",
+      "checkedAt": "2026-12-01T10:34:00.000Z"
+    },
+    "recCal20261201L92584": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4621525",
+      "observedLive": true,
+      "statusBasis": "Fiche du 1er décembre : jeu en cours à 15e minute ; GOAL affiche également un direct. Score final non établi.",
+      "checkedAt": "2026-12-01T10:34:00.000Z"
+    },
+    "recCal20261201P76215760": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu à 11h00 suisse, corroboré par Datasport. Sportytrader n'a pas de direct ; début réel non observé.",
+      "checkedAt": "2026-12-01T10:34:00.000Z"
     }
   }
 }
