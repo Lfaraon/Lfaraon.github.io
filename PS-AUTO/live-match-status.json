@@ -11854,11 +11854,12 @@
     },
     "recCal20261201L93130": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "The Fishy — FT",
+      "sourceUrl": "https://thefishy.uk/livematch2/hapoel-jerusalem-v-hapoel-haifa-1555556",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T20:37:31.000Z"
+      "statusBasis": "Résultat final confirmé le 01.12.2026.",
+      "checkedAt": "2026-12-01T22:36:03.602Z",
+      "score": "1-2"
     },
     "recCal20261201L93129": {
       "status": "Terminé",
@@ -11961,11 +11962,12 @@
     },
     "recCal20261201L93280": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Ligatable — Fin",
+      "sourceUrl": "https://ligatable.com/es/futbol/bolivia/primera-division/2026-12-01/real-oruro-vs-abb-1645558",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T21:37:34.000Z"
+      "statusBasis": "Résultat final confirmé le 01.12.2026.",
+      "checkedAt": "2026-12-01T22:36:03.602Z",
+      "score": "1-5"
     },
     "recCal20261201P72341442": {
       "status": "Terminé",
@@ -11987,11 +11989,12 @@
     },
     "recCal20261201L92824": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Scorix — Full-time",
+      "sourceUrl": "https://scorix.io/match-details.html?id=1648052",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T21:37:34.000Z"
+      "statusBasis": "Résultat final confirmé le 01.12.2026.",
+      "checkedAt": "2026-12-01T22:36:03.602Z",
+      "score": "1-6"
     },
     "recCal20261201P77107414": {
       "status": "Terminé",
@@ -12022,19 +12025,21 @@
     },
     "recCal20261201L93501": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sportybell — FT",
+      "sourceUrl": "https://sportybell.com/football/match/zeljeznicar-vs-sloga-doboj-3863582/",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T21:37:34.000Z"
+      "statusBasis": "Résultat final confirmé le 01.12.2026.",
+      "checkedAt": "2026-12-01T22:36:03.602Z",
+      "score": "0-2"
     },
     "recCal20261201L93933": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "FC Lausanne-Sport — résultat officiel",
+      "sourceUrl": "https://www.lausanne-sport.ch/",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T21:37:34.000Z"
+      "statusBasis": "Résultat final confirmé le 01.12.2026.",
+      "checkedAt": "2026-12-01T22:36:03.602Z",
+      "score": "5-1"
     },
     "recCal20261201P72342430": {
       "status": "Terminé",
@@ -12324,11 +12329,11 @@
     },
     "recCal20261201L94020": {
       "status": "En cours",
-      "checkedAt": "2026-12-01T21:37:34.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Horaire prévu dépassé ; début non vérifié."
+      "checkedAt": "2026-12-01T22:36:03.602Z",
+      "observedLive": true,
+      "provider": "365Scores — direct à 61e minute, 0-0",
+      "sourceUrl": "https://www.365scores.com/football/team/real-tomayapo-56887",
+      "statusBasis": "Suivi direct observé ; score provisoire non enregistré comme final."
     }
   }
 }
