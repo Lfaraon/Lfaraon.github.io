@@ -11263,14 +11263,14 @@
       "sets": "3-6, 2-6"
     },
     "recCal20261130P77284854": {
-      "status": "À venir",
-      "provider": "PSF + LoRo — nouvelle programmation du 01.12",
-      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93693",
-      "checkedAt": "2026-11-30T19:35:48.047Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple / Tennis Majors — direct confirmé",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/alice-tubello-vs-oceane-dodin",
+      "checkedAt": "2026-12-01T20:37:31.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T18:40:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:40:00.000Z",
-      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
+      "statusBasis": "Premier set 1-6, deuxième set 0-1 sur fiche individuelle ; début réel confirmé."
     },
     "recCal20261130P77284868": {
       "status": "Terminé",
@@ -11620,14 +11620,16 @@
       "sets": "1-6, 7-6, 3-1 (inachevé)"
     },
     "recCal20261201P77321158": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
+      "status": "Terminé",
+      "provider": "TennisTemple — score complet",
       "sourceUrl": "https://en.tennistemple.com/match/akli-cherubini-quito-2026/9572125/",
-      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "checkedAt": "2026-12-01T20:37:31.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T16:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
-      "statusBasis": "Deux manches 2-6, 7-6 ; troisième set 2-3, points 40-A affichés dans le flux TennisTemple."
+      "statusBasis": "Résultat final vérifié le 01.12.2026.",
+      "score": "1-2",
+      "sets": "2-6, 7-6, 2-6"
     },
     "recCal20261201P77321156": {
       "status": "Terminé",
@@ -11655,23 +11657,23 @@
     },
     "recCal20261201P77321168": {
       "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
+      "provider": "TennisTemple / Tennis Majors — direct confirmé",
       "sourceUrl": "https://en.tennistemple.com/match/tona-papamichail-quito-2026/9572116/",
-      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "checkedAt": "2026-12-01T20:37:31.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T18:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
-      "statusBasis": "Premier set 3-0, points 15-15 sur fiche individuelle ; début réel confirmé."
+      "statusBasis": "Premier set 6-2, deuxième set 4-3 ; progression depuis contrôle précédent."
     },
     "recCal20261201P77321154": {
       "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
+      "provider": "TennisTemple / Tennis Majors — direct confirmé",
       "sourceUrl": "https://en.tennistemple.com/match/wolff-strakhova-quito-2026/9572122/",
-      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "checkedAt": "2026-12-01T20:37:31.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T18:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
-      "statusBasis": "Premier set 3-1, points 15-0 sur tableau live TennisTemple ; ancienne fiche individuelle à zéro périmée."
+      "statusBasis": "Premier set 5-7, deuxième set 2-2 ; progression depuis contrôle précédent."
     },
     "recCal20261201P76215758": {
       "status": "Terminé",
@@ -11791,11 +11793,12 @@
     },
     "recCal20261201L93521": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié. Dernière fiche publique sans fin explicite.",
+      "provider": "FotMob — résultat daté dans les résultats récents",
+      "sourceUrl": "https://www.fotmob.com/teams/1531341/overview/es-ben-aknoun",
+      "statusBasis": "Résultat final vérifié le 01.12.2026.",
       "observedLive": false,
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "checkedAt": "2026-12-01T20:37:31.000Z",
+      "score": "1-0"
     },
     "recCal20261201L93519": {
       "status": "Terminé",
@@ -11824,11 +11827,12 @@
     },
     "recCal20261201P76314468": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T19:34:18.000Z",
-      "observedLive": false
+      "provider": "TuFutbolero — compte rendu final",
+      "sourceUrl": "https://www.tufutbolero.com/en/news/stuttgart-beat-dresden-2-1-in-the-cup-despite-fan-boycott-5ebd62",
+      "statusBasis": "Résultat final vérifié le 01.12.2026.",
+      "checkedAt": "2026-12-01T20:37:31.000Z",
+      "observedLive": false,
+      "score": "2-1"
     },
     "recCal20261201L93128": {
       "status": "Terminé",
@@ -11840,76 +11844,76 @@
       "score": "1-0"
     },
     "recCal20261201L93130": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201L93129": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201L93921": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201P77107434": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201L93132": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201P77107402": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201L93866": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201L93538": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201P77107408": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     },
     "recCal20261201P77107440": {
       "status": "En cours",
@@ -12006,6 +12010,262 @@
       "observedLive": false,
       "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
       "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201P72342430": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342432": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341430": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P76314464": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341432": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P76314462": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341434": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341436": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341438": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342434": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342436": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342438": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342440": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342442": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341440": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341444": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342444": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342446": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341446": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342448": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341448": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341450": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72342452": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P77107432": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P77107396": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P77107406": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72221444": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P77107428": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201L93926": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P74748304": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P72341452": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201P77107394": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T20:37:31.000Z"
     }
   }
 }
