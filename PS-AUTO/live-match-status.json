@@ -11321,14 +11321,16 @@
       "sets": "6-1, 6-2"
     },
     "recCal20261130P77284872": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
       "sourceUrl": "https://en.tennistemple.com/match/ngounoue-burel-angers-2026/9571939/",
-      "checkedAt": "2026-12-01T18:30:23.000Z",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T17:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T17:30:00.000Z",
-      "statusBasis": "Premier set 4-4, points 40-40 sur fiche individuelle ; début réel confirmé."
+      "statusBasis": "Trois manches complètes, score individuel.",
+      "score": "1-2",
+      "sets": "4-6, 6-4, 2-6"
     },
     "recCal20261130P77284870": {
       "status": "À venir",
@@ -11607,34 +11609,37 @@
       "sets": "6-1, 6-1"
     },
     "recCal20261201P77321150": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
+      "status": "Terminé",
+      "provider": "TennisTemple — vainqueur confirmé, troisième set incomplet",
       "sourceUrl": "https://en.tennistemple.com/match/zolotareva-samson-quito-2026/9572123/",
-      "checkedAt": "2026-12-01T18:30:23.000Z",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Sets 1-6, 7-6 ; troisième set 3-1, suivi actualisé."
+      "statusBasis": "Ordre de jeu : Zolotareva d. Samson, 1-6, 7-6, 3-1. Cause de fin non précisée ; score en manches non renseigné.",
+      "sets": "1-6, 7-6, 3-1 (inachevé)"
     },
     "recCal20261201P77321158": {
       "status": "En cours",
       "provider": "TennisTemple — direct confirmé",
       "sourceUrl": "https://en.tennistemple.com/match/akli-cherubini-quito-2026/9572125/",
-      "checkedAt": "2026-12-01T18:30:23.000Z",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T16:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
-      "statusBasis": "Premier set 2-6, deuxième set 4-2 avec points en cours sur fiche individuelle."
+      "statusBasis": "Deux manches 2-6, 7-6 ; troisième set 2-3, points 40-A affichés dans le flux TennisTemple."
     },
     "recCal20261201P77321156": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
       "sourceUrl": "https://en.tennistemple.com/match/egorova-semenistaja-quito-2026/9572120/",
-      "checkedAt": "2026-12-01T18:30:23.000Z",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T16:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
-      "statusBasis": "Sets 7-6, 3-6 ; troisième set 3-5, points en cours."
+      "statusBasis": "Trois manches complètes ; Semenistaja gagnante sur l’ordre de jeu.",
+      "score": "1-2",
+      "sets": "7-6, 3-6, 3-6"
     },
     "recCal20261201P77321172": {
       "status": "Terminé",
@@ -11649,24 +11654,24 @@
       "sets": "7-5, 6-1"
     },
     "recCal20261201P77321168": {
-      "status": "À venir",
-      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/miriana-tona-v-despina-papamichail/",
-      "checkedAt": "2026-12-01T07:33:36.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/tona-papamichail-quito-2026/9572116/",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T18:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
-      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+      "statusBasis": "Premier set 3-0, points 15-15 sur fiche individuelle ; début réel confirmé."
     },
     "recCal20261201P77321154": {
-      "status": "À venir",
-      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/vivian-wolff-v-valeriya-strakhova/",
-      "checkedAt": "2026-12-01T07:33:36.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/wolff-strakhova-quito-2026/9572122/",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T18:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
-      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+      "statusBasis": "Premier set 3-1, points 15-0 sur tableau live TennisTemple ; ancienne fiche individuelle à zéro périmée."
     },
     "recCal20261201P76215758": {
       "status": "Terminé",
@@ -11801,36 +11806,38 @@
       "checkedAt": "2026-12-01T18:30:23.000Z"
     },
     "recCal20261201P76314458": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T17:38:31.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Welt / dpa — résultat final confirmé",
+      "sourceUrl": "https://www.welt.de/article6b0f195a39eb86163fa32632",
+      "statusBasis": "Score final explicite dans le compte rendu du 1er décembre.",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "observedLive": false,
+      "score": "5-2"
     },
     "recCal20261201L93539": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T17:38:31.000Z",
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
       "observedLive": false
     },
     "recCal20261201P76314468": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T17:38:31.000Z",
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
       "observedLive": false
     },
     "recCal20261201L93128": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T17:38:31.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557004",
+      "statusBasis": "Full time sur fiche individuelle.",
+      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "observedLive": false,
+      "score": "1-0"
     },
     "recCal20261201L93130": {
       "status": "En cours",
@@ -11903,6 +11910,102 @@
       "observedLive": false,
       "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
       "checkedAt": "2026-12-01T18:30:23.000Z"
+    },
+    "recCal20261201P77107440": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93923": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93924": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93280": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201P72341442": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93925": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L92824": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201P77107414": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93922": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93619": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93501": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
+    },
+    "recCal20261201L93933": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T19:34:18.000Z"
     }
   }
 }
