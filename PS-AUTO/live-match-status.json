@@ -11772,12 +11772,13 @@
       "checkedAt": "2026-12-01T16:38:30.000Z"
     },
     "recCal20261201L93015": {
-      "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu à 16h suisse, confirmé par Pénzcentrum ; début réel non observé.",
+      "status": "Terminé",
+      "sourceUrl": "https://www.penzcentrum.hu/sporteredmenyek/georgia-erovnuli-liga/2026/20261201/fciberia1999-dinamobatumi",
+      "provider": "Pénzcentrum — résultat final confirmé",
+      "statusBasis": "Végeredmény : 0-0 (mi-temps 0-0).",
       "observedLive": false,
-      "checkedAt": "2026-12-01T15:33:00.000Z"
+      "checkedAt": "2026-12-01T17:38:31.000Z",
+      "score": "0-0"
     },
     "recCal20261201L93521": {
       "status": "En cours",
@@ -11794,6 +11795,38 @@
       "statusBasis": "Coup d'envoi prévu à 17h30 suisse, confirmé par calendrier UEFA; début réel non observé.",
       "observedLive": false,
       "checkedAt": "2026-12-01T16:38:30.000Z"
+    },
+    "recCal20261201P76314458": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T17:38:31.000Z",
+      "observedLive": false
+    },
+    "recCal20261201L93539": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T17:38:31.000Z",
+      "observedLive": false
+    },
+    "recCal20261201P76314468": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T17:38:31.000Z",
+      "observedLive": false
+    },
+    "recCal20261201L93128": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non observé.",
+      "checkedAt": "2026-12-01T17:38:31.000Z",
+      "observedLive": false
     }
   }
 }
