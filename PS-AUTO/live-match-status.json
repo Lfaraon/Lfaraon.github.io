@@ -11285,14 +11285,16 @@
       "sets": "4-6, 2-6"
     },
     "recCal20261130P77284876": {
-      "status": "En cours",
-      "provider": "Tennis Majors — direct confirmé",
-      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/lidia-encheva-vs-greet-minnen",
-      "checkedAt": "2026-12-01T12:36:06.000Z",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/encheva-minnen-angers-2026/9571937/",
+      "checkedAt": "2026-12-01T13:32:05.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T12:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T12:00:00.000Z",
-      "statusBasis": "Premier set 0-1 jeux ; début réel observé, aucun score final."
+      "statusBasis": "Minnen bat Encheva 6-1, 6-2 ; fiche et ordre de jeu concordants.",
+      "score": "0-2",
+      "sets": "1-6, 2-6"
     },
     "recCal20261130P77284860": {
       "status": "À venir",
@@ -11306,13 +11308,13 @@
     },
     "recCal20261130P77284862": {
       "status": "À venir",
-      "provider": "PSF + LoRo — nouvelle programmation du 01.12",
-      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93692",
-      "checkedAt": "2026-11-30T19:35:48.047Z",
+      "provider": "Stadiro / TennisTemple / TennisLive — horaire indicatif actualisé",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-angers/2026-12-01/elsa-jacquemot-v-liv-boulard/",
+      "checkedAt": "2026-12-01T13:32:05.000Z",
       "observedLive": false,
-      "kickoff": "2026-12-01T13:10:00.000Z",
-      "rescheduledKickoff": "2026-12-01T13:10:00.000Z",
-      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
+      "kickoff": "2026-12-01T13:30:00.000Z",
+      "rescheduledKickoff": "2026-12-01T13:30:00.000Z",
+      "statusBasis": "Nouvel horaire indicatif 14h30 suisse ; après Encheva–Minnen ; aucun début réel établi."
     },
     "recCal20261130P77284872": {
       "status": "À venir",
@@ -11702,12 +11704,12 @@
       "score": "3-0"
     },
     "recCal20261201L92952": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu à 12h00 suisse confirmé par TVP Sport ; début réel non observé, aucun score final.",
-      "checkedAt": "2026-12-01T11:34:03.000Z"
+      "statusBasis": "+152 min depuis le coup d'envoi ; score final non vérifié ; TVP, Rotascore, RadarMeczy et Stadiro sans résultat final.",
+      "checkedAt": "2026-12-01T13:32:05.000Z"
     },
     "recCal20261201L92582": {
       "status": "En cours",
@@ -11732,6 +11734,22 @@
       "observedLive": false,
       "statusBasis": "Coup d'envoi prévu 13h15 suisse ; début réel non observé, aucun score final.",
       "checkedAt": "2026-12-01T12:36:06.000Z"
+    },
+    "recCal20261201P76215762": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu à 14h00 suisse ; Datasport sans suivi en direct.",
+      "checkedAt": "2026-12-01T13:32:05.000Z"
+    },
+    "recCal20261201L93518": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/cr-temouchent-vs-olympique-akbou/p0fk4e4e",
+      "observedLive": true,
+      "statusBasis": "0-0 à 22:33 ; aucun score final.",
+      "checkedAt": "2026-12-01T13:32:05.000Z"
     }
   }
 }
