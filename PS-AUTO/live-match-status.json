@@ -12268,11 +12268,12 @@
     },
     "recCal20261201P77107406": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "AS — compte rendu final",
+      "sourceUrl": "https://as.com/futbol/copa_del_rey/khalid-y-los-penaltis-son-los-rayos-de-luz-de-un-europa-historico-f202612-n/",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T22:31:26.362Z"
+      "statusBasis": "4-4 après prolongation (4-4 à 90 min) ; CE Europa qualifié 5-4 aux tirs au but.",
+      "checkedAt": "2026-12-01T23:35:41.205Z",
+      "score": "4-4"
     },
     "recCal20261201P72221444": {
       "status": "Terminé",
@@ -12285,11 +12286,12 @@
     },
     "recCal20261201P77107428": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Mundo Deportivo — fin du match confirmée",
+      "sourceUrl": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261201/1004256065/cartagena-elche-directo-copa-rey.html",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T22:31:26.362Z"
+      "statusBasis": "3-3 à 90 min ; 4-3 après prolongation.",
+      "checkedAt": "2026-12-01T23:35:41.205Z",
+      "score": "4-3"
     },
     "recCal20261201L93926": {
       "status": "Terminé",
@@ -12328,12 +12330,21 @@
       "score": "0-2"
     },
     "recCal20261201L94020": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-01T23:35:41.205Z",
+      "observedLive": false,
+      "provider": "Fútbol Directo — terminado (Footzaro concordant)",
+      "sourceUrl": "https://www.futbol-directo.es/directo/289109275340740420-real-tomayapo-vs-guabira",
+      "statusBasis": "Score final confirmé sur la fiche du match.",
+      "score": "0-0"
+    },
+    "recCal20261202L93086": {
       "status": "En cours",
-      "checkedAt": "2026-12-01T22:36:03.602Z",
-      "observedLive": true,
-      "provider": "365Scores — direct à 61e minute, 0-0",
-      "sourceUrl": "https://www.365scores.com/football/team/real-tomayapo-56887",
-      "statusBasis": "Suivi direct observé ; score provisoire non enregistré comme final."
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-01T23:35:41.205Z"
     }
   }
 }
