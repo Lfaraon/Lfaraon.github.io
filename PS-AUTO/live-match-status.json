@@ -11273,24 +11273,26 @@
       "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
     },
     "recCal20261130P77284868": {
-      "status": "En cours",
-      "provider": "Tennis Majors / TennisTemple — direct confirmé",
+      "status": "Terminé",
+      "provider": "Tennis Majors — résultat final confirmé",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/rositsa-dencheva-vs-weronika-falkowska",
-      "checkedAt": "2026-12-01T11:34:03.000Z",
+      "checkedAt": "2026-12-01T12:36:06.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T10:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T10:30:00.000Z",
-      "statusBasis": "Jeux du premier set observés : 3-4 sur Tennis Majors, 3-3 sur TennisTemple ; aucun score final."
+      "statusBasis": "Ended, victoire Falkowska, sets dans l'ordre Dencheva–Falkowska.",
+      "score": "0-2",
+      "sets": "4-6, 2-6"
     },
     "recCal20261130P77284876": {
-      "status": "À venir",
-      "provider": "PSF + LoRo — nouvelle programmation du 01.12",
-      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93664",
-      "checkedAt": "2026-11-30T19:35:48.047Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "Tennis Majors — direct confirmé",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/lidia-encheva-vs-greet-minnen",
+      "checkedAt": "2026-12-01T12:36:06.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T12:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T12:00:00.000Z",
-      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
+      "statusBasis": "Premier set 0-1 jeux ; début réel observé, aucun score final."
     },
     "recCal20261130P77284860": {
       "status": "À venir",
@@ -11656,43 +11658,48 @@
     },
     "recCal20261201P76215758": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-01T11:34:03.000Z",
+      "provider": "Datasport — résultat final confirmé",
+      "sourceUrl": "https://www.datasport.it/calcio/coppa-italia-primavera2026-2027/partita_t/f/Sedicesimi_di_finale/lecce-berretti_cagliari-primavera.html",
+      "checkedAt": "2026-12-01T12:36:06.000Z",
       "observedLive": false,
-      "statusBasis": "Coup d'envoi 10h30 suisse, +124 minutes ; MondoPrimavera affiche 1-0 sans minute ni fin attestée, Datasport en retard. Fin présumée, score non vérifié."
+      "statusBasis": "Conclusa, résultat final domicile–extérieur.",
+      "score": "1-0"
     },
     "recCal20261201L92585": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4621544",
+      "status": "Terminé",
+      "provider": "Pénzcentrum — résultat final confirmé",
+      "sourceUrl": "https://www.penzcentrum.hu/sporteredmenyek/afc-champions-league-elite/2026-2027/20261201/kashiwareysol-conganhanoifc",
       "observedLive": true,
-      "statusBasis": "Fiche du 1er décembre : 66e minute, 4-0 provisoire ; aucun score final.",
-      "checkedAt": "2026-12-01T11:34:03.000Z"
+      "statusBasis": "Végeredmény (résultat final), 1 décembre.",
+      "checkedAt": "2026-12-01T12:36:06.000Z",
+      "score": "5-0"
     },
     "recCal20261201L92587": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4621477",
+      "status": "Terminé",
+      "provider": "Pénzcentrum — résultat final confirmé",
+      "sourceUrl": "https://www.penzcentrum.hu/sporteredmenyek/afc-champions-league-elite/2026-2027/20261201/pohangsteelers-shanghaiport",
       "observedLive": true,
-      "statusBasis": "Fiche du 1er décembre : jeu en cours à 13e minute ; GOAL affiche également un direct. Score final non établi.",
-      "checkedAt": "2026-12-01T10:34:00.000Z"
+      "statusBasis": "Végeredmény (résultat final), corroboré par les événements FotMob.",
+      "checkedAt": "2026-12-01T12:36:06.000Z",
+      "score": "2-1"
     },
     "recCal20261201L92584": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4621525",
+      "status": "Terminé",
+      "provider": "Pénzcentrum — résultat final confirmé",
+      "sourceUrl": "https://www.penzcentrum.hu/sporteredmenyek/afc-champions-league-elite/2026-2027/20261201/visselkobe-newcastlejets",
       "observedLive": true,
-      "statusBasis": "Fiche du 1er décembre : jeu en cours à 15e minute ; GOAL affiche également un direct. Score final non établi.",
-      "checkedAt": "2026-12-01T10:34:00.000Z"
+      "statusBasis": "Végeredmény (résultat final), 1 décembre.",
+      "checkedAt": "2026-12-01T12:36:06.000Z",
+      "score": "1-0"
     },
     "recCal20261201P76215760": {
-      "status": "En cours",
-      "provider": "LazioPress — direct confirmé",
+      "status": "Terminé",
+      "provider": "LazioPress — résultat final confirmé",
       "sourceUrl": "https://www.laziopress.it/news/240428944902/coppa-italia-primavera-lazio-cremonese-0-0-si-inizia",
       "observedLive": true,
-      "statusBasis": "Chronique du 1er décembre : 67e minute, 3-0 provisoire ; aucun score final.",
-      "checkedAt": "2026-12-01T11:34:03.000Z"
+      "statusBasis": "Triplice fischio, résultat final domicile–extérieur.",
+      "checkedAt": "2026-12-01T12:36:06.000Z",
+      "score": "3-0"
     },
     "recCal20261201L92952": {
       "status": "En cours",
@@ -11701,6 +11708,30 @@
       "observedLive": false,
       "statusBasis": "Coup d'envoi prévu à 12h00 suisse confirmé par TVP Sport ; début réel non observé, aucun score final.",
       "checkedAt": "2026-12-01T11:34:03.000Z"
+    },
+    "recCal20261201L92582": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 13h15 suisse ; début réel non observé, aucun score final.",
+      "checkedAt": "2026-12-01T12:36:06.000Z"
+    },
+    "recCal20261201L92583": {
+      "status": "En cours",
+      "provider": "ESPN — direct confirmé",
+      "sourceUrl": "https://www.espn.nl/voetbal/video/_/wedstrijdId/401912581",
+      "observedLive": true,
+      "statusBasis": "23e minute, 0-0 provisoire ; aucun score final.",
+      "checkedAt": "2026-12-01T12:36:06.000Z"
+    },
+    "recCal20261201L92586": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 13h15 suisse ; début réel non observé, aucun score final.",
+      "checkedAt": "2026-12-01T12:36:06.000Z"
     }
   }
 }
