@@ -11297,24 +11297,26 @@
       "sets": "1-6, 2-6"
     },
     "recCal20261130P77284860": {
-      "status": "À venir",
-      "provider": "PSF + LoRo — nouvelle programmation du 01.12",
-      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93672",
-      "checkedAt": "2026-11-30T19:35:48.047Z",
-      "observedLive": false,
-      "kickoff": "2026-12-01T17:00:00.000Z",
-      "rescheduledKickoff": "2026-12-01T17:00:00.000Z",
-      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
-    },
-    "recCal20261130P77284862": {
       "status": "En cours",
       "provider": "TennisTemple — direct confirmé",
-      "sourceUrl": "https://en.tennistemple.com/match/jacquemot-boulard-angers-2026/9571944/",
-      "checkedAt": "2026-12-01T14:39:26.000Z",
+      "sourceUrl": "https://en.tennistemple.com/match/falei-soulie-angers-2026/9571945/stats",
+      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "observedLive": true,
+      "kickoff": "2026-12-01T15:00:00.000Z",
+      "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
+      "statusBasis": "Premier set 4-4 ; point par point et Tennis Majors concordants ; début avant l'ancien créneau de 18h suisse."
+    },
+    "recCal20261130P77284862": {
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/jacquemot-boulard-angers-2026/9571944/stats",
+      "checkedAt": "2026-12-01T15:33:00.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T13:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T13:30:00.000Z",
-      "statusBasis": "Premier set 6-1, deuxième set 3-1, points 0-15 ; Tennis Majors confirme le direct ; aucun score final."
+      "statusBasis": "Deux manches complètes et point de match gagné ; 57 minutes.",
+      "score": "2-0",
+      "sets": "6-1, 6-2"
     },
     "recCal20261130P77284872": {
       "status": "À venir",
@@ -11579,34 +11581,34 @@
       "score": "4-0"
     },
     "recCal20261201P77321162": {
-      "status": "À venir",
-      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/ipek-oz-v-b-fernandez/",
-      "checkedAt": "2026-12-01T07:33:36.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/oz-fernandez-quito-2026/9572118/stats",
+      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+      "statusBasis": "Premier set 5-1, points 0-30 ; Tennis Majors confirme le début."
     },
     "recCal20261201P77321166": {
-      "status": "À venir",
-      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/julia-riera-v-justina-maria-gonzalez-daniele/",
-      "checkedAt": "2026-12-01T07:33:36.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/riera-gonzalez-daniele-quito-2026/9572115/stats",
+      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+      "statusBasis": "Premier set 4-1, points 40-40 ; statistiques de service disponibles."
     },
     "recCal20261201P77321150": {
-      "status": "À venir",
-      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/anastasia-zolotareva-v-laura-samson/",
-      "checkedAt": "2026-12-01T07:33:36.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/zolotareva-samson-quito-2026/9572123/stats",
+      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+      "statusBasis": "Premier set 0-4, points 15-30 ; Tennis Majors confirme le début."
     },
     "recCal20261201P77321158": {
       "status": "À venir",
@@ -11739,20 +11741,21 @@
       "score": "3-1"
     },
     "recCal20261201P76215762": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu à 14h00 suisse ; Datasport sans suivi en direct.",
-      "checkedAt": "2026-12-01T13:32:05.000Z"
+      "statusBasis": "Plus de 120 min depuis le coup d'envoi ; Datasport et Sportytrader sans résultat final.",
+      "checkedAt": "2026-12-01T15:33:00.000Z"
     },
     "recCal20261201L93518": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/cr-temouchent-vs-olympique-akbou/p0fk4e4e",
       "observedLive": true,
-      "statusBasis": "1-0 à 62:52 ; aucun score final.",
-      "checkedAt": "2026-12-01T14:39:26.000Z"
+      "statusBasis": "Full time 2-0.",
+      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "score": "2-0"
     },
     "recCal20261201P76215772": {
       "status": "En cours",
@@ -11761,6 +11764,14 @@
       "statusBasis": "Coup d'envoi prévu à 15h30 suisse ; début réel non observé.",
       "observedLive": false,
       "checkedAt": "2026-12-01T14:39:26.000Z"
+    },
+    "recCal20261201L93015": {
+      "status": "En cours",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu à 16h suisse, confirmé par Pénzcentrum ; début réel non observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-01T15:33:00.000Z"
     }
   }
 }
