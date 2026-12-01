@@ -11263,14 +11263,16 @@
       "sets": "3-6, 2-6"
     },
     "recCal20261130P77284854": {
-      "status": "En cours",
-      "provider": "TennisTemple / Tennis Majors — direct confirmé",
+      "status": "Terminé",
+      "provider": "Tennis Majors — Ended",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/alice-tubello-vs-oceane-dodin",
-      "checkedAt": "2026-12-01T20:37:31.000Z",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T18:40:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:40:00.000Z",
-      "statusBasis": "Premier set 1-6, deuxième set 0-1 sur fiche individuelle ; début réel confirmé."
+      "statusBasis": "Tennis Majors — Ended",
+      "score": "0-2",
+      "sets": "1-6, 3-6"
     },
     "recCal20261130P77284868": {
       "status": "Terminé",
@@ -11610,14 +11612,17 @@
     },
     "recCal20261201P77321150": {
       "status": "Terminé",
-      "provider": "TennisTemple — vainqueur confirmé, troisième set incomplet",
-      "sourceUrl": "https://en.tennistemple.com/match/zolotareva-samson-quito-2026/9572123/",
-      "checkedAt": "2026-12-01T19:34:18.000Z",
+      "provider": "PredictStats — abandon confirmé, Zolotareva gagnante, troisième set interrompu",
+      "sourceUrl": "https://predictstats.com/en/tennis/matches/4764515/anastasia-zolotareva-vs-laura-samson",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Ordre de jeu : Zolotareva d. Samson, 1-6, 7-6, 3-1. Cause de fin non précisée ; score en manches non renseigné.",
-      "sets": "1-6, 7-6, 3-1 (inachevé)"
+      "statusBasis": "PredictStats — abandon confirmé, Zolotareva gagnante, troisième set interrompu",
+      "sets": "1-6, 7-6, 3-1 (ab.)",
+      "score": "1-1 (ab.)",
+      "statusCode": "retired",
+      "outcome": "retired"
     },
     "recCal20261201P77321158": {
       "status": "Terminé",
@@ -11656,24 +11661,26 @@
       "sets": "7-5, 6-1"
     },
     "recCal20261201P77321168": {
-      "status": "En cours",
-      "provider": "TennisTemple / Tennis Majors — direct confirmé",
+      "status": "Terminé",
+      "provider": "TennisTemple — deux manches complètes, durée finale 1h41",
       "sourceUrl": "https://en.tennistemple.com/match/tona-papamichail-quito-2026/9572116/",
-      "checkedAt": "2026-12-01T20:37:31.000Z",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T18:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
-      "statusBasis": "Premier set 6-2, deuxième set 4-3 ; progression depuis contrôle précédent."
+      "statusBasis": "TennisTemple — deux manches complètes, durée finale 1h41",
+      "score": "2-0",
+      "sets": "6-2, 6-4"
     },
     "recCal20261201P77321154": {
       "status": "En cours",
-      "provider": "TennisTemple / Tennis Majors — direct confirmé",
+      "provider": "TennisTemple — direct confirmé, troisième set 2-1, points 0-30 ; sets précédents 5-7, 6-3",
       "sourceUrl": "https://en.tennistemple.com/match/wolff-strakhova-quito-2026/9572122/",
-      "checkedAt": "2026-12-01T20:37:31.000Z",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T18:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
-      "statusBasis": "Premier set 5-7, deuxième set 2-2 ; progression depuis contrôle précédent."
+      "statusBasis": "TennisTemple — direct confirmé, troisième set 2-1, points 0-30 ; sets précédents 5-7, 6-3"
     },
     "recCal20261201P76215758": {
       "status": "Terminé",
@@ -11802,11 +11809,12 @@
     },
     "recCal20261201L93519": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié. Dernière fiche publique sans fin explicite.",
+      "provider": "Football Web Pages — Full-time",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/womens-world-cup-qualification/finland-women/italy-women/594844",
+      "statusBasis": "Football Web Pages — Full-time",
       "observedLive": false,
-      "checkedAt": "2026-12-01T18:30:23.000Z"
+      "checkedAt": "2026-12-01T21:37:34.000Z",
+      "score": "0-1"
     },
     "recCal20261201P76314458": {
       "status": "Terminé",
@@ -11869,11 +11877,12 @@
     },
     "recCal20261201P77107434": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "El País — compte rendu final Copa del Rey",
+      "sourceUrl": "https://elpais.com/deportes/futbol/2026-12-01/el-antequera-y-el-reus-acaban-con-el-levante-y-el-racing.html",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T20:37:31.000Z"
+      "statusBasis": "El País — compte rendu final Copa del Rey",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
+      "score": "2-0"
     },
     "recCal20261201L93132": {
       "status": "Terminé",
@@ -11885,11 +11894,12 @@
     },
     "recCal20261201P77107402": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Cadena SER — compte rendu final",
+      "sourceUrl": "https://cadenaser.com/cantabria/2026/12/01/paparda-del-racing-en-reus-y-adios-a-la-copa-del-rey-3-1-radio-santander/",
       "observedLive": false,
-      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T20:37:31.000Z"
+      "statusBasis": "Cadena SER — compte rendu final",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
+      "score": "3-1"
     },
     "recCal20261201L93866": {
       "status": "Terminé",
@@ -11909,107 +11919,108 @@
     },
     "recCal20261201P77107408": {
       "status": "Terminé",
+      "provider": "AS — compte rendu final Copa del Rey",
+      "sourceUrl": "https://as.com/futbol/copa_del_rey/pyshchur-deja-con-la-miel-en-los-labios-a-el-alcoraz-f202612-n/",
+      "observedLive": false,
+      "statusBasis": "AS — compte rendu final Copa del Rey",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
+      "score": "2-3"
+    },
+    "recCal20261201P77107440": {
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
       "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
-      "checkedAt": "2026-12-01T20:37:31.000Z"
-    },
-    "recCal20261201P77107440": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93923": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93924": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93280": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201P72341442": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93925": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L92824": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201P77107414": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93922": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93619": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93501": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201L93933": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "checkedAt": "2026-12-01T19:34:18.000Z"
+      "statusBasis": "Au moins 120 min depuis le coup d’envoi ; score final non vérifié.",
+      "checkedAt": "2026-12-01T21:37:34.000Z"
     },
     "recCal20261201P72342430": {
       "status": "En cours",
@@ -12266,6 +12277,14 @@
       "observedLive": false,
       "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
       "checkedAt": "2026-12-01T20:37:31.000Z"
+    },
+    "recCal20261201L94020": {
+      "status": "En cours",
+      "checkedAt": "2026-12-01T21:37:34.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Horaire prévu dépassé ; début non vérifié."
     }
   }
 }
