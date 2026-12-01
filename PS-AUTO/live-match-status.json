@@ -11307,14 +11307,14 @@
       "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
     },
     "recCal20261130P77284862": {
-      "status": "À venir",
-      "provider": "Stadiro / TennisTemple / TennisLive — horaire indicatif actualisé",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-angers/2026-12-01/elsa-jacquemot-v-liv-boulard/",
-      "checkedAt": "2026-12-01T13:32:05.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/jacquemot-boulard-angers-2026/9571944/",
+      "checkedAt": "2026-12-01T14:39:26.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T13:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T13:30:00.000Z",
-      "statusBasis": "Nouvel horaire indicatif 14h30 suisse ; après Encheva–Minnen ; aucun début réel établi."
+      "statusBasis": "Premier set 6-1, deuxième set 3-1, points 0-15 ; Tennis Majors confirme le direct ; aucun score final."
     },
     "recCal20261130P77284872": {
       "status": "À venir",
@@ -11704,36 +11704,39 @@
       "score": "3-0"
     },
     "recCal20261201L92952": {
-      "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Reporté",
+      "provider": "Eurosport / Piłka Nożna — report confirmé",
+      "sourceUrl": "https://eurosport.tvn24.pl/pilka-nozna/puchar-polski/2026-2027/odwolano-mecz-pucharu-polski-avia-swidnik-gornik-zabrze.-zmrozone-boisko-nie-nadawalo-sie-do-gry_sto23360514/story.shtml",
       "observedLive": false,
-      "statusBasis": "+152 min depuis le coup d'envoi ; score final non vérifié ; TVP, Rotascore, RadarMeczy et Stadiro sans résultat final.",
-      "checkedAt": "2026-12-01T13:32:05.000Z"
+      "statusBasis": "Terrain gelé, rencontre non jouée, nouvelle date inconnue ; corrige la clôture présumée.",
+      "checkedAt": "2026-12-01T14:39:26.000Z"
     },
     "recCal20261201L92582": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Pénzcentrum — résultat final confirmé",
+      "sourceUrl": "https://www.penzcentrum.hu/sporteredmenyek/afc-champions-league-elite/2026-2027/20261201/beijingguoan-ratchaburifc",
       "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 13h15 suisse ; début réel non observé, aucun score final.",
-      "checkedAt": "2026-12-01T12:36:06.000Z"
+      "statusBasis": "Végeredmény ; mi-temps 0-1.",
+      "checkedAt": "2026-12-01T14:39:26.000Z",
+      "score": "0-1"
     },
     "recCal20261201L92583": {
-      "status": "En cours",
-      "provider": "ESPN — direct confirmé",
-      "sourceUrl": "https://www.espn.nl/voetbal/video/_/wedstrijdId/401912581",
+      "status": "Terminé",
+      "provider": "Pénzcentrum — résultat final confirmé",
+      "sourceUrl": "https://www.penzcentrum.hu/sporteredmenyek/afc-champions-league-elite/2026-2027/20261201/buriramunited-kyotosanga",
       "observedLive": true,
-      "statusBasis": "23e minute, 0-0 provisoire ; aucun score final.",
-      "checkedAt": "2026-12-01T12:36:06.000Z"
+      "statusBasis": "Végeredmény ; mi-temps 0-0.",
+      "checkedAt": "2026-12-01T14:39:26.000Z",
+      "score": "1-0"
     },
     "recCal20261201L92586": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Pénzcentrum — résultat final confirmé",
+      "sourceUrl": "https://www.penzcentrum.hu/index.php/sporteredmenyek/afc-champions-league-elite/2026-2027/20261201/johordarultazimfc-daejeonhanacitizen",
       "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 13h15 suisse ; début réel non observé, aucun score final.",
-      "checkedAt": "2026-12-01T12:36:06.000Z"
+      "statusBasis": "Végeredmény ; mi-temps 1-1.",
+      "checkedAt": "2026-12-01T14:39:26.000Z",
+      "score": "3-1"
     },
     "recCal20261201P76215762": {
       "status": "En cours",
@@ -11748,8 +11751,16 @@
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/cr-temouchent-vs-olympique-akbou/p0fk4e4e",
       "observedLive": true,
-      "statusBasis": "0-0 à 22:33 ; aucun score final.",
-      "checkedAt": "2026-12-01T13:32:05.000Z"
+      "statusBasis": "1-0 à 62:52 ; aucun score final.",
+      "checkedAt": "2026-12-01T14:39:26.000Z"
+    },
+    "recCal20261201P76215772": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 15h30 suisse ; début réel non observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-01T14:39:26.000Z"
     }
   }
 }
