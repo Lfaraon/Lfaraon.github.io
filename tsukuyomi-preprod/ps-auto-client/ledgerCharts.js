@@ -1,5 +1,5 @@
 import { buildLedgerSeries } from "./ledgerSeries.js?rev=personal-stakes";
-import { ticketDate } from "./ledgerAccounting.js?rev=personal-stakes";
+import { summarize, summarizeFunds, ticketDate } from "./ledgerAccounting.js?rev=personal-stakes";
 
 const periodPreferences = { global: new WeakMap(), personal: new WeakMap() };
 const swissMonthFormatter = new Intl.DateTimeFormat("fr-CH", {
@@ -27,6 +27,12 @@ function ticketMonth(ticket) {
   return validMonth.test(month) ? month : null;
 }
 
+function summarizeFollowedPeriod(tickets) {
+  const funds = summarizeFunds(tickets, { personal: true });
+  const { won, lost, void: refunded, pending } = summarize(tickets, funds);
+  return { count: tickets.length, won, lost, refunded, pending, hasNet: funds.hasNet };
+}
+
 // Detailed periods use the same accounting as the full ledger.
 // The global view retains the final actual cumulative snapshot for each month.
 function buildLedgerPeriods(tickets, model, { personal, now = Date.now() }) {
@@ -45,15 +51,21 @@ function buildLedgerPeriods(tickets, model, { personal, now = Date.now() }) {
     if (!daysByMonth.has(month)) daysByMonth.set(month, []);
     daysByMonth.get(month).push(point);
   }
-  const first = [...daysByMonth.keys()].sort()[0] ?? current;
+  const first = [...(personal ? ticketsByMonth : daysByMonth).keys()].sort()[0] ?? current;
   const months = [];
   for (let ordinal = monthOrdinal(first); ordinal <= monthOrdinal(current); ordinal++) {
     months.push(monthKey(ordinal));
   }
   const monthly = Object.create(null);
   const global = [];
+  const activity = personal ? {
+    monthly: Object.create(null),
+    global: summarizeFollowedPeriod([...ticketsByMonth.values()].flat()),
+  } : undefined;
   for (const month of months) {
-    monthly[month] = buildLedgerSeries(ticketsByMonth.get(month) ?? [], { includeBrier: false, personal }).timeline;
+    const monthTickets = ticketsByMonth.get(month) ?? [];
+    monthly[month] = buildLedgerSeries(monthTickets, { includeBrier: false, personal }).timeline;
+    if (activity) activity.monthly[month] = summarizeFollowedPeriod(monthTickets);
     const days = daysByMonth.get(month) ?? [];
     if (days.length) {
       const last = days[days.length - 1];
@@ -68,7 +80,7 @@ function buildLedgerPeriods(tickets, model, { personal, now = Date.now() }) {
       global.push({ ...global[global.length - 1], day: month + "-01", dayWon: 0, dayLost: 0, dayVoid: 0 });
     }
   }
-  return { current, history: months.filter(month => month < current).reverse(), monthly, global };
+  return { current, history: months.reverse(), monthly, global, activity };
 }
 
 
@@ -78,7 +90,7 @@ let loadAttempts = 0;
 
 function loadNativeCharts() {
   if (!moduleRequest) {
-    const url = new URL("./nativeChartsRuntime.js?rev=followed-statistics-periods", import.meta.url);
+    const url = new URL("./nativeChartsRuntime.js?rev=current-statistics-month", import.meta.url);
     if (loadAttempts) url.searchParams.set("retry", String(loadAttempts));
     moduleRequest = import(url.href).catch((error) => {
       moduleRequest = undefined;
