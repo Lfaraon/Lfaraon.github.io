@@ -78,7 +78,7 @@ let loadAttempts = 0;
 
 function loadNativeCharts() {
   if (!moduleRequest) {
-    const url = new URL("./nativeChartsRuntime.js?rev=archive-filter-native-20261201", import.meta.url);
+    const url = new URL("./nativeChartsRuntime.js?rev=three-bars-20261202", import.meta.url);
     if (loadAttempts) url.searchParams.set("retry", String(loadAttempts));
     moduleRequest = import(url.href).catch((error) => {
       moduleRequest = undefined;

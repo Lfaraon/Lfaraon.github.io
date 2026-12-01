@@ -1,0 +1,65 @@
+:root {
+  --tsukuyomi-filter-bars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 5h14M6 10h8M8 15h4' fill='none' stroke='%23ff7a19' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+#root .tsukuyomi-filter-icon {
+  color: var(--tsukuyomi-accent);
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+#root :is(
+  .tsu-calendar-filters > summary > .tsu-calendar-filter-chevron,
+  .publication-feed-filters > summary > .publication-chevron,
+  .tsukuyomi-ticket-filters > button[aria-controls] > svg,
+  .tsukuyomi-ticket-filter-menu > button[role="combobox"] > svg:not(.tsukuyomi-filter-icon)
+) {
+  display: none;
+}
+
+#root .publication-feed-filters > summary {
+  grid-template-columns: 16px minmax(0, 1fr);
+}
+
+#root :is(
+  .tsukuyomi-ticket-filters > button[aria-controls],
+  .tsukuyomi-ticket-filter-menu > button[role="combobox"],
+  .publication-account-panel .publication-profile-zone-trigger
+) {
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+#root :is(
+  .tsukuyomi-ticket-filter-menu > button[role="combobox"]:not(:has(> .tsukuyomi-filter-icon)),
+  .publication-account-panel .publication-profile-zone-trigger
+)::before,
+#root .publication-feed-filters .publication-filter-mark {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  background: var(--tsukuyomi-filter-bars) center / contain no-repeat;
+  content: "";
+}
+
+#root :is(.publication-profile-zone-trigger, .publication-profile-field:has(> .publication-profile-select))::after {
+  content: none;
+}
+
+#root :is(.publication, .publication-account-panel, .tsu-public-calendar) select:not([multiple]):is(:not([size]), [size="1"]) {
+  appearance: none;
+  background-color: var(--tsukuyomi-button-bg, #111);
+  background-image: var(--tsukuyomi-filter-bars);
+  background-position: left 12px center;
+  background-repeat: no-repeat;
+  background-size: 16px 16px;
+  border-color: var(--tsukuyomi-button-border, #333);
+  color-scheme: dark;
+  padding-inline: 36px 10px;
+}
+
+#root :is(.publication, .publication-account-panel, .tsu-public-calendar) select:not([multiple]):is(:not([size]), [size="1"]):enabled:focus-visible {
+  outline: 2px solid var(--tsukuyomi-accent, #ff7a19);
+  outline-offset: 2px;
+}

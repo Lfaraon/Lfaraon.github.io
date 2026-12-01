@@ -13,7 +13,6 @@ const focusClasses = "focus-visible:outline-none focus-visible:ring-2 focus-visi
 const pressedClasses = "border-primary bg-primary text-primaryForeground";
 const unpressedClasses = "border-border bg-background text-foreground hover:bg-surfaceAlt";
 export const filterGlyph = "M3 5h14M6 10h8M8 15h4";
-export const filterChevron = "M3 6l5 5 5-5";
 
 function swissDay(timestamp) {
   if (!Number.isFinite(timestamp)) return "";
@@ -58,9 +57,16 @@ function icon(doc, className, viewBox, line, strokeWidth) {
   return svg;
 }
 
+function filterIcon(doc) {
+  const glyph = icon(doc, "tsukuyomi-filter-icon", "0 0 20 20", filterGlyph, "1.7");
+  glyph.setAttribute("width", "16");
+  glyph.setAttribute("height", "16");
+  return glyph;
+}
+
 export function createFilterMenu(doc, { name, label, all, onChange, openMenu, scope = "ticket" }) {
   const wrap = element(doc, "div", "tsukuyomi-ticket-filter-menu relative w-full md:w-fit");
-  const trigger = button(doc, "inline-flex min-h-[58px] w-full items-center justify-between gap-2 rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground hover:bg-surfaceAlt md:min-h-0 md:w-auto md:rounded-none md:bg-surface md:py-1.5 " + focusClasses);
+  const trigger = button(doc, "inline-flex min-h-[58px] w-full items-center justify-start gap-2 rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground hover:bg-surfaceAlt md:min-h-0 md:w-auto md:rounded-none md:bg-surface md:py-1.5 " + focusClasses);
   trigger.dataset[scope + "Filter"] = name;
   trigger.setAttribute("role", "combobox");
   trigger.setAttribute("aria-haspopup", "listbox");
@@ -69,7 +75,7 @@ export function createFilterMenu(doc, { name, label, all, onChange, openMenu, sc
   const mobileValue = element(doc, "span", "mt-0.5 block truncate text-sm font-semibold text-foreground");
   mobile.append(element(doc, "span", "block truncate text-[11px] font-medium uppercase tracking-wide text-foregroundMuted", label), mobileValue);
   const desktop = element(doc, "span", "tsukuyomi-ticket-filter-desktop-value hidden min-w-0 break-words text-left md:block md:whitespace-nowrap");
-  trigger.append(mobile, desktop, icon(doc, "h-4 w-4 shrink-0 text-foregroundMuted", "0 0 16 16", "M4 6l4 4 4-4", "1.5"));
+  trigger.append(filterIcon(doc), mobile, desktop);
   const list = element(doc, "ul", "absolute z-50 mt-1 max-h-64 min-w-full overflow-auto border border-border bg-surfaceAlt py-1");
   list.id = `tsukuyomi-${scope}-filter-${name}`;
   list.hidden = true;
@@ -230,14 +236,13 @@ function createPlayedSearch(doc, onChange) {
 export function createTicketFilters(doc, onChange, { includePending = true, searchPlayed = false } = {}) {
   const section = element(doc, "section", "tsukuyomi-ticket-filters");
   section.setAttribute("aria-label", "Filtres des pronostics");
-  const toggle = button(doc, "flex min-h-[48px] w-full items-center justify-between rounded-xl border border-border bg-surface px-3.5 py-2 text-sm font-medium md:min-h-[44px] " + focusClasses);
+  const toggle = button(doc, "flex min-h-[48px] w-full items-center justify-start rounded-xl border border-border bg-surface px-3.5 py-2 text-sm font-medium md:min-h-[44px] " + focusClasses);
   toggle.setAttribute("aria-expanded", "false");
   toggle.setAttribute("aria-controls", "tsukuyomi-ticket-filter-options");
   const toggleContent = element(doc, "span", "tsukuyomi-ticket-filter-label flex items-center gap-2");
   const badge = element(doc, "span", "tsukuyomi-ticket-filter-count rounded-full bg-primary px-2 py-0.5 text-xs font-semibold tabular-nums text-primaryForeground");
-  toggleContent.append(icon(doc, "h-4 w-4 text-primary", "0 0 20 20", filterGlyph, "1.7"), doc.createTextNode("Filtres"), badge);
-  const toggleArrow = icon(doc, "h-4 w-4 shrink-0 text-foregroundMuted transition-transform", "0 0 16 16", filterChevron, "1.5");
-  toggle.append(toggleContent, toggleArrow);
+  toggleContent.append(filterIcon(doc), doc.createTextNode("Filtres"), badge);
+  toggle.append(toggleContent);
   const panel = element(doc, "div", "mt-3 space-y-3 rounded-xl border border-border bg-surface p-3");
   panel.id = "tsukuyomi-ticket-filter-options";
   panel.hidden = true;
@@ -328,7 +333,6 @@ export function createTicketFilters(doc, onChange, { includePending = true, sear
   toggle.addEventListener("click", () => {
     panel.hidden = !panel.hidden;
     toggle.setAttribute("aria-expanded", String(!panel.hidden));
-    toggleArrow.classList.toggle("rotate-180", !panel.hidden);
     if (panel.hidden) closeMenu();
   });
 

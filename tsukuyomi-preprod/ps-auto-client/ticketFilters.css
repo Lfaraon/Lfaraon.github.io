@@ -2,6 +2,13 @@
   padding-block: 14px 0;
 }
 
+.tsukuyomi-filter-icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: var(--tsukuyomi-accent);
+}
+
 .tsukuyomi-ticket-filters [hidden],
 .tsukuyomi-ticket-filters[hidden] {
   display: none;

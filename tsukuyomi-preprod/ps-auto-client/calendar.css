@@ -55,9 +55,6 @@
 .tsu-calendar-filters summary { display: flex; align-items: center; gap: 8px; min-height: 48px; list-style: none; }
 .tsu-calendar-filters summary::-webkit-details-marker { display: none; }
 .tsu-calendar-filters summary svg { width: 16px; height: 16px; flex: none; }
-.tsu-calendar-filter-icon { color: var(--tsukuyomi-accent); }
-.tsu-calendar-filter-chevron { margin-inline-start: auto; }
-.tsu-calendar-filters[open] .tsu-calendar-filter-chevron { transform: rotate(180deg); }
 
 .tsu-calendar-filter-fields {
   position: relative;
@@ -89,7 +86,7 @@
 .tsu-calendar-menu button[role="combobox"] {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 8px;
   width: 100%;
   min-width: 0;
@@ -123,8 +120,6 @@
 
 .tsu-calendar-menu .tsukuyomi-ticket-filter-desktop-value { display: none; }
 .tsu-calendar-menu svg { flex: none; width: 16px; height: 16px; }
-.tsu-calendar-menu [role="combobox"] > svg { color: var(--tsukuyomi-muted); }
-.tsu-calendar-menu [role="combobox"][aria-expanded="true"] > svg { transform: rotate(180deg); }
 
 .tsu-calendar-menu [role="listbox"] {
   position: absolute;

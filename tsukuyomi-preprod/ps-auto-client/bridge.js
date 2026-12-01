@@ -1,10 +1,10 @@
 import { nextTicketKickoff, renderFollowedTickets, renderLatestTickets, renderPlayedTickets, renderTickets, ticketsForView } from "./tickets.js?rev=november24-ticket-order";
 import { readFollowingState } from "./following.js?rev=personal-stakes";
-import { createTicketFilters } from "./ticketFilters.js?rev=followed-matches-search";
+import { createTicketFilters } from "./ticketFilters.js?rev=three-bars-20261202";
 import { buildFollowedMatches } from "./followedMatches.js?rev=followed-matches-search";
 import { deduplicateTickets, selectTsukuyomiPortfolio } from "./ticketIdentity.js?rev=archive-ticket-selection";
-import { renderFollowingLedger, renderLedger } from "./ledger.js?rev=archive-filter-native-20261201";
-import { clearLedgerCharts } from "./ledgerCharts.js?rev=archive-filter-native-20261201";
+import { renderFollowingLedger, renderLedger } from "./ledger.js?rev=three-bars-20261202";
+import { clearLedgerCharts } from "./ledgerCharts.js?rev=three-bars-20261202";
 import { createScrollReveal } from "../tsukuyomi-scroll-reveal.js?rev=scroll-reveal";
 
 const tabsSelector = '[role="tablist"][aria-label="Navigation principale"] [role="tab"]';
@@ -180,7 +180,7 @@ function connectDashboard(window, nonce, destination) {
     native.before(host);
     const mount = { native, host };
     calendarMount = mount;
-    import("./calendarRuntime.js?rev=followed-matches-search").then(({ mountCalendar }) => {
+    import("./calendarRuntime.js?rev=three-bars-20261202").then(({ mountCalendar }) => {
       if (calendarMount !== mount || !native.isConnected) return;
       Object.assign(mount, { following, ledger });
       mount.dispose = mountCalendar(host, { followed: calendarFollowing() });
