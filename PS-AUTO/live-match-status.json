@@ -11574,13 +11574,83 @@
     },
     "recCal20261201P77321162": {
       "status": "À venir",
-      "provider": "Sofascore — fiche du match (horaire indicatif), corroborée par SapphireBet",
-      "sourceUrl": "https://www.sofascore.com/tennis/match/bianca-jolie-fernandez-ipek-oz/clXsVPAc",
-      "checkedAt": "2026-11-30T23:33:03.000Z",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/ipek-oz-v-b-fernandez/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
       "observedLive": false,
-      "kickoff": "2026-12-01T16:00:00.000Z",
-      "rescheduledKickoff": "2026-12-01T16:00:00.000Z",
-      "statusBasis": "Horaire du 1er décembre à 16h UTC (17h suisse), ancien créneau de 09h UTC remplacé. Horaire indicatif; début réel non observé."
+      "kickoff": "2026-12-01T15:00:00.000Z",
+      "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+    },
+    "recCal20261201P77321166": {
+      "status": "À venir",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/julia-riera-v-justina-maria-gonzalez-daniele/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T15:00:00.000Z",
+      "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+    },
+    "recCal20261201P77321150": {
+      "status": "À venir",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/anastasia-zolotareva-v-laura-samson/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T15:00:00.000Z",
+      "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+    },
+    "recCal20261201P77321158": {
+      "status": "À venir",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/ayana-akli-v-diletta-cherubini/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T16:30:00.000Z",
+      "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+    },
+    "recCal20261201P77321156": {
+      "status": "À venir",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/daria-egorova-v-darja-semenistaja/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T16:30:00.000Z",
+      "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+    },
+    "recCal20261201P77321172": {
+      "status": "À venir",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/tatjana-maria-v-sol-ailin-larraya-guidi/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T16:30:00.000Z",
+      "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+    },
+    "recCal20261201P77321168": {
+      "status": "À venir",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/miriana-tona-v-despina-papamichail/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T18:00:00.000Z",
+      "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+    },
+    "recCal20261201P77321154": {
+      "status": "À venir",
+      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
+      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/vivian-wolff-v-valeriya-strakhova/",
+      "checkedAt": "2026-12-01T07:33:36.000Z",
+      "observedLive": false,
+      "kickoff": "2026-12-01T18:00:00.000Z",
+      "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
+      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
     }
   }
 }
