@@ -11273,14 +11273,14 @@
       "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
     },
     "recCal20261130P77284868": {
-      "status": "À venir",
-      "provider": "TennisTemple / Stadiro — horaire indicatif après le match précédent",
-      "sourceUrl": "https://en.tennistemple.com/match/dencheva-falkowska-angers-2026/9571941/",
-      "checkedAt": "2026-12-01T10:34:00.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "Tennis Majors / TennisTemple — direct confirmé",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/rositsa-dencheva-vs-weronika-falkowska",
+      "checkedAt": "2026-12-01T11:34:03.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T10:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T10:30:00.000Z",
-      "statusBasis": "Horaire indicatif 11h30 suisse ; ordre de jeu central après De Stefano–Hodzic, désormais terminé. Fiche individuelle à zéro partout ; Tennis Majors, TennisLive, Stadiro et 24score sans début établi. À revérifier."
+      "statusBasis": "Jeux du premier set observés : 3-4 sur Tennis Majors, 3-3 sur TennisTemple ; aucun score final."
     },
     "recCal20261130P77284876": {
       "status": "À venir",
@@ -11655,20 +11655,20 @@
       "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
     },
     "recCal20261201P76215758": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-01T09:33:49.000Z",
+      "checkedAt": "2026-12-01T11:34:03.000Z",
       "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu à 10h30 suisse, confirmé par US Lecce ; début réel non observé."
+      "statusBasis": "Coup d'envoi 10h30 suisse, +124 minutes ; MondoPrimavera affiche 1-0 sans minute ni fin attestée, Datasport en retard. Fin présumée, score non vérifié."
     },
     "recCal20261201L92585": {
       "status": "En cours",
       "provider": "All Football — direct confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4621544",
       "observedLive": true,
-      "statusBasis": "Fiche du 1er décembre : jeu en cours à 12e minute ; GOAL affiche également un direct. Score final non établi.",
-      "checkedAt": "2026-12-01T10:34:00.000Z"
+      "statusBasis": "Fiche du 1er décembre : 66e minute, 4-0 provisoire ; aucun score final.",
+      "checkedAt": "2026-12-01T11:34:03.000Z"
     },
     "recCal20261201L92587": {
       "status": "En cours",
@@ -11688,11 +11688,19 @@
     },
     "recCal20261201P76215760": {
       "status": "En cours",
+      "provider": "LazioPress — direct confirmé",
+      "sourceUrl": "https://www.laziopress.it/news/240428944902/coppa-italia-primavera-lazio-cremonese-0-0-si-inizia",
+      "observedLive": true,
+      "statusBasis": "Chronique du 1er décembre : 67e minute, 3-0 provisoire ; aucun score final.",
+      "checkedAt": "2026-12-01T11:34:03.000Z"
+    },
+    "recCal20261201L92952": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu à 11h00 suisse, corroboré par Datasport. Sportytrader n'a pas de direct ; début réel non observé.",
-      "checkedAt": "2026-12-01T10:34:00.000Z"
+      "statusBasis": "Coup d'envoi prévu à 12h00 suisse confirmé par TVP Sport ; début réel non observé, aucun score final.",
+      "checkedAt": "2026-12-01T11:34:03.000Z"
     }
   }
 }
