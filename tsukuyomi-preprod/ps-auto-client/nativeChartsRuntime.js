@@ -104,8 +104,10 @@ function TsuPeriodCharts({periods:e,personal:t}){
   const points=mode==="global"?global:monthly[selectedMonth]??[];
   function change(next){setChoice(next);onSelectionChange?.(next)}
   const modes=[["current","Mois en cours"],["global","Vue globale"],["history","Historique"]];
-  const title=mode==="global"?"Depuis le lancement":tsuMonthLong(selectedMonth);
-  const note=mode==="global"?"Cumul depuis le lancement · un point par mois, mois en cours provisoire.":"Gain net et ROI calculés sur le mois sélectionné.";
+  const title=mode==="global"?(t?"Depuis ton premier ticket suivi":"Depuis le lancement"):tsuMonthLong(selectedMonth);
+  const note=mode==="global"
+    ? (t?"Cumul mensuel de tes tickets suivis. Le mois en cours est provisoire.":"Cumul depuis le lancement · un point par mois, mois en cours provisoire.")
+    : (t?"Gain net et ROI calculés sur tes mises du mois sélectionné.":"Gain net et ROI calculés sur le mois sélectionné.");
   return (0,vi.jsxs)(vi.Fragment,{children:[
     (0,vi.jsxs)("div",{className:"tsukuyomi-chart-periods",role:"region","aria-label":"Période des statistiques",children:[
       (0,vi.jsx)("style",{children:tsuPeriodStyles}),

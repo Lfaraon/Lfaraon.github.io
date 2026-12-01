@@ -1,7 +1,7 @@
 import { buildLedgerSeries } from "./ledgerSeries.js?rev=personal-stakes";
 import { ticketDate } from "./ledgerAccounting.js?rev=personal-stakes";
 
-const periodPreferences = new WeakMap();
+const periodPreferences = { global: new WeakMap(), personal: new WeakMap() };
 const swissMonthFormatter = new Intl.DateTimeFormat("fr-CH", {
   year: "numeric", month: "2-digit", timeZone: "Europe/Zurich",
 });
@@ -29,7 +29,7 @@ function ticketMonth(ticket) {
 
 // Detailed periods use the same accounting as the full ledger.
 // The global view retains the final actual cumulative snapshot for each month.
-function buildLedgerPeriods(tickets, model, now = Date.now()) {
+function buildLedgerPeriods(tickets, model, { personal, now = Date.now() }) {
   const current = swissMonth(now);
   const ticketsByMonth = new Map();
   for (const ticket of tickets) {
@@ -53,7 +53,7 @@ function buildLedgerPeriods(tickets, model, now = Date.now()) {
   const monthly = Object.create(null);
   const global = [];
   for (const month of months) {
-    monthly[month] = buildLedgerSeries(ticketsByMonth.get(month) ?? [], { includeBrier: false }).timeline;
+    monthly[month] = buildLedgerSeries(ticketsByMonth.get(month) ?? [], { includeBrier: false, personal }).timeline;
     const days = daysByMonth.get(month) ?? [];
     if (days.length) {
       const last = days[days.length - 1];
@@ -78,7 +78,7 @@ let loadAttempts = 0;
 
 function loadNativeCharts() {
   if (!moduleRequest) {
-    const url = new URL("./nativeChartsRuntime.js?rev=three-bars-20261202", import.meta.url);
+    const url = new URL("./nativeChartsRuntime.js?rev=followed-statistics-periods", import.meta.url);
     if (loadAttempts) url.searchParams.set("retry", String(loadAttempts));
     moduleRequest = import(url.href).catch((error) => {
       moduleRequest = undefined;
@@ -101,13 +101,12 @@ export function renderLedgerCharts(section, tickets, totals, { personal = false 
   host.dataset.tsukuyomiNativeCharts = "";
   const view = {};
   const model = buildLedgerSeries(tickets, { includeBrier: false, personal });
-  if (!personal) {
-    model.periods = {
-      ...buildLedgerPeriods(tickets, model),
-      selection: periodPreferences.get(section) ?? { mode: "current", month: null },
-      onSelectionChange: selection => periodPreferences.set(section, selection),
-    };
-  }
+  const preferences = personal ? periodPreferences.personal : periodPreferences.global;
+  model.periods = {
+    ...buildLedgerPeriods(tickets, model, { personal }),
+    selection: preferences.get(section) ?? { mode: "current", month: null },
+    onSelectionChange: selection => preferences.set(section, selection),
+  };
   views.set(section, view);
   section.append(host);
 
