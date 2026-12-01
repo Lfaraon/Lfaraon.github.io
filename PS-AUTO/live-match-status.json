@@ -11297,14 +11297,16 @@
       "sets": "1-6, 2-6"
     },
     "recCal20261130P77284860": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
-      "sourceUrl": "https://en.tennistemple.com/match/falei-soulie-angers-2026/9571945/stats",
-      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/falei-soulie-angers-2026/9571945/",
+      "checkedAt": "2026-12-01T16:38:30.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Premier set 4-4 ; point par point et Tennis Majors concordants ; début avant l'ancien créneau de 18h suisse."
+      "statusBasis": "Deux manches complètes sur la fiche individuelle et le tableau du jour.",
+      "score": "2-0",
+      "sets": "6-4, 6-1"
     },
     "recCal20261130P77284862": {
       "status": "Terminé",
@@ -11581,24 +11583,28 @@
       "score": "4-0"
     },
     "recCal20261201P77321162": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
-      "sourceUrl": "https://en.tennistemple.com/match/oz-fernandez-quito-2026/9572118/stats",
-      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/oz-fernandez-quito-2026/9572118/",
+      "checkedAt": "2026-12-01T16:38:30.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Premier set 5-1, points 0-30 ; Tennis Majors confirme le début."
+      "statusBasis": "Deux manches complètes sur la fiche individuelle et le tableau du jour.",
+      "score": "2-0",
+      "sets": "6-2, 6-1"
     },
     "recCal20261201P77321166": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé",
-      "sourceUrl": "https://en.tennistemple.com/match/riera-gonzalez-daniele-quito-2026/9572115/stats",
-      "checkedAt": "2026-12-01T15:33:00.000Z",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/riera-gonzalez-daniele-quito-2026/9572115/",
+      "checkedAt": "2026-12-01T16:38:30.000Z",
       "observedLive": true,
       "kickoff": "2026-12-01T15:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T15:00:00.000Z",
-      "statusBasis": "Premier set 4-1, points 40-40 ; statistiques de service disponibles."
+      "statusBasis": "Deux manches complètes sur la fiche individuelle et le tableau du jour.",
+      "score": "2-0",
+      "sets": "6-1, 6-1"
     },
     "recCal20261201P77321150": {
       "status": "En cours",
@@ -11621,24 +11627,24 @@
       "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
     },
     "recCal20261201P77321156": {
-      "status": "À venir",
-      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/daria-egorova-v-darja-semenistaja/",
-      "checkedAt": "2026-12-01T07:33:36.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/egorova-semenistaja-quito-2026/9572120/stats",
+      "checkedAt": "2026-12-01T16:38:30.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T16:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
-      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+      "statusBasis": "Premier set 3-3, statistiques de service et points disputés."
     },
     "recCal20261201P77321172": {
-      "status": "À venir",
-      "provider": "Stadiro — fiche individuelle, horaire indicatif corroboré par Live Tennis API et l'ordre de jeu TennisTemple",
-      "sourceUrl": "https://stadiro.com/matches/wta-125-quito/2026-12-01/tatjana-maria-v-sol-ailin-larraya-guidi/",
-      "checkedAt": "2026-12-01T07:33:36.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé",
+      "sourceUrl": "https://en.tennistemple.com/match/maria-larraya-guidi-quito-2026/9572117/stats",
+      "checkedAt": "2026-12-01T16:38:30.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-01T16:30:00.000Z",
       "rescheduledKickoff": "2026-12-01T16:30:00.000Z",
-      "statusBasis": "Horaire indicatif du 1er décembre 2026, susceptible d'évoluer selon l'ordre de jeu ; début réel non observé."
+      "statusBasis": "Premier set 1-2, points 15-30."
     },
     "recCal20261201P77321168": {
       "status": "À venir",
@@ -11758,12 +11764,12 @@
       "score": "2-0"
     },
     "recCal20261201P76215772": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 15h30 suisse ; début réel non observé.",
+      "statusBasis": "Plus de 120 min depuis le coup d'envoi; Buoncalcioatutti affiche 0-3 à la 66e minute seulement, score final non vérifié.",
       "observedLive": false,
-      "checkedAt": "2026-12-01T14:39:26.000Z"
+      "checkedAt": "2026-12-01T16:38:30.000Z"
     },
     "recCal20261201L93015": {
       "status": "En cours",
@@ -11772,6 +11778,22 @@
       "statusBasis": "Coup d'envoi prévu à 16h suisse, confirmé par Pénzcentrum ; début réel non observé.",
       "observedLive": false,
       "checkedAt": "2026-12-01T15:33:00.000Z"
+    },
+    "recCal20261201L93521": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 17h suisse, début réel non observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-01T16:38:30.000Z"
+    },
+    "recCal20261201L93519": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 17h30 suisse, confirmé par calendrier UEFA; début réel non observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-01T16:38:30.000Z"
     }
   }
 }
