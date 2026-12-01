@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-11-30T19:35:48.047Z",
+  "snapshotAt": "2026-12-01T20:34:39.200Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -10081,7 +10081,7 @@
       "id": "recCal20261130P77284870",
       "name": "Podrez, Veronika – Bolkvadze, Mariam",
       "sport": "Tennis",
-      "kickoff": "2026-11-30T09:00:00.000Z",
+      "kickoff": "2026-12-02T09:30:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "WTA 125K - Angers, France"
     },
@@ -10097,7 +10097,7 @@
       "id": "recCal20261130P77284874",
       "name": "Zavatska, Katarina – Martynov, Diana",
       "sport": "Tennis",
-      "kickoff": "2026-11-30T09:00:00.000Z",
+      "kickoff": "2026-12-02T11:30:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "WTA 125K - Angers, France"
     },
@@ -10938,6 +10938,590 @@
       "name": "CD Real Tomayapo – Guabira Montero",
       "sport": "Football",
       "kickoff": "2026-12-01T21:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261202L93086",
+      "name": "Club Bamin Real Potosi – FC Universitario De Vinto",
+      "sport": "Football",
+      "kickoff": "2026-12-01T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261202L92727",
+      "name": "Australie F – Colombie F",
+      "sport": "Football",
+      "kickoff": "2026-12-02T08:35:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Matchs amicaux F"
+    },
+    {
+      "id": "recCal20261202P77165230",
+      "name": "Oz, Ipek – Hercog, Polona",
+      "sport": "Tennis",
+      "kickoff": "2026-12-02T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Quito, Ecuador"
+    },
+    {
+      "id": "recCal20261202P77155374",
+      "name": "Kartal, Sonay – Minnen, Greet",
+      "sport": "Tennis",
+      "kickoff": "2026-12-02T09:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261202L94221",
+      "name": "Daegu FC – Hwaseong FC",
+      "sport": "Football",
+      "kickoff": "2026-12-02T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "K-League 1"
+    },
+    {
+      "id": "recCal20261202L92689",
+      "name": "Jeonbuk – Gamba Osaka",
+      "sport": "Football",
+      "kickoff": "2026-12-02T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261202L94222",
+      "name": "Seoul E-Land FC – Busan I Park",
+      "sport": "Football",
+      "kickoff": "2026-12-02T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "K-League 1"
+    },
+    {
+      "id": "recCal20261202L93499",
+      "name": "FK Bsk Banja Luka – NK Siroki Brijeg",
+      "sport": "Football",
+      "kickoff": "2026-12-02T12:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premijer Liga Bosnie"
+    },
+    {
+      "id": "recCal20261202L92947",
+      "name": "NK Slavonija Pozega – Hajduk Split",
+      "sport": "Football",
+      "kickoff": "2026-12-02T12:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Croatie"
+    },
+    {
+      "id": "recCal20261202L91465",
+      "name": "Port FC – Kashima Antlers",
+      "sport": "Football",
+      "kickoff": "2026-12-02T12:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261202L92823",
+      "name": "Brabrand IF – Aarhus",
+      "sport": "Football",
+      "kickoff": "2026-12-02T12:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe du Danemark"
+    },
+    {
+      "id": "recCal20261202P76215766",
+      "name": "AC Milan – Como 1907",
+      "sport": "Football",
+      "kickoff": "2026-12-02T13:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Primavera"
+    },
+    {
+      "id": "recCal20261202P77155366",
+      "name": "Ponchet, Jessika – Kostovic, Teodora",
+      "sport": "Tennis",
+      "kickoff": "2026-12-02T13:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261202P76215768",
+      "name": "Sampdoria Genoa – AC Renate",
+      "sport": "Football",
+      "kickoff": "2026-12-02T13:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Primavera"
+    },
+    {
+      "id": "recCal20261202P76215764",
+      "name": "US Albinoleffe – Pro Vercelli 1892",
+      "sport": "Football",
+      "kickoff": "2026-12-02T13:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Primavera"
+    },
+    {
+      "id": "recCal20261202L92948",
+      "name": "GKS Tychy – Chrobry Glogow",
+      "sport": "Football",
+      "kickoff": "2026-12-02T14:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Pologne"
+    },
+    {
+      "id": "recCal20261202P76215770",
+      "name": "SSC Napoli – SSC Bari",
+      "sport": "Football",
+      "kickoff": "2026-12-02T14:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Primavera"
+    },
+    {
+      "id": "recCal20261202L92955",
+      "name": "Fastav Zlin – Viktoria Plzen",
+      "sport": "Football",
+      "kickoff": "2026-12-02T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Rép. Tchèque"
+    },
+    {
+      "id": "recCal20261202P77165228",
+      "name": "Riera, Julia – Alves, Carolina",
+      "sport": "Tennis",
+      "kickoff": "2026-12-02T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Quito, Ecuador"
+    },
+    {
+      "id": "recCal20261202P76314460",
+      "name": "1 FC Kaiserslautern – SC Freiburg",
+      "sport": "Football",
+      "kickoff": "2026-12-02T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Germany - DFB Pokal"
+    },
+    {
+      "id": "recCal20261202P76314466",
+      "name": "Bayer Leverkusen – RB Leipzig",
+      "sport": "Football",
+      "kickoff": "2026-12-02T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Germany - DFB Pokal"
+    },
+    {
+      "id": "recCal20261202L93257",
+      "name": "FK Sarajevo – FK Velez Mostar",
+      "sport": "Football",
+      "kickoff": "2026-12-02T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premijer Liga Bosnie"
+    },
+    {
+      "id": "recCal20261202L93503",
+      "name": "Odra Opole – Ruch Chorzow",
+      "sport": "Football",
+      "kickoff": "2026-12-02T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Pologne"
+    },
+    {
+      "id": "recCal20261202L92729",
+      "name": "Slovan Liberec – Banik Ostrava",
+      "sport": "Football",
+      "kickoff": "2026-12-02T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "1.Liga Rép. Tchèque"
+    },
+    {
+      "id": "recCal20261202P77107444",
+      "name": "AD Ceuta – Cadiz CF",
+      "sport": "Football",
+      "kickoff": "2026-12-02T17:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202L93930",
+      "name": "Heerenveen – De Treffers",
+      "sport": "Football",
+      "kickoff": "2026-12-02T17:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "KNVB Beker"
+    },
+    {
+      "id": "recCal20261202P77107392",
+      "name": "Club Portugalete – RC Deportivo de A Coruna",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P77155358",
+      "name": "Iliev, Sarah – Zhang, Shuai",
+      "sport": "Tennis",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261202L94059",
+      "name": "Lausanne-Ouchy – Sion",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Suisse"
+    },
+    {
+      "id": "recCal20261202P72478922",
+      "name": "Real Sociedad San Sebastian – Real Madrid",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - LaLiga"
+    },
+    {
+      "id": "recCal20261202P76626808",
+      "name": "SL Benfica B – AVS Futebol SAD",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261202P77107410",
+      "name": "UE Sant Andreu – SD Eibar",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202L94058",
+      "name": "Yverdon – Thoune",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Suisse"
+    },
+    {
+      "id": "recCal20261202L92825",
+      "name": "FC Copenhague – Midtjylland",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe du Danemark"
+    },
+    {
+      "id": "recCal20261202L93380",
+      "name": "Maccabi Haifa FC – Beitar Jerusalem FC",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261202L94060",
+      "name": "St. Gall – Lugano",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Suisse"
+    },
+    {
+      "id": "recCal20261202L93500",
+      "name": "Wil – Lucerne",
+      "sport": "Football",
+      "kickoff": "2026-12-02T18:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Suisse"
+    },
+    {
+      "id": "recCal20261202L93875",
+      "name": "Always Ready – Blooming",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261202P77107420",
+      "name": "CD Mirandes – CD Leganes",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P77107424",
+      "name": "CE Sabadell FC – Sporting Gijon",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P77107442",
+      "name": "Club Deportivo Eldense – Tenerife CD",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P77107412",
+      "name": "Cultural Leonesa – CD Castellon",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202L93929",
+      "name": "FC Eindhoven – KVV Quick Boys",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "KNVB Beker"
+    },
+    {
+      "id": "recCal20261202P77107438",
+      "name": "UD Almeria – Granada CF",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P77107416",
+      "name": "Zamora CF – Real Valladolid",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P72221442",
+      "name": "Chelsea FC – Crystal Palace",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261202L93274",
+      "name": "Hsk Zrinjski Mostar – Borac Banja Luka",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premijer Liga Bosnie"
+    },
+    {
+      "id": "recCal20261202P72221446",
+      "name": "Hull City – Nottingham Forest",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261202P72221448",
+      "name": "Liverpool FC – Sunderland AFC",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261202P72221450",
+      "name": "Manchester City – Leeds United",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261202L94042",
+      "name": "Young Boys – Bâle",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Suisse"
+    },
+    {
+      "id": "recCal20261202L92077",
+      "name": "Dundee FC – Celtic Glasgow",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261202P76314470",
+      "name": "Eintracht Frankfurt – Borussia Dortmund",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Germany - DFB Pokal"
+    },
+    {
+      "id": "recCal20261202L92080",
+      "name": "Falkirk – Motherwell",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261202L92082",
+      "name": "Glasgow Rangers – Dundee Utd",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261202L92081",
+      "name": "Hearts – Aberdeen",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261202L92079",
+      "name": "Kilmarnock – Hibernian",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261202L92083",
+      "name": "St. Johnstone – St. Mirren",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261202P76314456",
+      "name": "VfL Bochum – FC Augsburg",
+      "sport": "Football",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Germany - DFB Pokal"
+    },
+    {
+      "id": "recCal20261202P77107398",
+      "name": "Arosa SC – RC Celta de Vigo",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P77107418",
+      "name": "CF Rayo Majadahonda – RCD Mallorca",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202P74317746",
+      "name": "Como 1907 – US Cremonese",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia"
+    },
+    {
+      "id": "recCal20261202L92950",
+      "name": "Polonia Warszawa – Rakow",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Pologne"
+    },
+    {
+      "id": "recCal20261202P77155354",
+      "name": "Pridankina, Elena – Pigato, Lisa",
+      "sport": "Tennis",
+      "kickoff": "2026-12-02T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Angers, France"
+    },
+    {
+      "id": "recCal20261202P77107390",
+      "name": "Sestao River Club – Villarreal CF",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - Copa del Rey"
+    },
+    {
+      "id": "recCal20261202L93927",
+      "name": "Sittard – Twente",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "KNVB Beker"
+    },
+    {
+      "id": "recCal20261202P72221432",
+      "name": "Aston Villa – Everton FC",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261202L92056",
+      "name": "Bournemouth – Brighton",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261202P72221436",
+      "name": "Brentford FC – Arsenal FC",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261202P72221452",
+      "name": "Newcastle United – Manchester United",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261202L92926",
+      "name": "UD Leiria – Sporting Cp B",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261202P72478918",
+      "name": "FC Barcelona – Atletico Madrid",
+      "sport": "Football",
+      "kickoff": "2026-12-02T20:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - LaLiga"
+    },
+    {
+      "id": "recCal20261202L93316",
+      "name": "The Strongest – CA Nacional Potosi",
+      "sport": "Football",
+      "kickoff": "2026-12-02T22:30:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Div. Profesional Bolivie"
     }

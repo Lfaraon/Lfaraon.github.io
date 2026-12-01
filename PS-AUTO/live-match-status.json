@@ -11334,23 +11334,23 @@
     },
     "recCal20261130P77284870": {
       "status": "À venir",
-      "provider": "TenisPortal — tableau actualisé du tournoi d'Angers, 2 décembre; absentes de l'ordre de jeu du 1er décembre (TennisTemple)",
-      "sourceUrl": "https://www.tenisportal.cz/angers/2026/wta-zeny/",
-      "checkedAt": "2026-12-01T05:30:30.000Z",
+      "provider": "PSF + LoRo — nouvelle programmation du 02.12",
+      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93669",
+      "checkedAt": "2026-12-01T20:34:39.200Z",
       "observedLive": false,
-      "kickoff": "2026-12-02T09:00:00.000Z",
-      "rescheduledKickoff": "2026-12-02T09:00:00.000Z",
-      "statusBasis": "Nouvelle date indicative : mercredi 2 décembre à 10h suisse; Sofascore conserve le 1er décembre pour Podrez. Ordre officiel détaillé non accessible; début réel non observé. Ne pas appliquer les seuils à l'ancien créneau."
+      "kickoff": "2026-12-02T09:30:00.000Z",
+      "rescheduledKickoff": "2026-12-02T09:30:00.000Z",
+      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
     },
     "recCal20261130P77284874": {
       "status": "À venir",
-      "provider": "TenisPortal — tableau actualisé du tournoi d'Angers, 2 décembre; absentes de l'ordre de jeu du 1er décembre (TennisTemple)",
-      "sourceUrl": "https://www.tenisportal.cz/angers/2026/wta-zeny/",
-      "checkedAt": "2026-12-01T05:30:30.000Z",
+      "provider": "PSF + LoRo — nouvelle programmation du 02.12",
+      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93661",
+      "checkedAt": "2026-12-01T20:34:39.200Z",
       "observedLive": false,
-      "kickoff": "2026-12-02T09:00:00.000Z",
-      "rescheduledKickoff": "2026-12-02T09:00:00.000Z",
-      "statusBasis": "Nouvelle date indicative : mercredi 2 décembre à 10h suisse; Sofascore conserve le 1er décembre pour Podrez. Ordre officiel détaillé non accessible; début réel non observé. Ne pas appliquer les seuils à l'ancien créneau."
+      "kickoff": "2026-12-02T11:30:00.000Z",
+      "rescheduledKickoff": "2026-12-02T11:30:00.000Z",
+      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
     },
     "recCal20261130P77284858": {
       "status": "Terminé",
