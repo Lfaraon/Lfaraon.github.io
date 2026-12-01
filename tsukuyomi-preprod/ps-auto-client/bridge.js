@@ -3,8 +3,8 @@ import { readFollowingState } from "./following.js?rev=personal-stakes";
 import { createTicketFilters } from "./ticketFilters.js?rev=followed-matches-search";
 import { buildFollowedMatches } from "./followedMatches.js?rev=followed-matches-search";
 import { deduplicateTickets, selectTsukuyomiPortfolio } from "./ticketIdentity.js?rev=archive-ticket-selection";
-import { renderFollowingLedger, renderLedger } from "./ledger.js?rev=period-tabs-shared-20261201";
-import { clearLedgerCharts } from "./ledgerCharts.js?rev=period-tabs-shared-20261201";
+import { renderFollowingLedger, renderLedger } from "./ledger.js?rev=archive-filter-native-20261201";
+import { clearLedgerCharts } from "./ledgerCharts.js?rev=archive-filter-native-20261201";
 import { createScrollReveal } from "../tsukuyomi-scroll-reveal.js?rev=scroll-reveal";
 
 const tabsSelector = '[role="tablist"][aria-label="Navigation principale"] [role="tab"]';
