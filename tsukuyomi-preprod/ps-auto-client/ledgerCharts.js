@@ -78,7 +78,7 @@ let loadAttempts = 0;
 
 function loadNativeCharts() {
   if (!moduleRequest) {
-    const url = new URL("./nativeChartsRuntime.js?rev=monthly-periods-da-20261201", import.meta.url);
+    const url = new URL("./nativeChartsRuntime.js?rev=monthly-periods-native-tabs-20261201", import.meta.url);
     if (loadAttempts) url.searchParams.set("retry", String(loadAttempts));
     moduleRequest = import(url.href).catch((error) => {
       moduleRequest = undefined;
