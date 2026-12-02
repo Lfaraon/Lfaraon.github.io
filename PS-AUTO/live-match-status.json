@@ -12369,12 +12369,12 @@
       "status": "En cours",
       "provider": "Tennis Majors — direct confirmé",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/jessika-ponchet-vs-teodora-kostovic",
-      "checkedAt": "2026-12-02T13:32:00.000Z",
+      "checkedAt": "2026-12-02T14:34:44.000Z",
       "observedLive": true,
       "scheduledKickoff": "2026-12-02T13:30:00.000Z",
       "rescheduledKickoff": "2026-12-02T13:00:00.000Z",
       "kickoff": "2026-12-02T13:00:00.000Z",
-      "statusBasis": "Premier set 3-2 ; Flashscore mobile montre 3-1 dans un état antérieur. Aucun score final. Heure minimale officielle conservée."
+      "statusBasis": "6-7, 1-2 provisoire au deuxième set ; heure minimale officielle conservée."
     },
     "recCal20261202P77155374": {
       "status": "À venir",
@@ -12435,60 +12435,79 @@
       "score": "1-1"
     },
     "recCal20261202L93499": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/fk-bsk-banja-luka-nk-siroki-brijeg/OecslTo",
-      "statusBasis": "1-0 provisoire, deuxième période, but à la 6e. Chronomètre affiché possiblement retardé.",
-      "checkedAt": "2026-12-02T13:32:00.000Z",
-      "observedLive": true
+      "statusBasis": "Finished / FT 1-0",
+      "checkedAt": "2026-12-02T14:34:44.000Z",
+      "observedLive": false,
+      "score": "1-0"
     },
     "recCal20261202L92947": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/hajduk-split-vs-slavonija-pozega/286g8duu",
-      "statusBasis": "0-2 provisoire, 49:53, deux buts Melnjak ; chronomètre possiblement retardé.",
-      "checkedAt": "2026-12-02T13:32:00.000Z",
-      "observedLive": true
+      "statusBasis": "Full time 0-4",
+      "checkedAt": "2026-12-02T14:34:44.000Z",
+      "observedLive": false,
+      "score": "0-4"
     },
     "recCal20261202L91465": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/kashima-antlers-vs-port-fc/6m00urz",
-      "statusBasis": "0-0 provisoire, 46:26 ; chronomètre possiblement retardé.",
-      "checkedAt": "2026-12-02T13:32:00.000Z",
-      "observedLive": true
+      "statusBasis": "Full time 1-1",
+      "checkedAt": "2026-12-02T14:34:44.000Z",
+      "observedLive": false,
+      "score": "1-1"
     },
     "recCal20261202L92823": {
       "status": "En cours",
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/agf-vs-brabrand/298cwk",
-      "statusBasis": "1-2 provisoire à la mi-temps, trois buts documentés.",
-      "checkedAt": "2026-12-02T13:32:00.000Z",
+      "statusBasis": "2-2 provisoire, 90+3:51 ; Flashscore fiche à 79e, aucune fin explicite.",
+      "checkedAt": "2026-12-02T14:34:44.000Z",
       "observedLive": true
     },
     "recCal20261202P76215766": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "kickoff 13:30 UTC passé, début réel non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T13:32:00.000Z"
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "1-1 à la mi-temps dans le tableau live ; fiche https://www.flashscore.mobi/match/C67UGM4e/ encore sans score.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T14:34:44.000Z"
     },
     "recCal20261202P76215768": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "kickoff 13:30 UTC passé, début réel non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T13:32:00.000Z"
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "0-0 à la mi-temps dans le tableau live ; fiche https://www.flashscore.mobi/match/Ys9fZSVq/ encore sans score.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T14:34:44.000Z"
     },
     "recCal20261202P76215764": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "kickoff 13:30 UTC passé, début réel non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T13:32:00.000Z"
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "1-1 à la mi-temps dans le tableau live ; fiche https://www.flashscore.mobi/match/t8C2X60d/ encore sans score.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T14:34:44.000Z"
+    },
+    "recCal20261202L92948": {
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "0-0 à la 27e dans le tableau live ; fiche Sofascore sans score https://www.sofascore.com/football/match/chrobry-glogow-gks-tychy/xfosWpw.",
+      "checkedAt": "2026-12-02T14:34:44.000Z",
+      "observedLive": true
+    },
+    "recCal20261202P76215770": {
+      "status": "En cours",
+      "provider": "Flashscore mobile — direct confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/YNISaFBD/",
+      "statusBasis": "Fiche 0-0 à la 4e ; tableau plus avancé 1-0 à la 27e, score provisoire.",
+      "checkedAt": "2026-12-02T14:34:44.000Z",
+      "observedLive": true
     }
   }
 }
