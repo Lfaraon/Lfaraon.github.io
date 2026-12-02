@@ -12395,14 +12395,14 @@
     },
     "recCal20261202P77155354": {
       "status": "À venir",
-      "provider": "Open Angers Loire — ordre de jeu officiel",
-      "sourceUrl": "https://www.openangersloire.com/deuxieme-tour-pour-ponchet-kartal-iliev-et-zhang-pitch-open-de-la-jeunesse-le-programme-de-mercredi-a-lopen-angers-loire-trelaze/",
-      "checkedAt": "2026-12-02T05:35:32.156Z",
+      "provider": "Flashscore mobile — fiche horaire indicatif",
+      "sourceUrl": "https://www.flashscore.mobi/match/xKuhQJVO/",
+      "checkedAt": "2026-12-02T19:32:43.000Z",
       "observedLive": false,
       "scheduledKickoff": "2026-12-02T20:00:00.000Z",
-      "rescheduledKickoff": "2026-12-02T18:00:00.000Z",
-      "kickoff": "2026-12-02T18:00:00.000Z",
-      "statusBasis": "Ordre de jeu officiel du 02.12 : après Iliev–Zhang (session pas avant 19h00 CET). 19h00 est une borne minimale, pas un horaire exact ; début réel non observé. Les horaires matinaux des agrégateurs sont contredits par le programme officiel."
+      "rescheduledKickoff": "2026-12-02T19:45:00.000Z",
+      "kickoff": "2026-12-02T19:45:00.000Z",
+      "statusBasis": "Créneau indicatif 20h45 CET selon Flashscore ; après Iliev–Zhang encore en cours, aucun jeu confirmé."
     },
     "recCal20261202L92727": {
       "status": "Terminé",
@@ -12523,15 +12523,16 @@
     },
     "recCal20261202P77165228": {
       "status": "Terminé",
-      "provider": "Flashscore mobile — résultat final du tableau",
-      "sourceUrl": "https://www.flashscore.mobi/tennis/",
-      "statusBasis": "Tableau actuel : 2-0 définitif ; fiche individuelle et Tennis Majors périmées, détail des sets non confirmé.",
+      "provider": "Flashscore mobile — fiche résultat final",
+      "sourceUrl": "https://www.flashscore.mobi/match/OzrFl35b/",
+      "statusBasis": "Finished ; score et sets complets confirmés.",
       "observedLive": true,
       "scheduledKickoff": "2026-12-02T16:00:00.000Z",
       "rescheduledKickoff": "2026-12-02T17:20:00.000Z",
       "kickoff": "2026-12-02T17:20:00.000Z",
-      "checkedAt": "2026-12-02T18:37:24.000Z",
-      "score": "2-0"
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "score": "2-0",
+      "sets": "6-4, 6-1"
     },
     "recCal20261202L92955": {
       "status": "Terminé",
@@ -12543,148 +12544,263 @@
       "score": "3-0"
     },
     "recCal20261202P76314460": {
-      "status": "En cours",
-      "provider": "Flashscore mobile — tableau live",
-      "sourceUrl": "https://www.flashscore.mobi/match/xdijXeCF/",
-      "statusBasis": "71e minute 1-1 provisoire.",
+      "status": "Terminé",
+      "provider": "Welt — résultat final confirmé",
+      "sourceUrl": "https://www.welt.de/regionales/baden-wuerttemberg/article6b106972406e8c051a3bdb8d/2-1-auf-dem-betzenberg-freiburg-steht-im-viertelfinale.html",
+      "statusBasis": "Résultat final confirmé par Welt et tableau Finished Flashscore.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "score": "1-2"
     },
     "recCal20261202P76314466": {
       "status": "En cours",
       "provider": "Flashscore mobile — tableau live",
       "sourceUrl": "https://www.flashscore.mobi/match/tE3Hby6j/",
-      "statusBasis": "68e minute 3-2 provisoire.",
+      "statusBasis": "Prolongation 4-4 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L93257": {
-      "status": "En cours",
-      "provider": "Flashscore mobile — tableau live",
+      "status": "Terminé",
+      "provider": "Flashscore mobile — tableau Finished (fiche individuelle périmée)",
       "sourceUrl": "https://www.flashscore.mobi/match/lhp4L2mA/",
-      "statusBasis": "69e minute 4-1 provisoire.",
+      "statusBasis": "Résultat explicite dans le tableau Finished Flashscore ; fiche individuelle plus ancienne.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "score": "4-2"
     },
     "recCal20261202L93503": {
       "status": "En cours",
       "provider": "Flashscore mobile — tableau live",
       "sourceUrl": "https://www.flashscore.mobi/",
-      "statusBasis": "70e minute 1-1 provisoire.",
+      "statusBasis": "Prolongation 1-2 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L92729": {
-      "status": "En cours",
-      "provider": "Flashscore mobile — tableau live",
+      "status": "Terminé",
+      "provider": "Flashscore mobile — tableau Finished (fiche individuelle périmée)",
       "sourceUrl": "https://www.flashscore.mobi/match/tGboXg5K/",
-      "statusBasis": "72e minute 3-1 provisoire.",
+      "statusBasis": "Résultat explicite dans le tableau Finished Flashscore ; fiche individuelle plus ancienne.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "score": "3-1"
     },
     "recCal20261202P77107444": {
       "status": "En cours",
       "provider": "Flashscore mobile — tableau live",
       "sourceUrl": "https://www.flashscore.mobi/",
-      "statusBasis": "Mi-temps 1-0 provisoire.",
+      "statusBasis": "Prolongation 1-1 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202P77155358": {
       "status": "En cours",
-      "sourceUrl": "https://www.flashscore.mobi/match/fuCXfIN9/",
-      "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "Premier set 1-2 ; tableau actuel, fiche individuelle encore programmée.",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/sarah-iliev-vs-shuai-zhang",
+      "provider": "Tennis Majors — fiche live",
+      "statusBasis": "2-6, 1-4 au deuxième set selon Tennis Majors ; tableau Flashscore à 2-6, 0-2, fiche individuelle plus ancienne.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L93930": {
       "status": "En cours",
       "sourceUrl": "https://www.flashscore.mobi/",
       "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "44e minute 2-0 provisoire.",
+      "statusBasis": "89e minute 3-0 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202P77107392": {
       "status": "En cours",
       "sourceUrl": "https://www.flashscore.mobi/",
       "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "29e minute 2-1 provisoire.",
+      "statusBasis": "66e minute 2-3 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L94059": {
       "status": "En cours",
       "sourceUrl": "https://www.flashscore.mobi/",
       "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "29e minute 1-1 provisoire.",
+      "statusBasis": "72e minute 3-1 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202P72478922": {
       "status": "En cours",
       "sourceUrl": "https://www.flashscore.mobi/",
       "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "29e minute 0-0 provisoire.",
+      "statusBasis": "72e minute 0-2 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202P76626808": {
       "status": "En cours",
       "sourceUrl": "https://www.flashscore.mobi/",
       "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "29e minute 1-0 provisoire ; ancien report FlashSport du 25 novembre dépassé par activité actuelle.",
+      "statusBasis": "74e minute 2-0 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202P77107410": {
       "status": "En cours",
       "sourceUrl": "https://www.flashscore.mobi/",
       "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "29e minute 0-0 provisoire.",
+      "statusBasis": "70e minute 2-0 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L94058": {
       "status": "En cours",
       "sourceUrl": "https://www.flashscore.mobi/",
       "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "29e minute 0-0 provisoire.",
+      "statusBasis": "73e minute 1-0 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L92825": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu à 19h30 CET dépassé ; tableau Flashscore encore programmé, début réel non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "provider": "Flashscore mobile — tableau live",
+      "statusBasis": "Mi-temps 0-0 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L93380": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu à 19h30 CET dépassé ; tableau Flashscore encore programmé, début réel non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "provider": "Flashscore mobile — tableau live",
+      "statusBasis": "Mi-temps 0-1 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L94060": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu à 19h30 CET dépassé ; tableau Flashscore encore programmé, début réel non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "provider": "Flashscore mobile — tableau live",
+      "statusBasis": "Mi-temps 1-1 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T19:32:43.000Z"
     },
     "recCal20261202L93500": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "provider": "Flashscore mobile — tableau live",
+      "statusBasis": "Mi-temps 2-1 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T19:32:43.000Z"
+    },
+    "recCal20261202L93875": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-0 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202P77107420": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-2 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202P77107424": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-1 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202P77107442": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-0 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202P77107412": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-0 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202L93929": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-0 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202P77107438": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-2 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202P77107416": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "31e minute 0-0 provisoire.",
+      "observedLive": true
+    },
+    "recCal20261202P72221442": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu à 19h30 CET dépassé ; tableau Flashscore encore programmé, début réel non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T18:37:24.000Z"
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 20h30 CET dépassé ; début réel non confirmé sur le tableau consulté.",
+      "observedLive": false
+    },
+    "recCal20261202L93274": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 20h30 CET dépassé ; début réel non confirmé sur le tableau consulté.",
+      "observedLive": false
+    },
+    "recCal20261202P72221446": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 20h30 CET dépassé ; début réel non confirmé sur le tableau consulté.",
+      "observedLive": false
+    },
+    "recCal20261202P72221448": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 20h30 CET dépassé ; début réel non confirmé sur le tableau consulté.",
+      "observedLive": false
+    },
+    "recCal20261202P72221450": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 20h30 CET dépassé ; début réel non confirmé sur le tableau consulté.",
+      "observedLive": false
+    },
+    "recCal20261202L94042": {
+      "checkedAt": "2026-12-02T19:32:43.000Z",
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 20h30 CET dépassé ; début réel non confirmé sur le tableau consulté.",
+      "observedLive": false
     }
   }
 }
