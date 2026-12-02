@@ -12342,11 +12342,11 @@
     },
     "recCal20261202L93086": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non observé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-01T23:35:41.205Z"
+      "provider": "Fútbol Directo — fiche en direct actualisée",
+      "sourceUrl": "https://www.futbol-directo.es/directo/2627226375219336776-real-potosi-vs-universitario-de-vinto",
+      "statusBasis": "Direct observé à la 48e minute, 0-0 provisoire, substitutions à la 46e ; preuve de jeu prévaut sur le seuil horaire de 120 minutes.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T01:34:35.115Z"
     }
   }
 }
