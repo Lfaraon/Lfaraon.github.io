@@ -1,5 +1,5 @@
 import { confirmedOutcome, formatChf, isCanonicalTicket, outcomeLabel, referenceStake, summarize, summarizeFunds, ticketStake } from "./ledgerAccounting.js?rev=personal-stakes";
-import { clearLedgerCharts, renderLedgerCharts } from "./ledgerCharts.js?rev=current-statistics-month";
+import { clearLedgerCharts, renderLedgerCharts } from "./ledgerCharts.js?rev=statistics-layout";
 
 const rate = new Intl.NumberFormat("fr-CH", { style: "percent", maximumFractionDigits: 1 });
 const followingRate = new Intl.NumberFormat("fr-FR", { style: "percent", maximumFractionDigits: 1 });
@@ -74,13 +74,19 @@ function ledgerMetrics(tickets, totals, funds) {
   ];
 }
 
-function addMetrics(section, tickets, totals, funds) {
+function metricState(section) {
   const doc = section.ownerDocument;
   const openMetrics = new Set(Array.from(section.querySelectorAll(".tsukuyomi-ledger-details[open]"),
     (details) => details.dataset.metric));
   const active = doc.activeElement;
   const focusedMetric = section.contains(active) && active.matches(".tsukuyomi-ledger-detail-toggle")
     ? active.parentElement.dataset.metric : null;
+  return { openMetrics, focusedMetric };
+}
+
+function addMetrics(section, tickets, totals, funds, state = metricState(section)) {
+  const { openMetrics, focusedMetric } = state;
+  const doc = section.ownerDocument;
   let nextFocus;
   const grid = element(doc, "dl", "tsukuyomi-ledger-metrics");
   for (const [id, label, value, rows] of ledgerMetrics(tickets, totals, funds)) {
@@ -143,11 +149,24 @@ function showLedgerStatus(heading, message, onRetry) {
 }
 
 export function renderLedger(section, { status, tickets, onRetry }, detail = false) {
+  let savedState = detail ? metricState(section) : undefined;
   clearLedgerCharts(section);
   const heading = ledgerHeading(section, detail ? "Statistiques Tsukuyomi" : "Bilan Tsukuyomi");
   if (status !== "ready") {
     if (status === "error") return showLedgerStatus(heading, "Le bilan est momentanément indisponible.", onRetry);
     return showLedgerStatus(heading, "Chargement du bilan…");
+  }
+  if (detail) {
+    replaceLedgerContent(heading);
+    renderLedgerCharts(section, tickets, {
+      renderSummary(host, period) {
+        const { grid, nextFocus } = addMetrics(host, period.tickets, period.totals, period.funds, savedState);
+        savedState = undefined;
+        host.replaceChildren(grid);
+        nextFocus?.focus({ preventScroll: true });
+      },
+    });
+    return;
   }
 
   const funds = summarizeFunds(tickets);
@@ -155,51 +174,39 @@ export function renderLedger(section, { status, tickets, onRetry }, detail = fal
   const { grid, nextFocus } = addMetrics(section, tickets, totals, funds);
   replaceLedgerContent(heading, grid);
   nextFocus?.focus({ preventScroll: true });
-  if (detail) renderLedgerCharts(section, tickets, totals);
 }
 
-export function renderFollowingLedger(section, { status, tickets, onRetry }) {
-  clearLedgerCharts(section);
-  const doc = section.ownerDocument;
-  const heading = ledgerHeading(section, "Mes statistiques");
-  if (status === "loading") return showLedgerStatus(heading, "Chargement de tes statistiques de suivi…");
-  if (status === "error") {
-    return showLedgerStatus(heading, "Tes statistiques de suivi sont momentanément indisponibles.", onRetry);
-  }
-
-  const funds = summarizeFunds(tickets, { personal: true });
-  const totals = summarize(tickets, funds);
+function renderFollowingMetrics(host, { totals, funds }) {
+  const doc = host.ownerDocument;
   const { won, lost, pending, winRate, net, roi } = totals;
   const resolvedStake = funds.wonStake + funds.lostStake;
-  const overview = element(doc, "p", "tsukuyomi-following-ledger-copy", "Résultats des tickets enregistrés dans Mon suivi.");
   const grid = element(doc, "dl", "tsukuyomi-ledger-metrics tsukuyomi-following-ledger-metrics");
   for (const [label, value] of [
-    ["Tickets suivis", tickets.length],
+    ["Tickets gagnés", won + " / " + (won + lost)],
     ["Taux de réussite", winRate == null ? "—" : followingRate.format(winRate)],
     ["En attente", pending],
-    ...(tickets.length ? [
-      ["Mises réglées", formatChf(resolvedStake || null)],
-      ["Bilan net", formatChf(funds.hasNet ? net : null, true)],
-      ["ROI", roi == null ? "—" : followingRate.format(roi)],
-    ] : []),
+    ["Mises réglées", formatChf(resolvedStake || null)],
+    ["Bilan net", formatChf(funds.hasNet ? net : null, true)],
+    ["ROI", roi == null ? "—" : followingRate.format(roi)],
   ]) {
     const card = element(doc, "div", "");
     card.append(element(doc, "dt", "tsukuyomi-ledger-label", label),
       element(doc, "dd", "tsukuyomi-ledger-value", value));
     grid.append(card);
   }
+  host.replaceChildren(grid);
+}
+
+export function renderFollowingLedger(section, { status, tickets, onRetry }) {
+  clearLedgerCharts(section);
+  const heading = ledgerHeading(section, "Mes statistiques");
+  if (status === "loading") return showLedgerStatus(heading, "Chargement de tes statistiques de suivi…");
+  if (status === "error") {
+    return showLedgerStatus(heading, "Tes statistiques de suivi sont momentanément indisponibles.", onRetry);
+  }
   if (!tickets.length) {
-    replaceLedgerContent(heading, overview, grid,
-      ledgerNotice(doc, "Aucun pronostic suivi. Utilise « Suivre » dans les pronostics pour afficher tes statistiques."));
-    return;
+    return showLedgerStatus(heading, "Aucun pronostic suivi. Utilise « Suivre » dans les pronostics pour afficher tes statistiques.");
   }
-  const notes = element(doc, "div", "tsukuyomi-following-ledger-notes");
-  if (winRate != null) {
-    notes.append(element(doc, "p", "", `${won} ${won > 1 ? "gagnés" : "gagné"} sur ${won + lost}, hors remboursements.`));
-  }
-  notes.append(element(doc, "p", "", tickets.some((ticket) => ticket.personalStakeCents)
-    ? "Le bilan net et le ROI utilisent tes mises personnelles."
-    : "Ajoute une mise dans Mon suivi pour calculer ton bilan net et ton ROI."));
-  replaceLedgerContent(heading, overview, grid, notes);
-  renderLedgerCharts(section, tickets, totals, { personal: true });
+  replaceLedgerContent(heading);
+  renderLedgerCharts(section, tickets, { personal: true, renderSummary: renderFollowingMetrics });
 }

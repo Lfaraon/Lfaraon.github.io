@@ -27,15 +27,17 @@ function ticketMonth(ticket) {
   return validMonth.test(month) ? month : null;
 }
 
-function summarizeFollowedPeriod(tickets) {
-  const funds = summarizeFunds(tickets, { personal: true });
-  const { won, lost, void: refunded, pending } = summarize(tickets, funds);
-  return { count: tickets.length, won, lost, refunded, pending, hasNet: funds.hasNet };
+function ledgerReport(tickets, personal) {
+  const funds = summarizeFunds(tickets, { personal });
+  return {
+    ...buildLedgerSeries(tickets, { includeBrier: false, personal }),
+    tickets, funds, totals: summarize(tickets, funds),
+  };
 }
 
 // Detailed periods use the same accounting as the full ledger.
 // The global view retains the final actual cumulative snapshot for each month.
-function buildLedgerPeriods(tickets, model, { personal, now = Date.now() }) {
+function buildLedgerPeriods(tickets, { personal, now = Date.now() }) {
   const current = swissMonth(now);
   const ticketsByMonth = new Map();
   for (const ticket of tickets) {
@@ -44,43 +46,38 @@ function buildLedgerPeriods(tickets, model, { personal, now = Date.now() }) {
     if (!ticketsByMonth.has(month)) ticketsByMonth.set(month, []);
     ticketsByMonth.get(month).push(ticket);
   }
+  const overall = ledgerReport([...ticketsByMonth.values()].flat(), personal);
   const daysByMonth = new Map();
-  for (const point of model.timeline) {
+  for (const point of overall.timeline) {
     const month = point.day.slice(0, 7);
     if (!validMonth.test(month) || month > current) continue;
     if (!daysByMonth.has(month)) daysByMonth.set(month, []);
     daysByMonth.get(month).push(point);
   }
-  const first = [...(personal ? ticketsByMonth : daysByMonth).keys()].sort()[0] ?? current;
+  const first = [...ticketsByMonth.keys()].sort()[0] ?? current;
   const months = [];
   for (let ordinal = monthOrdinal(first); ordinal <= monthOrdinal(current); ordinal++) {
     months.push(monthKey(ordinal));
   }
   const monthly = Object.create(null);
-  const global = [];
-  const activity = personal ? {
-    monthly: Object.create(null),
-    global: summarizeFollowedPeriod([...ticketsByMonth.values()].flat()),
-  } : undefined;
+  const timeline = [];
   for (const month of months) {
-    const monthTickets = ticketsByMonth.get(month) ?? [];
-    monthly[month] = buildLedgerSeries(monthTickets, { includeBrier: false, personal }).timeline;
-    if (activity) activity.monthly[month] = summarizeFollowedPeriod(monthTickets);
+    monthly[month] = ledgerReport(ticketsByMonth.get(month) ?? [], personal);
     const days = daysByMonth.get(month) ?? [];
     if (days.length) {
       const last = days[days.length - 1];
-      global.push({
+      timeline.push({
         ...last, day: month + "-01",
         dayWon: days.reduce((sum, day) => sum + day.dayWon, 0),
         dayLost: days.reduce((sum, day) => sum + day.dayLost, 0),
         dayVoid: days.reduce((sum, day) => sum + day.dayVoid, 0),
       });
-    } else if (global.length && month !== current) {
+    } else if (timeline.length && month !== current) {
       // Completed months without settled tickets have zero activity and unchanged cumulative results.
-      global.push({ ...global[global.length - 1], day: month + "-01", dayWon: 0, dayLost: 0, dayVoid: 0 });
+      timeline.push({ ...timeline[timeline.length - 1], day: month + "-01", dayWon: 0, dayLost: 0, dayVoid: 0 });
     }
   }
-  return { current, history: months.reverse(), monthly, global, activity };
+  return { current, history: months.reverse(), monthly, global: { ...overall, timeline } };
 }
 
 
@@ -90,7 +87,7 @@ let loadAttempts = 0;
 
 function loadNativeCharts() {
   if (!moduleRequest) {
-    const url = new URL("./nativeChartsRuntime.js?rev=current-statistics-month", import.meta.url);
+    const url = new URL("./nativeChartsRuntime.js?rev=statistics-layout", import.meta.url);
     if (loadAttempts) url.searchParams.set("retry", String(loadAttempts));
     moduleRequest = import(url.href).catch((error) => {
       moduleRequest = undefined;
@@ -107,17 +104,17 @@ export function clearLedgerCharts(section) {
   view?.dispose?.();
 }
 
-export function renderLedgerCharts(section, tickets, totals, { personal = false } = {}) {
+export function renderLedgerCharts(section, tickets, { personal = false, renderSummary } = {}) {
   const doc = section.ownerDocument;
   const host = doc.createElement("div");
   host.dataset.tsukuyomiNativeCharts = "";
   const view = {};
-  const model = buildLedgerSeries(tickets, { includeBrier: false, personal });
   const preferences = personal ? periodPreferences.personal : periodPreferences.global;
-  model.periods = {
-    ...buildLedgerPeriods(tickets, model, { personal }),
+  const periods = {
+    ...buildLedgerPeriods(tickets, { personal }),
     selection: preferences.get(section) ?? { mode: "current", month: null },
     onSelectionChange: selection => preferences.set(section, selection),
+    renderSummary,
   };
   views.set(section, view);
   section.append(host);
@@ -132,7 +129,7 @@ export function renderLedgerCharts(section, tickets, totals, { personal = false 
       const { mountNativeCharts } = await loadNativeCharts();
       if (views.get(section) !== view) return;
       host.replaceChildren();
-      view.dispose = mountNativeCharts(host, model, totals, { personal });
+      view.dispose = mountNativeCharts(host, { periods }, periods.global.totals, { personal });
     } catch {
       if (views.get(section) !== view) return;
       notice.textContent = "Les graphiques sont momentanément indisponibles.";
