@@ -11673,14 +11673,16 @@
       "sets": "6-2, 6-4"
     },
     "recCal20261201P77321154": {
-      "status": "Suspendu",
-      "provider": "TennisTemple — suspension pour pluie",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final après reprise de la suspension",
       "sourceUrl": "https://en.tennistemple.com/match/wolff-strakhova-quito-2026/9572122/",
-      "checkedAt": "2026-12-01T22:31:26.362Z",
+      "checkedAt": "2026-12-02T00:37:26.670Z",
       "observedLive": false,
       "kickoff": "2026-12-01T18:00:00.000Z",
       "rescheduledKickoff": "2026-12-01T18:00:00.000Z",
-      "statusBasis": "Suspension confirmée ; sets 5-7, 6-3 ; 3e set 4-3, 40-40. Score non final."
+      "statusBasis": "Strakhova bat Wolff 7-5, 3-6, 6-4 ; résultat final confirmé sur la fiche et l'ordre de jeu.",
+      "score": "1-2",
+      "sets": "5-7, 6-3, 4-6"
     },
     "recCal20261201P76215758": {
       "status": "Terminé",
