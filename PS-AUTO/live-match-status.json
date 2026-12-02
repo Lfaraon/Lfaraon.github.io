@@ -11348,13 +11348,13 @@
     },
     "recCal20261130P77284874": {
       "status": "En cours",
-      "provider": "Tennis Majors — direct confirmé ; Flashscore mobile",
+      "provider": "Tennis Majors — direct confirmé",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/katarina-zavatska-vs-diana-martynov",
-      "checkedAt": "2026-12-02T11:35:03.000Z",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
       "observedLive": true,
       "kickoff": "2026-12-02T09:30:00.000Z",
       "rescheduledKickoff": "2026-12-02T09:30:00.000Z",
-      "statusBasis": "Premier set 0-1 sur Tennis Majors ; Flashscore mobile indique premier set. Ordre de jeu après Podrez–Bolkvadze ; heure minimale conservée. Aucun score final.",
+      "statusBasis": "Premier set 6-4, deuxième set 4-1 et points 0-0 ; score provisoire. Ordre de jeu après Podrez–Bolkvadze ; heure minimale conservée.",
       "scheduledKickoff": "2026-12-02T11:30:00.000Z"
     },
     "recCal20261130P77284858": {
@@ -12406,28 +12406,63 @@
       "score": "1-0"
     },
     "recCal20261202L94221": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/daegu-fc-vs-hwaseong-fc/4vc730a1",
-      "statusBasis": "0-1 provisoire, but à la 46e, carton à la 53e.",
-      "checkedAt": "2026-12-02T11:35:03.000Z",
-      "observedLive": true
+      "statusBasis": "Full time, 1-1.",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
+      "observedLive": true,
+      "score": "1-1"
     },
     "recCal20261202L92689": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/gamba-osaka-vs-jeonbuk-hyundai-motors-fc/mw9w3o",
-      "statusBasis": "1-0 provisoire, but à la 49e.",
-      "checkedAt": "2026-12-02T11:35:03.000Z",
-      "observedLive": true
+      "statusBasis": "Full time, 1-0.",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
+      "observedLive": true,
+      "score": "1-0"
     },
     "recCal20261202L94222": {
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/busan-ipark-vs-seoul-e-land-fc/2gybj2x0",
+      "statusBasis": "Full time, 1-1.",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
+      "observedLive": true,
+      "score": "1-1"
+    },
+    "recCal20261202L93499": {
+      "status": "En cours",
+      "provider": "Sofascore — début confirmé",
+      "sourceUrl": "https://www.sofascore.com/football/match/fk-bsk-banja-luka-nk-siroki-brijeg/OecslTo",
+      "statusBasis": "Première période, 0-0 et chronomètre affiché ; minute possiblement en retard.",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
+      "observedLive": true
+    },
+    "recCal20261202L92947": {
       "status": "En cours",
       "provider": "FotMob — direct confirmé",
-      "sourceUrl": "https://www.fotmob.com/matches/busan-ipark-vs-seoul-e-land-fc/2gybj2x0",
-      "statusBasis": "1-1 provisoire, 69e minute et changements à la 61e.",
-      "checkedAt": "2026-12-02T11:35:03.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/hajduk-split-vs-slavonija-pozega/286g8duu",
+      "statusBasis": "0-1 provisoire, 35:22, but à la 15e.",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
       "observedLive": true
+    },
+    "recCal20261202L91465": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/kashima-antlers-vs-port-fc/6m00urz",
+      "statusBasis": "0-0 provisoire, 5:29 et statistiques de tirs.",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
+      "observedLive": true
+    },
+    "recCal20261202L92823": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Kickoff 12:30 UTC passé ; aucun direct confirmé.",
+      "checkedAt": "2026-12-02T12:38:13.000Z",
+      "observedLive": false
     }
   }
 }
