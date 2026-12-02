@@ -11335,14 +11335,14 @@
       "sets": "4-6, 6-4, 2-6"
     },
     "recCal20261130P77284870": {
-      "status": "À venir",
-      "provider": "PSF + LoRo — nouvelle programmation du 02.12",
-      "sourceUrl": "https://jeux.loro.ch/sports/fr/sportif/evenement/93669",
-      "checkedAt": "2026-12-01T20:34:39.200Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "Tennis.com — statistiques de jeu actuelles ; Flashscore mobile",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-in-arte-angers-loire/matches/v-podrez-vs-m-bolkvadze-2026-12-02",
+      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-02T09:30:00.000Z",
       "rescheduledKickoff": "2026-12-02T09:30:00.000Z",
-      "statusBasis": "Mêmes identifiants PSF et LoRo ; ancienne programmation du 30.11 remplacée ; début réel non vérifié"
+      "statusBasis": "Statistiques de service et jeux observés ; Flashscore mobile confirme 2e set, 7-5, 0-0 (provisoire). Aucun score final."
     },
     "recCal20261130P77284874": {
       "status": "À venir",
@@ -12395,12 +12395,37 @@
       "statusBasis": "Ordre de jeu officiel du 02.12 : après Iliev–Zhang (session pas avant 19h00 CET). 19h00 est une borne minimale, pas un horaire exact ; début réel non observé. Les horaires matinaux des agrégateurs sont contredits par le programme officiel."
     },
     "recCal20261202L92727": {
-      "status": "En cours",
-      "provider": "The Guardian — direct du 02.12 à Geelong",
-      "checkedAt": "2026-12-02T09:30:49.000Z",
+      "status": "Terminé",
+      "provider": "The Guardian — résultat final confirmé à Geelong",
+      "checkedAt": "2026-12-02T10:35:21.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/02/australia-matildas-v-colombia-second-womens-international-football-friendly-live",
-      "statusBasis": "Début réel confirmé par les actions de jeu en première période ; score provisoire 0-0, aucun score final vérifié."
+      "statusBasis": "Résultat final du 02.12 confirmé : Australie 1-0 Colombie.",
+      "score": "1-0"
+    },
+    "recCal20261202L94221": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/daegu-fc-vs-hwaseong-fc/4vc730a1",
+      "statusBasis": "Carton à la 15e minute, début réel confirmé.",
+      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "observedLive": true
+    },
+    "recCal20261202L92689": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/gamba-osaka-vs-jeonbuk-hyundai-motors-fc/mw9w3o",
+      "statusBasis": "Cartons aux 12e et 13e minutes, début réel confirmé.",
+      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "observedLive": true
+    },
+    "recCal20261202L94222": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/busan-ipark-vs-seoul-e-land-fc/2gybj2x0",
+      "statusBasis": "Buts aux 11e et 23e minutes ; 1-1 provisoire, aucun score final.",
+      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "observedLive": true
     }
   }
 }
