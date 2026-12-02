@@ -12396,11 +12396,11 @@
     },
     "recCal20261202L92727": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-02T08:38:01.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 09h35 CET dépassé ; début réel non vérifié."
+      "provider": "The Guardian — direct du 02.12 à Geelong",
+      "checkedAt": "2026-12-02T09:30:49.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/02/australia-matildas-v-colombia-second-womens-international-football-friendly-live",
+      "statusBasis": "Début réel confirmé par les actions de jeu en première période ; score provisoire 0-0, aucun score final vérifié."
     }
   }
 }
