@@ -12356,14 +12356,14 @@
     },
     "recCal20261202P77165230": {
       "status": "En cours",
-      "provider": "Flashscore mobile — tableau live, deuxième set confirmé",
+      "provider": "Flashscore mobile — direct confirmé",
       "sourceUrl": "https://www.flashscore.mobi/match/nmpSdLbB/",
       "observedLive": true,
-      "checkedAt": "2026-12-02T16:39:06.000Z",
+      "checkedAt": "2026-12-02T17:34:08.000Z",
       "scheduledKickoff": "2026-12-02T09:00:00.000Z",
-      "rescheduledKickoff": "2026-12-02T16:00:00.000Z",
-      "kickoff": "2026-12-02T16:00:00.000Z",
-      "statusBasis": "Tableau live https://www.flashscore.mobi/tennis/ : 4-6, 2-1 au deuxième set, service indiqué ; fiche individuelle et Tennislive encore en retard."
+      "rescheduledKickoff": "2026-12-02T15:35:00.000Z",
+      "kickoff": "2026-12-02T15:35:00.000Z",
+      "statusBasis": "Troisième set 2-2 après 4-6, 6-3 ; progression depuis le contrôle précédent."
     },
     "recCal20261202P77155366": {
       "status": "Terminé",
@@ -12380,14 +12380,14 @@
     },
     "recCal20261202P77155374": {
       "status": "En cours",
-      "provider": "Tennis Majors et Flashscore — jeux observés, direct confirmé",
-      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/sonay-kartal-vs-greet-minnen",
-      "checkedAt": "2026-12-02T16:39:06.000Z",
+      "provider": "Flashscore mobile — direct confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/I1w2HO4L/",
+      "checkedAt": "2026-12-02T17:34:08.000Z",
       "observedLive": true,
       "scheduledKickoff": "2026-12-02T09:30:00.000Z",
-      "rescheduledKickoff": "2026-12-02T13:00:00.000Z",
-      "kickoff": "2026-12-02T13:00:00.000Z",
-      "statusBasis": "Tennis Majors 4-5 au premier set ; tableau Flashscore plus récent 4-6, 0-1 au deuxième set. Fiche Flashscore encore programmée, en retard."
+      "rescheduledKickoff": "2026-12-02T15:50:00.000Z",
+      "kickoff": "2026-12-02T15:50:00.000Z",
+      "statusBasis": "Troisième set 0-0 après 4-6, 7-5 ; Tennis Majors concorde."
     },
     "recCal20261202P77155354": {
       "status": "À venir",
@@ -12402,12 +12402,12 @@
     },
     "recCal20261202L92727": {
       "status": "Terminé",
-      "provider": "The Guardian — résultat final confirmé à Geelong",
-      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "provider": "Matildas — compte rendu officiel, score final corrigé",
+      "checkedAt": "2026-12-02T17:34:08.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/02/australia-matildas-v-colombia-second-womens-international-football-friendly-live",
-      "statusBasis": "Résultat final du 02.12 confirmé : Australie 1-0 Colombie.",
-      "score": "1-0"
+      "sourceUrl": "https://matildas.com.au/news/commbank-matildas-end-2026-1-1-draw-against-colombia",
+      "statusBasis": "Égalisation tardive de Linda Caicedo ; 1-1 final confirmé par l'équipe nationale et ABC News. Remplace 1-0.",
+      "score": "1-1"
     },
     "recCal20261202L94221": {
       "status": "Terminé",
@@ -12518,23 +12518,71 @@
       "score": "1-1"
     },
     "recCal20261202P77165228": {
-      "status": "À venir",
-      "provider": "Flashscore mobile — nouveau créneau indicatif",
+      "status": "En cours",
+      "provider": "Flashscore mobile — direct confirmé",
       "sourceUrl": "https://www.flashscore.mobi/match/OzrFl35b/",
-      "statusBasis": "Flashscore annonce 18h00 CET, aucun jeu ; autre fournisseur 17h40 CET. TennisTemple indique après Kulambayeva–Zolotareva, encore en cours.",
-      "observedLive": false,
+      "statusBasis": "Premier set 2-2, service indiqué ; début réel confirmé malgré anciennes fiches programmées.",
+      "observedLive": true,
       "scheduledKickoff": "2026-12-02T16:00:00.000Z",
-      "rescheduledKickoff": "2026-12-02T17:00:00.000Z",
-      "kickoff": "2026-12-02T17:00:00.000Z",
-      "checkedAt": "2026-12-02T16:39:06.000Z"
+      "rescheduledKickoff": "2026-12-02T17:20:00.000Z",
+      "kickoff": "2026-12-02T17:20:00.000Z",
+      "checkedAt": "2026-12-02T17:34:08.000Z"
     },
     "recCal20261202L92955": {
       "status": "En cours",
       "provider": "Flashscore mobile — direct confirmé",
       "sourceUrl": "https://www.flashscore.mobi/match/8jQe2fcn/",
-      "statusBasis": "Fiche : première période, 0-0 ; tableau live à la 36e.",
+      "statusBasis": "79e minute, 1-0 provisoire ; but à la 63e.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T16:39:06.000Z"
+      "checkedAt": "2026-12-02T17:34:08.000Z"
+    },
+    "recCal20261202P76314460": {
+      "status": "En cours",
+      "provider": "Flashscore mobile — direct confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/xdijXeCF/",
+      "statusBasis": "Première période 6e, 0-0 provisoire ; horaire DFB confirmé.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T17:34:08.000Z"
+    },
+    "recCal20261202P76314466": {
+      "status": "En cours",
+      "provider": "Flashscore mobile — direct confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/tE3Hby6j/",
+      "statusBasis": "Première période 17e, 0-0 provisoire ; horaire DFB confirmé.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T17:34:08.000Z"
+    },
+    "recCal20261202L93257": {
+      "status": "En cours",
+      "provider": "Flashscore mobile — direct confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/lhp4L2mA/",
+      "statusBasis": "35e minute, 1-0 provisoire ; but à la 19e.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T17:34:08.000Z"
+    },
+    "recCal20261202L93503": {
+      "status": "En cours",
+      "provider": "Flashscore mobile — direct confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/",
+      "statusBasis": "Tableau live Puchar Polski : 6e minute, 0-0 provisoire ; fiche WP encore en retard.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T17:34:08.000Z"
+    },
+    "recCal20261202L92729": {
+      "status": "En cours",
+      "provider": "Flashscore mobile — direct confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/tGboXg5K/",
+      "statusBasis": "35e minute, 0-0 provisoire ; carton à la 30e.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T17:34:08.000Z"
+    },
+    "recCal20261202P77107444": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 18h30 CET dépassé ; Sky et Flashscore confirment l'horaire, début réel non observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-02T17:34:08.000Z"
     }
   }
 }
