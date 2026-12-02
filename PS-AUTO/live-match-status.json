@@ -12341,12 +12341,13 @@
       "score": "0-0"
     },
     "recCal20261202L93086": {
-      "status": "En cours",
-      "provider": "Fútbol Directo — fiche en direct actualisée",
+      "status": "Terminé",
+      "provider": "Fútbol Directo — résultat final confirmé sur fiche actualisée",
       "sourceUrl": "https://www.futbol-directo.es/directo/2627226375219336776-real-potosi-vs-universitario-de-vinto",
-      "statusBasis": "Direct observé à la 48e minute, 0-0 provisoire, substitutions à la 46e ; preuve de jeu prévaut sur le seuil horaire de 120 minutes.",
-      "observedLive": true,
-      "checkedAt": "2026-12-02T01:34:35.115Z"
+      "statusBasis": "Statut terminado et score final 0-1 ; victoire Universitario de Vinto.",
+      "observedLive": false,
+      "checkedAt": "2026-12-02T02:32:16.550Z",
+      "score": "0-1"
     }
   }
 }
