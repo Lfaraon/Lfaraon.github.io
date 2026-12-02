@@ -87,7 +87,7 @@ let loadAttempts = 0;
 
 function loadNativeCharts() {
   if (!moduleRequest) {
-    const url = new URL("./nativeChartsRuntime.js?rev=statistics-layout", import.meta.url);
+    const url = new URL("./nativeChartsRuntime.js?rev=history-period-filter", import.meta.url);
     if (loadAttempts) url.searchParams.set("retry", String(loadAttempts));
     moduleRequest = import(url.href).catch((error) => {
       moduleRequest = undefined;
@@ -112,7 +112,7 @@ export function renderLedgerCharts(section, tickets, { personal = false, renderS
   const preferences = personal ? periodPreferences.personal : periodPreferences.global;
   const periods = {
     ...buildLedgerPeriods(tickets, { personal }),
-    selection: preferences.get(section) ?? { mode: "current", month: null },
+    selection: preferences.get(section) ?? { mode: "current", period: "global" },
     onSelectionChange: selection => preferences.set(section, selection),
     renderSummary,
   };

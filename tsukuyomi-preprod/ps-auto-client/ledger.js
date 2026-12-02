@@ -1,5 +1,5 @@
 import { confirmedOutcome, formatChf, isCanonicalTicket, outcomeLabel, referenceStake, summarize, summarizeFunds, ticketStake } from "./ledgerAccounting.js?rev=personal-stakes";
-import { clearLedgerCharts, renderLedgerCharts } from "./ledgerCharts.js?rev=statistics-layout";
+import { clearLedgerCharts, renderLedgerCharts } from "./ledgerCharts.js?rev=history-period-filter";
 
 const rate = new Intl.NumberFormat("fr-CH", { style: "percent", maximumFractionDigits: 1 });
 const followingRate = new Intl.NumberFormat("fr-FR", { style: "percent", maximumFractionDigits: 1 });
