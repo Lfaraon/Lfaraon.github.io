@@ -12348,6 +12348,17 @@
       "observedLive": false,
       "checkedAt": "2026-12-02T02:32:16.550Z",
       "score": "0-1"
+    },
+    "recCal20261202P77165230": {
+      "status": "À venir",
+      "provider": "Sofascore — nouveau créneau confirmé (Tennislive.net concordant)",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/ipek-oz-polona-hercog/hZhsclX",
+      "observedLive": false,
+      "checkedAt": "2026-12-02T03:37:09.387Z",
+      "scheduledKickoff": "2026-12-02T09:00:00.000Z",
+      "rescheduledKickoff": "2026-12-02T16:00:00.000Z",
+      "kickoff": "2026-12-02T16:00:00.000Z",
+      "statusBasis": "Fiche précise du 02.12.2026 : nouveau créneau 16:00 UTC (17:00 CET), confirmé également par Tennislive.net ; ancien créneau 09:00 UTC. À venir, début non observé."
     }
   }
 }
