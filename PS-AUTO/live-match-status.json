@@ -11335,24 +11335,26 @@
       "sets": "4-6, 6-4, 2-6"
     },
     "recCal20261130P77284870": {
-      "status": "En cours",
-      "provider": "Tennis.com — statistiques de jeu actuelles ; Flashscore mobile",
-      "sourceUrl": "https://www.tennis.com/tournaments/open-in-arte-angers-loire/matches/v-podrez-vs-m-bolkvadze-2026-12-02",
-      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "status": "Terminé",
+      "provider": "Tennis Majors — résultat final confirmé",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/veronika-podrez-vs-mariam-bolkvadze",
+      "checkedAt": "2026-12-02T11:35:03.000Z",
       "observedLive": true,
       "kickoff": "2026-12-02T09:30:00.000Z",
       "rescheduledKickoff": "2026-12-02T09:30:00.000Z",
-      "statusBasis": "Statistiques de service et jeux observés ; Flashscore mobile confirme 2e set, 7-5, 0-0 (provisoire). Aucun score final."
+      "statusBasis": "Ended, score et sets détaillés confirmés ; Flashscore mobile 2-0.",
+      "score": "2-0",
+      "sets": "7-5, 6-2"
     },
     "recCal20261130P77284874": {
-      "status": "À venir",
-      "provider": "Open Angers Loire — ordre de jeu officiel",
-      "sourceUrl": "https://www.openangersloire.com/deuxieme-tour-pour-ponchet-kartal-iliev-et-zhang-pitch-open-de-la-jeunesse-le-programme-de-mercredi-a-lopen-angers-loire-trelaze/",
-      "checkedAt": "2026-12-02T05:35:32.156Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "Tennis Majors — direct confirmé ; Flashscore mobile",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/katarina-zavatska-vs-diana-martynov",
+      "checkedAt": "2026-12-02T11:35:03.000Z",
+      "observedLive": true,
       "kickoff": "2026-12-02T09:30:00.000Z",
       "rescheduledKickoff": "2026-12-02T09:30:00.000Z",
-      "statusBasis": "Ordre de jeu officiel du 02.12 : après Podrez–Bolkvadze (session dès 10h30 CET). 10h30 est une borne minimale, pas un horaire exact ; début réel non observé.",
+      "statusBasis": "Premier set 0-1 sur Tennis Majors ; Flashscore mobile indique premier set. Ordre de jeu après Podrez–Bolkvadze ; heure minimale conservée. Aucun score final.",
       "scheduledKickoff": "2026-12-02T11:30:00.000Z"
     },
     "recCal20261130P77284858": {
@@ -12407,24 +12409,24 @@
       "status": "En cours",
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/daegu-fc-vs-hwaseong-fc/4vc730a1",
-      "statusBasis": "Carton à la 15e minute, début réel confirmé.",
-      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "statusBasis": "0-1 provisoire, but à la 46e, carton à la 53e.",
+      "checkedAt": "2026-12-02T11:35:03.000Z",
       "observedLive": true
     },
     "recCal20261202L92689": {
       "status": "En cours",
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/gamba-osaka-vs-jeonbuk-hyundai-motors-fc/mw9w3o",
-      "statusBasis": "Cartons aux 12e et 13e minutes, début réel confirmé.",
-      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "statusBasis": "1-0 provisoire, but à la 49e.",
+      "checkedAt": "2026-12-02T11:35:03.000Z",
       "observedLive": true
     },
     "recCal20261202L94222": {
       "status": "En cours",
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/busan-ipark-vs-seoul-e-land-fc/2gybj2x0",
-      "statusBasis": "Buts aux 11e et 23e minutes ; 1-1 provisoire, aucun score final.",
-      "checkedAt": "2026-12-02T10:35:21.000Z",
+      "statusBasis": "1-1 provisoire, 69e minute et changements à la 61e.",
+      "checkedAt": "2026-12-02T11:35:03.000Z",
       "observedLive": true
     }
   }
