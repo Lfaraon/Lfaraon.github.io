@@ -12393,6 +12393,14 @@
       "rescheduledKickoff": "2026-12-02T18:00:00.000Z",
       "kickoff": "2026-12-02T18:00:00.000Z",
       "statusBasis": "Ordre de jeu officiel du 02.12 : après Iliev–Zhang (session pas avant 19h00 CET). 19h00 est une borne minimale, pas un horaire exact ; début réel non observé. Les horaires matinaux des agrégateurs sont contredits par le programme officiel."
+    },
+    "recCal20261202L92727": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-02T08:38:01.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 09h35 CET dépassé ; début réel non vérifié."
     }
   }
 }
