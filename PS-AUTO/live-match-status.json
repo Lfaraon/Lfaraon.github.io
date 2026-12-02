@@ -12355,37 +12355,39 @@
       "score": "0-1"
     },
     "recCal20261202P77165230": {
-      "status": "À venir",
-      "provider": "Sofascore — nouveau créneau confirmé (Tennislive.net concordant)",
-      "sourceUrl": "https://www.sofascore.com/tennis/match/ipek-oz-polona-hercog/hZhsclX",
-      "observedLive": false,
-      "checkedAt": "2026-12-02T03:37:09.387Z",
+      "status": "En cours",
+      "provider": "Flashscore mobile — tableau live, deuxième set confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/nmpSdLbB/",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T16:39:06.000Z",
       "scheduledKickoff": "2026-12-02T09:00:00.000Z",
       "rescheduledKickoff": "2026-12-02T16:00:00.000Z",
       "kickoff": "2026-12-02T16:00:00.000Z",
-      "statusBasis": "Fiche précise du 02.12.2026 : nouveau créneau 16:00 UTC (17:00 CET), confirmé également par Tennislive.net ; ancien créneau 09:00 UTC. À venir, début non observé."
+      "statusBasis": "Tableau live https://www.flashscore.mobi/tennis/ : 4-6, 2-1 au deuxième set, service indiqué ; fiche individuelle et Tennislive encore en retard."
     },
     "recCal20261202P77155366": {
-      "status": "En cours",
-      "provider": "Tennis Majors — direct confirmé",
+      "status": "Terminé",
+      "provider": "Tennis Majors — résultat final confirmé",
       "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/jessika-ponchet-vs-teodora-kostovic",
-      "checkedAt": "2026-12-02T15:31:54.000Z",
+      "checkedAt": "2026-12-02T16:39:06.000Z",
       "observedLive": true,
       "scheduledKickoff": "2026-12-02T13:30:00.000Z",
       "rescheduledKickoff": "2026-12-02T13:00:00.000Z",
       "kickoff": "2026-12-02T13:00:00.000Z",
-      "statusBasis": "6-7, 6-3, 2-3 provisoire ; troisième set, 0-0 points."
+      "statusBasis": "Ended, durée 2h34, trois manches complètes.",
+      "score": "1-2",
+      "sets": "6-7, 6-3, 2-6"
     },
     "recCal20261202P77155374": {
-      "status": "À venir",
-      "provider": "Open Angers Loire — ordre de jeu officiel, Flashscore recontrôlé",
-      "sourceUrl": "https://www.openangersloire.com/deuxieme-tour-pour-ponchet-kartal-iliev-et-zhang-pitch-open-de-la-jeunesse-le-programme-de-mercredi-a-lopen-angers-loire-trelaze/",
-      "checkedAt": "2026-12-02T15:31:54.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "Tennis Majors et Flashscore — jeux observés, direct confirmé",
+      "sourceUrl": "https://www.tennismajors.com/matches/wta/open-angers-arena-loire/sonay-kartal-vs-greet-minnen",
+      "checkedAt": "2026-12-02T16:39:06.000Z",
+      "observedLive": true,
       "scheduledKickoff": "2026-12-02T09:30:00.000Z",
       "rescheduledKickoff": "2026-12-02T13:00:00.000Z",
       "kickoff": "2026-12-02T13:00:00.000Z",
-      "statusBasis": "Après Ponchet–Kostovic toujours en cours ; borne officielle 14h00 CET conservée ; Flashscore fiche annonce 16h45 CET sans jeu, Tennis Majors et Sofascore sans début observé."
+      "statusBasis": "Tennis Majors 4-5 au premier set ; tableau Flashscore plus récent 4-6, 0-1 au deuxième set. Fiche Flashscore encore programmée, en retard."
     },
     "recCal20261202P77155354": {
       "status": "À venir",
@@ -12471,12 +12473,13 @@
       "score": "2-2"
     },
     "recCal20261202P76215766": {
-      "status": "En cours",
-      "provider": "Flashscore mobile — fin du temps réglementaire, séance en cours",
-      "sourceUrl": "https://www.flashscore.mobi/match/C67UGM4e/",
-      "statusBasis": "1-1 à la fin du temps réglementaire ; tirs au but 2-2 après trois tentatives chacun, vainqueur non confirmé.",
+      "status": "Terminé",
+      "provider": "Flashscore mobile — résultat final confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/C67UGM4e/?s=3",
+      "statusBasis": "Full time 1-1, Como qualifié aux tirs au but 4-3.",
       "observedLive": true,
-      "checkedAt": "2026-12-02T15:31:54.000Z"
+      "checkedAt": "2026-12-02T16:39:06.000Z",
+      "score": "1-1"
     },
     "recCal20261202P76215768": {
       "status": "Terminé",
@@ -12497,20 +12500,41 @@
       "score": "1-1"
     },
     "recCal20261202L92948": {
-      "status": "En cours",
-      "provider": "Flashscore mobile — direct confirmé (Sofascore concordant)",
-      "sourceUrl": "https://www.sofascore.com/football/match/chrobry-glogow-gks-tychy/xfosWpw",
-      "statusBasis": "0-0, tableau Flashscore à la 76e ; fiche Sofascore plus ancienne (45:52).",
-      "checkedAt": "2026-12-02T15:31:54.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Flashscore mobile — résultat final confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/QVdHgU1d/?s=3",
+      "statusBasis": "Finished 1-0, ordre domicile–extérieur.",
+      "checkedAt": "2026-12-02T16:39:06.000Z",
+      "observedLive": true,
+      "score": "1-0"
     },
     "recCal20261202P76215770": {
+      "status": "Terminé",
+      "provider": "Flashscore mobile — résultat final confirmé",
+      "sourceUrl": "https://www.flashscore.mobi/match/YNISaFBD/?s=3",
+      "statusBasis": "Full time 1-1, Bari qualifié aux tirs au but 7-6.",
+      "checkedAt": "2026-12-02T16:39:06.000Z",
+      "observedLive": true,
+      "score": "1-1"
+    },
+    "recCal20261202P77165228": {
+      "status": "À venir",
+      "provider": "Flashscore mobile — nouveau créneau indicatif",
+      "sourceUrl": "https://www.flashscore.mobi/match/OzrFl35b/",
+      "statusBasis": "Flashscore annonce 18h00 CET, aucun jeu ; autre fournisseur 17h40 CET. TennisTemple indique après Kulambayeva–Zolotareva, encore en cours.",
+      "observedLive": false,
+      "scheduledKickoff": "2026-12-02T16:00:00.000Z",
+      "rescheduledKickoff": "2026-12-02T17:00:00.000Z",
+      "kickoff": "2026-12-02T17:00:00.000Z",
+      "checkedAt": "2026-12-02T16:39:06.000Z"
+    },
+    "recCal20261202L92955": {
       "status": "En cours",
       "provider": "Flashscore mobile — direct confirmé",
-      "sourceUrl": "https://www.flashscore.mobi/match/YNISaFBD/",
-      "statusBasis": "1-1 à la 77e, provisoire.",
-      "checkedAt": "2026-12-02T15:31:54.000Z",
-      "observedLive": true
+      "sourceUrl": "https://www.flashscore.mobi/match/8jQe2fcn/",
+      "statusBasis": "Fiche : première période, 0-0 ; tableau live à la 36e.",
+      "observedLive": true,
+      "checkedAt": "2026-12-02T16:39:06.000Z"
     }
   }
 }
