@@ -13247,12 +13247,13 @@
       "score": "1-0"
     },
     "recCal20261203L91035": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "90e minute, 2-1 provisoire.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Full time 2-1.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599664",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T16:38:36.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "score": "2-1"
     },
     "recCal20261203P77402618": {
       "status": "Annulé",
@@ -13263,78 +13264,84 @@
       "checkedAt": "2026-12-03T15:30:46.000Z"
     },
     "recCal20261203L93023": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "46e minute, 2-0 provisoire.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Full time 2-1.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4656921",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T16:38:36.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "score": "2-1"
     },
     "recCal20261203L93458": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "46e minute, 1-0 provisoire.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Full time 2-2.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4671804",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T16:38:36.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "score": "2-2"
     },
     "recCal20261203P77431782": {
-      "status": "En cours",
-      "provider": "AiScore — début réel confirmé (fiche rafraîchie)",
-      "statusBasis": "Premier set 3-3, points 0-30 ; suivi point par point.",
+      "status": "Terminé",
+      "provider": "AiScore — résultat final confirmé",
+      "statusBasis": "Full Time ; deux manches complètes.",
       "sourceUrl": "https://www.aiscore.com/tennis/match-hodzic-m---liu-m-pridankina-e---salden-l/wv785ugr80wco7r",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T16:38:36.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "score": "0-2",
+      "sets": "3-6, 2-6"
     },
     "recCal20261203L93876": {
       "status": "En cours",
-      "provider": "Lajfy — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "9e minute, 0-1 provisoire ; fiche indique 17h30 heure locale (ancien horaire 17h00).",
+      "provider": "Lajfy — direct confirmé, fiche rafraîchie",
+      "statusBasis": "47e minute, 0-2 provisoire.",
       "sourceUrl": "https://www.lajfy.com/match/index/date/2026-12-03/id/556963",
       "observedLive": true,
-      "checkedAt": "2026-12-03T16:40:33.000Z",
+      "checkedAt": "2026-12-03T17:37:02.000Z",
       "kickoff": "2026-12-03T16:30:00.000Z",
       "rescheduledKickoff": "2026-12-03T16:30:00.000Z"
     },
     "recCal20261203L93470": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Horaire de coup d'envoi dépassé ; direct non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-03T16:38:36.000Z"
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "47e minute, 2-0 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4560927",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T17:37:02.000Z"
     },
     "recCal20261203L92894": {
       "status": "En cours",
-      "provider": "Soccer24 — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "10e minute, 0-0 provisoire.",
+      "provider": "Soccer24 — direct confirmé, fiche rafraîchie",
+      "statusBasis": "48e minute, 0-0 provisoire.",
       "sourceUrl": "https://soccer24.mobi/football/bulgaria/first-league/levski-sofia-vs-ludogorets/1551112",
       "observedLive": true,
-      "checkedAt": "2026-12-03T16:40:33.000Z"
+      "checkedAt": "2026-12-03T17:37:02.000Z"
     },
     "recCal20261203P77165218": {
-      "status": "Suspendu",
-      "provider": "TennisTemple — suspension pluie (fiche rafraîchie)",
-      "statusBasis": "Début réel constaté ; 3-6, 4-4, points 40-30 avant interruption.",
-      "sourceUrl": "https://en.tennistemple.com/match/labrana-semenistaja-quito-2026/9572328/",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T16:40:33.000Z"
+      "status": "Terminé",
+      "provider": "TennisLive — résultat final confirmé",
+      "statusBasis": "Finished ; Semenistaja gagne 2-0, 2h11 ; reprise après interruption.",
+      "sourceUrl": "https://www.tennislive.co.uk/wta/match/fernanda-labrana-VS-darja-semenistaja/quito-open-quito-2026/",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "score": "0-2",
+      "sets": "3-6, 6-7"
     },
     "recCal20261203P77165226": {
       "status": "Suspendu",
-      "provider": "TennisTemple — suspension pluie (fiche rafraîchie)",
-      "statusBasis": "Début réel constaté ; 7-6, 2-1 avant interruption.",
+      "provider": "TennisTemple — suspension signalée, fiche rafraîchie",
+      "statusBasis": "La fiche affiche toujours Play suspended (pluie) ; score a progressé à 7-6, 6-6, points 3-3, reprise actuelle non certaine.",
       "sourceUrl": "https://en.tennistemple.com/match/vogt-tona-quito-2026/9572340/",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T16:40:33.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T17:37:02.000Z"
     },
     "recCal20261203P77165220": {
       "status": "Suspendu",
-      "provider": "TennisTemple — suspension pluie (fiche rafraîchie)",
-      "statusBasis": "Début réel constaté ; 6-1, 6-6 avant interruption.",
+      "provider": "TennisTemple — suspension signalée, fiche rafraîchie",
+      "statusBasis": "La fiche affiche toujours Play suspended (pluie) ; score a progressé à 6-1, 6-7, 4-3, reprise actuelle non certaine.",
       "sourceUrl": "https://en.tennistemple.com/match/strakhova-reasco-gonzalez-quito-2026/9572358/",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T16:40:33.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T17:37:02.000Z"
     },
     "recCal20261203P77165216": {
       "status": "Terminé",
@@ -13345,6 +13352,38 @@
       "sourceUrl": "https://en.tennistemple.com/match/rencheli-cherubini-quito-2026/9572338/",
       "observedLive": false,
       "checkedAt": "2026-12-03T16:40:33.000Z"
+    },
+    "recCal20261203P77402620": {
+      "status": "En cours",
+      "provider": "AiScore — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://www.aiscore.com/tennis/match-egorova-d---riera-j-varvara-lepchenko-anastasia-zolotareva/ndkzruv01olhxq3",
+      "statusBasis": "Premier set 6-6, tie-break 4-6 ; service et point par point observés.",
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L93036": {
+      "status": "En cours",
+      "provider": "Soccer24 — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://soccer24.mobi/football/hungary/nb-i/ferencvarosi-tc-vs-budapest-honved/1560225",
+      "statusBasis": "Mi-temps 1-0 provisoire.",
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L90519": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599659",
+      "statusBasis": "4e minute, 0-0 provisoire.",
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L92890": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu dépassé ; fiche fédérale confirme le créneau, direct actuel non confirmé.",
+      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "observedLive": false
     }
   }
 }
