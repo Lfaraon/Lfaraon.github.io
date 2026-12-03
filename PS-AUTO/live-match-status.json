@@ -13179,20 +13179,47 @@
       "checkedAt": "2026-12-03T04:38:52.000Z"
     },
     "recCal20261203P77155364": {
-      "status": "En cours",
-      "provider": "TennisTemple — fiche en direct rafraîchie (Firecrawl)",
-      "checkedAt": "2026-12-03T12:30:27.000Z",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé",
+      "checkedAt": "2026-12-03T13:36:00.000Z",
+      "observedLive": false,
       "sourceUrl": "https://en.tennistemple.com/match/podrez-falkowska-angers-2026/9572296/",
-      "statusBasis": "2 h 24 de jeu ; 6-7 (5-7), 7-6 (7-4), 0-4 au 3e set, 0-0 aux points ; score provisoire non final."
+      "statusBasis": "Falkowska gagne en trois manches, 2h45.",
+      "score": "1-2",
+      "sets": "6-7, 7-6, 2-6"
     },
     "recCal20261203L94023": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie (Firecrawl)",
-      "checkedAt": "2026-12-03T12:30:27.000Z",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé (Firecrawl)",
+      "checkedAt": "2026-12-03T13:36:00.000Z",
+      "observedLive": false,
       "sourceUrl": "https://m.dongqiudi.com/en/live/4666187",
-      "statusBasis": "73e minute, 1-0 provisoire ; aucun score final."
+      "statusBasis": "Full time 2-3.",
+      "score": "2-3"
+    },
+    "recCal20261203P77155356": {
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé (Firecrawl)",
+      "statusBasis": "Premier set 2-4, points 15-15, 31 min de jeu.",
+      "sourceUrl": "https://en.tennistemple.com/match/dodin-hodzic-angers-2026/9572291/",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T13:36:00.000Z"
+    },
+    "recCal20261203L93443": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé (Firecrawl)",
+      "statusBasis": "45e minute, 0-1 provisoire ; Al Wasl identifié via lien du match.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656920",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T13:36:00.000Z"
+    },
+    "recCal20261203L93710": {
+      "status": "En cours",
+      "provider": "ATSCORE — direct confirmé (Firecrawl)",
+      "statusBasis": "36e minute, 0-0 provisoire.",
+      "sourceUrl": "https://www.atscore.com/match/sm-match-19906229",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T13:36:00.000Z"
     }
   }
 }
