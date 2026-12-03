@@ -13024,108 +13024,117 @@
       "score": "2-2"
     },
     "recCal20261203L91055": {
-      "status": "En cours",
-      "provider": "All Football — fiche de match live",
-      "statusBasis": "1-0 à 68e ; score provisoire uniquement",
-      "sourceUrl": "https://m.dongqiudi.com/es/live/4669992",
-      "checkedAt": "2026-12-03T00:31:28.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "All Football — fiche de match, résultat final confirmé",
+      "statusBasis": "Résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4669992",
+      "checkedAt": "2026-12-03T01:39:02.000Z",
+      "observedLive": true,
+      "score": "3-0"
     },
     "recCal20261203P77287410": {
       "status": "En cours",
       "provider": "All Football — fiche de match live",
-      "statusBasis": "0-0 à 19e ; coup d'envoi fournisseur 00:10 UTC ; score provisoire uniquement",
+      "statusBasis": "1-1 à 68e ; coup d'envoi fournisseur 00:10 UTC ; score provisoire uniquement",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/es/live/4673875",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4673875",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887232": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "1-1 à mi-temps ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465922",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887236": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-0 à mi-temps ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465958",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887218": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-0 à 43e ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465912",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887220": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "2-0 à mi-temps ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465929",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887228": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-1 à mi-temps ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465925",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887234": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "1-1 à mi-temps ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465903",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887230": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-0 à mi-temps ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465882",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203L93382": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-1 à 47e ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4661470",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887226": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-0 à 45e ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465945",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887222": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "3-0 à mi-temps ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465938",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     },
     "recCal20261203P66887224": {
       "status": "En cours",
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-0 à 43e ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4465894",
+      "checkedAt": "2026-12-03T01:39:02.000Z"
+    },
+    "recCal20261203P77287398": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "statusBasis": "Kickoff publié 01:30 UTC atteint ; All Football encore programmé, aucun report confirmé",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-03T00:31:28.000Z"
+      "checkedAt": "2026-12-03T01:39:02.000Z"
     }
   }
 }
