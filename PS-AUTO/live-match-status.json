@@ -13169,14 +13169,14 @@
     },
     "recCal20261203P77155368": {
       "status": "À venir",
-      "provider": "Programme officiel Open Angers Loire — créneau indicatif Flashscore/Beyond100",
-      "statusBasis": "Dernier match après Burel–Zavatska (pas avant 19h) ; 20h30 suisse estimé, suivi de court",
+      "provider": "Programme officiel Open Angers Loire et TennisTemple — début non observé",
+      "statusBasis": "Après Zavatska–Burel encore en cours sur le court central ; créneau indicatif 20h30 suisse conservé. TennisTemple fiche rafraîchie sans jeu/point, AcesAPI scheduled, Sofascore sans score ; « Full-time » est un libellé de marché, non un statut de match.",
       "observedLive": false,
-      "sourceUrl": "https://www.openangersloire.com/burel-et-jacquemot-en-night-session-dodin-marche-de-noel-le-pitch-open-de-la-jeunesse-le-programme-de-jeudi-a-lopen-angers-loire-trelaze/",
+      "sourceUrl": "https://en.tennistemple.com/match/jacquemot-falei-angers-2026/9572311/",
       "scheduledKickoff": "2026-12-03T09:00:00.000Z",
       "rescheduledKickoff": "2026-12-03T19:30:00.000Z",
       "kickoff": "2026-12-03T19:30:00.000Z",
-      "checkedAt": "2026-12-03T04:38:52.000Z"
+      "checkedAt": "2026-12-03T19:38:55.000Z"
     },
     "recCal20261203P77155364": {
       "status": "Terminé",
@@ -13371,83 +13371,119 @@
       "sets": "6-7, 5-7"
     },
     "recCal20261203L93036": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4568854",
-      "statusBasis": "88e minute, 1-0 provisoire.",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
-      "observedLive": true
+      "statusBasis": "Full time, résultat final confirmé.",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": false,
+      "score": "1-0"
     },
     "recCal20261203L90519": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599659",
-      "statusBasis": "Mi-temps, 1-0 provisoire.",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
-      "observedLive": true
+      "statusBasis": "Full time, résultat final confirmé.",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": false,
+      "score": "3-0"
     },
     "recCal20261203L92890": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4552917",
-      "statusBasis": "73e minute, 1-1 provisoire.",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
-      "observedLive": true
+      "statusBasis": "Full time, résultat final confirmé.",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": false,
+      "score": "1-2"
     },
     "recCal20261203P77155362": {
       "status": "En cours",
       "provider": "TennisTemple — direct confirmé, fiche rafraîchie",
-      "statusBasis": "Premier set 2-4, points 15-15, 24 min de jeu observées.",
+      "statusBasis": "1h32 de jeu observée (1h31 puis 1h32), deuxième set 0-3, premier set 6-7 sur la dernière fiche ; AcesAPI live, données de sets divergentes, aucun résultat final.",
       "sourceUrl": "https://en.tennistemple.com/match/zavatska-burel-angers-2026/9572341/",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
       "observedLive": true
     },
     "recCal20261203L93928": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
-      "statusBasis": "Mi-temps, 1-2 provisoire, événements détaillés.",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Finished / FT 2-5, résultat final confirmé.",
       "sourceUrl": "https://www.sofascore.com/football/match/fc-emmen-fc-utrecht/Yibspjb",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": false,
+      "score": "2-5"
     },
     "recCal20261203L93596": {
       "status": "En cours",
       "provider": "All Football — direct confirmé, fiche rafraîchie",
-      "statusBasis": "45e minute, 0-0 provisoire.",
+      "statusBasis": "90e minute, 0-0 provisoire ; pas de fin affichée.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4557003",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
       "observedLive": true
     },
     "recCal20261203P77107426": {
       "status": "En cours",
       "provider": "All Football — direct confirmé, fiche rafraîchie",
-      "statusBasis": "30e minute, 0-3 provisoire.",
+      "statusBasis": "73e minute, 1-6 provisoire.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4673365",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
       "observedLive": true
     },
     "recCal20261203L93595": {
       "status": "En cours",
       "provider": "All Football — direct confirmé, fiche rafraîchie",
-      "statusBasis": "29e minute, 2-0 provisoire.",
+      "statusBasis": "74e minute, 3-1 provisoire.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4557002",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
       "observedLive": true
     },
     "recCal20261203P77107400": {
       "status": "En cours",
       "provider": "Sofascore — direct confirmé, fiche rafraîchie",
-      "statusBasis": "29:51, 0-0 provisoire.",
+      "statusBasis": "80e minute, 1-0 provisoire, événements détaillés.",
       "sourceUrl": "https://www.sofascore.com/football/match/real-avila-cf-getafe/jhbsjhG",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
       "observedLive": true
     },
     "recCal20261203P76445420": {
       "status": "En cours",
-      "provider": "VG Live — direct confirmé, fiche rafraîchie",
-      "statusBasis": "Événements de jeu observés à la 25e minute, score non confirmé.",
-      "sourceUrl": "https://vglive.vg.no/fotball/event/varbergs-bois-%C3%B6rgryte-is/779905",
-      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
+      "statusBasis": "63e minute, 1-1 provisoire, événements détaillés.",
+      "sourceUrl": "https://www.sofascore.com/sv/football/match/varbergs-bois-orgryte-is/qKsbRc",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L92827": {
+      "status": "En cours",
+      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://www.sofascore.com/football/match/lyngby-fc-nordsjaelland/RAsgK",
+      "statusBasis": "34e minute, 2-0 provisoire ; buts à 7 et 34 minutes.",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L93932": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/roda-jc-kerkrade-vs-rkav-volendam/293qycbb",
+      "statusBasis": "38e minute, 1-1 provisoire, commentaires d'événements.",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L93831": {
+      "status": "En cours",
+      "provider": "ScoreMondo — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://scoremondo.com/es/partido/cd-san-antonio-bulo-bulo-cd-gualberto-villarroel-san-jose-31696176",
+      "statusBasis": "39e minute, 1-0 provisoire, événements détaillés.",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L94040": {
+      "status": "En cours",
+      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://www.sofascore.com/fr/football/match/neuchatel-xamax-servette-fc/YYsbZ",
+      "statusBasis": "Première mi-temps, 0-0 provisoire, chronomètre 00:17.",
+      "checkedAt": "2026-12-03T19:38:55.000Z",
       "observedLive": true
     }
   }
