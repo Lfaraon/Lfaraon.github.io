@@ -13198,38 +13198,82 @@
       "score": "2-3"
     },
     "recCal20261203P77155356": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé (Firecrawl)",
-      "statusBasis": "Premier set 4-6 ; deuxième set 4-5, points 0-0, 1h27 de jeu. Score provisoire.",
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé (fiche rafraîchie)",
+      "statusBasis": "Hodzic gagne 6-4, 6-4 ; score dans l’ordre Dodin–Hodzic, 1h30.",
       "sourceUrl": "https://en.tennistemple.com/match/dodin-hodzic-angers-2026/9572291/",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T14:31:19.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T15:30:46.000Z",
+      "score": "0-2",
+      "sets": "4-6, 4-6"
     },
     "recCal20261203L93443": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé (Firecrawl)",
-      "statusBasis": "82e minute, 1-2 provisoire ; Al Wasl identifié via le lien du match.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé (fiche rafraîchie)",
+      "statusBasis": "Full time 1-2 ; Al Wasl identifié par le lien équipe de la fiche, libellé traduit Dubai Prayer.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4656920",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T14:31:19.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T15:30:46.000Z",
+      "score": "1-2"
     },
     "recCal20261203L93710": {
-      "status": "En cours",
-      "provider": "ATSCORE — direct confirmé (Firecrawl)",
-      "statusBasis": "70e minute, 0-0 provisoire.",
+      "status": "Terminé",
+      "provider": "ATSCORE — résultat final confirmé (fiche rafraîchie)",
+      "statusBasis": "Full time 1-0, score par période et événement du but concordants.",
       "sourceUrl": "https://www.atscore.com/match/sm-match-19906229",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T14:31:19.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T15:30:46.000Z",
+      "score": "1-0"
     },
     "recCal20261203P77431784": {
-      "status": "À venir",
-      "provider": "AiScore — nouveau créneau indicatif (compte à rebours actuel)",
-      "statusBasis": "Compte à rebours actif vers 14:40 UTC (15:40 heure suisse), aucun jeu/point ; horaire indicatif, non confirmé par le tournoi.",
+      "status": "En cours",
+      "provider": "AiScore — début réel confirmé (fiche rafraîchie)",
+      "statusBasis": "Premier set 4-6 ; deuxième set 0-1, points 30-40 ; point par point disponible. Score provisoire.",
       "sourceUrl": "https://www.aiscore.com/tennis/match-falkowska-w---nahimana-s-brooks-m---hewitt-d/edq03uez4v9ueqx",
-      "observedLive": false,
-      "checkedAt": "2026-12-03T14:31:19.000Z",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T15:30:46.000Z",
       "kickoff": "2026-12-03T14:40:00.000Z",
       "rescheduledKickoff": "2026-12-03T14:40:00.000Z"
+    },
+    "recCal20261203L91041": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé (fiche rafraîchie)",
+      "statusBasis": "Mi-temps, 0-0 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599663",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T15:30:46.000Z"
+    },
+    "recCal20261203L91035": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé (fiche rafraîchie)",
+      "statusBasis": "45e minute, 1-0 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599664",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T15:30:46.000Z"
+    },
+    "recCal20261203P77402618": {
+      "status": "Annulé",
+      "provider": "AiScore — annulation signalée sur fiche rafraîchie",
+      "statusBasis": "Statut Canceled explicite, aucune manche disputée ; pas de résultat sportif.",
+      "sourceUrl": "https://www.aiscore.com/en/tennis/match-ayana-akli-abigail-rencheli-ipek-oz-despina-papamichail/l6ke5u051pehvk5",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T15:30:46.000Z"
+    },
+    "recCal20261203L93023": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé (fiche rafraîchie)",
+      "statusBasis": "1re minute, 0-0 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656921",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T15:30:46.000Z"
+    },
+    "recCal20261203L93458": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu 15:30 UTC, aucune preuve de report ; fiche All Football encore Not started.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T15:30:46.000Z"
     }
   }
 }
