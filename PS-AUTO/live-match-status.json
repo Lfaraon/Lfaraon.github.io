@@ -13015,20 +13015,117 @@
       "score": "2-1"
     },
     "recCal20261202L93316": {
-      "checkedAt": "2026-12-02T23:32:00.000Z",
-      "status": "En cours",
+      "checkedAt": "2026-12-03T00:31:28.000Z",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "All Football — fiche de match live",
-      "sourceUrl": "https://m.dongqiudi.com/es/lineups/54635833",
-      "statusBasis": "1-0 à 35e ; tableau Flashscore 1-0 à 43e, score provisoire uniquement"
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/es/live/4661469",
+      "statusBasis": "Final explicite 2-2 ; fiches Flashscore et All Football antérieures encore en direct",
+      "score": "2-2"
     },
     "recCal20261203L91055": {
       "status": "En cours",
-      "provider": "Flashscore mobile — tableau live",
-      "statusBasis": "0-0 à 13e sur tableau live ; fiche individuelle encore périmée ; score provisoire uniquement",
-      "sourceUrl": "https://www.flashscore.mobi/match/Gt9VZChm/",
-      "checkedAt": "2026-12-02T23:32:00.000Z",
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "1-0 à 68e ; score provisoire uniquement",
+      "sourceUrl": "https://m.dongqiudi.com/es/live/4669992",
+      "checkedAt": "2026-12-03T00:31:28.000Z",
       "observedLive": true
+    },
+    "recCal20261203P77287410": {
+      "status": "En cours",
+      "provider": "All Football — fiche de match live",
+      "statusBasis": "0-0 à 19e ; coup d'envoi fournisseur 00:10 UTC ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/es/live/4673875",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887232": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887236": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887218": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887220": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887228": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887234": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887230": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203L93382": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887226": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887222": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
+    },
+    "recCal20261203P66887224": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié 00:30 UTC atteint ; Flashscore et fiche All Football encore programmés, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-03T00:31:28.000Z"
     }
   }
 }
