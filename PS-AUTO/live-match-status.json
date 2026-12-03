@@ -13168,15 +13168,15 @@
       "score": "3-1"
     },
     "recCal20261203P77155368": {
-      "status": "À venir",
-      "provider": "Programme officiel Open Angers Loire et TennisTemple — début non observé",
-      "statusBasis": "Après Zavatska–Burel encore en cours sur le court central ; créneau indicatif 20h30 suisse conservé. TennisTemple fiche rafraîchie sans jeu/point, AcesAPI scheduled, Sofascore sans score ; « Full-time » est un libellé de marché, non un statut de match.",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "TennisTemple — fiche rafraîchie sans cache",
+      "statusBasis": "25 minutes de jeu ; premier set 1-5, points 0-15 ; AcesAPI encore scheduled, Sofascore sans score.",
+      "observedLive": true,
       "sourceUrl": "https://en.tennistemple.com/match/jacquemot-falei-angers-2026/9572311/",
       "scheduledKickoff": "2026-12-03T09:00:00.000Z",
       "rescheduledKickoff": "2026-12-03T19:30:00.000Z",
       "kickoff": "2026-12-03T19:30:00.000Z",
-      "checkedAt": "2026-12-03T19:38:55.000Z"
+      "checkedAt": "2026-12-03T20:35:50.000Z"
     },
     "recCal20261203P77155364": {
       "status": "Terminé",
@@ -13398,12 +13398,14 @@
       "score": "1-2"
     },
     "recCal20261203P77155362": {
-      "status": "En cours",
-      "provider": "TennisTemple — direct confirmé, fiche rafraîchie",
-      "statusBasis": "1h32 de jeu observée (1h31 puis 1h32), deuxième set 0-3, premier set 6-7 sur la dernière fiche ; AcesAPI live, données de sets divergentes, aucun résultat final.",
+      "status": "Terminé",
+      "provider": "TennisTemple et AcesAPI — résultat final confirmé",
+      "statusBasis": "Deux manches complètes et résultat du jour repris en H2H ; AcesAPI match 186863 final, ordre Zavatska–Burel.",
       "sourceUrl": "https://en.tennistemple.com/match/zavatska-burel-angers-2026/9572341/",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-03T20:35:50.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "sets": "6-7, 0-6"
     },
     "recCal20261203L93928": {
       "status": "Terminé",
@@ -13415,76 +13417,137 @@
       "score": "2-5"
     },
     "recCal20261203L93596": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie",
-      "statusBasis": "90e minute, 0-0 provisoire ; pas de fin affichée.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Full time, 0-0.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4557003",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-03T20:35:50.000Z",
+      "observedLive": false,
+      "score": "0-0"
     },
     "recCal20261203P77107426": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie",
-      "statusBasis": "73e minute, 1-6 provisoire.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Full time, 1-8.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4673365",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-03T20:35:50.000Z",
+      "observedLive": false,
+      "score": "1-8"
     },
     "recCal20261203L93595": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie",
-      "statusBasis": "74e minute, 3-1 provisoire.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Full time 5-1 affiché également sur les fiches Ajax et Xamax du même jour.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4557002",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-03T20:35:50.000Z",
+      "observedLive": false,
+      "score": "5-1"
     },
     "recCal20261203P77107400": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
-      "statusBasis": "80e minute, 1-0 provisoire, événements détaillés.",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Finished, FT 1-0.",
       "sourceUrl": "https://www.sofascore.com/football/match/real-avila-cf-getafe/jhbsjhG",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-03T20:35:50.000Z",
+      "observedLive": false,
+      "score": "1-0"
     },
     "recCal20261203P76445420": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
-      "statusBasis": "63e minute, 1-1 provisoire, événements détaillés.",
-      "sourceUrl": "https://www.sofascore.com/sv/football/match/varbergs-bois-orgryte-is/qKsbRc",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Full time 1-1.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4674385",
+      "checkedAt": "2026-12-03T20:35:50.000Z",
+      "observedLive": false,
+      "score": "1-1"
     },
     "recCal20261203L92827": {
       "status": "En cours",
-      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
-      "sourceUrl": "https://www.sofascore.com/football/match/lyngby-fc-nordsjaelland/RAsgK",
-      "statusBasis": "34e minute, 2-0 provisoire ; buts à 7 et 34 minutes.",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4672909",
+      "statusBasis": "49e minute 3-0 sur fiche, 67e minute sur tableau associé ; score provisoire.",
+      "checkedAt": "2026-12-03T20:35:50.000Z",
       "observedLive": true
     },
     "recCal20261203L93932": {
       "status": "En cours",
-      "provider": "FotMob — direct confirmé, fiche rafraîchie",
-      "sourceUrl": "https://www.fotmob.com/en-GB/matches/roda-jc-kerkrade-vs-rkav-volendam/293qycbb",
-      "statusBasis": "38e minute, 1-1 provisoire, commentaires d'événements.",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4665478",
+      "statusBasis": "59e minute 1-1 sur fiche, 71e minute 2-1 sur tableau associé ; score provisoire.",
+      "checkedAt": "2026-12-03T20:35:50.000Z",
       "observedLive": true
     },
     "recCal20261203L93831": {
       "status": "En cours",
-      "provider": "ScoreMondo — direct confirmé, fiche rafraîchie",
-      "sourceUrl": "https://scoremondo.com/es/partido/cd-san-antonio-bulo-bulo-cd-gualberto-villarroel-san-jose-31696176",
-      "statusBasis": "39e minute, 1-0 provisoire, événements détaillés.",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4661471",
+      "statusBasis": "65e minute 1-1 sur fiche ; score provisoire.",
+      "checkedAt": "2026-12-03T20:35:50.000Z",
       "observedLive": true
     },
     "recCal20261203L94040": {
       "status": "En cours",
-      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
-      "sourceUrl": "https://www.sofascore.com/fr/football/match/neuchatel-xamax-servette-fc/YYsbZ",
-      "statusBasis": "Première mi-temps, 0-0 provisoire, chronomètre 00:17.",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4672905",
+      "statusBasis": "Mi-temps 0-3 ; score provisoire.",
+      "checkedAt": "2026-12-03T20:35:50.000Z",
       "observedLive": true
+    },
+    "recCal20261203L93931": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4665468",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "25e minute 1-1 ; score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T20:35:50.000Z"
+    },
+    "recCal20261203P77107430": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4673367",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "Direct affiché, 28e minute 0-0 sur tableau associé ; score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T20:35:50.000Z"
+    },
+    "recCal20261203P74317748": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4639283",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "20e minute 1-0 sur fiche, 28e minute 1-1 sur tableau associé ; score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T20:35:50.000Z"
+    },
+    "recCal20261203P77107436": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4673370",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "7e minute 0-0 sur fiche, 25e minute sur tableau associé ; score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T20:35:50.000Z"
+    },
+    "recCal20261203P77107422": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4673368",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "27e minute 1-0 sur tableau associé ; score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T20:35:50.000Z"
+    },
+    "recCal20261203P77107404": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4673369",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "27e minute 0-0 sur tableau associé ; score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T20:35:50.000Z"
+    },
+    "recCal20261203P72221454": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4558573",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "28e minute 0-1 sur tableau associé ; score provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T20:35:50.000Z"
     }
   }
 }
