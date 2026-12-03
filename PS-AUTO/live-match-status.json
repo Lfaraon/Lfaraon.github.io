@@ -13292,30 +13292,33 @@
       "sets": "3-6, 2-6"
     },
     "recCal20261203L93876": {
-      "status": "En cours",
-      "provider": "Lajfy — direct confirmé, fiche rafraîchie",
-      "statusBasis": "47e minute, 0-2 provisoire.",
+      "status": "Terminé",
+      "provider": "Lajfy — résultat final confirmé, fiche rafraîchie",
+      "statusBasis": "Koniec 0:3 (90+1).",
       "sourceUrl": "https://www.lajfy.com/match/index/date/2026-12-03/id/556963",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T18:30:20.000Z",
       "kickoff": "2026-12-03T16:30:00.000Z",
-      "rescheduledKickoff": "2026-12-03T16:30:00.000Z"
+      "rescheduledKickoff": "2026-12-03T16:30:00.000Z",
+      "score": "0-3"
     },
     "recCal20261203L93470": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé, fiche rafraîchie",
-      "statusBasis": "47e minute, 2-0 provisoire.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé, fiche rafraîchie",
+      "statusBasis": "Full time, fiche rafraîchie.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4560927",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T17:37:02.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "score": "5-1"
     },
     "recCal20261203L92894": {
-      "status": "En cours",
-      "provider": "Soccer24 — direct confirmé, fiche rafraîchie",
-      "statusBasis": "48e minute, 0-0 provisoire.",
-      "sourceUrl": "https://soccer24.mobi/football/bulgaria/first-league/levski-sofia-vs-ludogorets/1551112",
-      "observedLive": true,
-      "checkedAt": "2026-12-03T17:37:02.000Z"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé, fiche rafraîchie",
+      "statusBasis": "Full time, fiche rafraîchie.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4554114",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "score": "0-1"
     },
     "recCal20261203P77165218": {
       "status": "Terminé",
@@ -13328,20 +13331,24 @@
       "sets": "3-6, 6-7"
     },
     "recCal20261203P77165226": {
-      "status": "Suspendu",
-      "provider": "TennisTemple — suspension signalée, fiche rafraîchie",
-      "statusBasis": "La fiche affiche toujours Play suspended (pluie) ; score a progressé à 7-6, 6-6, points 3-3, reprise actuelle non certaine.",
-      "sourceUrl": "https://en.tennistemple.com/match/vogt-tona-quito-2026/9572340/",
+      "status": "Terminé",
+      "provider": "TennisExplorer — résultat final confirmé, fiche rafraîchie",
+      "statusBasis": "Résultat complet après suspension, confirmé sur fiche rafraîchie.",
+      "sourceUrl": "https://www.tennisexplorer.com/match-detail/?id=3394223",
       "observedLive": false,
-      "checkedAt": "2026-12-03T17:37:02.000Z"
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "score": "2-0",
+      "sets": "7-6, 7-6"
     },
     "recCal20261203P77165220": {
-      "status": "Suspendu",
-      "provider": "TennisTemple — suspension signalée, fiche rafraîchie",
-      "statusBasis": "La fiche affiche toujours Play suspended (pluie) ; score a progressé à 6-1, 6-7, 4-3, reprise actuelle non certaine.",
-      "sourceUrl": "https://en.tennistemple.com/match/strakhova-reasco-gonzalez-quito-2026/9572358/",
+      "status": "Terminé",
+      "provider": "TennisExplorer — résultat final confirmé, fiche rafraîchie",
+      "statusBasis": "Résultat complet après suspension, confirmé sur fiche rafraîchie.",
+      "sourceUrl": "https://www.tennisexplorer.com/match-detail/?id=3394263",
       "observedLive": false,
-      "checkedAt": "2026-12-03T17:37:02.000Z"
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "score": "2-1",
+      "sets": "6-1, 6-7, 6-4"
     },
     "recCal20261203P77165216": {
       "status": "Terminé",
@@ -13354,36 +13361,94 @@
       "checkedAt": "2026-12-03T16:40:33.000Z"
     },
     "recCal20261203P77402620": {
-      "status": "En cours",
-      "provider": "AiScore — direct confirmé, fiche rafraîchie",
+      "status": "Terminé",
+      "provider": "AiScore — résultat final confirmé, fiche rafraîchie",
       "sourceUrl": "https://www.aiscore.com/tennis/match-egorova-d---riera-j-varvara-lepchenko-anastasia-zolotareva/ndkzruv01olhxq3",
-      "statusBasis": "Premier set 6-6, tie-break 4-6 ; service et point par point observés.",
-      "checkedAt": "2026-12-03T17:37:02.000Z",
-      "observedLive": true
+      "statusBasis": "Full Time, deux manches complètes.",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "sets": "6-7, 5-7"
     },
     "recCal20261203L93036": {
       "status": "En cours",
-      "provider": "Soccer24 — direct confirmé, fiche rafraîchie",
-      "sourceUrl": "https://soccer24.mobi/football/hungary/nb-i/ferencvarosi-tc-vs-budapest-honved/1560225",
-      "statusBasis": "Mi-temps 1-0 provisoire.",
-      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4568854",
+      "statusBasis": "88e minute, 1-0 provisoire.",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
       "observedLive": true
     },
     "recCal20261203L90519": {
       "status": "En cours",
       "provider": "All Football — direct confirmé, fiche rafraîchie",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599659",
-      "statusBasis": "4e minute, 0-0 provisoire.",
-      "checkedAt": "2026-12-03T17:37:02.000Z",
+      "statusBasis": "Mi-temps, 1-0 provisoire.",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
       "observedLive": true
     },
     "recCal20261203L92890": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu dépassé ; fiche fédérale confirme le créneau, direct actuel non confirmé.",
-      "checkedAt": "2026-12-03T17:37:02.000Z",
-      "observedLive": false
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4552917",
+      "statusBasis": "73e minute, 1-1 provisoire.",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
+    },
+    "recCal20261203P77155362": {
+      "status": "En cours",
+      "provider": "TennisTemple — direct confirmé, fiche rafraîchie",
+      "statusBasis": "Premier set 2-4, points 15-15, 24 min de jeu observées.",
+      "sourceUrl": "https://en.tennistemple.com/match/zavatska-burel-angers-2026/9572341/",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L93928": {
+      "status": "En cours",
+      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
+      "statusBasis": "Mi-temps, 1-2 provisoire, événements détaillés.",
+      "sourceUrl": "https://www.sofascore.com/football/match/fc-emmen-fc-utrecht/Yibspjb",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L93596": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "45e minute, 0-0 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557003",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
+    },
+    "recCal20261203P77107426": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "30e minute, 0-3 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4673365",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
+    },
+    "recCal20261203L93595": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "29e minute, 2-0 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557002",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
+    },
+    "recCal20261203P77107400": {
+      "status": "En cours",
+      "provider": "Sofascore — direct confirmé, fiche rafraîchie",
+      "statusBasis": "29:51, 0-0 provisoire.",
+      "sourceUrl": "https://www.sofascore.com/football/match/real-avila-cf-getafe/jhbsjhG",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
+    },
+    "recCal20261203P76445420": {
+      "status": "En cours",
+      "provider": "VG Live — direct confirmé, fiche rafraîchie",
+      "statusBasis": "Événements de jeu observés à la 25e minute, score non confirmé.",
+      "sourceUrl": "https://vglive.vg.no/fotball/event/varbergs-bois-%C3%B6rgryte-is/779905",
+      "checkedAt": "2026-12-03T18:30:20.000Z",
+      "observedLive": true
     }
   }
 }
