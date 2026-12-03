@@ -13168,15 +13168,17 @@
       "score": "3-1"
     },
     "recCal20261203P77155368": {
-      "status": "En cours",
-      "provider": "TennisTemple — fiche rafraîchie sans cache",
-      "statusBasis": "25 minutes de jeu ; premier set 1-5, points 0-15 ; AcesAPI encore scheduled, Sofascore sans score.",
-      "observedLive": true,
-      "sourceUrl": "https://en.tennistemple.com/match/jacquemot-falei-angers-2026/9572311/",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé (TennisTemple concordant)",
+      "statusBasis": "FT 1h08 sur Sofascore, TennisTemple rafraîchi 1-6, 2-6.",
+      "observedLive": false,
+      "sourceUrl": "https://www.sofascore.com/tennis/match/aliona-falei-elsa-jacquemot/Fkkcskrwc",
       "scheduledKickoff": "2026-12-03T09:00:00.000Z",
       "rescheduledKickoff": "2026-12-03T19:30:00.000Z",
       "kickoff": "2026-12-03T19:30:00.000Z",
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z",
+      "score": "0-2",
+      "sets": "1-6, 2-6"
     },
     "recCal20261203P77155364": {
       "status": "Terminé",
@@ -13462,92 +13464,95 @@
       "score": "1-1"
     },
     "recCal20261203L92827": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé, fiche rafraîchie",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4672909",
-      "statusBasis": "49e minute 3-0 sur fiche, 67e minute sur tableau associé ; score provisoire.",
-      "checkedAt": "2026-12-03T20:35:50.000Z",
-      "observedLive": true
+      "statusBasis": "Full time sur fiche individuelle du 3 décembre 2026.",
+      "checkedAt": "2026-12-03T21:31:03.000Z",
+      "observedLive": false,
+      "score": "4-0"
     },
     "recCal20261203L93932": {
       "status": "En cours",
-      "provider": "All Football — direct confirmé",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4665478",
-      "statusBasis": "59e minute 1-1 sur fiche, 71e minute 2-1 sur tableau associé ; score provisoire.",
-      "checkedAt": "2026-12-03T20:35:50.000Z",
+      "statusBasis": "120e minute, 2-2 ; FotMob indique fin de la prolongation à 120+2, tirs au but non confirmés ; statut maintenu En cours faute de fin complète.",
+      "checkedAt": "2026-12-03T21:31:03.000Z",
       "observedLive": true
     },
     "recCal20261203L93831": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé, fiche rafraîchie",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4661471",
-      "statusBasis": "65e minute 1-1 sur fiche ; score provisoire.",
-      "checkedAt": "2026-12-03T20:35:50.000Z",
-      "observedLive": true
+      "statusBasis": "Full time sur fiche individuelle du 3 décembre 2026.",
+      "checkedAt": "2026-12-03T21:31:03.000Z",
+      "observedLive": false,
+      "score": "2-1"
     },
     "recCal20261203L94040": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé, fiche rafraîchie",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4672905",
-      "statusBasis": "Mi-temps 0-3 ; score provisoire.",
-      "checkedAt": "2026-12-03T20:35:50.000Z",
-      "observedLive": true
+      "statusBasis": "Full time sur fiche individuelle du 3 décembre 2026.",
+      "checkedAt": "2026-12-03T21:31:03.000Z",
+      "observedLive": false,
+      "score": "0-3"
     },
     "recCal20261203L93931": {
       "status": "En cours",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4665468",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "25e minute 1-1 ; score provisoire.",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "70e minute, 4-2 ; score provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z"
     },
     "recCal20261203P77107430": {
       "status": "En cours",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4673367",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "Direct affiché, 28e minute 0-0 sur tableau associé ; score provisoire.",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "73e minute, 0-1 ; score provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z"
     },
     "recCal20261203P74317748": {
       "status": "En cours",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4639283",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "20e minute 1-0 sur fiche, 28e minute 1-1 sur tableau associé ; score provisoire.",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "69e minute, 2-1 ; score provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z"
     },
     "recCal20261203P77107436": {
       "status": "En cours",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4673370",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "7e minute 0-0 sur fiche, 25e minute sur tableau associé ; score provisoire.",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "69e minute, 0-2 ; score provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z"
     },
     "recCal20261203P77107422": {
       "status": "En cours",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4673368",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "27e minute 1-0 sur tableau associé ; score provisoire.",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "71e minute, 4-0 ; score provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z"
     },
     "recCal20261203P77107404": {
       "status": "En cours",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4673369",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "27e minute 0-0 sur tableau associé ; score provisoire.",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "71e minute, 0-3 ; score provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z"
     },
     "recCal20261203P72221454": {
       "status": "En cours",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4558573",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "28e minute 0-1 sur tableau associé ; score provisoire.",
+      "provider": "All Football — direct confirmé, fiche rafraîchie",
+      "statusBasis": "71e minute, 1-1 ; score provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-03T20:35:50.000Z"
+      "checkedAt": "2026-12-03T21:31:03.000Z"
     }
   }
 }
