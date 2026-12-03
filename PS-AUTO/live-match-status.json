@@ -13177,6 +13177,14 @@
       "rescheduledKickoff": "2026-12-03T19:30:00.000Z",
       "kickoff": "2026-12-03T19:30:00.000Z",
       "checkedAt": "2026-12-03T04:38:52.000Z"
+    },
+    "recCal20261203P77155364": {
+      "status": "En cours",
+      "provider": "TennisTemple — direct observé, point par point",
+      "checkedAt": "2026-12-03T10:30:34.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://en.tennistemple.com/match/podrez-falkowska-angers-2026/9572296/stats",
+      "statusBasis": "1er set 4-1, points 15-30, 23 minutes de jeu ; score provisoire non final."
     }
   }
 }
