@@ -13141,20 +13141,29 @@
       "score": "1-1"
     },
     "recCal20261203P77287398": {
-      "status": "En cours",
-      "provider": "All Football — fiche live",
-      "statusBasis": "0-0 à mi-temps ; kickoff fournisseur 01:40 UTC ; score provisoire uniquement",
+      "status": "Terminé",
+      "provider": "Flashscore — fiche Finished",
+      "statusBasis": "Résultat final 1-0 confirmé ; troisième manche MLS",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4673891",
-      "checkedAt": "2026-12-03T02:36:42.000Z"
+      "sourceUrl": "https://www.flashscore.mobi/match/rJVc7VIk/",
+      "checkedAt": "2026-12-03T03:39:13.000Z",
+      "score": "1-0"
     },
     "recCal20261203L93990": {
       "status": "En cours",
-      "provider": "All Football — fiche live",
-      "statusBasis": "1-0 à 35e ; score provisoire uniquement",
+      "provider": "Flashscore — fiche rafraîchie",
+      "statusBasis": "2-0 à 79e ; score provisoire uniquement",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4673917",
-      "checkedAt": "2026-12-03T02:36:42.000Z"
+      "sourceUrl": "https://www.flashscore.mobi/match/vg3oB3NG/?event=refresh_button_detail",
+      "checkedAt": "2026-12-03T03:39:13.000Z"
+    },
+    "recCal20261203P77285580": {
+      "status": "En cours",
+      "provider": "Flashscore — fiche rafraîchie",
+      "statusBasis": "1-0 à 39e ; ancienne fiche Delayed dépassée ; score provisoire uniquement",
+      "observedLive": true,
+      "sourceUrl": "https://www.flashscore.mobi/match/Yk1nIIdR/?event=refresh_button_detail",
+      "checkedAt": "2026-12-03T03:39:13.000Z"
     }
   }
 }
