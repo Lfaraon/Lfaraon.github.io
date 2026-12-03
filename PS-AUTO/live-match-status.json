@@ -13200,26 +13200,36 @@
     "recCal20261203P77155356": {
       "status": "En cours",
       "provider": "TennisTemple — direct confirmé (Firecrawl)",
-      "statusBasis": "Premier set 2-4, points 15-15, 31 min de jeu.",
+      "statusBasis": "Premier set 4-6 ; deuxième set 4-5, points 0-0, 1h27 de jeu. Score provisoire.",
       "sourceUrl": "https://en.tennistemple.com/match/dodin-hodzic-angers-2026/9572291/",
       "observedLive": true,
-      "checkedAt": "2026-12-03T13:36:00.000Z"
+      "checkedAt": "2026-12-03T14:31:19.000Z"
     },
     "recCal20261203L93443": {
       "status": "En cours",
       "provider": "All Football — direct confirmé (Firecrawl)",
-      "statusBasis": "45e minute, 0-1 provisoire ; Al Wasl identifié via lien du match.",
+      "statusBasis": "82e minute, 1-2 provisoire ; Al Wasl identifié via le lien du match.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4656920",
       "observedLive": true,
-      "checkedAt": "2026-12-03T13:36:00.000Z"
+      "checkedAt": "2026-12-03T14:31:19.000Z"
     },
     "recCal20261203L93710": {
       "status": "En cours",
       "provider": "ATSCORE — direct confirmé (Firecrawl)",
-      "statusBasis": "36e minute, 0-0 provisoire.",
+      "statusBasis": "70e minute, 0-0 provisoire.",
       "sourceUrl": "https://www.atscore.com/match/sm-match-19906229",
       "observedLive": true,
-      "checkedAt": "2026-12-03T13:36:00.000Z"
+      "checkedAt": "2026-12-03T14:31:19.000Z"
+    },
+    "recCal20261203P77431784": {
+      "status": "À venir",
+      "provider": "AiScore — nouveau créneau indicatif (compte à rebours actuel)",
+      "statusBasis": "Compte à rebours actif vers 14:40 UTC (15:40 heure suisse), aucun jeu/point ; horaire indicatif, non confirmé par le tournoi.",
+      "sourceUrl": "https://www.aiscore.com/tennis/match-falkowska-w---nahimana-s-brooks-m---hewitt-d/edq03uez4v9ueqx",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T14:31:19.000Z",
+      "kickoff": "2026-12-03T14:40:00.000Z",
+      "rescheduledKickoff": "2026-12-03T14:40:00.000Z"
     }
   }
 }
