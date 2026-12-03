@@ -13288,11 +13288,13 @@
     },
     "recCal20261203L93876": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Horaire de coup d'envoi dépassé ; direct non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-03T16:38:36.000Z"
+      "provider": "Lajfy — direct confirmé (fiche rafraîchie)",
+      "statusBasis": "9e minute, 0-1 provisoire ; fiche indique 17h30 heure locale (ancien horaire 17h00).",
+      "sourceUrl": "https://www.lajfy.com/match/index/date/2026-12-03/id/556963",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T16:40:33.000Z",
+      "kickoff": "2026-12-03T16:30:00.000Z",
+      "rescheduledKickoff": "2026-12-03T16:30:00.000Z"
     },
     "recCal20261203L93470": {
       "status": "En cours",
@@ -13304,11 +13306,45 @@
     },
     "recCal20261203L92894": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Horaire de coup d'envoi dépassé ; direct non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Soccer24 — direct confirmé (fiche rafraîchie)",
+      "statusBasis": "10e minute, 0-0 provisoire.",
+      "sourceUrl": "https://soccer24.mobi/football/bulgaria/first-league/levski-sofia-vs-ludogorets/1551112",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T16:40:33.000Z"
+    },
+    "recCal20261203P77165218": {
+      "status": "Suspendu",
+      "provider": "TennisTemple — suspension pluie (fiche rafraîchie)",
+      "statusBasis": "Début réel constaté ; 3-6, 4-4, points 40-30 avant interruption.",
+      "sourceUrl": "https://en.tennistemple.com/match/labrana-semenistaja-quito-2026/9572328/",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T16:40:33.000Z"
+    },
+    "recCal20261203P77165226": {
+      "status": "Suspendu",
+      "provider": "TennisTemple — suspension pluie (fiche rafraîchie)",
+      "statusBasis": "Début réel constaté ; 7-6, 2-1 avant interruption.",
+      "sourceUrl": "https://en.tennistemple.com/match/vogt-tona-quito-2026/9572340/",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T16:40:33.000Z"
+    },
+    "recCal20261203P77165220": {
+      "status": "Suspendu",
+      "provider": "TennisTemple — suspension pluie (fiche rafraîchie)",
+      "statusBasis": "Début réel constaté ; 6-1, 6-6 avant interruption.",
+      "sourceUrl": "https://en.tennistemple.com/match/strakhova-reasco-gonzalez-quito-2026/9572358/",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T16:40:33.000Z"
+    },
+    "recCal20261203P77165216": {
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat final confirmé (fiche et H2H rafraîchis)",
+      "statusBasis": "Deux manches complètes et résultat du jour repris en H2H ; ordre Rencheli–Cherubini.",
+      "score": "0-2",
+      "sets": "1-6, 3-6",
+      "sourceUrl": "https://en.tennistemple.com/match/rencheli-cherubini-quito-2026/9572338/",
       "observedLive": false,
-      "checkedAt": "2026-12-03T16:38:36.000Z"
+      "checkedAt": "2026-12-03T16:40:33.000Z"
     }
   }
 }
