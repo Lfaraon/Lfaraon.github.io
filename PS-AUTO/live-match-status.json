@@ -13226,30 +13226,33 @@
       "score": "1-0"
     },
     "recCal20261203P77431784": {
-      "status": "En cours",
-      "provider": "AiScore — début réel confirmé (fiche rafraîchie)",
-      "statusBasis": "Premier set 4-6 ; deuxième set 0-1, points 30-40 ; point par point disponible. Score provisoire.",
+      "status": "Terminé",
+      "provider": "AiScore — résultat final confirmé (fiche rafraîchie)",
+      "statusBasis": "Full Time ; deux sets complets.",
       "sourceUrl": "https://www.aiscore.com/tennis/match-falkowska-w---nahimana-s-brooks-m---hewitt-d/edq03uez4v9ueqx",
       "observedLive": true,
-      "checkedAt": "2026-12-03T15:30:46.000Z",
+      "checkedAt": "2026-12-03T16:38:36.000Z",
       "kickoff": "2026-12-03T14:40:00.000Z",
-      "rescheduledKickoff": "2026-12-03T14:40:00.000Z"
+      "rescheduledKickoff": "2026-12-03T14:40:00.000Z",
+      "score": "0-2",
+      "sets": "4-6, 4-6"
     },
     "recCal20261203L91041": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "Mi-temps, 0-0 provisoire.",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé (fiche rafraîchie)",
+      "statusBasis": "Full time.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599663",
       "observedLive": true,
-      "checkedAt": "2026-12-03T15:30:46.000Z"
+      "checkedAt": "2026-12-03T16:38:36.000Z",
+      "score": "1-0"
     },
     "recCal20261203L91035": {
       "status": "En cours",
       "provider": "All Football — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "45e minute, 1-0 provisoire.",
+      "statusBasis": "90e minute, 2-1 provisoire.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599664",
       "observedLive": true,
-      "checkedAt": "2026-12-03T15:30:46.000Z"
+      "checkedAt": "2026-12-03T16:38:36.000Z"
     },
     "recCal20261203P77402618": {
       "status": "Annulé",
@@ -13262,18 +13265,50 @@
     "recCal20261203L93023": {
       "status": "En cours",
       "provider": "All Football — direct confirmé (fiche rafraîchie)",
-      "statusBasis": "1re minute, 0-0 provisoire.",
+      "statusBasis": "46e minute, 2-0 provisoire.",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4656921",
       "observedLive": true,
-      "checkedAt": "2026-12-03T15:30:46.000Z"
+      "checkedAt": "2026-12-03T16:38:36.000Z"
     },
     "recCal20261203L93458": {
       "status": "En cours",
+      "provider": "All Football — direct confirmé (fiche rafraîchie)",
+      "statusBasis": "46e minute, 1-0 provisoire.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4671804",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T16:38:36.000Z"
+    },
+    "recCal20261203P77431782": {
+      "status": "En cours",
+      "provider": "AiScore — début réel confirmé (fiche rafraîchie)",
+      "statusBasis": "Premier set 3-3, points 0-30 ; suivi point par point.",
+      "sourceUrl": "https://www.aiscore.com/tennis/match-hodzic-m---liu-m-pridankina-e---salden-l/wv785ugr80wco7r",
+      "observedLive": true,
+      "checkedAt": "2026-12-03T16:38:36.000Z"
+    },
+    "recCal20261203L93876": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu 15:30 UTC, aucune preuve de report ; fiche All Football encore Not started.",
+      "statusBasis": "Horaire de coup d'envoi dépassé ; direct non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-03T15:30:46.000Z"
+      "checkedAt": "2026-12-03T16:38:36.000Z"
+    },
+    "recCal20261203L93470": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Horaire de coup d'envoi dépassé ; direct non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T16:38:36.000Z"
+    },
+    "recCal20261203L92894": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Horaire de coup d'envoi dépassé ; direct non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-03T16:38:36.000Z"
     }
   }
 }
