@@ -13150,20 +13150,32 @@
       "score": "1-0"
     },
     "recCal20261203L93990": {
-      "status": "En cours",
-      "provider": "Flashscore — fiche rafraîchie",
-      "statusBasis": "2-0 à 79e ; score provisoire uniquement",
+      "status": "Terminé",
+      "provider": "Flashscore — fiche Finished, résultat final confirmé",
+      "statusBasis": "2-1 final ; El Financiero concordant",
       "observedLive": true,
-      "sourceUrl": "https://www.flashscore.mobi/match/vg3oB3NG/?event=refresh_button_detail",
-      "checkedAt": "2026-12-03T03:39:13.000Z"
+      "sourceUrl": "https://www.flashscore.mobi/match/vg3oB3NG/",
+      "checkedAt": "2026-12-03T04:38:52.000Z",
+      "score": "2-1"
     },
     "recCal20261203P77285580": {
       "status": "En cours",
-      "provider": "Flashscore — fiche rafraîchie",
-      "statusBasis": "1-0 à 39e ; ancienne fiche Delayed dépassée ; score provisoire uniquement",
+      "provider": "Flashscore — fiche deuxième mi-temps",
+      "statusBasis": "2-1 à 60e ; score provisoire uniquement",
       "observedLive": true,
-      "sourceUrl": "https://www.flashscore.mobi/match/Yk1nIIdR/?event=refresh_button_detail",
-      "checkedAt": "2026-12-03T03:39:13.000Z"
+      "sourceUrl": "https://www.flashscore.mobi/match/Yk1nIIdR/",
+      "checkedAt": "2026-12-03T04:38:52.000Z"
+    },
+    "recCal20261203P77155368": {
+      "status": "À venir",
+      "provider": "Programme officiel Open Angers Loire — créneau indicatif Flashscore/Beyond100",
+      "statusBasis": "Dernier match après Burel–Zavatska (pas avant 19h) ; 20h30 suisse estimé, suivi de court",
+      "observedLive": false,
+      "sourceUrl": "https://www.openangersloire.com/burel-et-jacquemot-en-night-session-dodin-marche-de-noel-le-pitch-open-de-la-jeunesse-le-programme-de-jeudi-a-lopen-angers-loire-trelaze/",
+      "scheduledKickoff": "2026-12-03T09:00:00.000Z",
+      "rescheduledKickoff": "2026-12-03T19:30:00.000Z",
+      "kickoff": "2026-12-03T19:30:00.000Z",
+      "checkedAt": "2026-12-03T04:38:52.000Z"
     }
   }
 }
