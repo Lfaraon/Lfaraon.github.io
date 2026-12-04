@@ -13798,19 +13798,19 @@
     },
     "recCal20261204L92205": {
       "status": "En cours",
-      "provider": "Reddit Soccer Scoreboard — direct automatisé",
-      "sourceUrl": "https://www.reddit.com/r/fcsteauabucuresti/comments/1ycmf6a/match_thread_fc_farul_constanta_vs_fotbal_club/",
-      "statusBasis": "Événements jusqu’à la 26e minute, 0-0 provisoire.",
+      "provider": "iAMsport — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://iamsport.ro/fotbal/superliga/farul-constanta-fcsb-0-0-acum-pe-iamsport-ro-marinarii-spera-sa-castige-dupa-excluderea-lui-alibec-din-lot-id63302.html",
+      "statusBasis": "événements de jeu jusqu'à la 79e, 0-2; score provisoire non enregistré.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T18:33:34.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72531706": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi 18:00 UTC dépassé, horaire confirmé par Liga Portugal, direct non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-04T18:33:34.000Z"
+      "provider": "iNDi365 Sports — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://indi365sports.com/match/football/16472634/leixoes-sc-vs-feirense/",
+      "statusBasis": "première mi-temps affichée, 0-0; chronomètre possiblement retardé; score provisoire non enregistré.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P67015504": {
       "status": "En cours",
@@ -13822,11 +13822,11 @@
     },
     "recCal20261204P72680328": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi 18:00 UTC dépassé, horaire DFB confirmé, direct non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-04T18:33:34.000Z"
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/msv-duisburg-sv-waldhof-mannheim-2026-12-04",
+      "statusBasis": "87e minute, 2-1; score provisoire non enregistré.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93091": {
       "status": "En cours",
@@ -13838,26 +13838,26 @@
     },
     "recCal20261204P72037474": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "Sofascore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.sofascore.com/football/match/clermont-foot-metz/bIsFI",
+      "statusBasis": "40:55, 0-1; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72037476": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/dijon-sochaux-2026-12-04",
+      "statusBasis": "44e minute, 0-0; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72037470": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/annecy-fc-stade-lavallois-2026-12-04",
+      "statusBasis": "44e minute, 1-1; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72037480": {
@@ -13870,10 +13870,10 @@
     },
     "recCal20261204P72044872": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "Flashscore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.flashscore.com/match/football/helmond-sport-SQGBcMU5/jong-utrecht-2J6mntb0/?mid=0Ccj0Kbl",
+      "statusBasis": "41:34, 1-0; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93272": {
@@ -13902,10 +13902,10 @@
     },
     "recCal20261204P72044876": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "Sofascore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.sofascore.com/football/match/mvv-maastricht-fc-dordrecht/yjbsBjb",
+      "statusBasis": "39:16, 0-2; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93271": {
@@ -13918,10 +13918,10 @@
     },
     "recCal20261204P72044878": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "ATSCORE — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.atscore.com/match/sm-match-19715843",
+      "statusBasis": "événements de buts, 2-0; aucune fin confirmée; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72041298": {
@@ -13934,18 +13934,18 @@
     },
     "recCal20261204P72044880": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "ATSCORE — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.atscore.com/match/sm-match-19715842",
+      "statusBasis": "39e minute, 1-0; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72037472": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/us-boulogne-cote-dopale-pau-fc-2026-12-04",
+      "statusBasis": "44e minute, 2-2; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72044882": {
