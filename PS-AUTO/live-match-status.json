@@ -13891,11 +13891,12 @@
     },
     "recCal20261204P72044872": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Plus de 120 minutes après le kickoff. Flashscore et Scores by Paul affichent des états antérieurs, pas de fin confirmée. Score non vérifié.",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-helmondsport-vs-jongfcutrecht",
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T21:30:59.000Z"
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "score": "3-1"
     },
     "recCal20261204L93272": {
       "status": "Terminé",
@@ -13944,11 +13945,12 @@
     },
     "recCal20261204P72044878": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Plus de 120 minutes après le kickoff. ATSCORE inaccessible ; AZ affiche un liveblog antérieur, sans fin confirmée. Score non vérifié.",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-jongaz-vs-rkcwaalwijk",
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T21:30:59.000Z"
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "score": "4-0"
     },
     "recCal20261204P72041298": {
       "status": "Terminé",
@@ -13961,11 +13963,12 @@
     },
     "recCal20261204P72044880": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Plus de 120 minutes après le kickoff. ATSCORE et OrcaScore inaccessibles ; Scores24 ne fournit pas le résultat. Score non vérifié.",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-almerecity-vs-toposs",
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T21:30:59.000Z"
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "score": "2-0"
     },
     "recCal20261204P72037472": {
       "status": "Terminé",
@@ -13977,12 +13980,13 @@
       "score": "4-3"
     },
     "recCal20261204P72044882": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/vitesse-vvv-venlo-2026-12-04",
-      "statusBasis": "Reprise après interruption : 2-3 à la 89e, but à la 86e ; score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T21:30:59.000Z"
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-vitesse-vs-vvvvenlo",
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "score": "2-3"
     },
     "recCal20261204L93071": {
       "status": "Terminé",
@@ -14042,76 +14046,83 @@
       "score": "0-2"
     },
     "recCal20261204P71945446": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/bologna-as-roma-2026-12-04",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "0-0, événements de remplacement jusqu'à la 30e. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-asroma-vs-bologna",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "score": "1-0"
     },
     "recCal20261204L93829": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://www.skysports.com/football/connahs-quay-nomads-vs-holywell-town/564069",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "2-0, buts aux 15e et 17e. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Plus de 120 minutes après le kickoff. Sky Sports (événements jusqu'à 74e), LiveScore et OffsideScores : aucune fin confirmée. Score non vérifié."
     },
     "recCal20261204P72036342": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/toulouse-paris-saint-germain-2026-12-04",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "0-2, buts aux 15e et 30e. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-parissaintgermain-vs-toulouse",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "score": "0-2"
     },
     "recCal20261204P72740886": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://www.skysports.com/football/wealdstone-vs-woking/566591",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "0-1, but à la 4e et carton. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-wealdstone-vs-woking",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "score": "2-1"
     },
     "recCal20261204P76511446": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/wycombe-wanderers-milton-keynes-dons-2026-12-04",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "0-1 à la 34e, but à la 7e. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-miltonkeynesdons-vs-wycombewanderers",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "score": "0-2"
     },
     "recCal20261204P72478746": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/deportivo-alaves-espanyol-2026-12-04",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "1-0 à la 20e, but à la 11e. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261206-alav%C3%A9s-vs-espanyol",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "score": "2-2"
     },
     "recCal20261204P72340120": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/sheffield-united-west-ham-united-2026-12-04",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "1-0 à 19:38, but à la 12e. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-sheffieldunited-vs-westhamunited",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "score": "1-1"
     },
     "recCal20261204L94304": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/royale-union-saint-gilloise-kvc-westerlo-2026-12-04",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "0-0 à la 19e, chronomètre actif. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Plus de 120 minutes après le kickoff. Playmakerstats et SoccerYes : mi-temps ; FlashSport : 37e ; aucune fin ni prolongation confirmée. Score non vérifié."
     },
     "recCal20261204P72531052": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/sporting-cp-cs-maritimo-2026-12-04",
-      "checkedAt": "2026-12-04T20:19:43.000Z",
-      "observedLive": true,
-      "statusBasis": "0-0 à 02:24, chronomètre actif. Score provisoire non enregistré."
+      "status": "Terminé",
+      "provider": "eyescores — fiche détaillée, résultat final confirmé",
+      "sourceUrl": "https://eyescores.com/match/football-20261204-maritimo-vs-sportingcp",
+      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "observedLive": false,
+      "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
+      "score": "3-2"
     }
   }
 }
