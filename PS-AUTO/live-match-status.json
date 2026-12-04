@@ -13577,12 +13577,13 @@
       "score": "1-1"
     },
     "recCal20261204L93551": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche du match, deuxième mi-temps",
-      "statusBasis": "Direct observé : 74:39, 0-1 provisoire, Willie 69e, événement à 74e. Résultat final non établi.",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche du match actualisée, FT confirmé",
+      "statusBasis": "Finalizado / FT 1-1, journée 28 du 4 décembre 2026 à 00:00 UTC ; Ramallo 86e, Willie 69e. Score dans l’ordre domicile–extérieur, également confirmé par Academia de Apuestas Latam.",
       "sourceUrl": "https://www.sofascore.com/es/football/match/club-independiente-petrolero-club-aurora/oznsAjZc",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T01:40:10.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-04T02:30:38.000Z",
+      "score": "1-1"
     }
   }
 }
