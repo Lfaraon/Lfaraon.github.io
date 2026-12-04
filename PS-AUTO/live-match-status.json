@@ -13974,12 +13974,16 @@
       "checkedAt": "2026-12-04T20:19:43.000Z"
     },
     "recCal20261204L93071": {
-      "status": "En cours",
-      "provider": "DirettaGol — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://direttagol.it/partite/challenge-league/2026-2027/stade-nyonnais-kriens",
-      "statusBasis": "3-1 affiché, progression depuis 2-0, sans chronomètre ni événements détaillés. Score provisoire non enregistré.",
+      "status": "Terminé",
+      "provider": "ScoreMondo — résultat final confirmé",
+      "sourceUrl": "https://scoremondo.com/fr/match/stade-nyonnais-kriens-31705129",
+      "statusBasis": "Match de Challenge League du 4 décembre (20:15), statut Fin, score final 3-3 après le temps réglementaire.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "checkedAt": "2026-12-04T21:12:24.117Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "regulationScoreSourceUrl": "https://scoremondo.com/fr/match/stade-nyonnais-kriens-31705129",
+      "regulationScoreCheckedAt": "2026-12-04T21:12:24.117Z"
     },
     "recCal20261204P72513346": {
       "status": "En cours",
