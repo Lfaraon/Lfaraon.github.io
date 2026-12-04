@@ -13604,6 +13604,22 @@
       "sourceUrl": "https://www.openangersloire.com/zhang-et-kartal-en-attendant-burel-et-jacquemot-pour-les-quarts-de-finale-la-paire-francaise-iliev-lim-en-double-le-programme-de-vendredi-a-lopen-angers-loire-trelaze/",
       "statusBasis": "Le tournoi annonce explicitement Iliev/Lim contre Ciric Bagaric/Moratelli sur le court central à 12h00 heure suisse (11h00 UTC), au lieu de 11h00 dans le calendrier initial. Match à venir ; aucun début observé.",
       "observedLive": false
+    },
+    "recCal20261204L93833": {
+      "status": "En cours",
+      "checkedAt": "2026-12-04T09:35:35.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 09:30 UTC, heure passée ; aucun direct ni score final vérifié."
+    },
+    "recCal20261204L93604": {
+      "status": "En cours",
+      "checkedAt": "2026-12-04T09:35:35.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 09:30 UTC, heure passée ; aucun direct ni score final vérifié."
     }
   }
 }
