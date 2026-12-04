@@ -13586,12 +13586,13 @@
       "score": "1-1"
     },
     "recCal20261204L93965": {
-      "status": "En cours",
-      "checkedAt": "2026-12-04T04:31:03.000Z",
-      "provider": "Sofascore — fiche individuelle actualisée sans cache, direct confirmé",
+      "status": "Terminé",
+      "checkedAt": "2026-12-04T05:38:39.000Z",
+      "provider": "Sofascore — fiche individuelle, résultat final FT confirmé",
       "sourceUrl": "https://www.sofascore.com/es-la/football/match/cd-guadalajara-cf-monterrey/HNsNN",
-      "statusBasis": "62:47, 0-0 provisoire en deuxième mi-temps ; remplacement à la 61e et commentaire à la 63e. Aucun score final.",
-      "observedLive": true
+      "statusBasis": "4 décembre 2026, 03:00 UTC, demi-finale aller Liga MX : Terminado, FT 0-0, événements jusqu'à 90+5. Score final vérifié dans l'ordre domicile–extérieur.",
+      "observedLive": true,
+      "score": "0-0"
     }
   }
 }
