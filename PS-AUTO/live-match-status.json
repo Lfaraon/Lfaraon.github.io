@@ -13631,6 +13631,38 @@
       "sourceUrl": "https://www.fotmob.com/matches/slavia-sofia-vs-botev-vratsa/908cgbt",
       "statusBasis": "Full time ; score final dans l’ordre domicile–extérieur.",
       "score": "0-1"
+    },
+    "recCal20261204L91040": {
+      "status": "En cours",
+      "provider": "Sofascore — direct confirmé",
+      "sourceUrl": "https://www.sofascore.com/football/match/neom-sc-al-kholood/ZIhcsGmme",
+      "statusBasis": "Chronomètre 28:55, événement à 28 min, score provisoire 0-0 ; observedLive=true.",
+      "checkedAt": "2026-12-04T13:31:18.000Z",
+      "observedLive": true
+    },
+    "recCal20261204L93247": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/ajman-vs-dubai-united/50006860-50098929",
+      "statusBasis": "39e minute, score provisoire 1-1 ; observedLive=true.",
+      "checkedAt": "2026-12-04T13:31:18.000Z",
+      "observedLive": true
+    },
+    "recCal20261204L91037": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/al-ittihad-vs-al-khaleej/1zs124yc",
+      "statusBasis": "20:41, buts 10e et 15e minutes, score provisoire 1-1 ; observedLive=true.",
+      "checkedAt": "2026-12-04T13:31:18.000Z",
+      "observedLive": true
+    },
+    "recCal20261204L93698": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/al-gharafa-vs-al-shahaniya/2v9elw9u",
+      "statusBasis": "16:41, but 3e minute, score provisoire 0-1 ; observedLive=true.",
+      "checkedAt": "2026-12-04T13:31:18.000Z",
+      "observedLive": true
     }
   }
 }
