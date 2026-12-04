@@ -13725,68 +13725,70 @@
       "score": "0-1"
     },
     "recCal20261204L94306": {
-      "status": "En cours",
-      "provider": "Soccer24 — direct confirmé",
-      "sourceUrl": "https://soccer24.mobi/football/algeria/ligue-1/es-setif-vs-js-el-biar/1611469",
-      "statusBasis": "45e minute, 0-0 provisoire.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T16:45:00.000Z; 172 minutes écoulées. Fin présumée, score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L94419": {
-      "status": "En cours",
-      "provider": "OKScores — direct confirmé",
-      "sourceUrl": "https://okscores.com/en/match/mb-rouisset-vs-cs-constantine/107711",
-      "statusBasis": "43e minute, 0-1 provisoire, but à la 31e.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T16:45:00.000Z; 172 minutes écoulées. Fin présumée, score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93070": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4581390",
-      "statusBasis": "29e minute, 2-0 provisoire.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:00:00.000Z; 157 minutes écoulées. Fin présumée, score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93068": {
-      "status": "En cours",
-      "provider": "TVP Sport — direct confirmé",
-      "sourceUrl": "https://sport.tvp.pl/96869319/wieczysta-krakow-korona-kielce-na-zywo-relacja-online-dzisiaj-z-meczu-pko-bp-ekstraklasy-4122026",
-      "statusBasis": "Chronomètre 31:37 et événements de jeu; affichages du score provisoire divergents.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:00:00.000Z; 157 minutes écoulées. Fin présumée, score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L91039": {
-      "status": "En cours",
-      "provider": "Zerozero — début réel confirmé",
-      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-12-04-al-nassr-al-qadisiyah/12349113",
-      "statusBasis": "Fiche avec coup d’envoi et statistiques à la 5e minute, observation ancienne; score actuel non confirmé.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T18:33:34.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:30:00.000Z; 127 minutes écoulées. Fin présumée, score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72514028": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu 17:30 UTC dépassé, horaire DFB confirmé, direct non confirmé.",
+      "status": "Terminé",
+      "provider": "Welt (dpa) — résultat définitif",
+      "sourceUrl": "https://www.welt.de/article6b1314a65dd56e60f2c8dbb5",
+      "statusBasis": "Résultat final explicitement rapporté par la presse sportive.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "0-0"
     },
     "recCal20261204P72514030": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu 17:30 UTC dépassé, horaire DFB confirmé, direct non confirmé.",
+      "status": "Terminé",
+      "provider": "Welt (dpa) — résultat définitif",
+      "sourceUrl": "https://www.welt.de/regionales/berlin/article6b13160e5dd56e60f2c8dbc9/cottbus-gewinnt-aufsteigerduell-gegen-osnabrueck.html",
+      "statusBasis": "Résultat final explicitement rapporté par la presse sportive.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "2-1"
     },
     "recCal20261204L93264": {
-      "status": "En cours",
-      "provider": "Soccer24 — direct confirmé",
-      "sourceUrl": "https://soccer24.mobi/football/south-africa/premier-soccer-league/marumo-gallants-vs-chippa-united/1600385",
-      "statusBasis": "1re minute, 0-0 provisoire.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:30:00.000Z; 127 minutes écoulées. Fin présumée, score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L92205": {
       "status": "En cours",
@@ -13827,6 +13829,174 @@
       "statusBasis": "Coup d’envoi 18:30 UTC dépassé, direct non confirmé.",
       "observedLive": false,
       "checkedAt": "2026-12-04T18:33:34.000Z"
+    },
+    "recCal20261204P72037474": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72037476": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72037470": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72037480": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72044872": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204L93272": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204L93105": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72037482": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72044876": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204L93271": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72044878": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72041298": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72044880": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72037472": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72044882": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204L93071": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:15:00.000Z; 22 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P72513346": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204L94258": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204L93275": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P73093196": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
+    },
+    "recCal20261204P76511440": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     }
   }
 }
