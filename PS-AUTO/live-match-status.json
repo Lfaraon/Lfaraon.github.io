@@ -13671,44 +13671,54 @@
       "score": "3-2"
     },
     "recCal20261204L93472": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4560986",
-      "statusBasis": "72e minute, 0-0 provisoire, fiche datée du 4 décembre 14:00 UTC ; divergence avec annonce NZS du 3 décembre levée par le direct.",
+      "statusBasis": "Fiche rafraîchie sans cache : Full time, 0-1.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T15:31:16.000Z"
+      "checkedAt": "2026-12-04T16:38:07.000Z",
+      "score": "0-1"
     },
     "recCal20261204L94418": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "15:30 suisse selon calendrier et Foot Mercato / Soccer24 ; FotMob rafraîchi indique 15:15 sans chronomètre. Aucun direct observé.",
+      "status": "Terminé",
+      "provider": "Flashscore — résultat final confirmé",
+      "sourceUrl": "https://www.flashscore.ua/match/soccer/biskra-pMubgZIP/khenchela-lYuJtBj9/?mid=nmGweeu9",
+      "statusBasis": "Fiche rafraîchie sans cache : Завершено (terminé), 0-0.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T14:38:23.000Z"
+      "checkedAt": "2026-12-04T16:38:07.000Z",
+      "score": "0-0"
     },
     "recCal20261204L91042": {
       "status": "En cours",
       "provider": "All Football — direct confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599657",
-      "statusBasis": "11e minute, 0-0 provisoire.",
+      "statusBasis": "59e minute, 2-0 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T15:31:16.000Z"
+      "checkedAt": "2026-12-04T16:38:07.000Z"
     },
     "recCal20261204L93254": {
       "status": "En cours",
       "provider": "All Football — direct confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4656923",
-      "statusBasis": "5e minute, 0-0 provisoire.",
+      "statusBasis": "51e minute, 0-1 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T15:31:16.000Z"
+      "checkedAt": "2026-12-04T16:38:07.000Z"
     },
     "recCal20261204L94117": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu 16:30 suisse ; All Football encore Not started, aucun nouveau créneau ni direct confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-04T15:31:16.000Z"
+      "provider": "Yalla Match — direct confirmé",
+      "sourceUrl": "https://yalla-match.live/en/match/al-sailiya-vs-al-duhail-4894480/",
+      "statusBasis": "Événements à 46e minute, 1-2 à la mi-temps, deuxième période débutée.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T16:38:07.000Z"
+    },
+    "recCal20261204L93104": {
+      "status": "En cours",
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/pardubice-vs-slavia-prague/uxpr8",
+      "statusBasis": "Commentaire à la 38e minute, 0-1 provisoire (but à la 18e).",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T16:38:07.000Z"
     }
   }
 }
