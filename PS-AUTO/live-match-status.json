@@ -13607,19 +13607,27 @@
     },
     "recCal20261204L93833": {
       "status": "En cours",
-      "checkedAt": "2026-12-04T09:35:35.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 09:30 UTC, heure passée ; aucun direct ni score final vérifié."
+      "checkedAt": "2026-12-04T10:39:21.000Z",
+      "observedLive": true,
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/dila-gori-vs-spaeri/barocowc",
+      "statusBasis": "Direct confirmé : 1-1 à 46:51, buts à 15e et 38e ; score provisoire."
     },
     "recCal20261204L93604": {
       "status": "En cours",
-      "checkedAt": "2026-12-04T09:35:35.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 09:30 UTC, heure passée ; aucun direct ni score final vérifié."
+      "checkedAt": "2026-12-04T10:39:21.000Z",
+      "observedLive": true,
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/fc-tokyo-vs-kawasaki-frontale/y3wag",
+      "statusBasis": "Direct confirmé : 1-0 à la mi-temps, but à 45e ; score provisoire."
+    },
+    "recCal20261204L93089": {
+      "status": "En cours",
+      "checkedAt": "2026-12-04T10:39:21.000Z",
+      "observedLive": true,
+      "provider": "FotMob — direct confirmé",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/slavia-sofia-vs-botev-vratsa/908cgbt",
+      "statusBasis": "Direct confirmé : 0-0 à 4:14 ; score provisoire."
     }
   }
 }
