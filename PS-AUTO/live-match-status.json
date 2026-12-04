@@ -13607,11 +13607,12 @@
     },
     "recCal20261204L93833": {
       "status": "Terminé",
-      "checkedAt": "2026-12-04T11:30:09.000Z",
+      "checkedAt": "2026-12-04T12:33:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "+120 min ; dernière fiche FotMob : 2-2 et carton à 90e, sans fin explicite ni direct actuel confirmé ; score final non vérifié."
+      "provider": "FotMob — résultat final confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/dila-gori-vs-spaeri/barocowc",
+      "statusBasis": "Full time ; score final dans l’ordre domicile–extérieur.",
+      "score": "2-2"
     },
     "recCal20261204L93604": {
       "status": "Terminé",
@@ -13623,12 +13624,13 @@
       "score": "1-0"
     },
     "recCal20261204L93089": {
-      "status": "En cours",
-      "checkedAt": "2026-12-04T11:30:09.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-04T12:33:23.000Z",
       "observedLive": true,
-      "provider": "FotMob — direct confirmé",
-      "sourceUrl": "https://www.fotmob.com/en-GB/matches/slavia-sofia-vs-botev-vratsa/908cgbt",
-      "statusBasis": "0-0 à 34:19, statistiques de match ; score provisoire."
+      "provider": "FotMob — résultat final confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/slavia-sofia-vs-botev-vratsa/908cgbt",
+      "statusBasis": "Full time ; score final dans l’ordre domicile–extérieur.",
+      "score": "0-1"
     }
   }
 }
