@@ -13595,39 +13595,40 @@
       "score": "0-0"
     },
     "recCal20261204P77431786": {
-      "status": "À venir",
+      "status": "En cours",
       "scheduledKickoff": "2026-12-04T10:00:00.000Z",
       "rescheduledKickoff": "2026-12-04T11:00:00.000Z",
       "kickoff": "2026-12-04T11:00:00.000Z",
-      "checkedAt": "2026-12-04T05:38:39.000Z",
-      "provider": "Open Angers Loire — programme officiel du vendredi 4 décembre",
-      "sourceUrl": "https://www.openangersloire.com/zhang-et-kartal-en-attendant-burel-et-jacquemot-pour-les-quarts-de-finale-la-paire-francaise-iliev-lim-en-double-le-programme-de-vendredi-a-lopen-angers-loire-trelaze/",
-      "statusBasis": "Le tournoi annonce explicitement Iliev/Lim contre Ciric Bagaric/Moratelli sur le court central à 12h00 heure suisse (11h00 UTC), au lieu de 11h00 dans le calendrier initial. Match à venir ; aucun début observé.",
-      "observedLive": false
+      "checkedAt": "2026-12-04T11:30:09.000Z",
+      "provider": "LiveTennis.it — direct point par point",
+      "sourceUrl": "https://www.livetennis.it/post/477058/wta-125-angers-e-quito-i-risultati-completi-con-il-dettaglio-dei-quarti-di-finale-live-2/",
+      "statusBasis": "Premier set 2-3, jeux et points détaillés, service affiché ; score provisoire.",
+      "observedLive": true
     },
     "recCal20261204L93833": {
-      "status": "En cours",
-      "checkedAt": "2026-12-04T10:39:21.000Z",
-      "observedLive": true,
-      "provider": "FotMob — direct confirmé",
-      "sourceUrl": "https://www.fotmob.com/matches/dila-gori-vs-spaeri/barocowc",
-      "statusBasis": "Direct confirmé : 1-1 à 46:51, buts à 15e et 38e ; score provisoire."
+      "status": "Terminé",
+      "checkedAt": "2026-12-04T11:30:09.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "+120 min ; dernière fiche FotMob : 2-2 et carton à 90e, sans fin explicite ni direct actuel confirmé ; score final non vérifié."
     },
     "recCal20261204L93604": {
-      "status": "En cours",
-      "checkedAt": "2026-12-04T10:39:21.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-04T11:30:09.000Z",
       "observedLive": true,
-      "provider": "FotMob — direct confirmé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/fc-tokyo-vs-kawasaki-frontale/y3wag",
-      "statusBasis": "Direct confirmé : 1-0 à la mi-temps, but à 45e ; score provisoire."
+      "statusBasis": "Full time 1-0, Nagakura 45e.",
+      "score": "1-0"
     },
     "recCal20261204L93089": {
       "status": "En cours",
-      "checkedAt": "2026-12-04T10:39:21.000Z",
+      "checkedAt": "2026-12-04T11:30:09.000Z",
       "observedLive": true,
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/slavia-sofia-vs-botev-vratsa/908cgbt",
-      "statusBasis": "Direct confirmé : 0-0 à 4:14 ; score provisoire."
+      "statusBasis": "0-0 à 34:19, statistiques de match ; score provisoire."
     }
   }
 }
