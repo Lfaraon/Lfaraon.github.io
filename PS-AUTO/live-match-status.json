@@ -13689,36 +13689,103 @@
       "score": "0-0"
     },
     "recCal20261204L91042": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599657",
-      "statusBasis": "59e minute, 2-0 provisoire.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T16:38:07.000Z"
+      "statusBasis": "Full time 2-1, fiche rafraîchie.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T17:30:21.000Z",
+      "score": "2-1"
     },
     "recCal20261204L93254": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4656923",
-      "statusBasis": "51e minute, 0-1 provisoire.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T16:38:07.000Z"
+      "statusBasis": "Full time 0-1, fiche rafraîchie.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T17:30:21.000Z",
+      "score": "0-1"
     },
     "recCal20261204L94117": {
-      "status": "En cours",
-      "provider": "Yalla Match — direct confirmé",
+      "status": "Terminé",
+      "provider": "Yalla Match — résultat final confirmé",
       "sourceUrl": "https://yalla-match.live/en/match/al-sailiya-vs-al-duhail-4894480/",
-      "statusBasis": "Événements à 46e minute, 1-2 à la mi-temps, deuxième période débutée.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T16:38:07.000Z"
+      "statusBasis": "Événement Full time 1-2 et compte rendu final.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T17:30:21.000Z",
+      "score": "1-2"
     },
     "recCal20261204L93104": {
       "status": "En cours",
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/pardubice-vs-slavia-prague/uxpr8",
-      "statusBasis": "Commentaire à la 38e minute, 0-1 provisoire (but à la 18e).",
+      "statusBasis": "Commentaire à la 68e minute, 0-1 provisoire.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T16:38:07.000Z"
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204L94306": {
+      "status": "En cours",
+      "provider": "Soccer24 — direct confirmé",
+      "sourceUrl": "https://soccer24.mobi/football/algeria/ligue-1/es-setif-vs-js-el-biar/1611469",
+      "statusBasis": "45e minute, 0-0 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204L94419": {
+      "status": "En cours",
+      "provider": "OKScores — direct confirmé",
+      "sourceUrl": "https://okscores.com/en/match/mb-rouisset-vs-cs-constantine/107711",
+      "statusBasis": "43e minute, 0-1 provisoire, but à la 31e.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204L93070": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4581390",
+      "statusBasis": "29e minute, 2-0 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204L93068": {
+      "status": "En cours",
+      "provider": "TVP Sport — direct confirmé",
+      "sourceUrl": "https://sport.tvp.pl/96869319/wieczysta-krakow-korona-kielce-na-zywo-relacja-online-dzisiaj-z-meczu-pko-bp-ekstraklasy-4122026",
+      "statusBasis": "Chronomètre 31:37 et événements de jeu; affichages du score provisoire divergents.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204L91039": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu 17:30 UTC dépassé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204P72514028": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu 17:30 UTC dépassé, horaire DFB confirmé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204P72514030": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu 17:30 UTC dépassé, horaire DFB confirmé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204L93264": {
+      "status": "En cours",
+      "provider": "Soccer24 — direct confirmé",
+      "sourceUrl": "https://soccer24.mobi/football/south-africa/premier-soccer-league/marumo-gallants-vs-chippa-united/1600385",
+      "statusBasis": "1re minute, 0-0 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T17:30:21.000Z"
     }
   }
 }
