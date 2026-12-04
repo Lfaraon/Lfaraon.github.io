@@ -13569,11 +13569,19 @@
     },
     "recCal20261204L93542": {
       "status": "En cours",
-      "provider": "Sofascore — fiche dynamique rafraîchie, première mi-temps",
-      "statusBasis": "Direct observé : 35:41, 0-0 provisoire et événements du match ; résultat final non établi.",
+      "provider": "Sofascore — fiche dynamique rafraîchie, deuxième mi-temps",
+      "statusBasis": "Direct observé : 75:50, 1-1 provisoire, buts à 45e et 53e et remplacements à 75e ; résultat final non établi.",
       "sourceUrl": "https://www.sofascore.com/es-la/football/match/liverpool-uy-club-atletico-penarol/CobsEMc",
       "observedLive": true,
-      "checkedAt": "2026-12-03T23:35:41.000Z"
+      "checkedAt": "2026-12-04T00:33:32.000Z"
+    },
+    "recCal20261204L93551": {
+      "status": "En cours",
+      "provider": "Sofascore — fiche dynamique rafraîchie, première mi-temps",
+      "statusBasis": "Fiche du bon match : première mi-temps, 0-0 provisoire, compteur 00:04 ; possible retard de démarrage ou du flux par rapport au calendrier ; résultat final non établi.",
+      "sourceUrl": "https://www.sofascore.com/es/football/match/club-independiente-petrolero-club-aurora/oznsAjZc",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T00:33:32.000Z"
     }
   }
 }
