@@ -13635,36 +13635,53 @@
       "score": "0-1"
     },
     "recCal20261204L91040": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé",
-      "sourceUrl": "https://www.sofascore.com/football/match/neom-sc-al-kholood/ZIhcsGmme",
-      "statusBasis": "Chronomètre 28:55, événement à 28 min, score provisoire 0-0 ; observedLive=true.",
-      "checkedAt": "2026-12-04T13:31:18.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé (fiche rafraîchie)",
+      "sourceUrl": "https://www.fotmob.com/matches/al-kholood-vs-neom-sc/1uacbox7n",
+      "statusBasis": "FT 1-3 ; métadonnées stage=finished. La fiche indexée affichait encore 87:14.",
+      "checkedAt": "2026-12-04T14:38:23.000Z",
+      "observedLive": true,
+      "score": "1-3"
     },
     "recCal20261204L93247": {
       "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/ajman-vs-dubai-united/50006860-50098929",
-      "statusBasis": "39e minute, score provisoire 1-1 ; observedLive=true.",
-      "checkedAt": "2026-12-04T13:31:18.000Z",
+      "provider": "LiveSports — direct confirmé (fiche rafraîchie)",
+      "sourceUrl": "https://livesports.co/en/ajman-vs-dubai-united-2026-12-04-1643071/",
+      "statusBasis": "90+2, 1-1 provisoire ; changements à 89 et 90 minutes.",
+      "checkedAt": "2026-12-04T14:38:23.000Z",
       "observedLive": true
     },
     "recCal20261204L91037": {
       "status": "En cours",
       "provider": "FotMob — direct confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/al-ittihad-vs-al-khaleej/1zs124yc",
-      "statusBasis": "20:41, buts 10e et 15e minutes, score provisoire 1-1 ; observedLive=true.",
-      "checkedAt": "2026-12-04T13:31:18.000Z",
+      "statusBasis": "80:45, 2-2 provisoire ; but à 72 min, changements à 78 min.",
+      "checkedAt": "2026-12-04T14:38:23.000Z",
       "observedLive": true
     },
     "recCal20261204L93698": {
       "status": "En cours",
-      "provider": "FotMob — direct confirmé",
+      "provider": "FotMob — direct confirmé (fiche rafraîchie)",
       "sourceUrl": "https://www.fotmob.com/matches/al-gharafa-vs-al-shahaniya/2v9elw9u",
-      "statusBasis": "16:41, but 3e minute, score provisoire 0-1 ; observedLive=true.",
-      "checkedAt": "2026-12-04T13:31:18.000Z",
+      "statusBasis": "Dernière séquence à 60 min ; 3-1 provisoire après le but à 55 min.",
+      "checkedAt": "2026-12-04T14:38:23.000Z",
       "observedLive": true
+    },
+    "recCal20261204L93472": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "15:00 suisse selon calendrier PS-AUTO et fiche NZS précise rafraîchie ; annonce NZS du 3 décembre indique 5 décembre 15:00 et billetterie plus ancienne 4 décembre 17:30. Horaire contradictoire, report non confirmé par la fiche précise ; aucun direct observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T14:38:23.000Z"
+    },
+    "recCal20261204L94418": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "15:30 suisse selon calendrier et Foot Mercato / Soccer24 ; FotMob rafraîchi indique 15:15 sans chronomètre. Aucun direct observé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T14:38:23.000Z"
     }
   }
 }
