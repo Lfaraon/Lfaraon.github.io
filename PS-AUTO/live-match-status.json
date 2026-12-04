@@ -13568,20 +13568,21 @@
       "score": "1-1"
     },
     "recCal20261204L93542": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche dynamique rafraîchie, deuxième mi-temps",
-      "statusBasis": "Direct observé : 75:50, 1-1 provisoire, buts à 45e et 53e et remplacements à 75e ; résultat final non établi.",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche du match, FT confirmé",
+      "statusBasis": "Finale aller du 03.12.2026 (heure locale) : Terminado / FT 1-1, buts Bentancourt 45e et Arezo 53e. Résultat final vérifié dans l’ordre du calendrier.",
       "sourceUrl": "https://www.sofascore.com/es-la/football/match/liverpool-uy-club-atletico-penarol/CobsEMc",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T00:33:32.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-04T01:40:10.000Z",
+      "score": "1-1"
     },
     "recCal20261204L93551": {
       "status": "En cours",
-      "provider": "Sofascore — fiche dynamique rafraîchie, première mi-temps",
-      "statusBasis": "Fiche du bon match : première mi-temps, 0-0 provisoire, compteur 00:04 ; possible retard de démarrage ou du flux par rapport au calendrier ; résultat final non établi.",
+      "provider": "Sofascore — fiche du match, deuxième mi-temps",
+      "statusBasis": "Direct observé : 74:39, 0-1 provisoire, Willie 69e, événement à 74e. Résultat final non établi.",
       "sourceUrl": "https://www.sofascore.com/es/football/match/club-independiente-petrolero-club-aurora/oznsAjZc",
       "observedLive": true,
-      "checkedAt": "2026-12-04T00:33:32.000Z"
+      "checkedAt": "2026-12-04T01:40:10.000Z"
     }
   }
 }
