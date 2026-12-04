@@ -13854,124 +13854,135 @@
       "score": "1-6"
     },
     "recCal20261204P72037474": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/clermont-foot-metz/bIsFI",
-      "statusBasis": "0-1 à 60:08. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "0-3"
     },
     "recCal20261204P72037476": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/dijon-sochaux-2026-12-04",
-      "statusBasis": "0-0 à 61:18, deuxième mi-temps. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "0-0"
     },
     "recCal20261204P72037470": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/annecy-fc-stade-lavallois-2026-12-04",
-      "statusBasis": "2-1 à la 60e, but à la 51e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "3-3"
     },
     "recCal20261204P72037480": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/grenoble-foot-38-guingamp/eIswI",
-      "statusBasis": "1-2 à 59:59. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "1-2"
     },
     "recCal20261204P72044872": {
-      "status": "En cours",
-      "provider": "Flashscore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://www.flashscore.com/match/football/helmond-sport-SQGBcMU5/jong-utrecht-2J6mntb0/?mid=0Ccj0Kbl",
-      "statusBasis": "2-0 à 63:43, deuxième mi-temps. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Plus de 120 minutes après le kickoff. Flashscore et Scores by Paul affichent des états antérieurs, pas de fin confirmée. Score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z"
     },
     "recCal20261204L93272": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/virton-vs-gent-u23/ca44l4kh",
-      "statusBasis": "Commentaires à la 58e, coup franc et faute. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "2-3"
     },
     "recCal20261204L93105": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/mc-alger-zamalek-sc-2026-12-04",
-      "statusBasis": "0-1 à la 61e, but à la 51e. Horaire confirmé CAF. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/mc-alger-vs-zamalek/50002826-50002853",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "0-1"
     },
     "recCal20261204P72037482": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/montpellier-nantes-2026-12-04",
-      "statusBasis": "1-1 à la 61e, but à la 51e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "status": "Terminé",
+      "provider": "Tu Futbolero — résultat final confirmé",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/montpellier-nantes-ligue-2-2026-27-matchday-14",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "1-1"
     },
     "recCal20261204P72044876": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/mvv-maastricht-fc-dordrecht/yjbsBjb",
-      "statusBasis": "0-2 à 58:58. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "0-2"
     },
     "recCal20261204L93271": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/fc-liege-vs-ksc-lokeren/b30xkns",
-      "statusBasis": "Commentaires de jeu à la 56e, faute et coup franc. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "2-1"
     },
     "recCal20261204P72044878": {
-      "status": "En cours",
-      "provider": "ATSCORE — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://www.atscore.com/match/sm-match-19715843",
-      "statusBasis": "2-0 à la 59e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Plus de 120 minutes après le kickoff. ATSCORE inaccessible ; AZ affiche un liveblog antérieur, sans fin confirmée. Score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z"
     },
     "recCal20261204P72041298": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/sc-telstar-fc-groningen-2026-12-04",
-      "statusBasis": "0-1 à la 60e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "1-1"
     },
     "recCal20261204P72044880": {
-      "status": "En cours",
-      "provider": "ATSCORE — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://www.atscore.com/match/sm-match-19715842",
-      "statusBasis": "1-0 à la 58e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Plus de 120 minutes après le kickoff. ATSCORE et OrcaScore inaccessibles ; Scores24 ne fournit pas le résultat. Score non vérifié.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z"
     },
     "recCal20261204P72037472": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/us-boulogne-cote-dopale-pau-fc-2026-12-04",
-      "statusBasis": "3-3 à la 61e, but à la 49e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "status": "Terminé",
+      "provider": "Tu Futbolero — résultat final confirmé",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/boulogne-pau-ligue-2-2026-27-matchday-14",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "4-3"
     },
     "recCal20261204P72044882": {
       "status": "En cours",
       "provider": "OrcaScore — direct confirmé (fiche actualisée)",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/vitesse-vvv-venlo-2026-12-04",
-      "statusBasis": "Reprise confirmée : 0-1 à 33:28, données reçues 21 secondes auparavant. Suspension précédente levée. Score provisoire non enregistré.",
+      "statusBasis": "Reprise après interruption : 2-3 à la 89e, but à la 86e ; score provisoire non enregistré.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "checkedAt": "2026-12-04T21:30:59.000Z"
     },
     "recCal20261204L93071": {
       "status": "Terminé",
@@ -13986,44 +13997,49 @@
       "regulationScoreCheckedAt": "2026-12-04T21:12:24.117Z"
     },
     "recCal20261204P72513346": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/fc-bayern-munchen-sc-paderborn-07-2026-12-04",
-      "statusBasis": "1-0 à la mi-temps, but à la 11e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "1-0"
     },
     "recCal20261204L94258": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/club-brugge-kv-sk-beveren-2026-12-04",
-      "statusBasis": "0-0 à la mi-temps, carton à la 13e. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "1-2"
     },
     "recCal20261204L93275": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://www.sofascore.com/football/match/zaglebie-lubin-wisla-krakow/lmbsnmb",
-      "statusBasis": "1-0 à 45+02:45. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/zaglebie-lubin-wisla-krakow-2026-12-04",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "1-0"
     },
     "recCal20261204P73093196": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/pisa-sampdoria-2026-12-04",
-      "statusBasis": "0-0 à 45+02:43. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "2-0"
     },
     "recCal20261204P76511440": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "status": "Terminé",
+      "provider": "OrcaScore — résultat final confirmé",
       "sourceUrl": "https://orcascore.com/nl/wedstrijd/wimborne-town-bradford-2026-12-04",
-      "statusBasis": "0-1 à la mi-temps, but à 45+1. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T21:30:59.000Z",
+      "score": "0-2"
     },
     "recCal20261204P71945446": {
       "status": "En cours",
