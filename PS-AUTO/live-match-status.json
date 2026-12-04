@@ -13726,43 +13726,48 @@
     },
     "recCal20261204L94306": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T16:45:00.000Z; 172 minutes écoulées. Fin présumée, score non vérifié.",
+      "provider": "OKScores — résultat final confirmé (fiche actualisée)",
+      "sourceUrl": "https://okscores.com/en/match/es-setif-vs-js-el-biar/107704",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026, consultation sans cache.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T19:37:44.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "0-0"
     },
     "recCal20261204L94419": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T16:45:00.000Z; 172 minutes écoulées. Fin présumée, score non vérifié.",
+      "provider": "OKScores — résultat final confirmé (fiche actualisée)",
+      "sourceUrl": "https://okscores.com/en/match/mb-rouisset-vs-cs-constantine/107711",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026, consultation sans cache.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T19:37:44.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "0-2"
     },
     "recCal20261204L93070": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:00:00.000Z; 157 minutes écoulées. Fin présumée, score non vérifié.",
+      "provider": "Flashscore — résultat final confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.flashscore.com/match/football/galatasaray-riaqqurF/rizespor-EFRnJdkr/?mid=GleHQ9YP",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026, consultation sans cache.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T19:37:44.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "3-2"
     },
     "recCal20261204L93068": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:00:00.000Z; 157 minutes écoulées. Fin présumée, score non vérifié.",
+      "provider": "OrcaScore — résultat final confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/wieczysta-krakow-mks-korona-kielce-2026-12-04",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026, consultation sans cache.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T19:37:44.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "2-3"
     },
     "recCal20261204L91039": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:30:00.000Z; 127 minutes écoulées. Fin présumée, score non vérifié.",
+      "provider": "Flashscore — résultat final confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.flashscore.com/match/football/al-nassr-h4I89ZuE/al-qadsiah-tvQZtrTd/?mid=KU7VDHIi",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026, consultation sans cache.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T19:37:44.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "1-0"
     },
     "recCal20261204P72514028": {
       "status": "Terminé",
@@ -13784,11 +13789,12 @@
     },
     "recCal20261204L93264": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T17:30:00.000Z; 127 minutes écoulées. Fin présumée, score non vérifié.",
+      "provider": "SuperSport — résultat final confirmé (fiche actualisée)",
+      "sourceUrl": "https://supersport.com/football/match/489cf580-d315-4b11-b1ae-8c7847e5f07d",
+      "statusBasis": "Score final explicite sur la fiche du 4 décembre 2026, consultation sans cache.",
       "observedLive": false,
-      "checkedAt": "2026-12-04T19:37:44.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z",
+      "score": "1-0"
     },
     "recCal20261204L92205": {
       "status": "En cours",
@@ -13808,11 +13814,11 @@
     },
     "recCal20261204P67015504": {
       "status": "En cours",
-      "provider": "Reddit — fil de match actualisé",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ycugle/match_thread_molde_vs_viking_fk_norwegian/",
-      "statusBasis": "Deux observations 25e puis 30e minute, score 1-1 provisoire après but à la 26e.",
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/molde-fk-viking-fk-2026-12-04",
+      "statusBasis": "3-4, 82e minute et but à la 74e; score provisoire non enregistré.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T18:33:34.000Z"
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72680328": {
       "status": "En cours",
@@ -13824,11 +13830,11 @@
     },
     "recCal20261204L93091": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi 18:30 UTC dépassé, direct non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-04T18:33:34.000Z"
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/scr-altach-red-bull-salzburg-2026-12-04",
+      "statusBasis": "1-4, 51e minute et événements de jeu; score provisoire non enregistré.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72037474": {
       "status": "En cours",
@@ -13880,18 +13886,18 @@
     },
     "recCal20261204L93105": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/mc-alger-zamalek-sc-2026-12-04",
+      "statusBasis": "0-0, 42e minute et statistiques de tirs; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72037482": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/montpellier-nantes-2026-12-04",
+      "statusBasis": "0-1, 41e minute et carton à la 40e; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72044876": {
@@ -13920,10 +13926,10 @@
     },
     "recCal20261204P72041298": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/sc-telstar-fc-groningen-2026-12-04",
+      "statusBasis": "0-1, but à la 33e et carton à la 38e; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72044880": {
@@ -13960,18 +13966,18 @@
     },
     "recCal20261204P72513346": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/fc-bayern-munchen-sc-paderborn-07-2026-12-04",
+      "statusBasis": "0-0, 11e minute; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L94258": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/club-brugge-kv-sk-beveren-2026-12-04",
+      "statusBasis": "0-0, 10e minute et match en cours; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93275": {
@@ -13984,18 +13990,18 @@
     },
     "recCal20261204P73093196": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/pisa-sampdoria-2026-12-04",
+      "statusBasis": "0-0, 9e minute et statistiques de tirs; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P76511440": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/wimborne-town-bradford-2026-12-04",
+      "statusBasis": "0-0, 10e minute et statistiques de tirs; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     }
   }
