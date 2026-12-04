@@ -13862,10 +13862,10 @@
     },
     "recCal20261204P72037480": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "Sofascore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.sofascore.com/football/match/grenoble-foot-38-guingamp/eIswI",
+      "statusBasis": "44:09, 1-1; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72044872": {
@@ -13878,10 +13878,10 @@
     },
     "recCal20261204L93272": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "FotMob — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/virton-vs-gent-u23/ca44l4kh",
+      "statusBasis": "événements jusqu'à la 41e, 1-0; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93105": {
@@ -13910,10 +13910,10 @@
     },
     "recCal20261204L93271": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "FotMob — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.fotmob.com/matches/fc-liege-vs-ksc-lokeren/b30xkns",
+      "statusBasis": "événements jusqu'à la 42e, 1-0; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72044878": {
@@ -13949,19 +13949,19 @@
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72044882": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:00:00.000Z; 37 minutes écoulées. Début présumé, direct non confirmé.",
+      "status": "Suspendu",
+      "provider": "OrcaScore — suspension affichée (fiche actualisée)",
+      "sourceUrl": "https://orcascore.com/nl/wedstrijd/vitesse-vvv-venlo-2026-12-04",
+      "statusBasis": "statut explicite LiveOpsch. (suspension), 0-0 sans événement, cause et reprise non établies; score provisoire non enregistré.",
       "observedLive": false,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204L93071": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:15:00.000Z; 22 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "DirettaGol — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://direttagol.it/partite/challenge-league/2026-2027/stade-nyonnais-kriens",
+      "statusBasis": "score live 2-0, minute non disponible; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P72513346": {
@@ -13982,10 +13982,10 @@
     },
     "recCal20261204L93275": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 2026-12-04T19:30:00.000Z; 7 minutes écoulées. Début présumé, direct non confirmé.",
-      "observedLive": false,
+      "provider": "Sofascore — direct confirmé (fiche actualisée)",
+      "sourceUrl": "https://www.sofascore.com/football/match/zaglebie-lubin-wisla-krakow/lmbsnmb",
+      "statusBasis": "12:36, 1-0, but à la 7e; score provisoire non enregistré.",
+      "observedLive": true,
       "checkedAt": "2026-12-04T19:37:44.000Z"
     },
     "recCal20261204P73093196": {
