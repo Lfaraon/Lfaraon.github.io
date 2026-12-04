@@ -13716,12 +13716,13 @@
       "score": "1-2"
     },
     "recCal20261204L93104": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/pardubice-vs-slavia-prague/uxpr8",
-      "statusBasis": "Commentaire à la 68e minute, 0-1 provisoire.",
+      "statusBasis": "Full time, 0-1 dans l’ordre du calendrier.",
       "observedLive": true,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "checkedAt": "2026-12-04T18:33:34.000Z",
+      "score": "0-1"
     },
     "recCal20261204L94306": {
       "status": "En cours",
@@ -13757,11 +13758,11 @@
     },
     "recCal20261204L91039": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu 17:30 UTC dépassé, direct non confirmé.",
-      "observedLive": false,
-      "checkedAt": "2026-12-04T17:30:21.000Z"
+      "provider": "Zerozero — début réel confirmé",
+      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-12-04-al-nassr-al-qadisiyah/12349113",
+      "statusBasis": "Fiche avec coup d’envoi et statistiques à la 5e minute, observation ancienne; score actuel non confirmé.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T18:33:34.000Z"
     },
     "recCal20261204P72514028": {
       "status": "En cours",
@@ -13786,6 +13787,46 @@
       "statusBasis": "1re minute, 0-0 provisoire.",
       "observedLive": true,
       "checkedAt": "2026-12-04T17:30:21.000Z"
+    },
+    "recCal20261204L92205": {
+      "status": "En cours",
+      "provider": "Reddit Soccer Scoreboard — direct automatisé",
+      "sourceUrl": "https://www.reddit.com/r/fcsteauabucuresti/comments/1ycmf6a/match_thread_fc_farul_constanta_vs_fotbal_club/",
+      "statusBasis": "Événements jusqu’à la 26e minute, 0-0 provisoire.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T18:33:34.000Z"
+    },
+    "recCal20261204P72531706": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi 18:00 UTC dépassé, horaire confirmé par Liga Portugal, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T18:33:34.000Z"
+    },
+    "recCal20261204P67015504": {
+      "status": "En cours",
+      "provider": "Reddit — fil de match actualisé",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ycugle/match_thread_molde_vs_viking_fk_norwegian/",
+      "statusBasis": "Deux observations 25e puis 30e minute, score 1-1 provisoire après but à la 26e.",
+      "observedLive": true,
+      "checkedAt": "2026-12-04T18:33:34.000Z"
+    },
+    "recCal20261204P72680328": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi 18:00 UTC dépassé, horaire DFB confirmé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T18:33:34.000Z"
+    },
+    "recCal20261204L93091": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi 18:30 UTC dépassé, direct non confirmé.",
+      "observedLive": false,
+      "checkedAt": "2026-12-04T18:33:34.000Z"
     }
   }
 }
