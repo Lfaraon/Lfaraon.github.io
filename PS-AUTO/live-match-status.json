@@ -13593,6 +13593,17 @@
       "statusBasis": "4 décembre 2026, 03:00 UTC, demi-finale aller Liga MX : Terminado, FT 0-0, événements jusqu'à 90+5. Score final vérifié dans l'ordre domicile–extérieur.",
       "observedLive": true,
       "score": "0-0"
+    },
+    "recCal20261204P77431786": {
+      "status": "À venir",
+      "scheduledKickoff": "2026-12-04T10:00:00.000Z",
+      "rescheduledKickoff": "2026-12-04T11:00:00.000Z",
+      "kickoff": "2026-12-04T11:00:00.000Z",
+      "checkedAt": "2026-12-04T05:38:39.000Z",
+      "provider": "Open Angers Loire — programme officiel du vendredi 4 décembre",
+      "sourceUrl": "https://www.openangersloire.com/zhang-et-kartal-en-attendant-burel-et-jacquemot-pour-les-quarts-de-finale-la-paire-francaise-iliev-lim-en-double-le-programme-de-vendredi-a-lopen-angers-loire-trelaze/",
+      "statusBasis": "Le tournoi annonce explicitement Iliev/Lim contre Ciric Bagaric/Moratelli sur le court central à 12h00 heure suisse (11h00 UTC), au lieu de 11h00 dans le calendrier initial. Match à venir ; aucun début observé.",
+      "observedLive": false
     }
   }
 }
