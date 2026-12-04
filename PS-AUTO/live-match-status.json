@@ -14056,11 +14056,12 @@
     },
     "recCal20261204L93829": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "provider": "FotMob — résultat final confirmé (Full time)",
+      "sourceUrl": "https://www.fotmob.com/matches/connahs-quay-nomads-vs-holywell-town/1rxrwyvt",
+      "checkedAt": "2026-12-04T23:34:33.000Z",
       "observedLive": false,
-      "statusBasis": "Plus de 120 minutes après le kickoff. Sky Sports (événements jusqu'à 74e), LiveScore et OffsideScores : aucune fin confirmée. Score non vérifié."
+      "statusBasis": "Score final confirmé par la source spécifique du match.",
+      "score": "3-0"
     },
     "recCal20261204P72036342": {
       "status": "Terminé",
@@ -14109,11 +14110,12 @@
     },
     "recCal20261204L94304": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-04T22:30:24.000Z",
+      "provider": "Tu Futbolero — compte rendu final du match (7sur7), concordant avec Voetbalkrant",
+      "sourceUrl": "https://www.tufutbolero.com/en/news/union-sweat-but-beat-westerlo-to-reach-belgian-cup-quarters-cea260",
+      "checkedAt": "2026-12-04T23:34:33.000Z",
       "observedLive": false,
-      "statusBasis": "Plus de 120 minutes après le kickoff. Playmakerstats et SoccerYes : mi-temps ; FlashSport : 37e ; aucune fin ni prolongation confirmée. Score non vérifié."
+      "statusBasis": "Score final confirmé par la source spécifique du match.",
+      "score": "3-2"
     },
     "recCal20261204P72531052": {
       "status": "Terminé",
