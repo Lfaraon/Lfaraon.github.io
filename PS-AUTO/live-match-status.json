@@ -13845,12 +13845,13 @@
       "score": "3-1"
     },
     "recCal20261204L93091": {
-      "status": "En cours",
-      "provider": "OrcaScore — direct confirmé (fiche actualisée)",
-      "sourceUrl": "https://orcascore.com/nl/wedstrijd/scr-altach-red-bull-salzburg-2026-12-04",
+      "status": "Terminé",
+      "provider": "Tu Futbolero — résultat final confirmé (Full time)",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/scr-altach-red-bull-salzburg-austrian-bundesliga-2026-27-matchday-15",
       "statusBasis": "1-6 à la 90e, fin pas encore confirmée. Score provisoire non enregistré.",
-      "observedLive": true,
-      "checkedAt": "2026-12-04T20:19:43.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-04T20:31:46.000Z",
+      "score": "1-6"
     },
     "recCal20261204P72037474": {
       "status": "En cours",
