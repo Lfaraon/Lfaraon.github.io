@@ -14976,11 +14976,14 @@
     },
     "recCal20261205P72740892": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Football Web Pages — résultats FT",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/national-league",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-5",
+      "regulationScore": "2-5",
+      "statusCode": "FT"
     },
     "recCal20261205P72221456": {
       "status": "Terminé",
@@ -15282,19 +15285,25 @@
     },
     "recCal20261205P72740896": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Football Web Pages — résultats FT",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/national-league",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72740898": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Football Web Pages — résultats FT",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/national-league",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72340122": {
       "status": "Terminé",
@@ -15309,11 +15318,14 @@
     },
     "recCal20261205P72740902": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Football Web Pages — résultats FT",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/national-league",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205P76714880": {
       "status": "Terminé",
@@ -15378,19 +15390,25 @@
     },
     "recCal20261205P72740904": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Football Web Pages — résultats FT",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/national-league",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261205P72740906": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Football Web Pages — résultats FT",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/national-league",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261205P76511418": {
       "status": "Terminé",
@@ -15744,9 +15762,12 @@
       "status": "Terminé",
       "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "All Football — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557009",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261205P72221472": {
       "status": "Terminé",
@@ -15768,9 +15789,12 @@
       "status": "Terminé",
       "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "All Football — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4565662",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72041296": {
       "status": "En cours",
@@ -15823,34 +15847,37 @@
     "recCal20261205P72041288": {
       "status": "En cours",
       "checkedAt": "2026-12-05T19:33:29.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "provider": "All Football — fiche en direct",
+      "statusBasis": "Direct observé : 0-1 à la 24e minute (provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4552274",
+      "scheduledKickoff": "2026-12-05T19:00:00.000Z",
+      "rescheduledKickoff": "2026-12-05T19:10:00.000Z",
+      "kickoff": "2026-12-05T19:10:00.000Z"
     },
     "recCal20261205L93310": {
       "status": "En cours",
       "checkedAt": "2026-12-05T19:33:29.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "provider": "All Football — fiche en direct",
+      "statusBasis": "Direct observé : 0-0 à la 12e minute (provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4559391"
     },
     "recCal20261205L93709": {
       "status": "En cours",
       "checkedAt": "2026-12-05T19:33:29.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "provider": "All Football — fiche en direct",
+      "statusBasis": "Direct observé : 0-0 à la 2e minute (provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4556726"
     },
     "recCal20261205P72514018": {
       "status": "En cours",
       "checkedAt": "2026-12-05T19:33:29.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "provider": "All Football — fiche en direct",
+      "statusBasis": "Direct observé : 0-0 à la 3e minute (provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566672"
     }
   }
 }
