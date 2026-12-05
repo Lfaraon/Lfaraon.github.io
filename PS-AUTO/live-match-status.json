@@ -15196,7 +15196,30 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "3-2",
       "regulationScore": "3-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SK Kermt-Hasselt",
+          "minute": 28
+        },
+        {
+          "team": "Lierse Kempenzonen",
+          "minute": 37
+        },
+        {
+          "team": "Lierse Kempenzonen",
+          "minute": 47
+        },
+        {
+          "team": "Lierse Kempenzonen",
+          "minute": 67
+        },
+        {
+          "team": "SK Kermt-Hasselt",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://pitchlabstats.com/recap/k-lierse-s-k-hold-on-to-beat-sporting-hasselt-3-2-1559216"
     },
     "recCal20261205P72221468": {
       "status": "Terminé",
@@ -15384,7 +15407,18 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "0-2",
       "regulationScore": "0-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Crawley Town",
+          "minute": 40
+        },
+        {
+          "team": "Crawley Town",
+          "minute": 69
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/news/13620256/walsall-0-2-crawley"
     },
     "recCal20261205P76511412": {
       "status": "Terminé",
@@ -15481,7 +15515,22 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "2-1",
       "regulationScore": "2-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rayo Vallecano",
+          "minute": 24
+        },
+        {
+          "team": "Rayo Vallecano",
+          "minute": 57
+        },
+        {
+          "team": "Levante UD",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.com.ve/partido/futbol/levante-ud-G8FL0ShI/rayo-vallecano-8bcjFy6O/?mid=IBrv7pCd"
     },
     "recCal20261205L93467": {
       "status": "Terminé",
@@ -15514,7 +15563,14 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "1-0",
       "regulationScore": "1-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CSKA Sofia",
+          "minute": 2
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.fccska.com/game/m%3Acska-sofia-septemvri-sofia-1-0/d%3A2026-12-05-17-30"
     },
     "recCal20261205P72680346": {
       "status": "Terminé",
@@ -15525,7 +15581,9 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "0-0",
       "regulationScore": "0-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www1.wdr.de/sport/fussball/dritte-liga/spielbericht-fortuna-duesseldorf-sv-wehen-wiesbaden-100.html"
     },
     "recCal20261205L94171": {
       "status": "Terminé",
@@ -15582,7 +15640,14 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "1-0",
       "regulationScore": "1-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Willem II Tilburg",
+          "minute": 39
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.soccernews.com/matches/willem-ii-tilburg-vs-feyenoord-rotterdam-eredivisie-2026-27-558816/"
     },
     "recCal20261205L93354": {
       "status": "Terminé",
@@ -15610,27 +15675,70 @@
     },
     "recCal20261205L93302": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "DHA / Spor.com.tr — résultat définitif",
+      "sourceUrl": "https://spor.com.tr/futbol/basaksehir-fenerbahce-2-2-super-lig-14-hafta/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Istanbul Basaksehir FK",
+          "minute": 30
+        },
+        {
+          "team": "Fenerbahce",
+          "minute": 56
+        },
+        {
+          "team": "Istanbul Basaksehir FK",
+          "minute": 61
+        },
+        {
+          "team": "Fenerbahce",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://spor.com.tr/futbol/basaksehir-fenerbahce-2-2-super-lig-14-hafta/"
     },
     "recCal20261205L94141": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "PSL officiel — résultat définitif",
+      "sourceUrl": "https://psl.co.za/news/article/5616774-sundowns-blitz-polokwane-city-at-loft",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Mamelodi Sundowns",
+          "minute": 7
+        },
+        {
+          "team": "Mamelodi Sundowns",
+          "minute": 8
+        },
+        {
+          "team": "Mamelodi Sundowns",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://psl.co.za/news/article/5616774-sundowns-blitz-polokwane-city-at-loft"
     },
     "recCal20261205L93466": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "PSL officiel — résultat définitif",
+      "sourceUrl": "https://www.psl.co.za/news/article/5616764-sekhukhune-and-amazulu-in-entertainin",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93468": {
       "status": "Terminé",
@@ -15650,11 +15758,25 @@
     },
     "recCal20261205P72036330": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "LOSC officiel — résultat définitif",
+      "sourceUrl": "https://losc.fr/actualites/2026-12-05/losc-auxerre-le-compte-rendu",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AJ Auxerre",
+          "minute": 11
+        },
+        {
+          "team": "Lille OSC",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://losc.fr/actualites/2026-12-05/losc-auxerre-le-compte-rendu"
     },
     "recCal20261205L94405": {
       "status": "Terminé",
@@ -15875,11 +15997,33 @@
     },
     "recCal20261205P72531050": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
+      "provider": "Soccer Scoreboard — fil FT — résultat définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ydpzds/match_thread_santa_clara_vs_fc_porto_primeira_liga/",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Porto",
+          "minute": 47
+        },
+        {
+          "team": "FC Porto",
+          "minute": 78
+        },
+        {
+          "team": "Santa Clara Azores",
+          "minute": 85
+        },
+        {
+          "team": "Santa Clara Azores",
+          "minute": "90+8"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1ydpzds/match_thread_santa_clara_vs_fc_porto_primeira_liga/"
     },
     "recCal20261205L93486": {
       "status": "Terminé",
@@ -15907,10 +16051,10 @@
     },
     "recCal20261205P72041288": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": true,
       "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-1 à la 24e minute (provisoire)",
+      "statusBasis": "Direct observé : 0-1 à la 58e minute (provisoire)",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4552274",
       "scheduledKickoff": "2026-12-05T19:00:00.000Z",
       "rescheduledKickoff": "2026-12-05T19:10:00.000Z",
@@ -15918,26 +16062,26 @@
     },
     "recCal20261205L93310": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": true,
       "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-0 à la 12e minute (provisoire)",
+      "statusBasis": "Direct observé : 0-1 à la 49e minute (provisoire)",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4559391"
     },
     "recCal20261205L93709": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": true,
       "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-0 à la 2e minute (provisoire)",
+      "statusBasis": "Direct observé : 1-0 à la mi-temps (provisoire)",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4556726"
     },
     "recCal20261205P72514018": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": true,
       "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-0 à la 3e minute (provisoire)",
+      "statusBasis": "Direct observé : 0-2 à la mi-temps (provisoire)",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4566672"
     },
     "recCal20261205P72036334": {
@@ -15990,11 +16134,11 @@
     },
     "recCal20261205P72036340": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
+      "provider": "All Football — fiche en direct",
+      "statusBasis": "Direct observé : 0-0 à la 37e minute (provisoire)",
       "checkedAt": "2026-12-05T20:39:23.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550956"
     },
     "recCal20261205P76511424": {
       "status": "En cours",
