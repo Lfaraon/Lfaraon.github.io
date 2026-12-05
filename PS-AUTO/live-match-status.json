@@ -14239,32 +14239,38 @@
       "score": "1-1"
     },
     "recCal20261205P72514022": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (1-1, 63e ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566707",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Welt — compte rendu final",
+      "observedLive": false,
+      "sourceUrl": "https://www.welt.de/article6b141a36979da0a9446ee3d7",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Score final confirmé",
+      "score": "3-2"
     },
     "recCal20261205P72514024": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (0-3, 65e ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566712",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
     },
     "recCal20261205P72514026": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (0-1, 65e ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "All Football — Full time",
+      "observedLive": false,
       "sourceUrl": "https://m.dongqiudi.com/en/live/4566718",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Score final confirmé",
+      "score": "0-1"
     },
     "recCal20261205L91036": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (1-1, 51e ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4599658",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
     },
     "recCal20261205P13225625931": {
       "status": "Reporté",
@@ -14274,53 +14280,65 @@
       "checkedAt": "2026-12-05T12:30:25.000Z"
     },
     "recCal20261205P72340104": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (3-0, mi-temps ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563720",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Championship match thread — FT, cohérent avec All Football à 90e",
+      "observedLive": false,
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Score final confirmé",
+      "score": "3-1"
     },
     "recCal20261205P72340106": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (1-2, mi-temps ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563729",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Championship match thread — FT, cohérent avec All Football à 89e",
+      "observedLive": false,
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Score final confirmé",
+      "score": "2-4"
     },
     "recCal20261205P72221462": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (1-0, mi-temps ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4558608",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Liverpool FC — compte rendu officiel",
+      "observedLive": false,
+      "sourceUrl": "https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Score final confirmé",
+      "score": "3-0"
     },
     "recCal20261205P72740890": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T12:30:25.000Z"
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
     },
     "recCal20261205L94205": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T12:30:25.000Z"
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
     },
     "recCal20261205P72340114": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (0-1, mi-temps ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563723",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Championship match thread — FT, cohérent avec All Football à 90e",
+      "observedLive": false,
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Score final confirmé",
+      "score": "1-1"
     },
     "recCal20261205P72340124": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (1-0, mi-temps ; score provisoire, flux possiblement retardé)",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563727",
-      "checkedAt": "2026-12-05T13:32:16.000Z"
+      "status": "Terminé",
+      "provider": "Championship match thread — FT",
+      "observedLive": false,
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "statusBasis": "Score final confirmé",
+      "score": "1-2"
     },
     "recCal20261205L93436": {
       "status": "En cours",
@@ -14433,6 +14451,150 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-05T13:32:16.000Z",
       "observedLive": false
+    },
+    "recCal20261205L93313": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93339": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P71945460": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P73093182": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P73093190": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P73093192": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93815": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93444": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93349": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93358": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P72513350": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P72513356": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93304": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93308": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205L93307": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P72513348": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P72513352": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+    },
+    "recCal20261205P72513358": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T14:36:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
     }
   }
 }
