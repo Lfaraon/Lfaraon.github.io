@@ -16237,20 +16237,46 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ydliub/match_thread_barry_town_united_fc_vs_colwyn_bay/"
     },
     "recCal20261205L94196": {
-      "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "status": "Suspendu",
+      "checkedAt": "2026-12-05T21:40:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Flashscore — interruption pour problèmes techniques",
+      "statusBasis": "Interruption confirmée — score final non disponible",
+      "sourceUrl": "https://www.flashscore.fr/match/football/caernarfon-CzgD4yW5/haverfordwest-Qmtn3ZFO/?mid=Ey7hRLtC"
     },
     "recCal20261205P76511430": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:40:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "ScoresLive — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://scoreslive.co.uk/football/england/fa-cup/dover-vs-leicester-52933997",
+      "score": "0-5",
+      "regulationScore": "0-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leicester City",
+          "minute": "27"
+        },
+        {
+          "team": "Leicester City",
+          "minute": "36"
+        },
+        {
+          "team": "Leicester City",
+          "minute": "58"
+        },
+        {
+          "team": "Leicester City",
+          "minute": "61"
+        },
+        {
+          "team": "Leicester City",
+          "minute": "89"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoreslive.co.uk/football/england/fa-cup/dover-vs-leicester-52933997"
     },
     "recCal20261205P72513354": {
       "status": "Terminé",
@@ -16280,11 +16306,21 @@
     },
     "recCal20261205P72477648": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:40:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "WorldFootball — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co110/segunda-division/ma12205768/fc-andorra_real-oviedo/live-commentary/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Andorra",
+          "minute": "23"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co110/segunda-division/ma12205768/fc-andorra_real-oviedo/live-commentary/"
     },
     "recCal20261205L94170": {
       "status": "Terminé",
@@ -16357,11 +16393,29 @@
     },
     "recCal20261205P72041296": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "eScore — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T21:40:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://escore.com/en/en/game/sparta-rotterdam-nec-nijmegen/549859/summary",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "NEC Nijmegen",
+          "minute": "15"
+        },
+        {
+          "team": "NEC Nijmegen",
+          "minute": "29"
+        },
+        {
+          "team": "NEC Nijmegen",
+          "minute": "32"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://escore.com/en/en/game/sparta-rotterdam-nec-nijmegen/549859/summary"
     },
     "recCal20261205L92206": {
       "status": "Terminé",
