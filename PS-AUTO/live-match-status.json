@@ -14513,11 +14513,14 @@
     },
     "recCal20261205P73093182": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "TuttoCesena — compte rendu final",
+      "sourceUrl": "https://www.tuttocesena.it/campionato/cesena-carrarese-0-2-interrotta-serie-risultati-positivi-cesena-35723",
+      "checkedAt": "2026-12-05T16:41:35.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "statusCode": "FT",
+      "score": "0-2",
+      "regulationScore": "0-2"
     },
     "recCal20261205P73093190": {
       "status": "Terminé",
