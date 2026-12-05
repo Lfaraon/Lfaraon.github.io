@@ -14318,11 +14318,12 @@
     },
     "recCal20261205L94205": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Soccer Scoreboard (fil de match automatisé) — résultat final et chronologie confirmés",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T14:36:00.000Z",
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ydfp31/match_thread_llandudno_fc_vs_cambrian_united_live/",
+      "checkedAt": "2026-12-05T15:31:40.000Z",
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié",
+      "score": "2-4"
     },
     "recCal20261205P72340114": {
       "status": "Terminé",
@@ -14405,10 +14406,11 @@
     },
     "recCal20261205P72477662": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Soccer Scoreboard (fil de match automatisé) — résultat final et chronologie confirmés",
+      "sourceUrl": "https://www.reddit.com/r/LaLiga2/comments/1ydf7p7/match_thread_real_sociedad_san_sebastian_b_vs_cd/",
       "checkedAt": "2026-12-05T15:31:40.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "2-0"
     },
     "recCal20261205P72680332": {
       "status": "Terminé",
