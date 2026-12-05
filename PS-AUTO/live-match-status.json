@@ -14310,11 +14310,12 @@
     },
     "recCal20261205P72740890": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Gamesare.live — Full time",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T14:36:00.000Z",
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "sourceUrl": "https://gamesare.live/match/1585379-gateshead-vs-afc-hornchurch",
+      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié",
+      "score": "3-2"
     },
     "recCal20261205L94205": {
       "status": "Terminé",
