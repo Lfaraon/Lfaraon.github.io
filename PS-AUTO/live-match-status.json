@@ -15173,11 +15173,33 @@
     },
     "recCal20261205L93459": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "provider": "ScoreMondo — résultat final",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://scoremondo.com/en/match/jong-krc-genk-royal-francs-borains-31641717",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Jong KRC Genk",
+          "minute": "13"
+        },
+        {
+          "team": "Jong KRC Genk",
+          "minute": "17"
+        },
+        {
+          "team": "Royal Francs Borains",
+          "minute": "27"
+        },
+        {
+          "team": "Royal Francs Borains",
+          "minute": "39"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoremondo.com/en/match/jong-krc-genk-royal-francs-borains-31641717"
     },
     "recCal20261205P72221466": {
       "status": "Terminé",
@@ -15635,19 +15657,42 @@
     },
     "recCal20261205L94171": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "provider": "Futbol24 — résultat final",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.futbol24.com/match/2026/12/05/national/Israel/Premier-League/2026-2027/H-Petah-Tikva/vs/Ironi-KShmona",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2026/12/05/national/Israel/Premier-League/2026-2027/H-Petah-Tikva/vs/Ironi-KShmona"
     },
     "recCal20261205L93715": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "provider": "Al Kass / QSL — résultat final",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.alkass.net/news_details?news_id=180224",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Rayyan",
+          "minute": "4"
+        },
+        {
+          "team": "Al-Rayyan",
+          "minute": "19"
+        },
+        {
+          "team": "Lusail City",
+          "minute": "33"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.alkass.net/news_details?news_id=180224"
     },
     "recCal20261205P72531046": {
       "status": "Terminé",
@@ -15699,27 +15744,57 @@
     },
     "recCal20261205L93354": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "Futbol24 — résultat final",
+      "sourceUrl": "https://www.futbol24.com/match/2026/12/05/national/Denmark/Superligaen/2026-2027/AGF-Aarhus/vs/Randers-FC",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Randers FC",
+          "minute": "15"
+        },
+        {
+          "team": "Randers FC",
+          "minute": "49"
+        },
+        {
+          "team": "Aarhus",
+          "minute": "60"
+        },
+        {
+          "team": "Aarhus",
+          "minute": "90+5"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2026/12/05/national/Denmark/Superligaen/2026-2027/AGF-Aarhus/vs/Randers-FC"
     },
     "recCal20261205L94190": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "OrcaScore — résultat final",
+      "sourceUrl": "https://orcascore.com/de/spiel/hapoel-ramat-gan-givataim-hapoel-jerusalem-2026-12-05",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://orcascore.com/de/spiel/hapoel-ramat-gan-givataim-hapoel-jerusalem-2026-12-05"
     },
     "recCal20261205L93717": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "All Football — résultat final",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4567113",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261205L93302": {
       "status": "Terminé",
@@ -15790,19 +15865,40 @@
     },
     "recCal20261205L93468": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "Blikk — résultat final",
+      "sourceUrl": "https://www.blikk.hu/sport/magyar-foci/nb-i-ujpest-paks-eredmeny/gd1wwkr",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paksi FC",
+          "minute": "45+2"
+        },
+        {
+          "team": "Ujpest FC",
+          "minute": "68"
+        },
+        {
+          "team": "Ujpest FC",
+          "minute": "79"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.blikk.hu/sport/magyar-foci/nb-i-ujpest-paks-eredmeny/gd1wwkr"
     },
     "recCal20261205P73093194": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "365Scores — résultat final",
+      "sourceUrl": "https://www.365scores.com/it/news/serie-b-c/padova-vicenza-1-1-moro-al-90-dal-rigore-salva-longo/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72036330": {
       "status": "Terminé",
@@ -15828,59 +15924,147 @@
     },
     "recCal20261205L94405": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "Walfoot — résultat final",
+      "sourceUrl": "https://www.walfoot.be/news/2026-12-05/la-reaction-pour-refaire-vibrer-le-mambourg-charleroi-se-hisse-en-quart-de-finale-",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93296": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "KickoffTick — résultat final",
+      "sourceUrl": "https://kickofftick.com/match/motor-lublin-lech-poznan/19716275",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lech Poznan",
+          "minute": "43"
+        },
+        {
+          "team": "Motor Lublin",
+          "minute": "45+6"
+        },
+        {
+          "team": "Lech Poznan",
+          "minute": "52"
+        },
+        {
+          "team": "Motor Lublin",
+          "minute": "74"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://kickofftick.com/match/motor-lublin-lech-poznan/19716275"
     },
     "recCal20261205L93749": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "OffsideScores — résultat final",
+      "sourceUrl": "https://offsidescores.com/pt/futebol/jogo/nk-nafta-1903-nk-brinje-grosuplje-20261205/645e6c82-5e6f-4edd-816f-ef60f2b979a9/detalhe",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "NK Nafta 1903",
+          "minute": "23"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://offsidescores.com/pt/futebol/jogo/nk-nafta-1903-nk-brinje-grosuplje-20261205/645e6c82-5e6f-4edd-816f-ef60f2b979a9/detalhe"
     },
     "recCal20261205L94388": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
+      "provider": "InfoLiveScore — résultat final",
+      "sourceUrl": "https://infolivescore.com/match/zulte-waregem-cercle-brugge-2026-12-05/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Zulte Waregem",
+          "minute": "10"
+        },
+        {
+          "team": "Zulte Waregem",
+          "minute": "48"
+        },
+        {
+          "team": "Zulte Waregem",
+          "minute": "80"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://infolivescore.com/match/zulte-waregem-cercle-brugge-2026-12-05/"
     },
     "recCal20261205L94417": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "SportEden — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sporteden.com/fr-FR/football/match/1536007/aso-chlef-vs-olympique-akbou",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Olympique Akbou",
+          "minute": "77"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sporteden.com/fr-FR/football/match/1536007/aso-chlef-vs-olympique-akbou"
     },
     "recCal20261205L93309": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Aarauer Nachrichten — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://aarauer-nachrichten.ch/sport/fussball/fc-aarau-verliert-erstes-spiel-nach-trainer-entlassung-67211769",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93368": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Eurofotbal — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/sparta-praha-fk-mlada-boleslav-1095871/",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Mlada Boleslav",
+          "minute": "14"
+        },
+        {
+          "team": "AC Sparta Prague",
+          "minute": "23"
+        },
+        {
+          "team": "AC Sparta Prague",
+          "minute": "45+3"
+        },
+        {
+          "team": "Mlada Boleslav",
+          "minute": "54"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/sparta-praha-fk-mlada-boleslav-1095871/"
     },
     "recCal20261205P71945450": {
       "status": "Terminé",
@@ -15906,11 +16090,25 @@
     },
     "recCal20261205L93306": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sportnet — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sportnet.sme.sk/spravy/futbal-zilina-spartak-trnava-vysledok-dnes-17-kolo-nike-liga-2026-2027/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "MSK Zilina",
+          "minute": "45+1"
+        },
+        {
+          "team": "FC Spartak Trnava",
+          "minute": "79"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sportnet.sme.sk/spravy/futbal-zilina-spartak-trnava-vysledok-dnes-17-kolo-nike-liga-2026-2027/"
     },
     "recCal20261205L93373": {
       "status": "Reporté",
@@ -15922,11 +16120,41 @@
     },
     "recCal20261205P67015510": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "KickoffTick — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://kickofftick.com/match/valerenga-rosenborg/19629509",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rosenborg BK",
+          "minute": "25"
+        },
+        {
+          "team": "Rosenborg BK",
+          "minute": "33"
+        },
+        {
+          "team": "Rosenborg BK",
+          "minute": "42"
+        },
+        {
+          "team": "Vaalerenga IF",
+          "minute": "67"
+        },
+        {
+          "team": "Vaalerenga IF",
+          "minute": "79"
+        },
+        {
+          "team": "Vaalerenga IF",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://kickofftick.com/match/valerenga-rosenborg/19629509"
     },
     "recCal20261205L93490": {
       "status": "Terminé",
@@ -15948,27 +16176,65 @@
     },
     "recCal20261205L94072": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "eScore — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://escore.com/en/en/game/airbus-uk-broughton-briton-ferry/575870/summary",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Airbus Uk Broughton FC",
+          "minute": "40"
+        },
+        {
+          "team": "Briton Ferry Llansawel",
+          "minute": "58"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://escore.com/en/en/game/airbus-uk-broughton-briton-ferry/575870/summary"
     },
     "recCal20261205L94071": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "FlashSport — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://flashsportapp.com/it/calcio/partita/ammanford-afc-flint-town-united-2026-12-05-1576029/",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Flint Town United FC",
+          "minute": "76"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://flashsportapp.com/it/calcio/partita/ammanford-afc-flint-town-united-2026-12-05-1576029/"
     },
     "recCal20261205L94069": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Soccer Scoreboard — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ydliub/match_thread_barry_town_united_fc_vs_colwyn_bay/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Colwyn Bay",
+          "minute": "53"
+        },
+        {
+          "team": "Barry Town United FC",
+          "minute": "88"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ydliub/match_thread_barry_town_united_fc_vs_colwyn_bay/"
     },
     "recCal20261205L94196": {
       "status": "Terminé",
