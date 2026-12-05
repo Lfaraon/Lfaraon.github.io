@@ -14301,12 +14301,29 @@
     },
     "recCal20261205P72221462": {
       "status": "Terminé",
-      "provider": "Liverpool FC — compte rendu officiel",
+      "provider": "Chelsea FC — compte rendu officiel",
       "observedLive": false,
-      "sourceUrl": "https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026",
-      "checkedAt": "2026-12-05T14:36:00.000Z",
-      "statusBasis": "Score final confirmé",
-      "score": "3-0"
+      "sourceUrl": "https://www.chelseafc.com/en/news/article/match-report-chelsea-3-0-liverpool",
+      "checkedAt": "2026-12-05T16:40:15.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "statusCode": "FT",
+      "regulationScore": "3-0",
+      "regulationGoals": [
+        {
+          "team": "Chelsea",
+          "minute": 17
+        },
+        {
+          "team": "Chelsea",
+          "minute": 82
+        },
+        {
+          "team": "Chelsea",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.chelseafc.com/en/news/article/match-report-chelsea-3-0-liverpool"
     },
     "recCal20261205P72740890": {
       "status": "Terminé",
@@ -14328,12 +14345,14 @@
     },
     "recCal20261205P72340114": {
       "status": "Terminé",
-      "provider": "Championship match thread — FT, cohérent avec All Football à 90e",
+      "provider": "Sky Sports — compte rendu final",
       "observedLive": false,
-      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
-      "checkedAt": "2026-12-05T14:36:00.000Z",
-      "statusBasis": "Score final confirmé",
-      "score": "1-1"
+      "sourceUrl": "https://www.skysports.com/football/news/13612829/middlesbrough-vs-derby",
+      "checkedAt": "2026-12-05T16:40:15.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "statusCode": "FT",
+      "regulationScore": "1-1"
     },
     "recCal20261205P72340124": {
       "status": "Terminé",
@@ -14561,11 +14580,14 @@
     },
     "recCal20261205P72513356": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "WELT/dpa — compte rendu final",
+      "sourceUrl": "https://www.welt.de/article6b143c32957a99ce123ee125",
+      "checkedAt": "2026-12-05T16:40:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "statusCode": "FT",
+      "score": "2-0",
+      "regulationScore": "2-0"
     },
     "recCal20261205L93304": {
       "status": "Terminé",
