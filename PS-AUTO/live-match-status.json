@@ -14127,46 +14127,68 @@
       "score": "3-2"
     },
     "recCal20261205L93395": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T05:36:34.000Z",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T06:33:15.000Z",
+      "provider": "All Football — résultat final confirmé",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555297"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555297",
+      "score": "3-3"
     },
     "recCal20261205L93379": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "checkedAt": "2026-12-05T06:33:15.000Z",
       "provider": "All Football — direct confirmé",
       "observedLive": true,
       "sourceUrl": "https://m.dongqiudi.com/en/live/4662806"
     },
     "recCal20261205L93377": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "checkedAt": "2026-12-05T06:33:15.000Z",
       "provider": "All Football — direct confirmé",
       "observedLive": true,
       "sourceUrl": "https://m.dongqiudi.com/en/live/4662805"
     },
     "recCal20261205L93378": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "checkedAt": "2026-12-05T06:33:15.000Z",
       "provider": "All Football — direct confirmé",
       "observedLive": true,
       "sourceUrl": "https://m.dongqiudi.com/en/live/4662807"
     },
     "recCal20261205L93615": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "checkedAt": "2026-12-05T06:33:15.000Z",
       "provider": "FotMob — direct confirmé",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/tokyo-verdy-vs-kyoto-sanga-fc/1swn8p"
     },
     "recCal20261205L93605": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "checkedAt": "2026-12-05T06:33:15.000Z",
       "provider": "All Football — direct confirmé",
       "observedLive": true,
       "sourceUrl": "https://m.dongqiudi.com/en/live/4555319"
+    },
+    "recCal20261205L93599": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T06:33:15.000Z"
+    },
+    "recCal20261205L93330": {
+      "status": "En cours",
+      "observedLive": true,
+      "provider": "All Football — direct confirmé par liste des directs, fiche individuelle inaccessible",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4672561",
+      "checkedAt": "2026-12-05T06:33:15.000Z"
+    },
+    "recCal20261205L93600": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T06:33:15.000Z"
     }
   }
 }
