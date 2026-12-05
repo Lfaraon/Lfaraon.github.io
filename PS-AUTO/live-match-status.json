@@ -13392,12 +13392,29 @@
     },
     "recCal20261203L92890": {
       "status": "Terminé",
-      "provider": "All Football — résultat final confirmé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552917",
-      "statusBasis": "Full time, résultat final confirmé.",
-      "checkedAt": "2026-12-03T19:38:55.000Z",
+      "provider": "Fédération croate HNS — résultat final confirmé",
+      "sourceUrl": "https://semafor.hns.family/utakmice/114147836/hnk-rijeka-gnk-dinamo-1-2/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "score": "1-2"
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rijeka",
+          "minute": 34
+        },
+        {
+          "team": "Din. Zagreb",
+          "minute": 57
+        },
+        {
+          "team": "Din. Zagreb",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://semafor.hns.family/utakmice/114147836/hnk-rijeka-gnk-dinamo-1-2/"
     },
     "recCal20261203P77155362": {
       "status": "Terminé",
@@ -14605,11 +14622,29 @@
     },
     "recCal20261205L93339": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "The Fishy — résultat final confirmé",
+      "sourceUrl": "https://www.thefishy.net/livematch2/slovacko-v-fk-baumit-jablonec-1560095",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Jablonec",
+          "minute": 15
+        },
+        {
+          "team": "1. FC Slovacko",
+          "minute": 25
+        },
+        {
+          "team": "Jablonec",
+          "minute": 32
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/slovacko-v-fk-baumit-jablonec-1560095"
     },
     "recCal20261205P71945460": {
       "status": "Terminé",
@@ -14676,11 +14711,29 @@
     },
     "recCal20261205P73093192": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "The Fishy — résultat final confirmé",
+      "sourceUrl": "https://thefishy.uk/livematch2/modena-v-arezzo-1601639",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Modena FC",
+          "minute": 21
+        },
+        {
+          "team": "Modena FC",
+          "minute": 58
+        },
+        {
+          "team": "Modena FC",
+          "minute": 72
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://thefishy.uk/livematch2/modena-v-arezzo-1601639"
     },
     "recCal20261205L93815": {
       "status": "Terminé",
@@ -14692,12 +14745,12 @@
       "score": "0-1"
     },
     "recCal20261205L93444": {
-      "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "status": "Reporté",
+      "provider": "HNS / tportal — report confirmé",
+      "sourceUrl": "https://www.tportal.hr/sport/clanak/odgodena-i-utakmica-rudes-istra-1961-20261205",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Terrain gelé, nouveau créneau non annoncé"
     },
     "recCal20261205L93349": {
       "status": "Terminé",
@@ -14864,11 +14917,14 @@
     },
     "recCal20261205L91038": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "provider": "All Football — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599662",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261205P67015512": {
       "status": "Terminé",
@@ -15088,12 +15144,15 @@
       "statusBasis": "Statut présumé selon l’horaire publié"
     },
     "recCal20261205P72221468": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "The Guardian — coup d’envoi réel à 16h35 UTC, première période confirmée",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "provider": "The Guardian — résultat final confirmé",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
-      "statusBasis": "Début réel confirmé après retard"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93453": {
       "status": "Terminé",
@@ -15377,11 +15436,33 @@
     },
     "recCal20261205P72531046": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "provider": "Soccer Scoreboard — fil de match FT — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ydmy9w/match_thread_cd_nacional_vs_benfica_primeira_liga/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SL Benfica",
+          "minute": 3
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 21
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 53
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1ydmy9w/match_thread_cd_nacional_vs_benfica_primeira_liga/"
     },
     "recCal20261205P72041300": {
       "status": "Terminé",
@@ -15544,12 +15625,12 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93373": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Reporté",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "HNS / tportal — report confirmé",
+      "statusBasis": "Terrain gelé, nouveau créneau non annoncé",
+      "sourceUrl": "https://www.tportal.hr/sport/clanak/sluzbeno-odgodena-utakmica-slaven-belupo-hajduk-20261205"
     },
     "recCal20261205P67015510": {
       "status": "En cours",
