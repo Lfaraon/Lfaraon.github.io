@@ -14128,11 +14128,11 @@
     },
     "recCal20261205L93395": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T06:33:15.000Z",
-      "provider": "All Football — résultat final confirmé",
+      "checkedAt": "2026-12-05T08:34:39.000Z",
+      "provider": "J.LEAGUE officiel — Full Time ; correction du 3-3 antérieur",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555297",
-      "score": "3-3"
+      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/120502/",
+      "score": "3-2"
     },
     "recCal20261205L93379": {
       "status": "Terminé",
@@ -14168,31 +14168,35 @@
     },
     "recCal20261205L93605": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T07:33:43.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T08:34:39.000Z",
+      "provider": "All Football — Full time, résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555319",
+      "score": "0-0"
     },
     "recCal20261205L93599": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "Yahoo Sports Japan — direct avec minute de jeu, liste J1 ; fiche individuelle non confirmée",
-      "sourceUrl": "https://soccer.yahoo.co.jp/jleague/category/j1/game/2026120503/text?gk=2",
-      "checkedAt": "2026-12-05T07:33:43.000Z"
+      "provider": "Sofascore — FT, résultat final confirmé",
+      "sourceUrl": "https://www.sofascore.com/football/match/mito-hollyhock-cerezo-osaka/QmbsbNi",
+      "checkedAt": "2026-12-05T08:34:39.000Z",
+      "score": "1-1"
     },
     "recCal20261205L93330": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "All Football — direct confirmé par liste des directs, fiche individuelle inaccessible",
+      "provider": "All Football — Full time, résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4672561",
-      "checkedAt": "2026-12-05T06:33:15.000Z"
+      "checkedAt": "2026-12-05T08:34:39.000Z",
+      "score": "4-3"
     },
     "recCal20261205L93600": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "Champslig — événements de jeu et statistiques observés (flux potentiellement retardé)",
-      "sourceUrl": "https://champslig.com/fixtures/v-varen-nagasaki-vs-shimizu-s-pulse-05122026",
-      "checkedAt": "2026-12-05T07:33:43.000Z"
+      "provider": "FotMob — Full time, résultat final confirmé",
+      "sourceUrl": "https://www.fotmob.com/matches/shimizu-s-pulse-vs-v-varen-nagasaki/91mqz4h",
+      "checkedAt": "2026-12-05T08:34:39.000Z",
+      "score": "2-2"
     }
   }
 }
