@@ -14831,11 +14831,14 @@
     },
     "recCal20261205L93307": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "All Football — fiche finale",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4559205",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72513348": {
       "status": "Terminé",
@@ -15052,19 +15055,25 @@
     },
     "recCal20261205P76511408": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261205P76511426": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93452": {
       "status": "Terminé",
@@ -15086,11 +15095,14 @@
     },
     "recCal20261205P76511414": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261205L92208": {
       "status": "Terminé",
@@ -15110,11 +15122,14 @@
     },
     "recCal20261205P76511434": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261205L93459": {
       "status": "Terminé",
@@ -15223,35 +15238,47 @@
     },
     "recCal20261205P76511444": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261205P76511428": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Fin après prolongations ; score à 90 minutes confirmé",
+      "score": "2-3",
+      "regulationScore": "2-2",
+      "statusCode": "AET"
     },
     "recCal20261205P76511442": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261205P76511436": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261205P72740896": {
       "status": "Terminé",
@@ -15306,11 +15333,14 @@
     },
     "recCal20261205P76511412": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72340126": {
       "status": "Terminé",
@@ -15364,11 +15394,14 @@
     },
     "recCal20261205P76511418": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "provider": "Dave Sport — compte rendu des résultats FA Cup",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://dave.sport/news/fa-cup-results-5-december-2026/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "6-2",
+      "regulationScore": "6-2",
+      "statusCode": "FT"
     },
     "recCal20261205P72477664": {
       "status": "Terminé",
@@ -15577,51 +15610,54 @@
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié"
     },
     "recCal20261205L94417": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93309": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93368": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P71945450": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93311": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "All Football — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4556840",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261205L93306": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93373": {
@@ -15633,107 +15669,107 @@
       "sourceUrl": "https://www.tportal.hr/sport/clanak/sluzbeno-odgodena-utakmica-slaven-belupo-hajduk-20261205"
     },
     "recCal20261205P67015510": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93490": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L94072": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L94071": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L94069": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L94196": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P76511430": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72513354": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72477648": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L94170": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72221472": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93463": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72478764": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72041296": {
@@ -15782,6 +15818,38 @@
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
       "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261205P72041288": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261205L93310": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261205L93709": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261205P72514018": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
