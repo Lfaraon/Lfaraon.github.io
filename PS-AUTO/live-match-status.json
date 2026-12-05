@@ -15884,11 +15884,14 @@
     },
     "recCal20261205P71945450": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "ANSA — résultat définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/serie-a-frosinone-inter-4-4_47e281b3-094a-4a71-93f2-583a07641606.html",
+      "score": "4-4",
+      "regulationScore": "4-4",
+      "statusCode": "FT"
     },
     "recCal20261205L93311": {
       "status": "Terminé",
@@ -15927,11 +15930,21 @@
     },
     "recCal20261205L93490": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Betstudy — fiche FT — résultat définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.betstudy.com/soccer-stats/result/vaduz-young-boys-19719942/",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Young Boys",
+          "minute": 26
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.betstudy.com/soccer-stats/result/vaduz-young-boys-19719942/"
     },
     "recCal20261205L94072": {
       "status": "Terminé",
@@ -15975,11 +15988,29 @@
     },
     "recCal20261205P72513354": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "DPA — résultat définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.echo-online.de/lokales/hessen/eintracht-feiert-dank-chaibi-heimsieg-gegen-werder-7248416",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Werder Bremen",
+          "minute": 20
+        },
+        {
+          "team": "Eintracht Frankfurt",
+          "minute": 29
+        },
+        {
+          "team": "Eintracht Frankfurt",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.echo-online.de/lokales/hessen/eintracht-feiert-dank-chaibi-heimsieg-gegen-werder-7248416"
     },
     "recCal20261205P72477648": {
       "status": "Terminé",
@@ -16002,19 +16033,50 @@
     },
     "recCal20261205P72221472": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "The Guardian — résultat définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live"
     },
     "recCal20261205L93463": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T19:33:29.000Z",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Fil de match ScottishFootball — terminé — résultat définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydmxcr/match_thread_st_mirren_vs_heart_of_midlothian/",
+      "score": "0-5",
+      "regulationScore": "0-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hearts",
+          "minute": 41
+        },
+        {
+          "team": "Hearts",
+          "minute": 50
+        },
+        {
+          "team": "Hearts",
+          "minute": 61
+        },
+        {
+          "team": "Hearts",
+          "minute": 81
+        },
+        {
+          "team": "Hearts",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydmxcr/match_thread_st_mirren_vs_heart_of_midlothian/"
     },
     "recCal20261205P72478764": {
       "status": "Terminé",
