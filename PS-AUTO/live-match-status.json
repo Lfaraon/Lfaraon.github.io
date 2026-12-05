@@ -14200,10 +14200,24 @@
     },
     "recCal20261205L89207": {
       "status": "En cours",
-      "provider": "Sofascore — direct observé (All Football corroborant)",
-      "checkedAt": "2026-12-05T09:33:40.000Z",
+      "provider": "Sofascore — direct observé (0-0, 67:48 ; All Football corroborant)",
+      "checkedAt": "2026-12-05T10:30:39.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.sofascore.com/football/match/western-sydney-wanderers-perth-glory/VibsBiE"
+    },
+    "recCal20261205L94063": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T10:30:39.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261205L93312": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T10:30:39.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
