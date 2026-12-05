@@ -14128,10 +14128,45 @@
     },
     "recCal20261205L93395": {
       "status": "En cours",
-      "checkedAt": "2026-12-05T04:33:43.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "provider": "All Football — direct confirmé",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555297"
+    },
+    "recCal20261205L93379": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "provider": "All Football — direct confirmé",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4662806"
+    },
+    "recCal20261205L93377": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "provider": "All Football — direct confirmé",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4662805"
+    },
+    "recCal20261205L93378": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "provider": "All Football — direct confirmé",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4662807"
+    },
+    "recCal20261205L93615": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "provider": "FotMob — direct confirmé",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/tokyo-verdy-vs-kyoto-sanga-fc/1swn8p"
+    },
+    "recCal20261205L93605": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T05:36:34.000Z",
+      "provider": "All Football — direct confirmé",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555319"
     }
   }
 }
