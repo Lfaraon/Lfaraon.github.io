@@ -14676,11 +14676,25 @@
     },
     "recCal20261205P72513352": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "Sky Sport — résultat final confirmé",
+      "sourceUrl": "https://sport.sky.de/fussball/freiburg-vs-hoffenheim/spielbericht/563415",
+      "checkedAt": "2026-12-05T17:32:31.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Freiburg",
+          "minute": 26
+        },
+        {
+          "team": "TSG Hoffenheim",
+          "minute": 37
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.de/fussball/freiburg-vs-hoffenheim/spielbericht/563415"
     },
     "recCal20261205P72513358": {
       "status": "Terminé",
@@ -14709,18 +14723,39 @@
     "recCal20261205L93451": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "ScottishFootball — fil de score final — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5b/match_thread_aberdeen_vs_dundee_united_scottish/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aberdeen",
+          "minute": 19
+        },
+        {
+          "team": "Dundee Utd",
+          "minute": 81
+        },
+        {
+          "team": "Dundee Utd",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5b/match_thread_aberdeen_vs_dundee_united_scottish/"
     },
     "recCal20261205P72221458": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "The Guardian — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261205P72740892": {
       "status": "Terminé",
@@ -14733,10 +14768,13 @@
     "recCal20261205P72221456": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "The Guardian — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261205P72340110": {
       "status": "Terminé",
@@ -14749,10 +14787,40 @@
     "recCal20261205L93462": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "ScottishFootball — fil de score final — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5c/match_thread_celtic_vs_st_johnstone_scottish/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Celtic Glasgow",
+          "minute": 53
+        },
+        {
+          "team": "Celtic Glasgow",
+          "minute": 58
+        },
+        {
+          "team": "St. Johnstone",
+          "minute": 67
+        },
+        {
+          "team": "Celtic Glasgow",
+          "minute": 74
+        },
+        {
+          "team": "Celtic Glasgow",
+          "minute": 85
+        },
+        {
+          "team": "Celtic Glasgow",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5c/match_thread_celtic_vs_st_johnstone_scottish/"
     },
     "recCal20261205P72340112": {
       "status": "Terminé",
@@ -14781,10 +14849,20 @@
     "recCal20261205L93452": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "ScottishFootball — fil de score final — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5a/match_thread_dundee_vs_falkirk_scottish/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Dundee FC",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5a/match_thread_dundee_vs_falkirk_scottish/"
     },
     "recCal20261205P76511414": {
       "status": "Terminé",
@@ -14846,20 +14924,30 @@
       "statusBasis": "Statut présumé selon l’horaire publié"
     },
     "recCal20261205P72221468": {
-      "status": "Reporté",
+      "status": "En cours",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Manchester United — communiqué officiel : coup d'envoi retardé, nouvel horaire non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://www.manutd.com/en/news/club-statement-united-v-coventry-city",
-      "statusBasis": "Coup d’envoi retardé, nouveau créneau non confirmé"
+      "provider": "The Guardian — coup d’envoi réel à 16h35 UTC, première période confirmée",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "statusBasis": "Début réel confirmé après retard"
     },
     "recCal20261205L93453": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "ScottishFootball — fil de score final — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5e/match_thread_motherwell_vs_kilmarnock_scottish/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kilmarnock",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1ydjg5e/match_thread_motherwell_vs_kilmarnock_scottish/"
     },
     "recCal20261205P72340116": {
       "status": "Terminé",
