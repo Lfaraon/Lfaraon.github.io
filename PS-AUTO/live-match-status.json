@@ -16559,11 +16559,14 @@
     },
     "recCal20261205L93709": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "20 Minuten",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.20min.ch/sport/football/super-league/zurich-vs-lugano-2eatjjs72yccodk2srkehwgt0/info",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72514018": {
       "status": "Terminé",
@@ -16586,19 +16589,29 @@
     },
     "recCal20261205P72037486": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "So Foot",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofoot.com/breves/nancy-tient-saint-etienne-en-echec-au-bout-dun-match-soporifique",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.sofoot.com/breves/nancy-tient-saint-etienne-en-echec-au-bout-dun-match-soporifique"
     },
     "recCal20261205P72036336": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "Maxifoot",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://news.maxifoot.fr/ligue-1/paris-fc-0-0-le-mans-fini-foot-469010.htm",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://news.maxifoot.fr/ligue-1/paris-fc-0-0-le-mans-fini-foot-469010.htm"
     },
     "recCal20261205L94404": {
       "status": "Terminé",
@@ -16610,11 +16623,21 @@
     },
     "recCal20261205P72036328": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "Lensois.com",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.lensois.com/live/lorient-lens-6/",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Le Havre AC",
+          "minute": 10
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lensois.com/live/lorient-lens-6/"
     },
     "recCal20261205P71945462": {
       "status": "Terminé",
@@ -16636,16 +16659,30 @@
     },
     "recCal20261205P72036340": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "Maxifoot",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "sourceUrl": "https://ssl.maxifoot.fr/ligue-1/strasbourg-0-2-lorient-fini-foot-469001.htm",
       "previousLiveEvidence": {
         "checkedAt": "2026-12-05T20:39:23.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4550956",
         "statusBasis": "Direct observé : 0-0 à la 37e minute (provisoire)"
-      }
+      },
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Lorient",
+          "minute": 49
+        },
+        {
+          "team": "FC Lorient",
+          "minute": 58
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://ssl.maxifoot.fr/ligue-1/strasbourg-0-2-lorient-fini-foot-469001.htm"
     },
     "recCal20261205P76511424": {
       "status": "Terminé",
@@ -16721,11 +16758,14 @@
     },
     "recCal20261205P72477668": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "AS / LaLiga",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://as.com/futbol/videos/resumen-y-goles-del-tenerife-vs-eldense-jornada-17-de-laliga-hypermotion-f202612-v/?outputType=amp",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72531040": {
       "status": "Terminé",
@@ -16736,32 +16776,32 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P67682146": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier",
+      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false
     },
     "recCal20261205P67682142": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier",
+      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false
     },
     "recCal20261206P67682144": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P71704958": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T23:32:59.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
