@@ -16099,11 +16099,14 @@
     },
     "recCal20261205L92206": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "All Football — match finished",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4567859",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261205P72531050": {
       "status": "Terminé",
@@ -16160,39 +16163,60 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72041288": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
-      "observedLive": true,
-      "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-1 à la 58e minute (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552274",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "observedLive": false,
+      "provider": "Soccer Scoreboard — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ydphd2/match_thread_az_alkmaar_vs_psv_eindhoven_dutch/",
       "scheduledKickoff": "2026-12-05T19:00:00.000Z",
       "rescheduledKickoff": "2026-12-05T19:10:00.000Z",
-      "kickoff": "2026-12-05T19:10:00.000Z"
+      "kickoff": "2026-12-05T19:10:00.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "PSV Eindhoven",
+          "minute": "9"
+        },
+        {
+          "team": "AZ Alkmaar",
+          "minute": "90+1"
+        },
+        {
+          "team": "PSV Eindhoven",
+          "minute": "90+8"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1ydphd2/match_thread_az_alkmaar_vs_psv_eindhoven_dutch/"
     },
     "recCal20261205L93310": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
-      "observedLive": true,
-      "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-1 à la 49e minute (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559391"
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le calendrier",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93709": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
-      "observedLive": true,
-      "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 1-0 à la mi-temps (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4556726"
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le calendrier",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72514018": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
-      "observedLive": true,
-      "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-2 à la mi-temps (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566672"
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "observedLive": false,
+      "provider": "Sportschau — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac1763/",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261205P72036334": {
       "status": "En cours",
@@ -16297,6 +16321,22 @@
       "checkedAt": "2026-12-05T20:39:23.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261205P67682146": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le calendrier",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "observedLive": false
+    },
+    "recCal20261205P67682142": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le calendrier",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "observedLive": false
     }
   }
 }
