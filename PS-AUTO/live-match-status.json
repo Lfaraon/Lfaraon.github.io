@@ -15189,11 +15189,14 @@
     },
     "recCal20261205L93449": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "PitchLab — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://pitchlabstats.com/recap/k-lierse-s-k-hold-on-to-beat-sporting-hasselt-3-2-1559216",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261205P72221468": {
       "status": "Terminé",
@@ -15248,11 +15251,14 @@
     },
     "recCal20261205P76661162": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "LeaguesMap — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://leaguesmap.com/results/efl-league-one/2026-12-05/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205P76511432": {
       "status": "Terminé",
@@ -15371,11 +15377,14 @@
     },
     "recCal20261205P76126302": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "Sky Sports — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.skysports.com/football/news/13620256/walsall-0-2-crawley",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261205P76511412": {
       "status": "Terminé",
@@ -15465,43 +15474,58 @@
     },
     "recCal20261205P72478760": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "Flashscore — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.flashscore.com.ve/partido/futbol/levante-ud-G8FL0ShI/rayo-vallecano-8bcjFy6O/?mid=IBrv7pCd",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93467": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "Sharjah 24 — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://sharjah24.ae/en/Articles/2026/12/05/Baniyas-secure-1-0-win-over-Al-Dhafra-in-ADNOC-Pro-League",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93464": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "All Football — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656926",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261205L93363": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "fcCSKA — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://en.fccska.com/game/m%3Acska-sofia-septemvri-sofia-1-0/d%3A2026-12-05-17-30",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261205P72680346": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "WDR — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www1.wdr.de/sport/fussball/dritte-liga/spielbericht-fortuna-duesseldorf-sv-wehen-wiesbaden-100.html",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT"
     },
     "recCal20261205L94171": {
       "status": "Terminé",
@@ -15551,11 +15575,14 @@
     },
     "recCal20261205P72041300": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "SoccerNews — résultat définitif",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.soccernews.com/matches/willem-ii-tilburg-vs-feyenoord-rotterdam-eredivisie-2026-27-558816/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261205L93354": {
       "status": "Terminé",
