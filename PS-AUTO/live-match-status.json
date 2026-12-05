@@ -14421,17 +14421,19 @@
     },
     "recCal20261205P72680342": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T15:31:40.000Z",
-      "observedLive": false
+      "provider": "Sportschau — compte rendu final",
+      "sourceUrl": "https://www.sportschau.de/regional/wdr/wdr-janssen-bricht-den-bann-essen-siegt-hauchduenn-in-meppen-100.html",
+      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "observedLive": false,
+      "score": "0-1"
     },
     "recCal20261205P72037478": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T15:31:40.000Z",
-      "observedLive": false
+      "provider": "Antichambre — compte rendu final",
+      "sourceUrl": "https://antichambre.eu/lusl-dunkerque-renverse-le-red-star-3-2-et-se-rapproche-du-top-5/",
+      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "observedLive": false,
+      "score": "3-2"
     },
     "recCal20261205P72680336": {
       "status": "Terminé",
@@ -14513,11 +14515,12 @@
     },
     "recCal20261205L93815": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "All Football — Full time",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4560990",
       "checkedAt": "2026-12-05T16:32:27.000Z",
       "observedLive": false,
-      "statusBasis": "Activité de jeu observée, pas de score final"
+      "statusBasis": "Activité de jeu observée, pas de score final",
+      "score": "0-1"
     },
     "recCal20261205L93444": {
       "status": "Terminé",
@@ -14537,11 +14540,12 @@
     },
     "recCal20261205L93358": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "All Football — Full time",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4568976",
       "checkedAt": "2026-12-05T16:32:27.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié",
+      "score": "0-0"
     },
     "recCal20261205P72513350": {
       "status": "Terminé",
