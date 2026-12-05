@@ -16460,27 +16460,62 @@
     },
     "recCal20261205L93486": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "MTK Budapest — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.mtkbudapest.hu/index.php/hu/hirek/tiz-emberrel-szenvedtunk-vereseget-nyiregyhazan",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Nyiregyhaza Spartacus FC",
+          "minute": "24"
+        },
+        {
+          "team": "Nyiregyhaza Spartacus FC",
+          "minute": "41"
+        },
+        {
+          "team": "Nyiregyhaza Spartacus FC",
+          "minute": "58"
+        },
+        {
+          "team": "Nyiregyhaza Spartacus FC",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mtkbudapest.hu/index.php/hu/hirek/tiz-emberrel-szenvedtunk-vereseget-nyiregyhazan"
     },
     "recCal20261205P73093188": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "Benevento Calcio — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.beneventocalcio.club/news/notizie/7760/serie-bkt-2026-2027-juve-stabia-benevento-2-1-il-tabellino-della-gara.shtml",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93367": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "provider": "ORF — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://sport.orf.at/stories/3165882/",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "LASK",
+          "minute": "21"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.orf.at/stories/3165882/"
     },
     "recCal20261205P72041288": {
       "status": "Terminé",
@@ -16513,11 +16548,14 @@
     },
     "recCal20261205L93310": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T21:37:00.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sport.pl — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sport.pl/pilka/7%2C65039%2C33165965%2Clegia-juz-witala-sie-z-wygrana-katastrofa-bramkarza-w-85-minucie.html",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261205L93709": {
       "status": "Terminé",
@@ -16539,106 +16577,151 @@
       "statusCode": "FT"
     },
     "recCal20261205P72036334": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72037486": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72036336": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L94404": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72036328": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P71945462": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72036340": {
-      "status": "En cours",
-      "provider": "All Football — fiche en direct",
-      "statusBasis": "Direct observé : 0-0 à la 37e minute (provisoire)",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4550956"
-    },
-    "recCal20261205P76511424": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-05T20:39:23.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4550956",
+        "statusBasis": "Direct observé : 0-0 à la 37e minute (provisoire)"
+      }
+    },
+    "recCal20261205P76511424": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72221460": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "status": "Terminé",
+      "provider": "The Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester City",
+          "minute": "45"
+        },
+        {
+          "team": "Brentford FC",
+          "minute": "88"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates"
     },
     "recCal20261205P72478752": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "status": "Terminé",
+      "provider": "Cadena SER — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/05/fc-barcelona-4-1-celta-de-vigo-resumen-resultado-y-goles-del-partido-de-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Barcelona",
+          "minute": "42"
+        },
+        {
+          "team": "FC Barcelona",
+          "minute": "57"
+        },
+        {
+          "team": "FC Barcelona",
+          "minute": "68"
+        },
+        {
+          "team": "FC Barcelona",
+          "minute": "81"
+        },
+        {
+          "team": "RC Celta de Vigo",
+          "minute": "89"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://cadenaser.com/nacional/2026/12/05/fc-barcelona-4-1-celta-de-vigo-resumen-resultado-y-goles-del-partido-de-la-jornada-15-de-laliga-ea-sports-cadena-ser/"
     },
     "recCal20261205P72041290": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72477668": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205P72531040": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T20:39:23.000Z",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
@@ -16657,6 +16740,22 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-05T21:37:00.000Z",
       "observedLive": false
+    },
+    "recCal20261206P67682144": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261206P71704958": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
