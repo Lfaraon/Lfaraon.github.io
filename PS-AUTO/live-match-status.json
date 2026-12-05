@@ -14207,32 +14207,117 @@
       "score": "1-0"
     },
     "recCal20261205L94063": {
-      "status": "En cours",
-      "provider": "Sofascore — début observé (0-0, 00:21 ; flux en retard)",
-      "checkedAt": "2026-12-05T11:37:43.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.sofascore.com/football/match/dinamo-batumi-fc-torpedo-kutaisi/uicsXVo"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-05T12:30:25.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93312": {
-      "status": "En cours",
-      "provider": "Sofascore — direct observé (0-0, 45:06 ; flux en retard)",
-      "checkedAt": "2026-12-05T11:37:43.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.sofascore.com/football/match/gaziantep-fk-konyaspor/KlbsNcc"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "checkedAt": "2026-12-05T12:30:25.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4581393",
+      "score": "2-0"
     },
     "recCal20261205P72531708": {
       "status": "En cours",
-      "provider": "Sofascore — direct observé (0-0, 13:16 ; flux en retard)",
-      "checkedAt": "2026-12-05T11:37:43.000Z",
+      "provider": "Sofascore — activité observée (1-0, 45:19 ; flux en retard)",
+      "checkedAt": "2026-12-05T12:30:25.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.sofascore.com/football/match/fc-porto-academica-coimbra/pkbsuOE"
     },
     "recCal20261205L93660": {
       "status": "En cours",
-      "provider": "All Football — direct observé (0-0, 10e minute ; flux en retard)",
-      "checkedAt": "2026-12-05T11:37:43.000Z",
+      "provider": "All Football — activité observée (1-1, 50e minute ; flux en retard)",
+      "checkedAt": "2026-12-05T12:30:25.000Z",
       "observedLive": true,
       "sourceUrl": "https://m.dongqiudi.com/en/live/4577958"
+    },
+    "recCal20261205P72514022": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72514024": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72514026": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205L91036": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P13225625931": {
+      "status": "Reporté",
+      "provider": "Sky Sports — report explicite, corroboré par GOTIFO",
+      "observedLive": false,
+      "sourceUrl": "https://www.skysports.com/football/barrow-vs-boreham-wood/live/566593",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72340104": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72340106": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72221462": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72740890": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205L94205": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72340114": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205P72340124": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T12:30:25.000Z"
     }
   }
 }
