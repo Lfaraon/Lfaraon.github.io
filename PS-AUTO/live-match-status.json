@@ -14359,14 +14359,25 @@
     },
     "recCal20261205P72340114": {
       "status": "Terminé",
-      "provider": "Sky Sports — compte rendu final",
+      "provider": "Sky Sports — résultat final confirmé",
       "observedLive": false,
-      "sourceUrl": "https://www.skysports.com/football/news/13612829/middlesbrough-vs-derby",
-      "checkedAt": "2026-12-05T16:40:15.000Z",
+      "sourceUrl": "https://www.skysports.com/football/middlesbrough-vs-derby-county/report/560719",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "1-1",
       "statusCode": "FT",
-      "regulationScore": "1-1"
+      "regulationScore": "1-1",
+      "regulationGoals": [
+        {
+          "team": "Derby County",
+          "minute": 3
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/middlesbrough-vs-derby-county/report/560719"
     },
     "recCal20261205P72340124": {
       "status": "Terminé",
@@ -14406,10 +14417,37 @@
     },
     "recCal20261205P72680344": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T15:31:40.000Z",
-      "observedLive": false
+      "provider": "The Fishy — résultat final confirmé",
+      "sourceUrl": "https://www.thefishy.net/livematch2/wurzburger-kickers-v-fc-viktoria-koln-1584103",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "observedLive": false,
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "FC Viktoria Cologne",
+          "minute": 10
+        },
+        {
+          "team": "FC Viktoria Cologne",
+          "minute": 24
+        },
+        {
+          "team": "FC Viktoria Cologne",
+          "minute": 30
+        },
+        {
+          "team": "FC Viktoria Cologne",
+          "minute": 36
+        },
+        {
+          "team": "FC Wurzburger Kickers",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/wurzburger-kickers-v-fc-viktoria-koln-1584103"
     },
     "recCal20261205P72680340": {
       "status": "Terminé",
@@ -14458,10 +14496,29 @@
     },
     "recCal20261205P72680332": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T15:31:40.000Z",
-      "observedLive": false
+      "provider": "The Fishy — résultat final confirmé",
+      "sourceUrl": "https://www.thefishy.net/livematch2/verl-v-fc-ingolstadt-04-1584102",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "SC Verl",
+          "minute": 32
+        },
+        {
+          "team": "FC Ingolstadt 04",
+          "minute": 45
+        },
+        {
+          "team": "SC Verl",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/verl-v-fc-ingolstadt-04-1584102"
     },
     "recCal20261205P72680342": {
       "status": "Terminé",
@@ -14491,10 +14548,14 @@
     },
     "recCal20261205L93439": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T15:31:40.000Z",
-      "observedLive": false
+      "provider": "The Fishy — résultat final confirmé",
+      "sourceUrl": "https://www.thefishy.net/livematch2/debrecen-v-kisvarda-fc-1560291",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire"
     },
     "recCal20261205L93440": {
       "status": "Terminé",
@@ -14552,11 +14613,25 @@
     },
     "recCal20261205P71945460": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "Como 1907 — résultat final confirmé",
+      "sourceUrl": "https://comofootball.com/en/monza-como-1907-2-0-match-report-serie-a-enilive/",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AC Monza",
+          "minute": 29
+        },
+        {
+          "team": "AC Monza",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://comofootball.com/en/monza-como-1907-2-0-match-report-serie-a-enilive/"
     },
     "recCal20261205P73093182": {
       "status": "Terminé",
@@ -14571,11 +14646,33 @@
     },
     "recCal20261205P73093190": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "The Fishy — résultat final confirmé",
+      "sourceUrl": "https://www.thefishy.net/livematch2/mantova-v-ascoli-1601638",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ascoli Calcio 1898",
+          "minute": 4
+        },
+        {
+          "team": "Mantova 1911",
+          "minute": 15
+        },
+        {
+          "team": "Mantova 1911",
+          "minute": 39
+        },
+        {
+          "team": "Ascoli Calcio 1898",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/mantova-v-ascoli-1601638"
     },
     "recCal20261205P73093192": {
       "status": "Terminé",
@@ -14624,12 +14721,33 @@
     },
     "recCal20261205P72513350": {
       "status": "Terminé",
-      "provider": "All Football — résultat final",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/leverkusen-vs-gladbach/50000806-50000814",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "Bundesliga — résultat final confirmé",
+      "sourceUrl": "https://www.bundesliga.com/de/bundesliga/news/bayer-04-leverkusen-borussia-moenchengladbach-spieltag-12-spielbericht-highlights-40291",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Résultat final vérifié sur la source indiquée",
-      "score": "3-1"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Borussia Monchengladbach",
+          "minute": 4
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "minute": 80
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "minute": 89
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.bundesliga.com/de/bundesliga/news/bayer-04-leverkusen-borussia-moenchengladbach-spieltag-12-spielbericht-highlights-40291"
     },
     "recCal20261205P72513356": {
       "status": "Terminé",
@@ -14668,11 +14786,33 @@
     },
     "recCal20261205P72513348": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "Bundesliga — résultat final confirmé",
+      "sourceUrl": "https://www.bundesliga.com/de/bundesliga/news/rb-leipzig-1-fsv-mainz-05-spieltag-12-spielbericht-highlights-40290",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FSV Mainz",
+          "minute": 3
+        },
+        {
+          "team": "RB Leipzig",
+          "minute": 10
+        },
+        {
+          "team": "FSV Mainz",
+          "minute": 83
+        },
+        {
+          "team": "FSV Mainz",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.bundesliga.com/de/bundesliga/news/rb-leipzig-1-fsv-mainz-05-spieltag-12-spielbericht-highlights-40290"
     },
     "recCal20261205P72513352": {
       "status": "Terminé",
@@ -14698,11 +14838,29 @@
     },
     "recCal20261205P72513358": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T16:32:27.000Z",
+      "provider": "Union Berlin — résultat final confirmé",
+      "sourceUrl": "https://www.fc-union-berlin.de/de-e/alle-neuigkeiten/erneut-in-der-nachspielzeit-union-1-2-gegen-den-hsv--ySr5Ww",
+      "checkedAt": "2026-12-05T18:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon le kickoff publié, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hamburger SV",
+          "minute": 17
+        },
+        {
+          "team": "Union Berlin",
+          "minute": 20
+        },
+        {
+          "team": "Hamburger SV",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fc-union-berlin.de/de-e/alle-neuigkeiten/erneut-in-der-nachspielzeit-union-1-2-gegen-den-hsv--ySr5Ww"
     },
     "recCal20261205L91038": {
       "status": "Terminé",
