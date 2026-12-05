@@ -14135,46 +14135,50 @@
       "score": "3-3"
     },
     "recCal20261205L93379": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T06:33:15.000Z",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T07:33:43.000Z",
+      "provider": "K League — calendrier officiel avec score final, confirmé par le compte rendu détaillé de la journée",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4662806"
+      "sourceUrl": "https://portal.kleague.com/view/schedule/list.do?selectMonth=12&selectYear=2026",
+      "score": "1-0"
     },
     "recCal20261205L93377": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T06:33:15.000Z",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T07:33:43.000Z",
+      "provider": "K League — calendrier officiel avec score final, confirmé par le compte rendu détaillé de la journée",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4662805"
+      "sourceUrl": "https://portal.kleague.com/view/schedule/list.do?selectMonth=12&selectYear=2026",
+      "score": "4-1"
     },
     "recCal20261205L93378": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T06:33:15.000Z",
-      "provider": "All Football — direct confirmé",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T07:33:43.000Z",
+      "provider": "K League — calendrier officiel avec score final, confirmé par le compte rendu détaillé de la journée",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4662807"
+      "sourceUrl": "https://portal.kleague.com/view/schedule/list.do?selectMonth=12&selectYear=2026",
+      "score": "3-0"
     },
     "recCal20261205L93615": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T06:33:15.000Z",
-      "provider": "FotMob — direct confirmé",
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T07:33:43.000Z",
+      "provider": "FotMob — fiche Full time",
       "observedLive": true,
-      "sourceUrl": "https://www.fotmob.com/matches/tokyo-verdy-vs-kyoto-sanga-fc/1swn8p"
+      "sourceUrl": "https://www.fotmob.com/matches/tokyo-verdy-vs-kyoto-sanga-fc/1swn8p",
+      "score": "1-0"
     },
     "recCal20261205L93605": {
-      "status": "En cours",
-      "checkedAt": "2026-12-05T06:33:15.000Z",
-      "provider": "All Football — direct confirmé",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555319"
+      "status": "Terminé",
+      "checkedAt": "2026-12-05T07:33:43.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261205L93599": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T06:33:15.000Z"
+      "observedLive": true,
+      "provider": "Yahoo Sports Japan — direct avec minute de jeu, liste J1 ; fiche individuelle non confirmée",
+      "sourceUrl": "https://soccer.yahoo.co.jp/jleague/category/j1/game/2026120503/text?gk=2",
+      "checkedAt": "2026-12-05T07:33:43.000Z"
     },
     "recCal20261205L93330": {
       "status": "En cours",
@@ -14185,10 +14189,10 @@
     },
     "recCal20261205L93600": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T06:33:15.000Z"
+      "observedLive": true,
+      "provider": "Champslig — événements de jeu et statistiques observés (flux potentiellement retardé)",
+      "sourceUrl": "https://champslig.com/fixtures/v-varen-nagasaki-vs-shimizu-s-pulse-05122026",
+      "checkedAt": "2026-12-05T07:33:43.000Z"
     }
   }
 }
