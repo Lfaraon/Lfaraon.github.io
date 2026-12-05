@@ -14125,6 +14125,13 @@
       "observedLive": false,
       "statusBasis": "Fiche du 4 décembre 2026 : FT et score final dans l’ordre domicile–extérieur.",
       "score": "3-2"
+    },
+    "recCal20261205L93395": {
+      "status": "En cours",
+      "checkedAt": "2026-12-05T04:33:43.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
