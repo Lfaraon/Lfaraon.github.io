@@ -14199,25 +14199,40 @@
       "score": "2-2"
     },
     "recCal20261205L89207": {
-      "status": "En cours",
-      "provider": "Sofascore — direct observé (0-0, 67:48 ; All Football corroborant)",
-      "checkedAt": "2026-12-05T10:30:39.000Z",
+      "status": "Terminé",
+      "provider": "A-Leagues — résultat final officiel (1-0)",
+      "checkedAt": "2026-12-05T11:37:43.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.sofascore.com/football/match/western-sydney-wanderers-perth-glory/VibsBiE"
+      "sourceUrl": "https://aleagues.com.au/news/di-pizio-decisive-as-wanderers-go-top/",
+      "score": "1-0"
     },
     "recCal20261205L94063": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-05T10:30:39.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sofascore — début observé (0-0, 00:21 ; flux en retard)",
+      "checkedAt": "2026-12-05T11:37:43.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.sofascore.com/football/match/dinamo-batumi-fc-torpedo-kutaisi/uicsXVo"
     },
     "recCal20261205L93312": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-05T10:30:39.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sofascore — direct observé (0-0, 45:06 ; flux en retard)",
+      "checkedAt": "2026-12-05T11:37:43.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.sofascore.com/football/match/gaziantep-fk-konyaspor/KlbsNcc"
+    },
+    "recCal20261205P72531708": {
+      "status": "En cours",
+      "provider": "Sofascore — direct observé (0-0, 13:16 ; flux en retard)",
+      "checkedAt": "2026-12-05T11:37:43.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.sofascore.com/football/match/fc-porto-academica-coimbra/pkbsuOE"
+    },
+    "recCal20261205L93660": {
+      "status": "En cours",
+      "provider": "All Football — direct observé (0-0, 10e minute ; flux en retard)",
+      "checkedAt": "2026-12-05T11:37:43.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4577958"
     }
   }
 }
