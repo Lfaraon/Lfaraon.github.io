@@ -14779,10 +14779,13 @@
     "recCal20261205P72340110": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Fil de résultats automatisé — FT confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261205L93462": {
       "status": "Terminé",
@@ -14825,10 +14828,13 @@
     "recCal20261205P72340112": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Fil de résultats automatisé — FT confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261205P76511408": {
       "status": "Terminé",
@@ -14952,10 +14958,24 @@
     "recCal20261205P72340116": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Fil de résultats automatisé — FT confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/WrexhamAFC/comments/1ydmg1a/postgame_thread_norwich_wrexham/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wrexham AFC",
+          "minute": 61
+        },
+        {
+          "team": "Norwich City",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/WrexhamAFC/comments/1ydmg1a/postgame_thread_norwich_wrexham/"
     },
     "recCal20261205P76661162": {
       "status": "Terminé",
@@ -14976,10 +14996,13 @@
     "recCal20261205P72340118": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Fil de résultats automatisé — FT confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261205P76511444": {
       "status": "Terminé",
@@ -15032,10 +15055,13 @@
     "recCal20261205P72340122": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Fil de résultats automatisé — FT confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261205P72740902": {
       "status": "Terminé",
@@ -15072,10 +15098,36 @@
     "recCal20261205P72340126": {
       "status": "Terminé",
       "checkedAt": "2026-12-05T17:32:31.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Fil de résultats automatisé — FT confirmé",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire publié"
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ydgm7f/match_thread_saturday_05_december/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wolverhampton Wanderers",
+          "minute": 15
+        },
+        {
+          "team": "Wolverhampton Wanderers",
+          "minute": 24
+        },
+        {
+          "team": "Wolverhampton Wanderers",
+          "minute": 46
+        },
+        {
+          "team": "Wolverhampton Wanderers",
+          "minute": 54
+        },
+        {
+          "team": "Southampton FC",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Southampton_F.C._season"
     },
     "recCal20261205P72740904": {
       "status": "Terminé",
