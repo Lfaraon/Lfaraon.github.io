@@ -16618,11 +16618,21 @@
     },
     "recCal20261205P71945462": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "Global Scoreboard — fil de match FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-05T22:35:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ydq1xu/match_thread_napoli_vs_lecce_serie_a/",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "US Lecce",
+          "minute": "10"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1ydq1xu/match_thread_napoli_vs_lecce_serie_a/"
     },
     "recCal20261205P72036340": {
       "status": "Terminé",
