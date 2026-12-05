@@ -14208,10 +14208,11 @@
     },
     "recCal20261205L94063": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-05T12:30:25.000Z",
+      "provider": "All Football — fiche du match, Full time",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4479646",
+      "score": "0-2"
     },
     "recCal20261205L93312": {
       "status": "Terminé",
@@ -14222,18 +14223,20 @@
       "score": "2-0"
     },
     "recCal20261205P72531708": {
-      "status": "En cours",
-      "provider": "Sofascore — activité observée (1-0, 45:19 ; flux en retard)",
-      "checkedAt": "2026-12-05T12:30:25.000Z",
+      "status": "Terminé",
+      "provider": "All Football — fiche du match, Full time",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.sofascore.com/football/match/fc-porto-academica-coimbra/pkbsuOE"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4577954",
+      "score": "2-3"
     },
     "recCal20261205L93660": {
-      "status": "En cours",
-      "provider": "All Football — activité observée (1-1, 50e minute ; flux en retard)",
-      "checkedAt": "2026-12-05T12:30:25.000Z",
+      "status": "Terminé",
+      "provider": "All Football — fiche du match, Full time",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4577958"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4577958",
+      "score": "1-1"
     },
     "recCal20261205P72514022": {
       "status": "En cours",
@@ -14318,6 +14321,118 @@
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-05T12:30:25.000Z"
+    },
+    "recCal20261205L93436": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (1-0, 42e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656924",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205L93298": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": false
+    },
+    "recCal20261205L93374": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (0-0, 28e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4554162",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205P72680344": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": false
+    },
+    "recCal20261205P72680340": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (0-2, 29e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4580642",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205L94242": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (0-0, 28e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557012",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205L93788": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (0-0, 27e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4671807",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205P72478758": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (1-0, 29e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4565659",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205P72477662": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (1-0, 29e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4567396",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205P72680332": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (0-0, 28e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4580647",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205P72680342": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": false
+    },
+    "recCal20261205P72037478": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (0-1, 30e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4553256",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205P72680336": {
+      "status": "En cours",
+      "provider": "All Football — activité observée (0-0, 29e ; score provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4580646",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261205L93439": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": false
+    },
+    "recCal20261205L93440": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": false
+    },
+    "recCal20261205L94140": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-05T13:32:16.000Z",
+      "observedLive": false
     }
   }
 }
