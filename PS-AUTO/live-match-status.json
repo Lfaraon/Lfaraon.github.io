@@ -18655,11 +18655,14 @@
     },
     "recCal20261206P72036338": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:15:00.000Z ; +137 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "Tu Futbolero / Le Bien Public",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.tufutbolero.com/fr/actualites/esteban-lepaul-double-rennes-s-impose-4-3-face-a-brest-166d28",
+      "checkedAt": "2026-12-06T19:36:00.000Z",
+      "observedLive": false,
+      "score": "4-3",
+      "regulationScore": "4-3",
+      "statusCode": "FT"
     },
     "recCal20261206P72513362": {
       "status": "Terminé",
@@ -18746,11 +18749,14 @@
     },
     "recCal20261206L93723": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "ORF",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sport.orf.at/stories/3165936/",
+      "checkedAt": "2026-12-06T19:36:00.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261206L93266": {
       "status": "Terminé",
@@ -18762,19 +18768,42 @@
     },
     "recCal20261206L94021": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "All Football",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54486766",
+      "checkedAt": "2026-12-06T19:36:00.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Celje",
+          "minute": 9
+        },
+        {
+          "team": "NK Bravo",
+          "minute": 30
+        },
+        {
+          "team": "Celje",
+          "minute": 58
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54486766"
     },
     "recCal20261206L94035": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "All Football",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54625110",
+      "checkedAt": "2026-12-06T19:36:00.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54625110"
     },
     "recCal20261206L93504": {
       "status": "Terminé",
@@ -18846,11 +18875,14 @@
     },
     "recCal20261206P72478754": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "provider": "AS",
+      "checkedAt": "2026-12-06T19:36:00.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "sourceUrl": "https://as.com/futbol/primera/el-valencia-pica-al-getafe-f202612-n/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261206P76511416": {
       "status": "Terminé",
