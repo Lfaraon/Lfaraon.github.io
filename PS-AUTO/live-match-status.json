@@ -19131,11 +19131,14 @@
     },
     "recCal20261206L94238": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +150 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "Bola na Rede — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://bolanarede.pt/nacional/segunda-liga/benfica-b-x-lusitania-de-lourosa-empatam-e-torreense-vence-sporting-b-com-final-muito-dramatico-os-resultados-do-dia-da-segunda-liga/",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261206P72531042": {
       "status": "Terminé",
@@ -19152,11 +19155,14 @@
     },
     "recCal20261206L94245": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +150 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "Flashscore — compte rendu après VAR — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.flashscore.pt/noticias/liga-2-torreense-vence-sporting-b-3-2-com-penalti-apos-o-apito-final-benfica-b-trava-lusitania-2-2/Wre5JNeJ/",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261206P67015498": {
       "status": "Terminé",
@@ -19209,11 +19215,25 @@
     },
     "recCal20261206P73093198": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:30:00.000Z ; +120 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "Tuttosport — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://next2026.tuttosport.com/live/partita/virtus-entella-empoli-2670818",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Empoli FC",
+          "minute": 56
+        },
+        {
+          "team": "Virtus Entella",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://next2026.tuttosport.com/live/partita/virtus-entella-empoli-2670818"
     },
     "recCal20261206L93821": {
       "status": "Terminé",
@@ -19228,11 +19248,21 @@
     },
     "recCal20261206L92212": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +150 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "Superliga officielle — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.superliga.ro/meci/superliga-26-27-regular-fcp-ucv?sectiune=cronica",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CS U Craiova",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.superliga.ro/meci/superliga-26-27-regular-fcp-ucv?sectiune=cronica"
     },
     "recCal20261206L94671": {
       "status": "Terminé",
@@ -19262,19 +19292,36 @@
     },
     "recCal20261206L93828": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:15:00.000Z ; +135 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "Voetbalkrant / DAZN — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.voetbalkrant.com/nieuws/2026-12-06/tienkoppig-dender-draait-scheve-situatie-helemaal-om-tegen-rsca-futures-en-zet-druk-op-beerschot",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261206L94291": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:30:00.000Z ; +120 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "LiveScore — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/israel/premier-league/beitar-jerusalem-vs-hapoel-beer-sheva/1800699/?tz=-8",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "H. Beer Sheva",
+          "minute": 49
+        },
+        {
+          "team": "H. Beer Sheva",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/israel/premier-league/beitar-jerusalem-vs-hapoel-beer-sheva/1800699/?tz=-8"
     },
     "recCal20261206L93267": {
       "status": "Terminé",
@@ -19336,33 +19383,70 @@
       "status": "Terminé",
       "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T19:45:00.000Z ; +169 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Reddit — suivi automatisé FT, corroboré par tableau saison — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yeljr0/post_match_thread_ac_milan_10_parma_serie_a/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AC Milan",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yeljr0/post_match_thread_ac_milan_10_parma_serie_a/"
     },
     "recCal20261206P72036332": {
       "status": "Terminé",
       "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T19:45:00.000Z ; +169 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Reddit — suivi automatisé FT — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yeiyjg/match_thread_marseille_vs_nice_ligue_1/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Olympique Marseille",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yeiyjg/match_thread_marseille_vs_nice_ligue_1/"
     },
     "recCal20261206P72478750": {
       "status": "Terminé",
       "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Cadena SER — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/06/atletico-de-madrid-5-6-real-betis-resumen-resultado-y-goles-del-partido-de-la-jornada-15-de-laliga-cadena-ser/",
+      "score": "5-6",
+      "regulationScore": "5-6",
+      "statusCode": "FT"
     },
     "recCal20261206P72477660": {
       "status": "Terminé",
       "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "AS — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/segunda/asprilla-dibuja-y-van-de-beek-y-portu-colorean-el-triunfo-del-girona-f202612-n/",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Girona FC",
+          "minute": 50
+        },
+        {
+          "team": "Girona FC",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/segunda/asprilla-dibuja-y-van-de-beek-y-portu-colorean-el-triunfo-del-girona-f202612-n/"
     },
     "recCal20261206P72531044": {
       "status": "Terminé",
