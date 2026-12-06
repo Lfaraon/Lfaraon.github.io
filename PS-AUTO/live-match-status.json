@@ -17204,12 +17204,12 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/120602/"
     },
     "recCal20261206L93514": {
-      "status": "En cours",
-      "provider": "Canlı Gaste — mi-temps observée",
-      "statusBasis": "Mi-temps 0-0, cartons à la 38e et 45e, statistiques ; horaire divergent de TFF, calendrier conservé.",
-      "checkedAt": "2026-12-06T11:34:18.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.canligaste.com/canli-erzurumspor-fk-kocaelispor-maci-basladi/965218/"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 10:30 UTC, +121 min. Canlı Gaste, TFF, beIN, Sofascore : aucune fin ni activité récente vérifiable ; ancien direct divergent.",
+      "checkedAt": "2026-12-06T12:31:44.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206L93586": {
       "status": "En cours",
@@ -17250,6 +17250,94 @@
       "checkedAt": "2026-12-06T11:34:18.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261206P77191530": {
+      "status": "En cours",
+      "provider": "G7Score — jeux du premier set observés",
+      "statusBasis": "Premier set 6-5, points 0-0, manches 0-0 ; WTA, Tennislive et ScoresStat sans score actualisé. Score provisoire uniquement.",
+      "observedLive": true,
+      "sourceUrl": "https://g7score.com/tennis",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206P72340108": {
+      "status": "En cours",
+      "provider": "Fil Championship — direct observé",
+      "statusBasis": "1-0 provisoire, première mi-temps ; EFL affiche une autre affiche dans le détail.",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1ye8e53/match_thread_sunday_06_december/",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206L93568": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Onlajny : page avant-match, horaire confirmé.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206L94033": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fédération NFSBiH : horaire confirmé, résultat non renseigné.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206P76511438": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Sofascore : horaire confirmé, aucun événement live.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206P72514016": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Sky : commentaire d'accueil uniquement, horaire confirmé.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206P72680334": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "DFB : horaire confirmé, aucun liveticker.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206P72514020": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Sky : horaire confirmé, aucun événement live.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206P72514014": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "DFB : horaire confirmé, score absent.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206L92210": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "LPF2 : horaire confirmé, pas de suivi live.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
+    },
+    "recCal20261206L94390": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "DH : annonce de début à 13h30 sans événement de jeu ; statut horaire.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T12:31:44.000Z"
     }
   }
 }
