@@ -16941,10 +16941,18 @@
     },
     "recCal20261206P76760650": {
       "status": "En cours",
-      "provider": "All Football — fiche de direct",
-      "statusBasis": "Direct confirmé : 40e minute, score provisoire non enregistré comme final",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4675439",
-      "checkedAt": "2026-12-06T01:30:33.000Z",
+      "provider": "Fil de match r/newenglandrevolution — direct détaillé",
+      "statusBasis": "90e+2, 2-1 provisoire ; fin non confirmée. All Football affiche 00:40 UTC, dix minutes après le calendrier.",
+      "sourceUrl": "https://www.reddit.com/r/newenglandrevolution/comments/1ydvbc2/match_thread_new_england_revolution_vs_columbus/",
+      "checkedAt": "2026-12-06T02:39:35.000Z",
+      "observedLive": true
+    },
+    "recCal20261206L89943": {
+      "status": "En cours",
+      "provider": "FOX Sports — fiche de match, actions en direct",
+      "statusBasis": "Actions de match confirmées, 1-1 provisoire également affiché à la 32e par le fil A-League ; aucun score final.",
+      "sourceUrl": "https://www.foxsports.com/soccer/australian-a-league-wellington-phoenix-fc-vs-adelaide-united-fc-dec-05-2026-game-boxscore-1103234",
+      "checkedAt": "2026-12-06T02:39:35.000Z",
       "observedLive": true
     }
   }
