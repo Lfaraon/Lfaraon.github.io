@@ -16940,19 +16940,45 @@
       "regulationGoalsSourceUrl": "https://chile.as.com/futbol/nublense-tropieza-en-talcahuano-y-queda-pendiente-de-la-copa-chile-f202612-n/"
     },
     "recCal20261206P76760650": {
-      "status": "En cours",
-      "provider": "Fil de match r/newenglandrevolution — direct détaillé",
-      "statusBasis": "90e+2, 2-1 provisoire ; fin non confirmée. All Football affiche 00:40 UTC, dix minutes après le calendrier.",
-      "sourceUrl": "https://www.reddit.com/r/newenglandrevolution/comments/1ydvbc2/match_thread_new_england_revolution_vs_columbus/",
-      "checkedAt": "2026-12-06T02:39:35.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "MLS — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.mlssoccer.com/news/carles-gil-dramatically-sends-new-england-revolution-into-conference-final",
+      "checkedAt": "2026-12-06T03:30:16.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "New England Revolution",
+          "minute": 8
+        },
+        {
+          "team": "Columbus Crew",
+          "minute": 40
+        },
+        {
+          "team": "New England Revolution",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mlssoccer.com/news/carles-gil-dramatically-sends-new-england-revolution-into-conference-final"
     },
     "recCal20261206L89943": {
       "status": "En cours",
-      "provider": "FOX Sports — fiche de match, actions en direct",
-      "statusBasis": "Actions de match confirmées, 1-1 provisoire également affiché à la 32e par le fil A-League ; aucun score final.",
-      "sourceUrl": "https://www.foxsports.com/soccer/australian-a-league-wellington-phoenix-fc-vs-adelaide-united-fc-dec-05-2026-game-boxscore-1103234",
-      "checkedAt": "2026-12-06T02:39:35.000Z",
+      "provider": "Fil de match A-League et All Football — direct",
+      "statusBasis": "2-1 provisoire à la 68e (fil A-League), à la 55e (All Football). Aucun score final.",
+      "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1ydx5kc/match_thread_wellington_phoenix_vs_adelaide/",
+      "checkedAt": "2026-12-06T03:30:16.000Z",
+      "observedLive": true
+    },
+    "recCal20261206L94589": {
+      "status": "En cours",
+      "provider": "RÉCORD — couverture en direct",
+      "statusBasis": "Coup d’envoi confirmé et actions à la 9e, 0-0 provisoire ; aucun score final.",
+      "sourceUrl": "https://www.record.com.mx/futbol/partido/cruz-azul-toluca-12370618/cobertura-en-vivo",
+      "checkedAt": "2026-12-06T03:30:16.000Z",
       "observedLive": true
     }
   }
