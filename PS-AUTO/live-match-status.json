@@ -17822,11 +17822,33 @@
     },
     "recCal20261206L93711": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:15:00.000Z ; +142 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Nemzeti Sport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://hatsofuves.nemzetisport.hu/labdarugo-nb-i/2026/12/ketgolos-elony-utan-a-dontetlennek-is-orulhet-az-eto",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 16
+        },
+        {
+          "team": "away",
+          "minute": 20
+        },
+        {
+          "team": "home",
+          "minute": 47
+        },
+        {
+          "team": "home",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://hatsofuves.nemzetisport.hu/labdarugo-nb-i/2026/12/ketgolos-elony-utan-a-dontetlennek-is-orulhet-az-eto"
     },
     "recCal20261206L93588": {
       "status": "Terminé",
@@ -18163,11 +18185,14 @@
     },
     "recCal20261206P72477652": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:15:00.000Z ; +139 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Cadena SER",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://cadenaser.com/comunitat-valenciana/2026/12/06/el-castellon-da-un-golpe-sobre-la-mesa-de-la-hypermotion-y-se-lleva-el-duelo-en-las-alturas-ante-el-almeria-radio-castellon/",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261206P76511420": {
       "status": "Terminé",
