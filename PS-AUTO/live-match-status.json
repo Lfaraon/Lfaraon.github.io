@@ -17014,15 +17014,17 @@
       "regulationGoalsSourceUrl": "https://bleacherreport.com/game/cruz-azul-vs-deportivo-toluca-2026-12-5-21-00"
     },
     "recCal20261206P77165236": {
-      "status": "En cours",
+      "status": "Terminé",
       "scheduledKickoff": "2026-12-06T09:00:00.000Z",
       "rescheduledKickoff": "2026-12-06T16:00:00.000Z",
       "kickoff": "2026-12-06T16:00:00.000Z",
-      "provider": "Tennis.com — statistiques de service et retour actualisées",
-      "statusBasis": "Début réel confirmé : 5 jeux de service disputés, 3 aces Öz, 1 Semenistaja ; pas de score final",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.tennis.com/tournaments/wta-125k-quito-ecuador/matches/i-oz-vs-d-semenistaja-2026-12-06"
+      "provider": "Tennislive.co.uk — fiche Finished et point par point",
+      "statusBasis": "Score final confirmé par la fiche point par point",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.tennislive.co.uk/wta/match/ipek-oz-VS-darja-semenistaja/quito-open-quito-2026/",
+      "score": "2-0",
+      "sets": "6-1, 6-0"
     },
     "recCal20261206L93590": {
       "status": "Terminé",
@@ -18022,19 +18024,47 @@
     },
     "recCal20261206P73093180": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Tuttomercatoweb — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.tuttomercatoweb.com/serie-b/serie-b-avellino-sudtirol-cremonese-catanzaro-terminano-entrambe-1-1-2301077",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Sudtirol Bolzano",
+          "minute": "56"
+        },
+        {
+          "team": "US Avellino",
+          "minute": "76"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tuttomercatoweb.com/serie-b/serie-b-avellino-sudtirol-cremonese-catanzaro-terminano-entrambe-1-1-2301077"
     },
     "recCal20261206P73093184": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Tuttomercatoweb — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.tuttomercatoweb.com/serie-b/serie-b-avellino-sudtirol-cremonese-catanzaro-terminano-entrambe-1-1-2301077",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "US Catanzaro",
+          "minute": "65"
+        },
+        {
+          "team": "US Cremonese",
+          "minute": "76"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tuttomercatoweb.com/serie-b/serie-b-avellino-sudtirol-cremonese-catanzaro-terminano-entrambe-1-1-2301077"
     },
     "recCal20261206P76511422": {
       "status": "Terminé",
@@ -18046,11 +18076,21 @@
     },
     "recCal20261206P72513360": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Bundesliga — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.bundesliga.com/de/bundesliga/news/fc-schalke-04-borussia-dortmund-spieltag-12-spielbericht-highlights-40317",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Borussia Dortmund",
+          "minute": "19"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.bundesliga.com/de/bundesliga/news/fc-schalke-04-borussia-dortmund-spieltag-12-spielbericht-highlights-40317"
     },
     "recCal20261206L93505": {
       "status": "Terminé",
@@ -18158,11 +18198,33 @@
     },
     "recCal20261206L93572": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:00:00.000Z ; +154 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Direttagoal — Finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.direttagoal.it/partita/broendby-if-ob-odense/2026-12-06/",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Odense Boldklub",
+          "minute": "50"
+        },
+        {
+          "team": "Odense Boldklub",
+          "minute": "53"
+        },
+        {
+          "team": "Broendby IF",
+          "minute": "67"
+        },
+        {
+          "team": "Broendby IF",
+          "minute": "88"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.direttagoal.it/partita/broendby-if-ob-odense/2026-12-06/"
     },
     "recCal20261206P77330834": {
       "status": "Terminé",
@@ -18204,11 +18266,14 @@
     },
     "recCal20261206P72531038": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:30:00.000Z ; +124 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "All Football — match has finished",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4578261",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261206L93789": {
       "status": "Terminé",
@@ -18293,163 +18358,163 @@
       "observedLive": false
     },
     "recCal20261206P72044870": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T15:45:00.000Z ; +167 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P72044886": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T15:45:00.000Z ; +167 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P67015500": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P77318020": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P67015502": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L93509": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P67015508": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P73093186": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:15:00.000Z ; +137 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P72036338": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:15:00.000Z ; +137 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P72513362": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206P72221474": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L93626": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T15:45:00.000Z ; +167 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L93269": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L94677": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L92329": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L93723": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L93266": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L94021": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L94035": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L93504": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
+      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
       "observedLive": false
     },
     "recCal20261206L93580": {
@@ -18547,6 +18612,94 @@
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "statusBasis": "Kickoff 2026-12-06T17:30:00.000Z ; +4 min. Statut horaire uniquement, début réel ou score final non confirmé."
+    },
+    "recCal20261206L94238": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +32 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206P72531042": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +32 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L94245": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +32 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206P67015498": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:15:00.000Z ; +17 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206P76776308": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:30:00.000Z ; +2 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206P73093198": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:30:00.000Z ; +2 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L93821": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +32 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L92212": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +32 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L94671": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +32 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L93828": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:15:00.000Z ; +17 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L94291": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T18:30:00.000Z ; +2 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T18:32:04.000Z",
+      "observedLive": false
     }
   }
 }
