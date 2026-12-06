@@ -16966,19 +16966,37 @@
       "regulationGoalsSourceUrl": "https://www.mlssoccer.com/news/carles-gil-dramatically-sends-new-england-revolution-into-conference-final"
     },
     "recCal20261206L89943": {
-      "status": "En cours",
-      "provider": "Fil de match A-League et All Football — direct",
-      "statusBasis": "2-1 provisoire à la 68e (fil A-League), à la 55e (All Football). Aucun score final.",
-      "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1ydx5kc/match_thread_wellington_phoenix_vs_adelaide/",
-      "checkedAt": "2026-12-06T03:30:16.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "A-Leagues — compte rendu officiel final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://aleagues.com.au/news/news-aleague-men-wellington-phoenix-adelaide-united-report/",
+      "checkedAt": "2026-12-06T04:32:18.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Adelaide United FC",
+          "minute": 6
+        },
+        {
+          "team": "Wellington Phoenix FC",
+          "minute": 11
+        },
+        {
+          "team": "Wellington Phoenix FC",
+          "minute": 48
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.friendsoffootballnz.com/2026/12/06/results-sundays-winners-scorers-and-latest-league-tables-116/"
     },
     "recCal20261206L94589": {
       "status": "En cours",
       "provider": "RÉCORD — couverture en direct",
-      "statusBasis": "Coup d’envoi confirmé et actions à la 9e, 0-0 provisoire ; aucun score final.",
+      "statusBasis": "1-0 provisoire à la 65e ; but à la 56e. Aucun score final.",
       "sourceUrl": "https://www.record.com.mx/futbol/partido/cruz-azul-toluca-12370618/cobertura-en-vivo",
-      "checkedAt": "2026-12-06T03:30:16.000Z",
+      "checkedAt": "2026-12-06T04:32:18.000Z",
       "observedLive": true
     },
     "recCal20261206P77165236": {
