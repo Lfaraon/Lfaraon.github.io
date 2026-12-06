@@ -16581,11 +16581,29 @@
     },
     "recCal20261205P72036334": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "AS Monaco — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.asmonaco.com/fr/news/compte-rendu-angers-porte-par-un-double-dabline-las-monaco-enchaine-contre-angers-et-grimpe-sur-le-podium",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Angers SCO",
+          "minute": 6
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 25
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.soccernews.com/matches/as-monaco-fc-vs-angers-sco-ligue-1-2026-27-559604/?tab=lineups"
     },
     "recCal20261205P72037486": {
       "status": "Terminé",
@@ -16615,11 +16633,25 @@
     },
     "recCal20261205L94404": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "Walfoot — résultat après prolongations",
+      "statusBasis": "Fin confirmée après prolongations",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.walfoot.be/belgique/coupe-de-belgique/2026-2027/calendrier/huitiemes-de-finales/la-louvire/standard/apres-lexploit-contre-bruges-le-standard-est-elimine-par-la-raal-qui-file-en-quarts-de-finale-de-la-coupe-",
+      "score": "2-1",
+      "regulationScore": "1-1",
+      "statusCode": "AET",
+      "regulationGoals": [
+        {
+          "team": "RAAL La Louviere",
+          "minute": 47
+        },
+        {
+          "team": "Standard Liège",
+          "minute": 55
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.walfoot.be/belgique/coupe-de-belgique/2026-2027/calendrier/huitiemes-de-finales/la-louvire/standard/apres-lexploit-contre-bruges-le-standard-est-elimine-par-la-raal-qui-file-en-quarts-de-finale-de-la-coupe-"
     },
     "recCal20261205P72036328": {
       "status": "Terminé",
@@ -16686,11 +16718,33 @@
     },
     "recCal20261205P76511424": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "TNT Sports — victoire aux tirs au but; tableau FA Cup 5-3 TAB",
+      "statusBasis": "Fin confirmée après tirs au but",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.tntsports.co.uk/football/the-emirates-fa-cup/2026-2027/innes-cameron-slams-home-winning-penalty-as-barrow-beat-kidderminster-harriers-in-second-round-tie_vid60109757/video.shtml",
+      "score": "3-3",
+      "regulationScore": "2-2",
+      "statusCode": "PEN",
+      "regulationGoals": [
+        {
+          "team": "Barrow AFC",
+          "minute": 43
+        },
+        {
+          "team": "Barrow AFC",
+          "minute": 56
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 65
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co41/fa-cup/ma12628053/barrow-afc_kidderminster-harriers/live-commentary/"
     },
     "recCal20261205P72221460": {
       "status": "Terminé",
@@ -16750,11 +16804,16 @@
     },
     "recCal20261205P72041290": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "Sky Sports — fin du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.skysports.com/football/fortuna-sittard-vs-pec-zwolle/556819",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/fortuna-sittard-vs-pec-zwolle/556819"
     },
     "recCal20261205P72477668": {
       "status": "Terminé",
@@ -16769,19 +16828,48 @@
     },
     "recCal20261205P72531040": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "checkedAt": "2026-12-05T22:34:00.000Z",
+      "provider": "SPORT TV — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sporttv.pt/noticias/901466/sc-braga-vence-arouca-antes-da-visita-a-luz",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Braga",
+          "minute": 17
+        },
+        {
+          "team": "FC Arouca",
+          "minute": 26
+        },
+        {
+          "team": "SC Braga",
+          "minute": 35
+        },
+        {
+          "team": "SC Braga",
+          "minute": 79
+        },
+        {
+          "team": "FC Arouca",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurofotbal.cz/liga-portugal/2026-2027/reportaz/sc-braga-fc-arouca-1091789/"
     },
     "recCal20261205P67682146": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T23:32:59.000Z",
-      "observedLive": false
+      "provider": "OddStorm — résultat finalisé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.oddstorm.com/es/odds/match/13689005-palestino-vs-everton-vina-del-mar",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261205P67682142": {
       "status": "Terminé",
@@ -16793,11 +16881,21 @@
     },
     "recCal20261206P67682144": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T23:32:59.000Z",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Futbol24 — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.futbol24.com/es/partido/2026/12/05/national/Chile/Primera-Division/2026/Limache/vs/Deportes-Concp",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Deportes Limache",
+          "minute": 65
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.futbol24.com/es/partido/2026/12/05/national/Chile/Primera-Division/2026/Limache/vs/Deportes-Concp"
     },
     "recCal20261206P71704958": {
       "status": "Terminé",
@@ -16806,6 +16904,14 @@
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261206P76760650": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T00:33:25.000Z",
+      "observedLive": false
     }
   }
 }
