@@ -17202,6 +17202,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/120602/"
+    },
+    "recCal20261206L93514": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 10h30 UTC ; direct non confirmé.",
+      "checkedAt": "2026-12-06T10:39:46.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
