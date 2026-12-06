@@ -18434,11 +18434,37 @@
     },
     "recCal20261206L93780": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:00:00.000Z ; +154 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Belga",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.goldenpalacenews.be/2026/12/06/mene-de-deux-buts-eupen-renverse-seraing-en-fin-de-match/",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T19:35:10.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RFC Seraing United",
+          "minute": 21
+        },
+        {
+          "team": "RFC Seraing United",
+          "minute": 62
+        },
+        {
+          "team": "Eupen",
+          "minute": 85
+        },
+        {
+          "team": "Eupen",
+          "minute": 87
+        },
+        {
+          "team": "Eupen",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.goldenpalacenews.be/2026/12/06/mene-de-deux-buts-eupen-renverse-seraing-en-fin-de-match/"
     },
     "recCal20261206L92207": {
       "status": "Terminé",
@@ -18461,11 +18487,14 @@
     },
     "recCal20261206L93783": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:30:00.000Z ; +124 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Nemzeti Sport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/ketgolos-hatranybol-nyert-a-vasas-a-puskas-akademia-vendegekent",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T19:35:10.000Z",
+      "score": "2-4",
+      "regulationScore": "2-4",
+      "statusCode": "FT"
     },
     "recCal20261206P72041284": {
       "status": "Reporté",
@@ -18539,11 +18568,33 @@
     },
     "recCal20261206P73093186": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:15:00.000Z ; +137 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "Hellas Verona (officiel)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.hellasverona.it/news/serie-bkt-2026-27-veronapalermo-2-2?cat=20",
+      "checkedAt": "2026-12-06T19:35:10.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Palermo FC",
+          "minute": 26
+        },
+        {
+          "team": "Palermo FC",
+          "minute": 64
+        },
+        {
+          "team": "Hellas Verona",
+          "minute": 71
+        },
+        {
+          "team": "Hellas Verona",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.hellasverona.it/news/serie-bkt-2026-27-veronapalermo-2-2?cat=20"
     },
     "recCal20261206P72036338": {
       "status": "Terminé",
@@ -18563,11 +18614,25 @@
     },
     "recCal20261206P72221474": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "The Guardian",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
+      "checkedAt": "2026-12-06T19:35:10.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tottenham Hotspur",
+          "minute": 37
+        },
+        {
+          "team": "Arsenal FC",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live"
     },
     "recCal20261206L93626": {
       "status": "Terminé",
