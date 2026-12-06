@@ -17025,52 +17025,132 @@
       "sourceUrl": "https://www.sofascore.com/tennis/match/darja-semenistaja-ipek-oz/clXsuPAc"
     },
     "recCal20261206L93590": {
-      "status": "En cours",
-      "provider": "All Football — direct observé",
-      "statusBasis": "3-1 à la 53e (provisoire)",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://m.dongqiudi.com/en/live/ulsan-hd-fc-vs-daejeon-hana-citizen/50001170-50001180",
-      "observedLive": true,
-      "checkedAt": "2026-12-06T06:38:47.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Daejeon",
+          "minute": 4
+        },
+        {
+          "team": "Daejeon",
+          "minute": 9
+        },
+        {
+          "team": "Ulsan Hyundai FC",
+          "minute": 25
+        },
+        {
+          "team": "Daejeon",
+          "minute": 29
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/ulsan-hd-fc-vs-daejeon-hana-citizen/gh0p61q"
     },
     "recCal20261206L93592": {
-      "status": "En cours",
-      "provider": "All Football — direct observé",
-      "statusBasis": "1-0 à la 77e (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/seoul-vs-gangwon/50001177-50008356",
-      "observedLive": true,
-      "checkedAt": "2026-12-06T06:38:47.000Z"
+      "status": "Terminé",
+      "provider": "FotMob — Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/fc-seoul-vs-gangwon-fc/f7psv9k",
+      "observedLive": false,
+      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gangwon",
+          "minute": 51
+        },
+        {
+          "team": "FC Seoul",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/fc-seoul-vs-gangwon-fc/f7psv9k"
     },
     "recCal20261206L93591": {
-      "status": "En cours",
-      "provider": "All Football — direct observé",
-      "statusBasis": "1-0 à la 23e sur fiche détaillée ; 61e sur flux général plus récent (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4662808",
-      "observedLive": true,
-      "checkedAt": "2026-12-06T06:38:47.000Z"
+      "status": "Terminé",
+      "provider": "FotMob — Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/jeonbuk-hyundai-motors-fc-vs-incheon-united/7fpyp49",
+      "observedLive": false,
+      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Jeonbuk",
+          "minute": 12
+        },
+        {
+          "team": "Incheon United",
+          "minute": 87
+        },
+        {
+          "team": "Jeonbuk",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/jeonbuk-hyundai-motors-fc-vs-incheon-united/7fpyp49"
     },
     "recCal20261206L93603": {
-      "status": "En cours",
-      "provider": "All Football — direct observé",
-      "statusBasis": "0-1 à la 60e (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/vissel-kobe-vs-sanfrecce-hiroshima/50001126-50001132",
-      "observedLive": true,
-      "checkedAt": "2026-12-06T06:38:47.000Z"
+      "status": "Terminé",
+      "provider": "J.LEAGUE — résultat officiel Full Time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/120603/",
+      "observedLive": false,
+      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vissel Kobe",
+          "minute": 53
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/120603/"
     },
     "recCal20261206L93610": {
       "status": "En cours",
       "provider": "J.LEAGUE — fiche officielle en direct",
-      "statusBasis": "0-0 à la 12e (provisoire), coup d’envoi réel 06:03 UTC",
+      "statusBasis": "0-0 à la 51e (provisoire)",
       "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/120604/",
       "observedLive": true,
-      "checkedAt": "2026-12-06T06:38:47.000Z"
+      "checkedAt": "2026-12-06T07:38:07.000Z"
     },
     "recCal20261206L89206": {
       "status": "En cours",
-      "provider": "Fil de match r/Aleague — événements et statistiques horodatés",
-      "statusBasis": "0-0 à la 26e (provisoire), flux mis à jour à 06:32 UTC",
+      "provider": "Fil de match r/Aleague — suivi horodaté",
+      "statusBasis": "0-2 à la 56e (provisoire), flux mis à jour à 07:28 UTC",
       "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1ye1n15/match_thread_sydney_vs_melbourne_victory_aleague/",
       "observedLive": true,
-      "checkedAt": "2026-12-06T06:38:47.000Z"
+      "checkedAt": "2026-12-06T07:38:07.000Z"
+    },
+    "recCal20261206L93621": {
+      "status": "En cours",
+      "provider": "FotMob — direct observé",
+      "sourceUrl": "https://www.fotmob.com/matches/avispa-fukuoka-vs-kashiwa-reysol/2dq7wo",
+      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "observedLive": true,
+      "statusBasis": "0-0 à 23:38 (provisoire)"
+    },
+    "recCal20261206L93620": {
+      "status": "En cours",
+      "provider": "J.LEAGUE — fiche officielle en direct",
+      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/120602/",
+      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "observedLive": true,
+      "statusBasis": "0-0 à la 32e (provisoire)"
     }
   }
 }
