@@ -18464,11 +18464,29 @@
     },
     "recCal20261206P72680338": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:30:00.000Z ; +124 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sky Sport — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sport.sky.de/fussball/hoffenheim-ii-vs-saarbruecken/spielfilm/5185307752950632232",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T20:36:00.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "TSG Hoffenheim II",
+          "minute": 19
+        },
+        {
+          "team": "1. FC Saarbrucken",
+          "minute": 39
+        },
+        {
+          "team": "TSG Hoffenheim II",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.de/fussball/hoffenheim-ii-vs-saarbruecken/spielfilm/5185307752950632232"
     },
     "recCal20261206L93780": {
       "status": "Terminé",
@@ -18579,15 +18597,15 @@
       "regulationScore": "2-1",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "KFUM Oslo",
           "minute": 51
         },
         {
-          "team": "home",
+          "team": "KFUM Oslo",
           "minute": 66
         },
         {
-          "team": "away",
+          "team": "Fredrikstad FK",
           "minute": 82
         }
       ],
@@ -18595,11 +18613,14 @@
     },
     "recCal20261206P77318020": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "NTB — résultat final ; Eurosport 2-1 à 90 min",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://radioh.no/kongsvinger-videre-i-eliteseriekvalifiseringen-opprykkshapet-ute-for-stabaek/",
+      "checkedAt": "2026-12-06T20:36:00.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261206P67015502": {
       "status": "Terminé",
@@ -18699,31 +18720,31 @@
       "regulationScore": "5-2",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "SV 07 Elversberg",
           "minute": 13
         },
         {
-          "team": "home",
+          "team": "SV 07 Elversberg",
           "minute": 19
         },
         {
-          "team": "home",
+          "team": "SV 07 Elversberg",
           "minute": 41
         },
         {
-          "team": "home",
+          "team": "SV 07 Elversberg",
           "minute": 72
         },
         {
-          "team": "away",
+          "team": "VfB Stuttgart",
           "minute": 74
         },
         {
-          "team": "away",
+          "team": "VfB Stuttgart",
           "minute": 76
         },
         {
-          "team": "home",
+          "team": "SV 07 Elversberg",
           "minute": 79
         }
       ],
@@ -18803,11 +18824,25 @@
     },
     "recCal20261206L92329": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "Novasports — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15273420/ofi-iraklis-2-0-katharise-se-epta-lepta/",
+      "checkedAt": "2026-12-06T20:36:00.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "OFI Crete",
+          "minute": 22
+        },
+        {
+          "team": "OFI Crete",
+          "minute": 29
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15273420/ofi-iraklis-2-0-katharise-se-epta-lepta/"
     },
     "recCal20261206L93723": {
       "status": "Terminé",
@@ -18832,15 +18867,15 @@
       "regulationScore": "1-2",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Atletico Petroleos De Luanda",
           "minute": 14
         },
         {
-          "team": "home",
+          "team": "Wiliete SC",
           "minute": 48
         },
         {
-          "team": "away",
+          "team": "Atletico Petroleos De Luanda",
           "minute": 55
         }
       ],
@@ -19088,11 +19123,14 @@
     },
     "recCal20261206L93821": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +150 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "Referee Observer — full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.referee.observer/match/80775",
+      "checkedAt": "2026-12-06T20:36:00.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261206L92212": {
       "status": "Terminé",
@@ -19104,11 +19142,29 @@
     },
     "recCal20261206L94671": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +150 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "Tableau saison JS Kabylie — résultat",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_JS_Kabylie_season",
+      "checkedAt": "2026-12-06T20:36:00.000Z",
+      "observedLive": false,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "JS Kabylie",
+          "minute": 14
+        },
+        {
+          "team": "JS Kabylie",
+          "minute": 62
+        },
+        {
+          "team": "JS Kabylie",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_JS_Kabylie_season"
     },
     "recCal20261206L93828": {
       "status": "Terminé",
