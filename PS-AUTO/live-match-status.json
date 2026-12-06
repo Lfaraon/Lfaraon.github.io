@@ -19094,11 +19094,29 @@
     },
     "recCal20261206L94391": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "provider": "TheFootballTube — Full time",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "sourceUrl": "https://thefootballtube.com/nb/matches/antwerp-vs-oh-leuven-211104",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Antwerp",
+          "minute": "52"
+        },
+        {
+          "team": "OH Louvain",
+          "minute": "71"
+        },
+        {
+          "team": "OH Louvain",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://thefootballtube.com/nb/matches/antwerp-vs-oh-leuven-211104"
     },
     "recCal20261206L92332": {
       "status": "Terminé",
@@ -19121,11 +19139,16 @@
     },
     "recCal20261206P72531042": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:00:00.000Z ; +150 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "OFStats — Finished, fin du commentaire",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://ofstats.com/matches/view/estoril-vitoria-guimaraes-2026-12-06",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://ofstats.com/matches/view/estoril-vitoria-guimaraes-2026-12-06"
     },
     "recCal20261206L94245": {
       "status": "Terminé",
@@ -19222,11 +19245,33 @@
     },
     "recCal20261206L93267": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut horaire uniquement, score final non confirmé",
+      "provider": "Suivi communautaire FT et tableau CAF Wikipédia concordants",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T21:39:53.000Z"
+      "sourceUrl": "https://www.reddit.com/r/FootballAfrica/comments/1yehm4w/match_thread_nouadhibou_vs_es_tunis_caf_champions/",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Esperance Sportive De Tunis",
+          "minute": "11"
+        },
+        {
+          "team": "Esperance Sportive De Tunis",
+          "minute": "24"
+        },
+        {
+          "team": "Esperance Sportive De Tunis",
+          "minute": "90+1"
+        },
+        {
+          "team": "FC Nouadhibou",
+          "minute": "90+8"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/FootballAfrica/comments/1yehm4w/match_thread_nouadhibou_vs_es_tunis_caf_champions/"
     },
     "recCal20261206L89363": {
       "status": "Terminé",
