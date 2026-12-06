@@ -17573,11 +17573,25 @@
     },
     "recCal20261206L93726": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:00:00.000Z ; +157 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Sky Sport — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://sport.sky.de/fussball/basel-vs-servette/spielfilm/558127",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Servette",
+          "minute": 75
+        },
+        {
+          "team": "Bâle",
+          "minute": 96
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.de/fussball/basel-vs-servette/spielfilm/558127"
     },
     "recCal20261206L93516": {
       "status": "Terminé",
@@ -17603,11 +17617,33 @@
     },
     "recCal20261206L93587": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:00:00.000Z ; +157 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Flashscore — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://www.flashscore.fi/ottelu/jalkapallo/midtjylland-8GZDmdbB/silkeborg-4dCl8IE5/?mid=Knyj7etS",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Silkeborg IF",
+          "minute": 9
+        },
+        {
+          "team": "Midtjylland",
+          "minute": 17
+        },
+        {
+          "team": "Midtjylland",
+          "minute": 23
+        },
+        {
+          "team": "Midtjylland",
+          "minute": 28
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.fi/ottelu/jalkapallo/midtjylland-8GZDmdbB/silkeborg-4dCl8IE5/?mid=Knyj7etS"
     },
     "recCal20261206L93561": {
       "status": "Terminé",
@@ -17624,11 +17660,14 @@
     },
     "recCal20261206L93510": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:00:00.000Z ; +157 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Nau — Ende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://www.nau.ch/sport/matchcenter/challenge-league-fc-rapperswil-jona-gegen-neuchatel-xamax-ab-1400-live-67212031",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261206P72477654": {
       "status": "Terminé",
@@ -17650,11 +17689,25 @@
     },
     "recCal20261206L93515": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:00:00.000Z ; +157 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "APWin — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://www.apwin.com/match/wil-etoile-carouge/rMmflK/",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wil",
+          "minute": 13
+        },
+        {
+          "team": "Wil",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.apwin.com/match/wil-etoile-carouge/rMmflK/"
     },
     "recCal20261206P72041286": {
       "status": "Terminé",
@@ -17696,11 +17749,14 @@
     },
     "recCal20261206P72041292": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:30:00.000Z ; +127 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "TheFishy — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://www.thefishy.net/livematch2/go-ahead-eagles-v-twente-1552246",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261206P72044874": {
       "status": "Terminé",
@@ -17820,11 +17876,41 @@
     },
     "recCal20261206L93554": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:30:00.000Z ; +127 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Der Standard / APA — Endstand",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://www.derstandard.at/story/3000000352864/lebenszeichen-im-lavanttal-schlusslicht-wac-feiert-51-sieg-gegen-lustenau",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "A. Lustenau",
+          "minute": 9
+        },
+        {
+          "team": "Wolfsberger",
+          "minute": 28
+        },
+        {
+          "team": "Wolfsberger",
+          "minute": 49
+        },
+        {
+          "team": "Wolfsberger",
+          "minute": 46
+        },
+        {
+          "team": "Wolfsberger",
+          "minute": 84
+        },
+        {
+          "team": "Wolfsberger",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.derstandard.at/story/3000000352864/lebenszeichen-im-lavanttal-schlusslicht-wac-feiert-51-sieg-gegen-lustenau"
     },
     "recCal20261206P72036344": {
       "status": "Terminé",
