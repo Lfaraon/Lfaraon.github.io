@@ -19450,11 +19450,33 @@
     },
     "recCal20261206P72531044": {
       "status": "Terminé",
-      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "checkedAt": "2026-12-06T22:38:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:30:00.000Z ; +124 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Reddit r/PrimeiraLiga — suivi automatisé FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yejh9h/match_thread_famalicão_vs_academico_viseu_liga/",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Famalicao",
+          "minute": "45+3"
+        },
+        {
+          "team": "FC Famalicao",
+          "minute": 75
+        },
+        {
+          "team": "Academico de Viseu FC",
+          "minute": 79
+        },
+        {
+          "team": "FC Famalicao",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yejh9h/match_thread_famalicão_vs_academico_viseu_liga/"
     },
     "recCal20261206P76760654": {
       "status": "Terminé",
