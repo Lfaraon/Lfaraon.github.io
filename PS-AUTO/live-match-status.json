@@ -17164,20 +17164,44 @@
       "regulationGoalsSourceUrl": "https://aleagues.com.au/news/news-sydney-victory-big-blue-match-report/"
     },
     "recCal20261206L93621": {
-      "status": "En cours",
-      "provider": "FotMob — direct observé",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/avispa-fukuoka-vs-kashiwa-reysol/2dq7wo",
-      "checkedAt": "2026-12-06T08:32:19.000Z",
-      "observedLive": true,
-      "statusBasis": "1-0 à 67:41 (provisoire)"
+      "checkedAt": "2026-12-06T09:39:39.000Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 33
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/avispa-fukuoka-vs-kashiwa-reysol/2dq7wo"
     },
     "recCal20261206L93620": {
-      "status": "En cours",
-      "provider": "J.LEAGUE — fiche officielle en direct",
+      "status": "Terminé",
+      "provider": "J.LEAGUE — résultat officiel confirmé",
       "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/120602/",
-      "checkedAt": "2026-12-06T08:32:19.000Z",
-      "observedLive": true,
-      "statusBasis": "0-0 à la 67e (provisoire)"
+      "checkedAt": "2026-12-06T09:39:39.000Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Fagiano Okayama",
+          "minute": 88
+        },
+        {
+          "team": "Machida Zelvia",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/120602/"
     }
   }
 }
