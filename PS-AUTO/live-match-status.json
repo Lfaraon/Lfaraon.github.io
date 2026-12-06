@@ -16992,12 +16992,26 @@
       "regulationGoalsSourceUrl": "https://www.friendsoffootballnz.com/2026/12/06/results-sundays-winners-scorers-and-latest-league-tables-116/"
     },
     "recCal20261206L94589": {
-      "status": "En cours",
-      "provider": "RÉCORD — couverture en direct",
-      "statusBasis": "1-0 provisoire à la 65e ; but à la 56e. Aucun score final.",
-      "sourceUrl": "https://www.record.com.mx/futbol/partido/cruz-azul-toluca-12370618/cobertura-en-vivo",
-      "checkedAt": "2026-12-06T04:32:18.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "All Football — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4673918",
+      "checkedAt": "2026-12-06T05:37:13.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cruz Azul",
+          "minute": 56
+        },
+        {
+          "team": "Cruz Azul",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://bleacherreport.com/game/cruz-azul-vs-deportivo-toluca-2026-12-5-21-00"
     },
     "recCal20261206P77165236": {
       "status": "À venir",
@@ -17009,6 +17023,38 @@
       "checkedAt": "2026-12-06T03:30:16.000Z",
       "observedLive": false,
       "sourceUrl": "https://www.sofascore.com/tennis/match/darja-semenistaja-ipek-oz/clXsuPAc"
+    },
+    "recCal20261206L93590": {
+      "status": "En cours",
+      "provider": "All Football — direct observé",
+      "statusBasis": "2-0 provisoire à la 11e ; aucun score final.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/ulsan-hd-fc-vs-daejeon-hana-citizen/50001170-50001180",
+      "observedLive": true,
+      "checkedAt": "2026-12-06T05:37:13.000Z"
+    },
+    "recCal20261206L93592": {
+      "status": "En cours",
+      "provider": "All Football — direct observé",
+      "statusBasis": "0-0 provisoire à la 34e ; aucun score final.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/seoul-vs-gangwon/50001177-50008356",
+      "observedLive": true,
+      "checkedAt": "2026-12-06T05:37:13.000Z"
+    },
+    "recCal20261206L93591": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Horaire dépassé de 37 minutes ; direct précis non confirmé.",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-06T05:37:13.000Z"
+    },
+    "recCal20261206L93603": {
+      "status": "En cours",
+      "provider": "All Football — direct observé",
+      "statusBasis": "0-0 provisoire à la 15e ; aucun score final.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/vissel-kobe-vs-sanfrecce-hiroshima/50001126-50001132",
+      "observedLive": true,
+      "checkedAt": "2026-12-06T05:37:13.000Z"
     }
   }
 }
