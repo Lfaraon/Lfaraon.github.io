@@ -17121,36 +17121,63 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/120603/"
     },
     "recCal20261206L93610": {
-      "status": "En cours",
-      "provider": "J.LEAGUE — fiche officielle en direct",
-      "statusBasis": "0-0 à la 51e (provisoire)",
+      "status": "Terminé",
+      "provider": "J.LEAGUE — résultat officiel Full Time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/120604/",
-      "observedLive": true,
-      "checkedAt": "2026-12-06T07:38:07.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-06T08:32:19.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/120604/"
     },
     "recCal20261206L89206": {
-      "status": "En cours",
-      "provider": "Fil de match r/Aleague — suivi horodaté",
-      "statusBasis": "0-2 à la 56e (provisoire), flux mis à jour à 07:28 UTC",
-      "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1ye1n15/match_thread_sydney_vs_melbourne_victory_aleague/",
-      "observedLive": true,
-      "checkedAt": "2026-12-06T07:38:07.000Z"
+      "status": "Terminé",
+      "provider": "A-Leagues — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://aleagues.com.au/news/news-sydney-victory-big-blue-match-report/",
+      "observedLive": false,
+      "checkedAt": "2026-12-06T08:32:19.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Melbourne Victory FC",
+          "minute": 34
+        },
+        {
+          "team": "Melbourne Victory FC",
+          "minute": 39
+        },
+        {
+          "team": "Sydney FC",
+          "minute": 91
+        },
+        {
+          "team": "Sydney FC",
+          "minute": 94
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://aleagues.com.au/news/news-sydney-victory-big-blue-match-report/"
     },
     "recCal20261206L93621": {
       "status": "En cours",
       "provider": "FotMob — direct observé",
       "sourceUrl": "https://www.fotmob.com/matches/avispa-fukuoka-vs-kashiwa-reysol/2dq7wo",
-      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "checkedAt": "2026-12-06T08:32:19.000Z",
       "observedLive": true,
-      "statusBasis": "0-0 à 23:38 (provisoire)"
+      "statusBasis": "1-0 à 67:41 (provisoire)"
     },
     "recCal20261206L93620": {
       "status": "En cours",
       "provider": "J.LEAGUE — fiche officielle en direct",
       "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/120602/",
-      "checkedAt": "2026-12-06T07:38:07.000Z",
+      "checkedAt": "2026-12-06T08:32:19.000Z",
       "observedLive": true,
-      "statusBasis": "0-0 à la 32e (provisoire)"
+      "statusBasis": "0-0 à la 67e (provisoire)"
     }
   }
 }
