@@ -19160,19 +19160,52 @@
     },
     "recCal20261206P67015498": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:15:00.000Z ; +135 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "NTB / Radio Haugaland — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://radioh.no/drama-for-hamkam-og-sandefjord-nervepirrende-serieavslutning-venter/",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261206P76776308": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T18:30:00.000Z ; +120 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
-      "observedLive": false
+      "provider": "NDR — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ndr.de/sport/fussball/Dritte-Liga-VfL-Havelse-Alemannia-Aachen%2Chavelse-252.html",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false,
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Alemannia Aachen",
+          "minute": 5
+        },
+        {
+          "team": "TSV Havelse",
+          "minute": 29
+        },
+        {
+          "team": "Alemannia Aachen",
+          "minute": 46
+        },
+        {
+          "team": "Alemannia Aachen",
+          "minute": 61
+        },
+        {
+          "team": "Alemannia Aachen",
+          "minute": 63
+        },
+        {
+          "team": "Alemannia Aachen",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ndr.de/sport/fussball/Dritte-Liga-VfL-Havelse-Alemannia-Aachen%2Chavelse-252.html"
     },
     "recCal20261206P73093198": {
       "status": "Terminé",
@@ -19300,75 +19333,75 @@
       "regulationGoalsSourceUrl": "https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-vence-o-gremio-e-conquista-sua-quinta-copa-do-brasil.shtml"
     },
     "recCal20261206P71945458": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T19:45:00.000Z ; +45 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T19:45:00.000Z ; +169 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P72036332": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T19:45:00.000Z ; +45 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T19:45:00.000Z ; +169 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P72478750": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +30 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P72477660": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +30 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P72531044": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:30:00.000Z ; +0 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T20:30:00.000Z ; +124 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P76760654": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:30:00.000Z ; +0 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T20:30:00.000Z ; +124 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206L94484": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +30 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206L94301": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +30 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206L94294": {
-      "status": "En cours",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +30 min. Statut horaire uniquement.",
+      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P71704962": {
@@ -19393,6 +19426,22 @@
       "statusBasis": "Statut horaire uniquement, score final non confirmé",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-06T21:39:53.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L93989": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T22:00:00.000Z ; +34 min. Statut horaire uniquement.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "observedLive": false
+    },
+    "recCal20261206L93842": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff 2026-12-06T22:00:00.000Z ; +34 min. Statut horaire uniquement.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T22:34:45.000Z",
       "observedLive": false
     }
   }
