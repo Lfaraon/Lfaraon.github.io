@@ -17205,9 +17205,49 @@
     },
     "recCal20261206L93514": {
       "status": "En cours",
+      "provider": "Canlı Gaste — mi-temps observée",
+      "statusBasis": "Mi-temps 0-0, cartons à la 38e et 45e, statistiques ; horaire divergent de TFF, calendrier conservé.",
+      "checkedAt": "2026-12-06T11:34:18.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.canligaste.com/canli-erzurumspor-fk-kocaelispor-maci-basladi/965218/"
+    },
+    "recCal20261206L93586": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 10h30 UTC ; direct non confirmé.",
-      "checkedAt": "2026-12-06T10:39:46.000Z",
+      "statusBasis": "RotaScore et TNT Sports : horaire confirmé, suivi non actualisé.",
+      "checkedAt": "2026-12-06T11:34:18.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261206P72531710": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Liga Portugal et Sofascore : horaire confirmé, aucun direct précis.",
+      "checkedAt": "2026-12-06T11:34:18.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261206P72041294": {
+      "status": "En cours",
+      "provider": "Fil de suivi communautaire — direct observé",
+      "statusBasis": "0-0 provisoire, possession 21/79%, corners 0/1 ; fiche Sofascore sans score live.",
+      "checkedAt": "2026-12-06T11:34:18.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/scHeerenveen/comments/1ye6s75/match_thread_sc_heerenveen_vs_sc_cambuur/"
+    },
+    "recCal20261206L93513": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Onlajny et Sofascore : horaire confirmé, commentaire encore avant-match.",
+      "checkedAt": "2026-12-06T11:34:18.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261206P71945452": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Sofascore et Goal : horaire confirmé ; pas d'événement live fiable, horodatages incohérents.",
+      "checkedAt": "2026-12-06T11:34:18.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
