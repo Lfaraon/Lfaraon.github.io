@@ -17743,11 +17743,21 @@
     },
     "recCal20261206P72044884": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:30:00.000Z ; +127 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "SkyNetCalcio",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "sourceUrl": "https://www.skynetcalcio.com/en/partita-riepilogo.php?id=10357",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": "68"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skynetcalcio.com/en/partita-riepilogo.php?id=10357"
     },
     "recCal20261206P72041292": {
       "status": "Terminé",
@@ -17762,19 +17772,25 @@
     },
     "recCal20261206P72044874": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:30:00.000Z ; +127 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Heracles (compte rendu officiel)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "sourceUrl": "https://www.heracles.nl/2026/12/06/heracles-almelo-haalt-uit-tegen-fc-emmen-7-0/",
+      "score": "7-0",
+      "regulationScore": "7-0",
+      "statusCode": "FT"
     },
     "recCal20261206P67015506": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:30:00.000Z ; +127 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Matchen.nu (résultat et compositions)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "sourceUrl": "https://matchen.nu/ligor/eliteserien/2026/sarpsborg-08-ff-brann",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261206P76445422": {
       "status": "Terminé",
@@ -17892,11 +17908,25 @@
     },
     "recCal20261206L93722": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:30:00.000Z ; +127 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "FlashSport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "sourceUrl": "https://flashsportapp.com/en/football/match/ts-galaxy-richards-bay-2026-12-06-1600392/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": "32"
+        },
+        {
+          "team": "away",
+          "minute": "70"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://flashsportapp.com/en/football/match/ts-galaxy-richards-bay-2026-12-06-1600392/"
     },
     "recCal20261206L93554": {
       "status": "Terminé",
@@ -17975,11 +18005,21 @@
     },
     "recCal20261206P72531716": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Zerozero",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.zerozero.pt/noticias/2026-12-06-fc-vizela-farense-cronica/1279908",
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": "55"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.zerozero.pt/noticias/2026-12-06-fc-vizela-farense-cronica/1279908"
     },
     "recCal20261206P71945456": {
       "status": "Terminé",
@@ -18135,11 +18175,16 @@
     },
     "recCal20261206L94025": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Delo / STA",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.delo.si/sport/nogomet/1-snl-prva-liga-telemach-nk-celje-nk-maribor-bravo-radomlje",
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.delo.si/sport/nogomet/1-snl-prva-liga-telemach-nk-celje-nk-maribor-bravo-radomlje"
     },
     "recCal20261206L93753": {
       "status": "Terminé",
@@ -18190,11 +18235,37 @@
     },
     "recCal20261206L93508": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Sportnet / TASR",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sportnet.sme.sk/spravy/futbal-dunajska-streda-skalica-vysledok-dnes-17-kolo-nike-liga-2026-2027/",
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "observedLive": false,
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": "5"
+        },
+        {
+          "team": "away",
+          "minute": "38"
+        },
+        {
+          "team": "home",
+          "minute": "44"
+        },
+        {
+          "team": "home",
+          "minute": "72"
+        },
+        {
+          "team": "home",
+          "minute": "85"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sportnet.sme.sk/spravy/futbal-dunajska-streda-skalica-vysledok-dnes-17-kolo-nike-liga-2026-2027/"
     },
     "recCal20261206L93572": {
       "status": "Terminé",
@@ -18295,19 +18366,63 @@
     },
     "recCal20261206P72531048": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:30:00.000Z ; +124 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Lusa / Notícias ao Minuto",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.noticiasaominuto.com/desporto/3095350/i-liga-rio-ave-e-casa-pia-voltam-a-empatar-e-continuam-no-fundo-da-classificacao",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": "13"
+        },
+        {
+          "team": "home",
+          "minute": "21"
+        },
+        {
+          "team": "home",
+          "minute": "45+1"
+        },
+        {
+          "team": "away",
+          "minute": "77"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.noticiasaominuto.com/desporto/3095350/i-liga-rio-ave-e-casa-pia-voltam-a-empatar-e-continuam-no-fundo-da-classificacao"
     },
     "recCal20261206L93806": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:30:00.000Z ; +124 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "20 Minuten",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.20min.ch/sport/football/super-league/st-gallen-vs-grasshoppers-2d6usczozq2c6u8gse2vhq4gk/stats",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": "19"
+        },
+        {
+          "team": "home",
+          "minute": "38"
+        },
+        {
+          "team": "home",
+          "minute": "46"
+        },
+        {
+          "team": "away",
+          "minute": "76"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.20min.ch/sport/football/super-league/st-gallen-vs-grasshoppers-2d6usczozq2c6u8gse2vhq4gk/stats"
     },
     "recCal20261206P72680338": {
       "status": "Terminé",
@@ -18335,11 +18450,14 @@
     },
     "recCal20261206L92328": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:30:00.000Z ; +124 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sport24",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sport24.gr/football/panathinaikos-aris-2-0-ntesers-kai-rastonter-ipegrapsan-ti-12i-niki-tou-trifilliou-pou-sinexizei-tin-proelasi/",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261206L93783": {
       "status": "Terminé",
@@ -18359,19 +18477,25 @@
     },
     "recCal20261206P72044870": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:45:00.000Z ; +167 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "Voetbalprimeur",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.voetbalprimeur.nl/nieuws/2167024/jong-ajax-speelt-gelijk-tegen-fc-den-bosch-fc-volendam-wint-bij-nac.html",
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261206P72044886": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:45:00.000Z ; +167 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "Voetbalprimeur",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.voetbalprimeur.nl/nieuws/2167024/jong-ajax-speelt-gelijk-tegen-fc-den-bosch-fc-volendam-wint-bij-nac.html",
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261206P67015500": {
       "status": "Terminé",
@@ -18511,11 +18635,14 @@
     },
     "recCal20261206L93504": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:30:00.000Z ; +122 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "All Football (match finished)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4559393",
+      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261206L93580": {
       "status": "Terminé",
@@ -18535,11 +18662,33 @@
     },
     "recCal20261206P71945454": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "TNT Sports",
       "checkedAt": "2026-12-06T19:33:38.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "sourceUrl": "https://www.tntsports.co.uk/football/serie-a/2026-2027/juventus-udinese_mtc21874393/live.shtml",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": "17"
+        },
+        {
+          "team": "home",
+          "minute": "51"
+        },
+        {
+          "team": "home",
+          "minute": "77"
+        },
+        {
+          "team": "home",
+          "minute": "80"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/serie-a/2026-2027/juventus-udinese_mtc21874393/live.shtml"
     },
     "recCal20261206P72477656": {
       "status": "Terminé",
@@ -18583,11 +18732,14 @@
     },
     "recCal20261206L93817": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "All Football (match finished)",
       "checkedAt": "2026-12-06T19:33:38.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4552985",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "7-0",
+      "regulationScore": "7-0",
+      "statusCode": "FT"
     },
     "recCal20261206L93511": {
       "status": "Terminé",
