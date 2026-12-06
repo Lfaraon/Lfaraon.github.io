@@ -17358,11 +17358,37 @@
     },
     "recCal20261206L93568": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié ; Lajfy : ancien direct 0-0 à 30′",
+      "provider": "Eurofotbal — fiche de résultat",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T14:38:46.000Z"
+      "sourceUrl": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/bohemians-praha-1905-fc-zlin-1095863/",
+      "checkedAt": "2026-12-06T15:37:23.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bohemians",
+          "minute": 41
+        },
+        {
+          "team": "Bohemians",
+          "minute": 56
+        },
+        {
+          "team": "Bohemians",
+          "minute": 68
+        },
+        {
+          "team": "Fastav Zlin",
+          "minute": 70
+        },
+        {
+          "team": "Bohemians",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/bohemians-praha-1905-fc-zlin-1095863/"
     },
     "recCal20261206L94033": {
       "status": "Terminé",
@@ -17400,11 +17426,29 @@
     },
     "recCal20261206P76511438": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié ; TNT Sports : fiche bloquée à 1′",
+      "provider": "Tableau FA Cup (Wikipedia) et Scorwave (94e minute concordante)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T14:38:46.000Z"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_FA_Cup#Second_round_proper",
+      "checkedAt": "2026-12-06T15:37:23.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Blackpool FC",
+          "minute": 27
+        },
+        {
+          "team": "Blackpool FC",
+          "minute": 48
+        },
+        {
+          "team": "Blackpool FC",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_FA_Cup#Second_round_proper"
     },
     "recCal20261206P72514016": {
       "status": "Terminé",
