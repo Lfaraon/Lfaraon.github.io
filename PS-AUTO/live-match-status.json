@@ -19480,27 +19480,47 @@
     },
     "recCal20261206P76760654": {
       "status": "Terminé",
-      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "checkedAt": "2026-12-06T23:39:40.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:30:00.000Z ; +124 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "St. Louis CITY SC — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-advances-to-western-conference-final-with-2-0-win-against-fc-dallas-at-toyota-stadium-on-sunday",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Saint Louis City SC",
+          "minute": 68
+        },
+        {
+          "team": "Saint Louis City SC",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.stlcitysc.com/news/match-report-st-louis-city-sc-advances-to-western-conference-final-with-2-0-win-against-fc-dallas-at-toyota-stadium-on-sunday"
     },
     "recCal20261206L94484": {
       "status": "Terminé",
-      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "checkedAt": "2026-12-06T23:39:40.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4675410",
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT"
     },
     "recCal20261206L94301": {
       "status": "Terminé",
-      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "checkedAt": "2026-12-06T23:39:40.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "PickStar — fiche Match Finished, score temps normal",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://pickstar.ai/pt-br/futebol/jogo/bolivar-aurora-2026-12-06",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261206L94294": {
       "status": "Terminé",
@@ -19511,28 +19531,51 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261206P71704962": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut horaire uniquement, score final non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T21:39:53.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "TVN — compte rendu de la dernière journée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.tvn.cl/deportes/futbol-nacional/asi-quedo-la-tabla-de-posiciones-tras-dramatica-definicion-por-el-descenso",
+      "checkedAt": "2026-12-06T23:39:40.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261206P67682140": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut horaire uniquement, score final non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T21:39:53.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "TVN — compte rendu de la dernière journée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.tvn.cl/deportes/futbol-nacional/asi-quedo-la-tabla-de-posiciones-tras-dramatica-definicion-por-el-descenso",
+      "checkedAt": "2026-12-06T23:39:40.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cobresal",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tvn.cl/deportes/futbol-nacional/asi-quedo-la-tabla-de-posiciones-tras-dramatica-definicion-por-el-descenso"
     },
     "recCal20261206P67682138": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut horaire uniquement, score final non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T21:39:53.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "AS Chile — fiche Final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://chile.as.com/futbol/universidad-de-chile-union-la-calera-en-vivo-hoy-goles-resultados-y-resumen-del-partido-de-la-liga-de-primera-2026-f202612-d/",
+      "checkedAt": "2026-12-06T23:39:40.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Deportes Union La Calera",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://chile.as.com/futbol/universidad-de-chile-union-la-calera-en-vivo-hoy-goles-resultados-y-resumen-del-partido-de-la-liga-de-primera-2026-f202612-d/"
     },
     "recCal20261206L93989": {
       "status": "En cours",
