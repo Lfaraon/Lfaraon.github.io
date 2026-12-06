@@ -17611,11 +17611,16 @@
     },
     "recCal20261206L93561": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:00:00.000Z ; +157 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Fodbold i Danmark — Slut",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://fodboldidanmark.dk/superliga/kampe/?team=414",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://fodboldidanmark.dk/superliga/kampe/?team=414"
     },
     "recCal20261206L93510": {
       "status": "Terminé",
@@ -17627,11 +17632,21 @@
     },
     "recCal20261206P72477654": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:00:00.000Z ; +157 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "AS — Final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://as.com/futbol/segunda/valjent-y-nada-mas-f202612-n/",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RCD Mallorca",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/segunda/valjent-y-nada-mas-f202612-n/"
     },
     "recCal20261206L93515": {
       "status": "Terminé",
@@ -17740,11 +17755,14 @@
     },
     "recCal20261206L93583": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:15:00.000Z ; +142 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "All Football — Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4554164",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261206L93711": {
       "status": "Terminé",
@@ -17756,11 +17774,41 @@
     },
     "recCal20261206L93588": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T13:30:00.000Z ; +127 min. Statut horaire uniquement, début réel ou score final non confirmé.",
+      "provider": "Ligaportal — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-06T15:37:23.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "sourceUrl": "https://www.ligaportal.at/bundesliga/spielberichte/23153-sv-ried-dreht-gegen-wsg-tirol-auf-und-erzielt-drei-tore-in-sechs-minuten",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tirol",
+          "minute": 4
+        },
+        {
+          "team": "Ried",
+          "minute": 32
+        },
+        {
+          "team": "Tirol",
+          "minute": 58
+        },
+        {
+          "team": "Ried",
+          "minute": 61
+        },
+        {
+          "team": "Ried",
+          "minute": 65
+        },
+        {
+          "team": "Ried",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ligaportal.at/bundesliga/spielberichte/23153-sv-ried-dreht-gegen-wsg-tirol-auf-und-erzielt-drei-tore-in-sechs-minuten"
     },
     "recCal20261206L93722": {
       "status": "Terminé",
@@ -17780,11 +17828,29 @@
     },
     "recCal20261206P72036344": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Elbotola — événement Fin du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.elbotola.com/fr/analytics/match/y0or5jh8d371qwz",
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Olympique Lyon",
+          "minute": 23
+        },
+        {
+          "team": "Olympique Lyon",
+          "minute": 49
+        },
+        {
+          "team": "ESTAC Troyes",
+          "minute": 71
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.elbotola.com/fr/analytics/match/y0or5jh8d371qwz"
     },
     "recCal20261206P72221464": {
       "status": "Terminé",
@@ -17880,19 +17946,36 @@
     },
     "recCal20261206L93505": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Mecze24 — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.mecze24.pl/aktualnosci/oto-nowy-lider-pko-bp-ekstraklasy-czerwona-kartka-dla-trenera-pogoni-szczecin-i-rzut-karny-dla-gornika-wideo",
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gornik Zabrze",
+          "minute": 53
+        },
+        {
+          "team": "Gornik Zabrze",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mecze24.pl/aktualnosci/oto-nowy-lider-pko-bp-ekstraklasy-czerwona-kartka-dla-trenera-pogoni-szczecin-i-rzut-karny-dla-gornika-wideo"
     },
     "recCal20261206L92333": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "Agones — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://agones.gr/m/news/144073/asteras_aktor_kifisia_1_4_ta_poiimata_ton_pompo_kai_mpeni_ypegrapsan_tin_emfatiki_anatropi",
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "observedLive": false,
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT"
     },
     "recCal20261206L94032": {
       "status": "Terminé",
@@ -17912,19 +17995,50 @@
     },
     "recCal20261206L93753": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "TheFishy — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://thefishy.uk/livematch2/nk-varazdin-v-hnk-gorica-1548576",
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://thefishy.uk/livematch2/nk-varazdin-v-hnk-gorica-1548576"
     },
     "recCal20261206L93557": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon kickoff ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T16:37:32.000Z",
-      "observedLive": false
+      "provider": "TheFishy — FT / Eurofotbal compte rendu",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.thefishy.net/livematch2/plzen-v-teplice-1560093",
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "observedLive": false,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Viktoria Plzen",
+          "minute": 10
+        },
+        {
+          "team": "Viktoria Plzen",
+          "minute": 16
+        },
+        {
+          "team": "Viktoria Plzen",
+          "minute": 28
+        },
+        {
+          "team": "Teplice",
+          "minute": 67
+        },
+        {
+          "team": "Teplice",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/plzen-v-teplice-1560093"
     },
     "recCal20261206L93508": {
       "status": "Terminé",
@@ -17952,11 +18066,14 @@
     },
     "recCal20261206P72478748": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:15:00.000Z ; +139 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Cadena SER — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/06/athletic-club-1-1-real-madrid-resumen-resultado-y-goles-del-partido-de-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261206P72477652": {
       "status": "Terminé",
@@ -17984,11 +18101,21 @@
     },
     "recCal20261206L93789": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T15:30:00.000Z ; +124 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "SportScore — FT / Le Dauphiné résultats",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sportscore.com/football/match/lausanne-sports-vs-fc-sion/23xmvkh6zy70qg8/",
       "observedLive": false,
-      "checkedAt": "2026-12-06T17:34:48.000Z"
+      "checkedAt": "2026-12-06T17:34:48.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sion",
+          "minute": 33
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sportscore.com/football/match/lausanne-sports-vs-fc-sion/23xmvkh6zy70qg8/"
     },
     "recCal20261206P72531048": {
       "status": "Terminé",
