@@ -16862,14 +16862,29 @@
     },
     "recCal20261205P67682146": {
       "status": "Terminé",
-      "provider": "OddStorm — résultat finalisé",
+      "provider": "Campeonato Chileno — résultat officiel final",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "sourceUrl": "https://www.oddstorm.com/es/odds/match/13689005-palestino-vs-everton-vina-del-mar",
-      "checkedAt": "2026-12-06T00:33:25.000Z",
+      "sourceUrl": "https://www.campeonatochileno.cl/match/palestino-everton-2026-12-05/",
+      "checkedAt": "2026-12-06T01:30:33.000Z",
       "observedLive": false,
-      "score": "0-1",
-      "regulationScore": "0-1",
-      "statusCode": "FT"
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CD Everton Vina del Mar",
+          "minute": 14
+        },
+        {
+          "team": "CD Everton Vina del Mar",
+          "minute": 82
+        },
+        {
+          "team": "CD Everton Vina del Mar",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.rotascore.com/en/match/palestino-everton/8yomo4h1gljgq0j"
     },
     "recCal20261205P67682142": {
       "status": "Terminé",
