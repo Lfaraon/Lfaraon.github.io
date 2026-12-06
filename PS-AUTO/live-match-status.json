@@ -16873,11 +16873,16 @@
     },
     "recCal20261205P67682142": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-05T23:32:59.000Z",
-      "observedLive": false
+      "provider": "AS Chile — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://chile.as.com/futbol/un-equipo-peleaba-por-copas-internacionales-y-otro-por-no-descender-y-esto-sucedio-al-final-emocion-total-f202612-n/",
+      "checkedAt": "2026-12-06T01:30:33.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://chile.as.com/futbol/un-equipo-peleaba-por-copas-internacionales-y-otro-por-no-descender-y-esto-sucedio-al-final-emocion-total-f202612-n/"
     },
     "recCal20261206P67682144": {
       "status": "Terminé",
@@ -16899,19 +16904,33 @@
     },
     "recCal20261206P71704958": {
       "status": "Terminé",
-      "checkedAt": "2026-12-05T23:32:59.000Z",
+      "checkedAt": "2026-12-06T01:30:33.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "AS Chile — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://chile.as.com/futbol/nublense-tropieza-en-talcahuano-y-queda-pendiente-de-la-copa-chile-f202612-n/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Huachipato",
+          "minute": 56
+        },
+        {
+          "team": "Nublense",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://chile.as.com/futbol/nublense-tropieza-en-talcahuano-y-queda-pendiente-de-la-copa-chile-f202612-n/"
     },
     "recCal20261206P76760650": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l’horaire, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T00:33:25.000Z",
-      "observedLive": false
+      "provider": "All Football — fiche de direct",
+      "statusBasis": "Direct confirmé : 40e minute, score provisoire non enregistré comme final",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4675439",
+      "checkedAt": "2026-12-06T01:30:33.000Z",
+      "observedLive": true
     }
   }
 }
