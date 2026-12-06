@@ -17014,15 +17014,15 @@
       "regulationGoalsSourceUrl": "https://bleacherreport.com/game/cruz-azul-vs-deportivo-toluca-2026-12-5-21-00"
     },
     "recCal20261206P77165236": {
-      "status": "À venir",
+      "status": "En cours",
       "scheduledKickoff": "2026-12-06T09:00:00.000Z",
       "rescheduledKickoff": "2026-12-06T16:00:00.000Z",
       "kickoff": "2026-12-06T16:00:00.000Z",
-      "provider": "Sofascore — horaire actualisé (Tennislive.net concordant)",
-      "statusBasis": "Finale de Quito programmée à 16h UTC (17h suisse), au lieu de 09h UTC ; AS affiche un horaire divergent.",
-      "checkedAt": "2026-12-06T03:30:16.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://www.sofascore.com/tennis/match/darja-semenistaja-ipek-oz/clXsuPAc"
+      "provider": "Tennis.com — statistiques de service et retour actualisées",
+      "statusBasis": "Début réel confirmé : 5 jeux de service disputés, 3 aces Öz, 1 Semenistaja ; pas de score final",
+      "checkedAt": "2026-12-06T16:37:32.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.tennis.com/tournaments/wta-125k-quito-ecuador/matches/i-oz-vs-d-semenistaja-2026-12-06"
     },
     "recCal20261206L93590": {
       "status": "Terminé",
