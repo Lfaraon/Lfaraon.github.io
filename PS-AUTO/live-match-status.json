@@ -18661,11 +18661,14 @@
     },
     "recCal20261206P67015508": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T16:00:00.000Z ; +152 min. Statut horaire uniquement, début réel ou score final non confirmé.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T18:32:04.000Z",
-      "observedLive": false
+      "provider": "Eliteserien — résultats officiels",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.eliteserien.no/resultater/",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
+      "observedLive": false,
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT"
     },
     "recCal20261206P73093186": {
       "status": "Terminé",
@@ -18933,11 +18936,33 @@
     },
     "recCal20261206L93580": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "provider": "Escore — ended et chronologie",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "sourceUrl": "https://escore.com/en/en/game/ac-horsens-f-c-copenhagen/545950/summary",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AC Horsens",
+          "minute": "21"
+        },
+        {
+          "team": "FC Copenhague",
+          "minute": "38"
+        },
+        {
+          "team": "FC Copenhague",
+          "minute": "49"
+        },
+        {
+          "team": "AC Horsens",
+          "minute": "90+9"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://escore.com/en/en/game/ac-horsens-f-c-copenhagen/545950/summary"
     },
     "recCal20261206P76760648": {
       "status": "Terminé",
@@ -19029,11 +19054,21 @@
     },
     "recCal20261206L93570": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "provider": "Eurofotbal / ČTK — compte rendu final",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "sourceUrl": "https://noproxy.eurofotbal.cz/chance-liga/2026-2027/reportaz/banik-ostrava-fc-hradec-kralove-1095865/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hradec Kralove",
+          "minute": "61"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://noproxy.eurofotbal.cz/chance-liga/2026-2027/reportaz/banik-ostrava-fc-hradec-kralove-1095865/"
     },
     "recCal20261206L93817": {
       "status": "Terminé",
@@ -19067,11 +19102,14 @@
     },
     "recCal20261206L92332": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-06T19:33:38.000Z",
+      "provider": "OrcaScore — FT",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "sourceUrl": "https://orcascore.com/en/match/paok-nps-volos-2026-12-06",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261206L94238": {
       "status": "Terminé",
@@ -19183,20 +19221,38 @@
       "observedLive": false
     },
     "recCal20261206L93267": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut horaire uniquement, score final non confirmé",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T19:33:38.000Z"
+      "checkedAt": "2026-12-06T21:39:53.000Z"
     },
     "recCal20261206L89363": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "status": "Terminé",
+      "provider": "Folha de S.Paulo — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T19:33:38.000Z"
+      "sourceUrl": "https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-vence-o-gremio-e-conquista-sua-quinta-copa-do-brasil.shtml",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Palmeiras",
+          "minute": "26"
+        },
+        {
+          "team": "Palmeiras",
+          "minute": "40"
+        },
+        {
+          "team": "Gremio",
+          "minute": "78"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-vence-o-gremio-e-conquista-sua-quinta-copa-do-brasil.shtml"
     },
     "recCal20261206P71945458": {
       "status": "En cours",
@@ -19269,6 +19325,30 @@
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +30 min. Statut horaire uniquement.",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261206P71704962": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut horaire uniquement, score final non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
+      "observedLive": false
+    },
+    "recCal20261206P67682140": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut horaire uniquement, score final non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
+      "observedLive": false
+    },
+    "recCal20261206P67682138": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut horaire uniquement, score final non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-06T21:39:53.000Z",
+      "observedLive": false
     }
   }
 }
