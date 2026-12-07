@@ -19696,28 +19696,52 @@
       "regulationGoalsSourceUrl": "https://uniquescores.com/football/match/1603053-abha-vs-al-kholood/"
     },
     "recCal20261207L92828": {
-      "status": "En cours",
-      "checkedAt": "2026-12-07T15:37:00.000Z",
-      "observedLive": true,
-      "provider": "UniqueScores — fiche individuelle en direct",
-      "statusBasis": "Direct à 90+2′, score provisoire 3-2",
-      "sourceUrl": "https://uniquescores.com/football/match/1629999-pakhtakor-vs-tractor-sazi/"
+      "status": "Terminé",
+      "checkedAt": "2026-12-07T16:34:11.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; dernier direct 3-2 à 90+2′ (15:37 UTC), résultat 3-2 dans tableau Wikipédia mais FT non confirmé par une fiche précise",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261207L92294": {
       "status": "En cours",
       "provider": "UniqueScores — fiche individuelle en direct",
-      "statusBasis": "Direct à 36′, score provisoire 0-1",
+      "statusBasis": "Direct à 60′, score provisoire 0-2 (relevé 16:19 UTC)",
       "sourceUrl": "https://uniquescores.com/football/match/1565325-sepsi-osk-sfantu-gheorghe-vs-corvinul-hunedoara/",
       "observedLive": true,
-      "checkedAt": "2026-12-07T15:37:00.000Z"
+      "checkedAt": "2026-12-07T16:34:11.000Z"
     },
     "recCal20261207P72477650": {
       "status": "En cours",
       "provider": "UniqueScores — fiche individuelle en direct",
-      "statusBasis": "Direct à 22′, score provisoire 0-1",
+      "statusBasis": "Mi-temps, score provisoire 1-2 (relevé 16:16 UTC)",
       "sourceUrl": "https://uniquescores.com/football/match/1570048-burgos-vs-cadiz/",
       "observedLive": true,
-      "checkedAt": "2026-12-07T15:37:00.000Z"
+      "checkedAt": "2026-12-07T16:34:11.000Z"
+    },
+    "recCal20261207L92829": {
+      "status": "En cours",
+      "provider": "Fil de match automatisé r/soccer — événements et statistiques en direct",
+      "statusBasis": "Direct à 30′, score provisoire 1-0 ; but à 16′",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yf6fqb/match_thread_al_qadsiah_vs_alshamal_afc_champions/",
+      "observedLive": true,
+      "checkedAt": "2026-12-07T16:34:11.000Z"
+    },
+    "recCal20261207L93012": {
+      "status": "En cours",
+      "provider": "Fil de match automatisé r/soccer — direct",
+      "statusBasis": "Direct à 30′, score provisoire 0-0 ; fiche AFC concordante sur le score",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yf6fq1/match_thread_al_wasl_vs_al_ittihad_afc_champions/",
+      "observedLive": true,
+      "checkedAt": "2026-12-07T16:34:11.000Z"
+    },
+    "recCal20261207L93859": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 16:00 UTC, début réel non confirmé ; fiche club et Futbol24 non actualisées",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T16:34:11.000Z"
     }
   }
 }
