@@ -20165,83 +20165,125 @@
       "regulationGoalsSourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/esteghlal-vs-neftchi-fargona/1873601/?tz=0"
     },
     "recCal20261207P72044888": {
-      "status": "En cours",
-      "statusBasis": "Dernier relevé 1-0 à 60′ ; score provisoire",
+      "status": "Terminé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier daté, direct",
-      "observedLive": true,
-      "checkedAt": "2026-12-07T20:36:04.000Z"
+      "provider": "LiveScore — calendrier daté, FT",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T21:39:31.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261207P77389476": {
-      "status": "En cours",
-      "statusBasis": "Dernier relevé 1-1 à 59′ ; score provisoire",
+      "status": "Terminé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier daté, direct",
-      "observedLive": true,
-      "checkedAt": "2026-12-07T20:36:04.000Z"
+      "provider": "LiveScore — calendrier daté, FT",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T21:39:31.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261207P77389538": {
-      "status": "En cours",
-      "statusBasis": "Dernier relevé 0-0 à 58′ ; score provisoire",
+      "status": "Terminé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier daté, direct",
-      "observedLive": true,
-      "checkedAt": "2026-12-07T20:36:04.000Z"
+      "provider": "LiveScore — calendrier daté, FT",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T21:39:31.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261207P77397040": {
-      "status": "En cours",
-      "statusBasis": "Dernier relevé 2-1 à 62′ ; score provisoire",
+      "status": "Terminé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier daté, direct",
-      "observedLive": true,
-      "checkedAt": "2026-12-07T20:36:04.000Z"
+      "provider": "LiveScore — calendrier daté, FT",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T21:39:31.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261207P76511410": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier daté, direct",
-      "statusBasis": "Dernier relevé 0-3 à la mi-temps ; score provisoire",
-      "observedLive": true,
-      "sourceUrl": "https://www.livescores.com/football/england/fa-cup-round-2/guiseley-vs-notts-county/1917060/?tz=0",
-      "checkedAt": "2026-12-07T20:36:04.000Z"
+      "status": "Terminé",
+      "provider": "Fil de match FT (Reddit), corroboré par LiveScore et tableau FA Cup",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yfch4r/match_thread_guiseley_vs_notts_county_english_fa/",
+      "checkedAt": "2026-12-07T21:39:31.000Z",
+      "score": "2-4",
+      "regulationScore": "2-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Notts County",
+          "minute": 4
+        },
+        {
+          "team": "Notts County",
+          "minute": 22
+        },
+        {
+          "team": "Notts County",
+          "minute": 35
+        },
+        {
+          "team": "Guiseley FC",
+          "minute": 51
+        },
+        {
+          "team": "Guiseley FC",
+          "minute": 58
+        },
+        {
+          "team": "Notts County",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/england/fa-cup-round-2/guiseley-vs-notts-county/1917060/?tz=0"
     },
     "recCal20261207P71945448": {
       "status": "En cours",
       "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/italy/serie-a/fiorentina-vs-cagliari/1785464/?tz=0",
-      "statusBasis": "Dernier relevé 0-1 à 30′ ; score provisoire",
-      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Dernier relevé 2-1 à 71′ ; score provisoire",
+      "checkedAt": "2026-12-07T21:39:31.000Z",
       "observedLive": true
     },
     "recCal20261207P72037484": {
       "status": "En cours",
       "provider": "LiveScore — calendrier daté, direct",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Dernier relevé 0-1 à 34′ ; score provisoire",
-      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "statusBasis": "Dernier relevé 0-1 à 77′ ; score provisoire",
+      "checkedAt": "2026-12-07T21:39:31.000Z",
       "observedLive": true
     },
     "recCal20261207L93465": {
       "status": "En cours",
       "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/scotland/scotland-premiership/hibernian-vs-rangers/1792879/?tz=0",
-      "statusBasis": "Dernier relevé 0-0 à 17′ ; score provisoire",
-      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Dernier relevé 0-1 à 60′ ; score provisoire",
+      "checkedAt": "2026-12-07T21:39:31.000Z",
       "observedLive": true
     },
     "recCal20261207P72478762": {
       "status": "En cours",
       "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/spain/laliga/sevilla-vs-malaga/1810795/?tz=0",
-      "statusBasis": "Dernier relevé 1-1 à 16′ ; score provisoire",
-      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Dernier relevé 3-1 à 59′ ; score provisoire",
+      "checkedAt": "2026-12-07T21:39:31.000Z",
       "observedLive": true
     },
     "recCal20261207P72531036": {
       "status": "En cours",
       "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/portugal/primeira-liga/alverca-vs-moreirense/1816487/?tz=0",
-      "statusBasis": "Dernier relevé 0-0 à 1′ ; score provisoire",
-      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Dernier relevé 2-0 à la mi-temps ; score provisoire",
+      "checkedAt": "2026-12-07T21:39:31.000Z",
       "observedLive": true
     }
   }
