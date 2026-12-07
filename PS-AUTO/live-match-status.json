@@ -14670,14 +14670,25 @@
     },
     "recCal20261205P73093182": {
       "status": "Terminé",
-      "provider": "TuttoCesena — compte rendu final",
-      "sourceUrl": "https://www.tuttocesena.it/campionato/cesena-carrarese-0-2-interrotta-serie-risultati-positivi-cesena-35723",
-      "checkedAt": "2026-12-05T16:41:35.000Z",
+      "provider": "Cesena FC — fiche officielle FULL TIME",
+      "sourceUrl": "https://www.cesenafc.com/it/matches/6a7ae0bc8420d3fb533fc5f3/match-center",
+      "checkedAt": "2026-12-07T01:33:42.000Z",
       "observedLive": false,
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "statusCode": "FT",
       "score": "0-2",
-      "regulationScore": "0-2"
+      "regulationScore": "0-2",
+      "regulationGoals": [
+        {
+          "team": "Carrarese Calcio",
+          "minute": 14
+        },
+        {
+          "team": "Carrarese Calcio",
+          "minute": 39
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.cesenafc.com/it/matches/6a7ae0bc8420d3fb533fc5f3/match-center"
     },
     "recCal20261205P73093190": {
       "status": "Terminé",
@@ -14804,14 +14815,25 @@
     },
     "recCal20261205P72513356": {
       "status": "Terminé",
-      "provider": "WELT/dpa — compte rendu final",
-      "sourceUrl": "https://www.welt.de/article6b143c32957a99ce123ee125",
-      "checkedAt": "2026-12-05T16:40:15.000Z",
+      "provider": "DFB Datencenter — résultat officiel",
+      "sourceUrl": "https://datencenter.dfb.de/en/data-center/bundesliga/2026-2027/12/2419462",
+      "checkedAt": "2026-12-07T01:33:42.000Z",
       "observedLive": false,
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "statusCode": "FT",
       "score": "2-0",
-      "regulationScore": "2-0"
+      "regulationScore": "2-0",
+      "regulationGoals": [
+        {
+          "team": "FC Augsburg",
+          "minute": 75
+        },
+        {
+          "team": "FC Augsburg",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportschau.de/live-und-ergebnisse/european-championships/deutschland-bundesliga/ma12194062/fc-augsburg_1-fc-koeln/liveticker"
     },
     "recCal20261205L93304": {
       "status": "Terminé",
