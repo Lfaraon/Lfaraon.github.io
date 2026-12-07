@@ -19957,130 +19957,292 @@
     "recCal20261207P72477658": {
       "status": "Terminé",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "120 minutes dépassées ; dernier relevé LiveScore 3-1 à 80′, fin et score non vérifiés",
-      "checkedAt": "2026-12-07T19:35:22.000Z"
+      "sourceUrl": "https://uniquescores.com/football/match/1570052-cordoba-vs-las-palmas/",
+      "provider": "UniqueScores — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cordoba CF",
+          "minute": 54
+        },
+        {
+          "team": "Cordoba CF",
+          "minute": 64
+        },
+        {
+          "team": "UD Las Palmas",
+          "minute": 66
+        },
+        {
+          "team": "Cordoba CF",
+          "minute": 69
+        },
+        {
+          "team": "Cordoba CF",
+          "minute": "90+8"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://uniquescores.com/football/match/1570052-cordoba-vs-las-palmas/"
     },
     "recCal20261207P71945464": {
-      "status": "En cours",
-      "observedLive": true,
-      "sourceUrl": "https://uniquescores.com/football/match/1550226-venezia-vs-sassuolo/",
-      "provider": "UniqueScores — fiche individuelle",
-      "statusBasis": "Direct 2-1 à 90+5′, source actualisée 19:27 UTC ; score provisoire",
-      "checkedAt": "2026-12-07T19:35:22.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "sourceUrl": "https://www.sofascore.com/news/venezia-2-1-sassuolo-adorante-scores-twice-in-comeback-win",
+      "provider": "Sofascore — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sassuolo Calcio",
+          "minute": 11
+        },
+        {
+          "team": "Venezia FC",
+          "minute": 48
+        },
+        {
+          "team": "Venezia FC",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/news/venezia-2-1-sassuolo-adorante-scores-twice-in-comeback-win"
     },
     "recCal20261207L94290": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
-      "statusBasis": "Dernier relevé 2-1 à 63′ ; score provisoire",
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "365Scores — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.365scores.com/en-us/football/match/premier-league-42/maccabi-netanya-maccabi-petach-tikva-560-564-42",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261207L94394": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
-      "statusBasis": "Dernier relevé 0-1 à 46′ ; score provisoire",
+      "status": "Terminé",
+      "provider": "LiveScore — calendrier daté FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "2-4",
+      "regulationScore": "2-4",
+      "statusCode": "FT"
     },
     "recCal20261207L93837": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
-      "statusBasis": "Dernier relevé 2-0 à 50′ ; score provisoire",
+      "status": "Terminé",
+      "provider": "LiveScore — calendrier daté FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261207L94295": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
-      "statusBasis": "Dernier relevé 0-0 à 46′ ; score provisoire",
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "365Scores — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.365scores.com/en-us/football/match/premier-league-42/bnei-sakhnin-hapoel-tel-aviv-561-567-42",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.365scores.com/en-us/football/match/premier-league-42/bnei-sakhnin-hapoel-tel-aviv-561-567-42"
     },
     "recCal20261207L92211": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
-      "statusBasis": "Dernier relevé 2-0 à la mi-temps ; score provisoire",
+      "status": "Terminé",
+      "provider": "LiveScore — calendrier daté FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261207L93836": {
-      "status": "En cours",
-      "provider": "UniqueScores — fiche individuelle",
-      "statusBasis": "Direct 0-0 à 69′, source actualisée 19:27 UTC ; score provisoire",
-      "sourceUrl": "https://uniquescores.com/football/match/1553252-wisla-plock-vs-slask-wroclaw/",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "LiveScore — calendrier daté FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261207L92830": {
-      "status": "En cours",
-      "provider": "LiveScore — fiche individuelle",
-      "statusBasis": "Dernier relevé 0-0 à la mi-temps ; score provisoire",
+      "status": "Terminé",
+      "provider": "LiveScore — fiche FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-hilal-vs-al-ain/1873592/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Hilal",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-hilal-vs-al-ain/1873592/?tz=0"
     },
     "recCal20261207L92576": {
-      "status": "En cours",
-      "provider": "LiveScore — fiche individuelle",
-      "statusBasis": "Dernier relevé 5-1 à la mi-temps ; score provisoire",
+      "status": "Terminé",
+      "provider": "LiveScore — fiche FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-sadd-vs-al-quwa-al-jawiya/1873598/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "6-1",
+      "regulationScore": "6-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Sadd SC",
+          "minute": 7
+        },
+        {
+          "team": "Al-Sadd SC",
+          "minute": 9
+        },
+        {
+          "team": "Al Quwa Al Jawiya",
+          "minute": 25
+        },
+        {
+          "team": "Al-Sadd SC",
+          "minute": 37
+        },
+        {
+          "team": "Al-Sadd SC",
+          "minute": 41
+        },
+        {
+          "team": "Al-Sadd SC",
+          "minute": 43
+        },
+        {
+          "team": "Al-Sadd SC",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-sadd-vs-al-quwa-al-jawiya/1873598/?tz=0"
     },
     "recCal20261207L93013": {
-      "status": "En cours",
-      "provider": "LiveScore — fiche individuelle",
-      "statusBasis": "Dernier relevé 0-0 à la mi-temps ; score provisoire",
+      "status": "Terminé",
+      "provider": "LiveScore — fiche FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/esteghlal-vs-neftchi-fargona/1873601/?tz=0",
-      "checkedAt": "2026-12-07T19:35:22.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Esteghlal FC",
+          "minute": 77
+        },
+        {
+          "team": "Neftchi Fargona",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/esteghlal-vs-neftchi-fargona/1873601/?tz=0"
     },
     "recCal20261207P72044888": {
       "status": "En cours",
-      "statusBasis": "Dernier relevé 0-0 à 5′ ; score provisoire",
+      "statusBasis": "Dernier relevé 1-0 à 60′ ; score provisoire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
+      "provider": "LiveScore — calendrier daté, direct",
       "observedLive": true,
-      "checkedAt": "2026-12-07T19:35:22.000Z"
+      "checkedAt": "2026-12-07T20:36:04.000Z"
     },
     "recCal20261207P77389476": {
       "status": "En cours",
-      "statusBasis": "Dernier relevé 0-0 à 7′ ; score provisoire",
+      "statusBasis": "Dernier relevé 1-1 à 59′ ; score provisoire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
+      "provider": "LiveScore — calendrier daté, direct",
       "observedLive": true,
-      "checkedAt": "2026-12-07T19:35:22.000Z"
+      "checkedAt": "2026-12-07T20:36:04.000Z"
     },
     "recCal20261207P77389538": {
       "status": "En cours",
-      "statusBasis": "Dernier relevé 0-0 à 7′ ; score provisoire",
+      "statusBasis": "Dernier relevé 0-0 à 58′ ; score provisoire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
+      "provider": "LiveScore — calendrier daté, direct",
       "observedLive": true,
-      "checkedAt": "2026-12-07T19:35:22.000Z"
+      "checkedAt": "2026-12-07T20:36:04.000Z"
     },
     "recCal20261207P77397040": {
       "status": "En cours",
-      "statusBasis": "Dernier relevé 0-0 à 7′ ; score provisoire",
+      "statusBasis": "Dernier relevé 2-1 à 62′ ; score provisoire",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "provider": "LiveScore — calendrier du 7 décembre, dernier relevé",
+      "provider": "LiveScore — calendrier daté, direct",
       "observedLive": true,
-      "checkedAt": "2026-12-07T19:35:22.000Z"
+      "checkedAt": "2026-12-07T20:36:04.000Z"
     },
     "recCal20261207P76511410": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 19:30 UTC, début réel non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-07T19:35:22.000Z"
+      "provider": "LiveScore — calendrier daté, direct",
+      "statusBasis": "Dernier relevé 0-3 à la mi-temps ; score provisoire",
+      "observedLive": true,
+      "sourceUrl": "https://www.livescores.com/football/england/fa-cup-round-2/guiseley-vs-notts-county/1917060/?tz=0",
+      "checkedAt": "2026-12-07T20:36:04.000Z"
+    },
+    "recCal20261207P71945448": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier daté, direct",
+      "sourceUrl": "https://www.livescores.com/football/italy/serie-a/fiorentina-vs-cagliari/1785464/?tz=0",
+      "statusBasis": "Dernier relevé 0-1 à 30′ ; score provisoire",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": true
+    },
+    "recCal20261207P72037484": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier daté, direct",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Dernier relevé 0-1 à 34′ ; score provisoire",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L93465": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier daté, direct",
+      "sourceUrl": "https://www.livescores.com/football/scotland/scotland-premiership/hibernian-vs-rangers/1792879/?tz=0",
+      "statusBasis": "Dernier relevé 0-0 à 17′ ; score provisoire",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": true
+    },
+    "recCal20261207P72478762": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier daté, direct",
+      "sourceUrl": "https://www.livescores.com/football/spain/laliga/sevilla-vs-malaga/1810795/?tz=0",
+      "statusBasis": "Dernier relevé 1-1 à 16′ ; score provisoire",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": true
+    },
+    "recCal20261207P72531036": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier daté, direct",
+      "sourceUrl": "https://www.livescores.com/football/portugal/primeira-liga/alverca-vs-moreirense/1816487/?tz=0",
+      "statusBasis": "Dernier relevé 0-0 à 1′ ; score provisoire",
+      "checkedAt": "2026-12-07T20:36:04.000Z",
+      "observedLive": true
     }
   }
 }
