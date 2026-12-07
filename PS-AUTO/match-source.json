@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-05T21:40:49.829Z",
+  "snapshotAt": "2026-12-07T02:21:20.322Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -14499,7 +14499,7 @@
       "sport": "Football",
       "kickoff": "2026-12-07T18:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Liga Portugal 2"
+      "competition": "Portugal - Liga Portugal 2"
     },
     {
       "id": "recCal20261207L93837",
@@ -14571,7 +14571,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T14:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Liga Portugal 2"
+      "competition": "Portugal - Liga Portugal 2"
     },
     {
       "id": "recCal20261208L92458",
@@ -14579,7 +14579,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T14:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Serie B"
+      "competition": "Italy - Serie B"
     },
     {
       "id": "recCal20261208L92457",
@@ -14587,7 +14587,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T14:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Serie B"
+      "competition": "Italy - Serie B"
     },
     {
       "id": "recCal20261208P74166050",
@@ -14611,7 +14611,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T18:30:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Serie B"
+      "competition": "Italy - Serie B"
     },
     {
       "id": "recCal20261208L94276",
@@ -14619,7 +14619,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261208L94296",
@@ -14627,7 +14627,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261208L94289",
@@ -14635,7 +14635,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261208L94278",
@@ -14643,7 +14643,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261208L94292",
@@ -14651,7 +14651,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261208L94277",
@@ -14659,7 +14659,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261208L92867",
@@ -14667,7 +14667,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T20:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Champions League"
+      "competition": "International Clubs - UEFA Champions League"
     },
     {
       "id": "recCal20261208P74166056",
@@ -14699,7 +14699,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T20:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261208P74166060",
@@ -14731,7 +14731,7 @@
       "sport": "Football",
       "kickoff": "2026-12-08T20:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261209L93636",
@@ -16436,6 +16436,390 @@
       "kickoff": "2026-12-06T22:00:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Liga AUF Uruguay"
+    },
+    {
+      "id": "recCal20261207P77389476",
+      "name": "FC Dordrecht – Vitesse Arnhem",
+      "sport": "Football",
+      "kickoff": "2026-12-07T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Netherlands - Eerste Divisie"
+    },
+    {
+      "id": "recCal20261207P77389538",
+      "name": "Jong AZ Alkmaar – TOP Oss",
+      "sport": "Football",
+      "kickoff": "2026-12-07T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Netherlands - Eerste Divisie"
+    },
+    {
+      "id": "recCal20261207P77397040",
+      "name": "Jong FC Utrecht – Almere City FC",
+      "sport": "Football",
+      "kickoff": "2026-12-07T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Netherlands - Eerste Divisie"
+    },
+    {
+      "id": "recCal20261208P73093204",
+      "name": "Benevento Calcio – Calcio Padova",
+      "sport": "Football",
+      "kickoff": "2026-12-08T11:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Serie B"
+    },
+    {
+      "id": "recCal20261208P73093202",
+      "name": "Ascoli Calcio 1898 – Juve Stabia",
+      "sport": "Football",
+      "kickoff": "2026-12-08T16:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Serie B"
+    },
+    {
+      "id": "recCal20261208P77192574",
+      "name": "Accrington Stanley – Tranmere Rovers FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P72740926",
+      "name": "Boreham Wood FC – Sutton United",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261208P77192580",
+      "name": "Cambridge United – Exeter City",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192582",
+      "name": "Chesterfield FC – Oldham Athletic",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192586",
+      "name": "Huddersfield Town – Newcastle United FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192590",
+      "name": "Milton Keynes Dons – Chelsea FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192594",
+      "name": "Oxford United – Brentford",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192598",
+      "name": "Stevenage FC – Gillingham FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192600",
+      "name": "Stockport County FC – Port Vale",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192602",
+      "name": "Wigan Athletic – Doncaster Rovers",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77192578",
+      "name": "Bradford City FC – Nottingham Forest FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P72740910",
+      "name": "Aldershot Town FC – Altrincham FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261208P15567791992",
+      "name": "Dover Athletic – Billericay Town",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League South"
+    },
+    {
+      "id": "recCal20261208P72740912",
+      "name": "Eastleigh FC – Hornchurch FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261208P72740914",
+      "name": "Harrogate Town – Woking FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261208P72740916",
+      "name": "Hartlepool United – Forest Green Rovers",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261208P72740918",
+      "name": "Kidderminster Harriers FC – Carlisle United",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261208P72740922",
+      "name": "Solihull Moors FC – Worthing FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261208P72740924",
+      "name": "Southend United – Boston United FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261207L92828",
+      "name": "FC Pakhtakor Tashkent – Tractor Sport Club",
+      "sport": "Football",
+      "kickoff": "2026-12-07T13:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261207L92294",
+      "name": "Sepsi Sf. Gheorghe – CS Hunedoara",
+      "sport": "Football",
+      "kickoff": "2026-12-07T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga 1 Roumanie"
+    },
+    {
+      "id": "recCal20261207L92829",
+      "name": "Al Qadsiah – Al-Shamal",
+      "sport": "Football",
+      "kickoff": "2026-12-07T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261207L93012",
+      "name": "Al-Wasl FC – Al-Ittihad",
+      "sport": "Football",
+      "kickoff": "2026-12-07T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261207L93859",
+      "name": "PFC Ludogorets Razgrad – PFC Cherno More Varna",
+      "sport": "Football",
+      "kickoff": "2026-12-07T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Parva Liga Bulgarie"
+    },
+    {
+      "id": "recCal20261207L92330",
+      "name": "Panaitolikos – Atromitos Athinon",
+      "sport": "Football",
+      "kickoff": "2026-12-07T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Super League 1"
+    },
+    {
+      "id": "recCal20261207L94100",
+      "name": "Rijeka – Lok. Zagreb",
+      "sport": "Football",
+      "kickoff": "2026-12-07T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "1.HNL League"
+    },
+    {
+      "id": "recCal20261207L94290",
+      "name": "Maccabi Netanya FC – Maccabi Ironi Petah Tikva FC",
+      "sport": "Football",
+      "kickoff": "2026-12-07T17:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261207L94295",
+      "name": "Bnei Sakhnin FC – H. Tel Aviv",
+      "sport": "Football",
+      "kickoff": "2026-12-07T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261207L92211",
+      "name": "FC Dinamo Bucuresti 1948 – ASC Otelul Galati",
+      "sport": "Football",
+      "kickoff": "2026-12-07T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga 1 Roumanie"
+    },
+    {
+      "id": "recCal20261207L93836",
+      "name": "Wisla Plock – WKS Slask Wroclaw",
+      "sport": "Football",
+      "kickoff": "2026-12-07T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ekstraklasa Pologne"
+    },
+    {
+      "id": "recCal20261207L92830",
+      "name": "Al Hilal – Al Ain FC",
+      "sport": "Football",
+      "kickoff": "2026-12-07T18:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261207L92576",
+      "name": "Al-Sadd SC – Al Quwa Al Jawiya",
+      "sport": "Football",
+      "kickoff": "2026-12-07T18:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261207L93013",
+      "name": "Esteghlal FC – Neftchi Fargona",
+      "sport": "Football",
+      "kickoff": "2026-12-07T18:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261208L94576",
+      "name": "Blooming – Club Bamin Real Potosi",
+      "sport": "Football",
+      "kickoff": "2026-12-07T23:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261208L94582",
+      "name": "CA Nacional Potosi – San Antonio Bulo Bulo",
+      "sport": "Football",
+      "kickoff": "2026-12-07T23:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261208L94577",
+      "name": "Independiente Petrolero – The Strongest",
+      "sport": "Football",
+      "kickoff": "2026-12-07T23:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261208L94209",
+      "name": "El Gaish – Wadi Degla",
+      "sport": "Football",
+      "kickoff": "2026-12-08T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Egyptian Premier"
+    },
+    {
+      "id": "recCal20261208L94137",
+      "name": "National Bank Egypt – El Gouna",
+      "sport": "Football",
+      "kickoff": "2026-12-08T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Egyptian Premier"
+    },
+    {
+      "id": "recCal20261208L92601",
+      "name": "Al-Gharafa SC – Al Nassr",
+      "sport": "Football",
+      "kickoff": "2026-12-08T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261208L95013",
+      "name": "Siwelele FC – Durban City FC",
+      "sport": "Football",
+      "kickoff": "2026-12-08T17:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "PSL Afrique du Sud"
+    },
+    {
+      "id": "recCal20261208L94138",
+      "name": "Al Ittihad – Enppi",
+      "sport": "Football",
+      "kickoff": "2026-12-08T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Egyptian Premier"
+    },
+    {
+      "id": "recCal20261208L94243",
+      "name": "Ceramica Cleopatra – Al Mokawloon",
+      "sport": "Football",
+      "kickoff": "2026-12-08T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Egyptian Premier"
+    },
+    {
+      "id": "recCal20261208L92602",
+      "name": "Al Ahli SC – Shabab Al Ahli Dubai Club",
+      "sport": "Football",
+      "kickoff": "2026-12-08T18:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "AFC Champions League"
     }
   ]
 }
