@@ -19697,51 +19697,165 @@
     },
     "recCal20261207L92828": {
       "status": "Terminé",
-      "checkedAt": "2026-12-07T16:34:11.000Z",
+      "checkedAt": "2026-12-07T17:40:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; dernier direct 3-2 à 90+2′ (15:37 UTC), résultat 3-2 dans tableau Wikipédia mais FT non confirmé par une fiche précise",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "UniqueScores — compte rendu final ; LiveScore FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://uniquescores.com/football/match/1629999-pakhtakor-vs-tractor-sazi/",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Pakhtakor Tashkent",
+          "minute": 12
+        },
+        {
+          "team": "FC Pakhtakor Tashkent",
+          "minute": 15
+        },
+        {
+          "team": "Tractor Sport Club",
+          "minute": 33
+        },
+        {
+          "team": "Tractor Sport Club",
+          "minute": 66
+        },
+        {
+          "team": "FC Pakhtakor Tashkent",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://uniquescores.com/football/match/1629999-pakhtakor-vs-tractor-sazi/"
     },
     "recCal20261207L92294": {
-      "status": "En cours",
-      "provider": "UniqueScores — fiche individuelle en direct",
-      "statusBasis": "Direct à 60′, score provisoire 0-2 (relevé 16:19 UTC)",
-      "sourceUrl": "https://uniquescores.com/football/match/1565325-sepsi-osk-sfantu-gheorghe-vs-corvinul-hunedoara/",
+      "status": "Terminé",
+      "provider": "All Football — fiche Full time ; LiveScore FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4567882",
       "observedLive": true,
-      "checkedAt": "2026-12-07T16:34:11.000Z"
+      "checkedAt": "2026-12-07T17:40:00.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CS Hunedoara",
+          "minute": 29
+        },
+        {
+          "team": "CS Hunedoara",
+          "minute": 57
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://uniquescores.com/football/match/1565325-sepsi-osk-sfantu-gheorghe-vs-corvinul-hunedoara/"
     },
     "recCal20261207P72477650": {
-      "status": "En cours",
-      "provider": "UniqueScores — fiche individuelle en direct",
-      "statusBasis": "Mi-temps, score provisoire 1-2 (relevé 16:16 UTC)",
+      "status": "Terminé",
+      "provider": "UniqueScores — compte rendu final ; All Football FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://uniquescores.com/football/match/1570048-burgos-vs-cadiz/",
       "observedLive": true,
-      "checkedAt": "2026-12-07T16:34:11.000Z"
+      "checkedAt": "2026-12-07T17:40:00.000Z",
+      "score": "4-3",
+      "regulationScore": "4-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cadiz CF",
+          "minute": 5
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 27
+        },
+        {
+          "team": "Cadiz CF",
+          "minute": 29
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 59
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 61
+        },
+        {
+          "team": "Cadiz CF",
+          "minute": 78
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://uniquescores.com/football/match/1570048-burgos-vs-cadiz/"
     },
     "recCal20261207L92829": {
       "status": "En cours",
-      "provider": "Fil de match automatisé r/soccer — événements et statistiques en direct",
-      "statusBasis": "Direct à 30′, score provisoire 1-0 ; but à 16′",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yf6fqb/match_thread_al_qadsiah_vs_alshamal_afc_champions/",
+      "provider": "All Football — fiche live ; LiveScore",
+      "statusBasis": "Direct 3-2 à 71′ (LiveScore 72′), score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4621452",
       "observedLive": true,
-      "checkedAt": "2026-12-07T16:34:11.000Z"
+      "checkedAt": "2026-12-07T17:40:00.000Z"
     },
     "recCal20261207L93012": {
       "status": "En cours",
-      "provider": "Fil de match automatisé r/soccer — direct",
-      "statusBasis": "Direct à 30′, score provisoire 0-0 ; fiche AFC concordante sur le score",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yf6fq1/match_thread_al_wasl_vs_al_ittihad_afc_champions/",
+      "provider": "LiveScore — calendrier en direct ; fiche All Football",
+      "statusBasis": "Direct 4-2 à 76′ dans le calendrier ; fiche individuelle All Football 3-1 à 54′, plus ancienne ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
       "observedLive": true,
-      "checkedAt": "2026-12-07T16:34:11.000Z"
+      "checkedAt": "2026-12-07T17:40:00.000Z"
     },
     "recCal20261207L93859": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 16:00 UTC, début réel non confirmé ; fiche club et Futbol24 non actualisées",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-07T16:34:11.000Z"
+      "provider": "All Football — fiche live ; LiveScore",
+      "statusBasis": "Direct 4-0 à 56′, LiveScore 75′ ; score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4554165",
+      "observedLive": true,
+      "checkedAt": "2026-12-07T17:40:00.000Z"
+    },
+    "recCal20261207L93838": {
+      "status": "En cours",
+      "observedLive": true,
+      "sourceUrl": "https://uniquescores.com/football/match/1584490-kas-mpasa-vs-goztepe/",
+      "provider": "UniqueScores — fiche live ; LiveScore",
+      "statusBasis": "Direct 0-0 à 18′ ; LiveScore 34′, score provisoire",
+      "checkedAt": "2026-12-07T17:40:00.000Z"
+    },
+    "recCal20261207L92330": {
+      "status": "En cours",
+      "observedLive": true,
+      "sourceUrl": "https://uniquescores.com/football/match/1593378-panetolikos-vs-atromitos/",
+      "provider": "UniqueScores — fiche live ; LiveScore",
+      "statusBasis": "Direct 0-1 à 16′ ; LiveScore 32′, score provisoire",
+      "checkedAt": "2026-12-07T17:40:00.000Z"
+    },
+    "recCal20261207L94100": {
+      "status": "En cours",
+      "observedLive": true,
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-0 à 33′ ; fiche individuelle Sofascore non actualisée ; score provisoire",
+      "checkedAt": "2026-12-07T17:40:00.000Z"
+    },
+    "recCal20261207P72477658": {
+      "status": "En cours",
+      "observedLive": true,
+      "sourceUrl": "https://uniquescores.com/football/match/1570052-cordoba-vs-las-palmas/",
+      "provider": "UniqueScores — fiche individuelle live",
+      "statusBasis": "Direct 0-0 à 8′, relevé 17:39 UTC ; score provisoire",
+      "checkedAt": "2026-12-07T17:40:00.000Z"
+    },
+    "recCal20261207P71945464": {
+      "status": "En cours",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yf8rgw/match_thread_venezia_vs_sassuolo_serie_a/",
+      "provider": "Fil de match automatisé r/soccer — direct ; LiveScore",
+      "statusBasis": "Direct 0-0 à 4′ ; calendrier LiveScore 3′, score provisoire",
+      "checkedAt": "2026-12-07T17:40:00.000Z"
     }
   }
 }
