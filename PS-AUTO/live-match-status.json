@@ -20399,6 +20399,30 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.livescores.com/football/portugal/primeira-liga/alverca-vs-moreirense/1816487/?tz=0"
+    },
+    "recCal20261208L94576": {
+      "status": "En cours",
+      "provider": "LiveScore — début confirmé (minute de jeu et score provisoire)",
+      "checkedAt": "2026-12-07T23:30:43.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Début confirmé par le score en direct"
+    },
+    "recCal20261208L94582": {
+      "status": "En cours",
+      "provider": "LiveScore — début confirmé (minute de jeu et score provisoire)",
+      "checkedAt": "2026-12-07T23:30:43.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Début confirmé par le score en direct"
+    },
+    "recCal20261208L94577": {
+      "status": "En cours",
+      "provider": "LiveScore — début confirmé (minute de jeu et score provisoire)",
+      "checkedAt": "2026-12-07T23:30:43.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "statusBasis": "Début confirmé par le score en direct"
     }
   }
 }
