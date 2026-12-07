@@ -19674,20 +19674,50 @@
       "regulationGoalsSourceUrl": "https://as.com/futbol/internacional/penarol-manda-en-uruguay-f202612-n/"
     },
     "recCal20261207L85017": {
-      "status": "En cours",
-      "checkedAt": "2026-12-07T14:30:22.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-07T15:37:00.000Z",
       "observedLive": true,
-      "provider": "Sofascore — fiche individuelle, début observé",
-      "statusBasis": "Première mi-temps et chronomètre initial affichés ; minute actuelle non vérifiée",
-      "sourceUrl": "https://www.sofascore.com/football/match/al-kholood-abha/PlrbsZIhc"
+      "provider": "UniqueScores — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://uniquescores.com/football/match/1603053-abha-vs-al-kholood/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Abha",
+          "minute": 70
+        },
+        {
+          "team": "Al Khlood",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://uniquescores.com/football/match/1603053-abha-vs-al-kholood/"
     },
     "recCal20261207L92828": {
       "status": "En cours",
-      "checkedAt": "2026-12-07T14:30:22.000Z",
+      "checkedAt": "2026-12-07T15:37:00.000Z",
       "observedLive": true,
-      "provider": "Sofascore — fiche individuelle, début observé",
-      "statusBasis": "Première mi-temps et chronomètre initial affichés ; minute actuelle non vérifiée",
-      "sourceUrl": "https://www.sofascore.com/football/match/tractor-fc-pakhtakor-tashkent/kLnspzw"
+      "provider": "UniqueScores — fiche individuelle en direct",
+      "statusBasis": "Direct à 90+2′, score provisoire 3-2",
+      "sourceUrl": "https://uniquescores.com/football/match/1629999-pakhtakor-vs-tractor-sazi/"
+    },
+    "recCal20261207L92294": {
+      "status": "En cours",
+      "provider": "UniqueScores — fiche individuelle en direct",
+      "statusBasis": "Direct à 36′, score provisoire 0-1",
+      "sourceUrl": "https://uniquescores.com/football/match/1565325-sepsi-osk-sfantu-gheorghe-vs-corvinul-hunedoara/",
+      "observedLive": true,
+      "checkedAt": "2026-12-07T15:37:00.000Z"
+    },
+    "recCal20261207P72477650": {
+      "status": "En cours",
+      "provider": "UniqueScores — fiche individuelle en direct",
+      "statusBasis": "Direct à 22′, score provisoire 0-1",
+      "sourceUrl": "https://uniquescores.com/football/match/1570048-burgos-vs-cadiz/",
+      "observedLive": true,
+      "checkedAt": "2026-12-07T15:37:00.000Z"
     }
   }
 }
