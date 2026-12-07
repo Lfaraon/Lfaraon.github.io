@@ -20247,44 +20247,158 @@
       "regulationGoalsSourceUrl": "https://www.livescores.com/football/england/fa-cup-round-2/guiseley-vs-notts-county/1917060/?tz=0"
     },
     "recCal20261207P71945448": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Dernier relevé 2-1 à 71′ ; score provisoire",
-      "checkedAt": "2026-12-07T21:39:31.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Viola Nation — compte rendu final corroboré par LiveScore FT",
+      "sourceUrl": "https://www.violanation.com/fiorentina-match-coverage/23348/fiorentina-3-1-cagliari-match-report-serie-a-pellegrino-adopo-oulai-goal-mendy-red-card",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-07T22:36:25.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cagliari Calcio",
+          "minute": 14
+        },
+        {
+          "team": "ACF Fiorentina",
+          "minute": 39
+        },
+        {
+          "team": "ACF Fiorentina",
+          "minute": 44
+        },
+        {
+          "team": "ACF Fiorentina",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yfc9kr/match_thread_fiorentina_vs_cagliari_serie_a/"
     },
     "recCal20261207P72037484": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier daté, direct",
+      "status": "Terminé",
+      "provider": "LiveScore — calendrier daté FT (fiche individuelle en retard)",
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Dernier relevé 0-1 à 77′ ; score provisoire",
-      "checkedAt": "2026-12-07T21:39:31.000Z",
-      "observedLive": true
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-07T22:36:25.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stade Reims",
+          "minute": 31
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://ligatable.com/de/fussball/france/ligue-2/2026-12-07/rodez-vs-reims-1552547"
     },
     "recCal20261207L93465": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Dernier relevé 0-1 à 60′ ; score provisoire",
-      "checkedAt": "2026-12-07T21:39:31.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Scottish Sun — compte rendu final corroboré par LiveScore FT",
+      "sourceUrl": "https://www.thescottishsun.co.uk/sport/17170332/hibs-1-rangers-2-football-madness-penalty-var-chaos/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-07T22:36:25.000Z",
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Glasgow Rangers",
+          "minute": 35
+        },
+        {
+          "team": "Glasgow Rangers",
+          "minute": 66
+        },
+        {
+          "team": "Hibernian",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/scotland/scotland-premiership/hibernian-vs-rangers/1792879/?tz=0"
     },
     "recCal20261207P72478762": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Dernier relevé 3-1 à 59′ ; score provisoire",
-      "checkedAt": "2026-12-07T21:39:31.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Cadena SER — compte rendu final corroboré par LiveScore FT",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/07/sevilla-6-1-malaga-resumen-resultado-y-goles-del-partido-de-la-jornada-15-en-laliga-ea-sports-cadena-ser/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-07T22:36:25.000Z",
+      "observedLive": false,
+      "score": "6-1",
+      "regulationScore": "6-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sevilla FC",
+          "minute": 8
+        },
+        {
+          "team": "Malaga CF",
+          "minute": 13
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 30
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 50
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 68
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 81
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://cadenaser.com/nacional/2026/12/07/sevilla-6-1-malaga-resumen-resultado-y-goles-del-partido-de-la-jornada-15-en-laliga-ea-sports-cadena-ser/"
     },
     "recCal20261207P72531036": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier daté, direct",
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Dernier relevé 2-0 à la mi-temps ; score provisoire",
-      "checkedAt": "2026-12-07T21:39:31.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "LiveScore — fiche FT",
+      "sourceUrl": "https://www.livescores.com/football/portugal/primeira-liga/alverca-vs-moreirense/1816487/?tz=0",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-07T22:36:25.000Z",
+      "observedLive": false,
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Alverca SAD",
+          "minute": 28
+        },
+        {
+          "team": "FC Alverca SAD",
+          "minute": 36
+        },
+        {
+          "team": "FC Alverca SAD",
+          "minute": 46
+        },
+        {
+          "team": "Moreirense FC",
+          "minute": 54
+        },
+        {
+          "team": "Moreirense FC",
+          "minute": 74
+        },
+        {
+          "team": "FC Alverca SAD",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/portugal/primeira-liga/alverca-vs-moreirense/1816487/?tz=0"
     }
   }
 }
