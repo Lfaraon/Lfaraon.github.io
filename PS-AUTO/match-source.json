@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-07T02:21:20.322Z",
+  "snapshotAt": "2026-12-07T23:11:58.237Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -14763,7 +14763,7 @@
       "sport": "Football",
       "kickoff": "2026-12-09T18:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Serie B"
+      "competition": "Italy - Serie B"
     },
     {
       "id": "recCal20261209L92461",
@@ -14771,7 +14771,7 @@
       "sport": "Football",
       "kickoff": "2026-12-09T19:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Serie B"
+      "competition": "Italy - Serie B"
     },
     {
       "id": "recCal20261209L92462",
@@ -14779,7 +14779,7 @@
       "sport": "Football",
       "kickoff": "2026-12-09T19:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Serie B"
+      "competition": "Italy - Serie B"
     },
     {
       "id": "recCal20261209L94542",
@@ -14787,7 +14787,7 @@
       "sport": "Football",
       "kickoff": "2026-12-09T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261209L94545",
@@ -14795,7 +14795,7 @@
       "sport": "Football",
       "kickoff": "2026-12-09T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261209L94546",
@@ -14803,7 +14803,7 @@
       "sport": "Football",
       "kickoff": "2026-12-09T19:45:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261209P74166072",
@@ -14883,7 +14883,7 @@
       "sport": "Football",
       "kickoff": "2026-12-09T20:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261209P74166084",
@@ -16820,6 +16820,318 @@
       "kickoff": "2026-12-08T18:15:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "AFC Champions League"
+    },
+    {
+      "id": "recCal20261208P76174744",
+      "name": "AC Carpi – AS Cittadella",
+      "sport": "Football",
+      "kickoff": "2026-12-08T14:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Serie C, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P76174742",
+      "name": "Potenza Calcio – AC Savoia 1908",
+      "sport": "Football",
+      "kickoff": "2026-12-08T14:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Serie C, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P76407800",
+      "name": "Campobasso FC – Spezia Calcio",
+      "sport": "Football",
+      "kickoff": "2026-12-08T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Serie C, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P76174746",
+      "name": "Altamura Societa Sportiva – Calcio Desenzano",
+      "sport": "Football",
+      "kickoff": "2026-12-08T15:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Coppa Italia Serie C, Knockout stage"
+    },
+    {
+      "id": "recCal20261208P77389494",
+      "name": "VVV Venlo – RKC Waalwijk",
+      "sport": "Football",
+      "kickoff": "2026-12-08T17:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Netherlands - Eerste Divisie"
+    },
+    {
+      "id": "recCal20261209P73093210",
+      "name": "Empoli FC – FC Sudtirol Bolzano",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Serie B"
+    },
+    {
+      "id": "recCal20261209P77192596",
+      "name": "Plymouth Argyle – Peterborough United",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261209P73093200",
+      "name": "SS Arezzo – Cesena FC",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Italy - Serie B"
+    },
+    {
+      "id": "recCal20261209P72740928",
+      "name": "Barrow AFC – Tamworth FC",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261209P72740930",
+      "name": "Gateshead FC – FC Halifax Town",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261209P72740920",
+      "name": "Scunthorpe United – AFC Fylde",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261209P72740932",
+      "name": "Yeovil Town – Wealdstone FC",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261209P77611222",
+      "name": "Kouame, Moise – Basile, Pierluigi",
+      "sport": "Tennis",
+      "kickoff": "2026-12-09T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Next Gen Finals Reggio Calabria, Italy, Blue Group"
+    },
+    {
+      "id": "recCal20261209P77610966",
+      "name": "Sakamoto, Rei – Kumstat, Jan",
+      "sport": "Tennis",
+      "kickoff": "2026-12-09T14:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Next Gen Finals Reggio Calabria, Italy, Blue Group"
+    },
+    {
+      "id": "recCal20261209P77611262",
+      "name": "Cina, Federico – Blanch, Darwin",
+      "sport": "Tennis",
+      "kickoff": "2026-12-09T18:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Next Gen Finals Reggio Calabria, Italy, Red Group"
+    },
+    {
+      "id": "recCal20261209P77611306",
+      "name": "Landaluce, Martin – Schwaerzler, Joel",
+      "sport": "Tennis",
+      "kickoff": "2026-12-09T19:40:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Next Gen Finals Reggio Calabria, Italy, Red Group"
+    },
+    {
+      "id": "recCal20261208L94109",
+      "name": "Athletic Bilbao F – Alaves F",
+      "sport": "Football",
+      "kickoff": "2026-12-08T11:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
+    },
+    {
+      "id": "recCal20261208L94110",
+      "name": "Badalona F – Valence F",
+      "sport": "Football",
+      "kickoff": "2026-12-08T12:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
+    },
+    {
+      "id": "recCal20261208L95382",
+      "name": "FC Samtredia – FC Spaeri",
+      "sport": "Football",
+      "kickoff": "2026-12-08T14:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Erovnuli Liga Géorgie"
+    },
+    {
+      "id": "recCal20261208L94114",
+      "name": "Atletico Madrid F – Tenerife F",
+      "sport": "Football",
+      "kickoff": "2026-12-08T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
+    },
+    {
+      "id": "recCal20261208L95383",
+      "name": "FC Gagra – SFC Shturmi",
+      "sport": "Football",
+      "kickoff": "2026-12-08T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Erovnuli Liga Géorgie"
+    },
+    {
+      "id": "recCal20261208L94113",
+      "name": "FC Barcelone F – Espanyol F",
+      "sport": "Football",
+      "kickoff": "2026-12-08T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
+    },
+    {
+      "id": "recCal20261208L94111",
+      "name": "Real Madrid F – Madrid CFF F",
+      "sport": "Football",
+      "kickoff": "2026-12-08T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
+    },
+    {
+      "id": "recCal20261209L94727",
+      "name": "Gamba Osaka – Urawa Red Diamonds",
+      "sport": "Football",
+      "kickoff": "2026-12-09T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L95394",
+      "name": "Machida Zelvia – Tokyo Verdy",
+      "sport": "Football",
+      "kickoff": "2026-12-09T09:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L95395",
+      "name": "Kashima Antlers – Cerezo Osaka",
+      "sport": "Football",
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L94730",
+      "name": "Kashiwa Reysol – Fagiano Okayama",
+      "sport": "Football",
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L94356",
+      "name": "Kawasaki Frontale – Yokohama Marinos",
+      "sport": "Football",
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L94728",
+      "name": "Kyoto Sanga FC – Sanfrecce Hiroshima",
+      "sport": "Football",
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L95393",
+      "name": "Vissel Kobe – Shimizu S-Pulse",
+      "sport": "Football",
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L94729",
+      "name": "Yokohama FC – FC Tokyo",
+      "sport": "Football",
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup"
+    },
+    {
+      "id": "recCal20261209L94464",
+      "name": "Siarka Tarnobrzeg – Stal Rzeszow",
+      "sport": "Football",
+      "kickoff": "2026-12-09T11:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Pologne"
+    },
+    {
+      "id": "recCal20261209L95346",
+      "name": "Gornik Zabrze – Avia Swidnik",
+      "sport": "Football",
+      "kickoff": "2026-12-09T14:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Pologne"
+    },
+    {
+      "id": "recCal20261209L95345",
+      "name": "La Corogne F – Real Sociedad F",
+      "sport": "Football",
+      "kickoff": "2026-12-09T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
+    },
+    {
+      "id": "recCal20261209L94364",
+      "name": "Eibar F – Logrono F",
+      "sport": "Football",
+      "kickoff": "2026-12-09T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
+    },
+    {
+      "id": "recCal20261209L94368",
+      "name": "Modern Sport – Alqana",
+      "sport": "Football",
+      "kickoff": "2026-12-09T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Egyptian Premier"
+    },
+    {
+      "id": "recCal20261209L94538",
+      "name": "Zamalek – Al-Masry",
+      "sport": "Football",
+      "kickoff": "2026-12-09T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Egyptian Premier"
+    },
+    {
+      "id": "recCal20261209L95156",
+      "name": "Rayo Vallecano – Athletic Bilbao",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "LaLiga"
+    },
+    {
+      "id": "recCal20261209L94367",
+      "name": "Seville F – Grenade F",
+      "sport": "Football",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga F"
     }
   ]
 }
