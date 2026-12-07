@@ -19524,11 +19524,25 @@
     },
     "recCal20261206L94294": {
       "status": "Terminé",
-      "checkedAt": "2026-12-06T22:34:45.000Z",
+      "checkedAt": "2026-12-07T00:31:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T20:00:00.000Z ; +154 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "ApuestasGanadas — fiche Finalizado",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.apuestasganadas.com/resultado-guabira-vs-abb-06-12-2026/",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Guabira Montero",
+          "minute": 3
+        },
+        {
+          "team": "Guabira Montero",
+          "minute": 6
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.apuestasganadas.com/resultado-guabira-vs-abb-06-12-2026/"
     },
     "recCal20261206P71704962": {
       "status": "Terminé",
@@ -19578,20 +19592,64 @@
       "regulationGoalsSourceUrl": "https://chile.as.com/futbol/universidad-de-chile-union-la-calera-en-vivo-hoy-goles-resultados-y-resumen-del-partido-de-la-liga-de-primera-2026-f202612-d/"
     },
     "recCal20261206L93989": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T22:00:00.000Z ; +34 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T22:34:45.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "CBA24n — Finalizado 90′",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.cba24n.com.ar/deportes/futbol/liga-argentina/river-aplasto-a-independiente-por-6-1-con-poker-de-correa_a6b15f98dd89f8baf734de9a1",
+      "checkedAt": "2026-12-07T00:31:00.000Z",
+      "observedLive": false,
+      "score": "6-1",
+      "regulationScore": "6-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CA River Plate",
+          "minute": 14
+        },
+        {
+          "team": "CA River Plate",
+          "minute": 30
+        },
+        {
+          "team": "CA River Plate",
+          "minute": 49
+        },
+        {
+          "team": "CA Independiente",
+          "minute": 51
+        },
+        {
+          "team": "CA River Plate",
+          "minute": 61
+        },
+        {
+          "team": "CA River Plate",
+          "minute": 64
+        },
+        {
+          "team": "CA River Plate",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.cba24n.com.ar/deportes/futbol/liga-argentina/river-aplasto-a-independiente-por-6-1-con-poker-de-correa_a6b15f98dd89f8baf734de9a1"
     },
     "recCal20261206L93842": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff 2026-12-06T22:00:00.000Z ; +34 min. Statut horaire uniquement.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-06T22:34:45.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "AS — compte rendu Finalizado",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/internacional/penarol-manda-en-uruguay-f202612-n/",
+      "checkedAt": "2026-12-07T00:31:00.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Penarol Uru",
+          "minute": 8
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/internacional/penarol-manda-en-uruguay-f202612-n/"
     }
   }
 }
