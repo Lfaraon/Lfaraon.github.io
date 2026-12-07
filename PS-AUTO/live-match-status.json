@@ -19675,11 +19675,19 @@
     },
     "recCal20261207L85017": {
       "status": "En cours",
-      "checkedAt": "2026-12-07T13:40:36.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu atteint ; début réel non confirmé",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-07T14:30:22.000Z",
+      "observedLive": true,
+      "provider": "Sofascore — fiche individuelle, début observé",
+      "statusBasis": "Première mi-temps et chronomètre initial affichés ; minute actuelle non vérifiée",
+      "sourceUrl": "https://www.sofascore.com/football/match/al-kholood-abha/PlrbsZIhc"
+    },
+    "recCal20261207L92828": {
+      "status": "En cours",
+      "checkedAt": "2026-12-07T14:30:22.000Z",
+      "observedLive": true,
+      "provider": "Sofascore — fiche individuelle, début observé",
+      "statusBasis": "Première mi-temps et chronomètre initial affichés ; minute actuelle non vérifiée",
+      "sourceUrl": "https://www.sofascore.com/football/match/tractor-fc-pakhtakor-tashkent/kLnspzw"
     }
   }
 }
