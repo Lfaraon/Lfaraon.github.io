@@ -19794,68 +19794,199 @@
       "regulationGoalsSourceUrl": "https://uniquescores.com/football/match/1570048-burgos-vs-cadiz/"
     },
     "recCal20261207L92829": {
-      "status": "En cours",
-      "provider": "All Football — fiche live ; LiveScore",
-      "statusBasis": "Direct 3-2 à 71′ (LiveScore 72′), score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4621452",
-      "observedLive": true,
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-qadsiah-vs-al-shamal/1873597/?tz=0",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Qadsiah",
+          "minute": 16
+        },
+        {
+          "team": "Al Qadsiah",
+          "minute": 48
+        },
+        {
+          "team": "Al Qadsiah",
+          "minute": 46
+        },
+        {
+          "team": "Al-Shamal",
+          "minute": 49
+        },
+        {
+          "team": "Al-Shamal",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-qadsiah-vs-al-shamal/1873597/?tz=0"
     },
     "recCal20261207L93012": {
-      "status": "En cours",
-      "provider": "LiveScore — calendrier en direct ; fiche All Football",
-      "statusBasis": "Direct 4-2 à 76′ dans le calendrier ; fiche individuelle All Football 3-1 à 54′, plus ancienne ; score provisoire",
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "observedLive": true,
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-wasl-vs-al-ittihad/1873596/?tz=0",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Wasl FC",
+          "minute": 31
+        },
+        {
+          "team": "Al-Wasl FC",
+          "minute": 40
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 47
+        },
+        {
+          "team": "Al-Wasl FC",
+          "minute": 49
+        },
+        {
+          "team": "Al-Wasl FC",
+          "minute": 55
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/asia/afc-champions-league-elite-west/al-wasl-vs-al-ittihad/1873596/?tz=0"
     },
     "recCal20261207L93859": {
-      "status": "En cours",
-      "provider": "All Football — fiche live ; LiveScore",
-      "statusBasis": "Direct 4-0 à 56′, LiveScore 75′ ; score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4554165",
-      "observedLive": true,
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — calendrier FT ; fiches individuelles en retard ou indisponibles",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "observedLive": false,
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT"
     },
     "recCal20261207L93838": {
       "status": "En cours",
       "observedLive": true,
-      "sourceUrl": "https://uniquescores.com/football/match/1584490-kas-mpasa-vs-goztepe/",
-      "provider": "UniqueScores — fiche live ; LiveScore",
-      "statusBasis": "Direct 0-0 à 18′ ; LiveScore 34′, score provisoire",
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 1-0 à 79′ ; score provisoire",
+      "checkedAt": "2026-12-07T18:38:43.000Z"
     },
     "recCal20261207L92330": {
       "status": "En cours",
       "observedLive": true,
-      "sourceUrl": "https://uniquescores.com/football/match/1593378-panetolikos-vs-atromitos/",
-      "provider": "UniqueScores — fiche live ; LiveScore",
-      "statusBasis": "Direct 0-1 à 16′ ; LiveScore 32′, score provisoire",
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 2-1 à 76′ ; score provisoire",
+      "checkedAt": "2026-12-07T18:38:43.000Z"
     },
     "recCal20261207L94100": {
       "status": "En cours",
       "observedLive": true,
       "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
       "provider": "LiveScore — calendrier du 7 décembre en direct",
-      "statusBasis": "Direct 0-0 à 33′ ; fiche individuelle Sofascore non actualisée ; score provisoire",
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "statusBasis": "Direct 2-1 à 80′ ; score provisoire",
+      "checkedAt": "2026-12-07T18:38:43.000Z"
     },
     "recCal20261207P72477658": {
       "status": "En cours",
       "observedLive": true,
-      "sourceUrl": "https://uniquescores.com/football/match/1570052-cordoba-vs-las-palmas/",
-      "provider": "UniqueScores — fiche individuelle live",
-      "statusBasis": "Direct 0-0 à 8′, relevé 17:39 UTC ; score provisoire",
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-0 à 49′ ; score provisoire",
+      "checkedAt": "2026-12-07T18:38:43.000Z"
     },
     "recCal20261207P71945464": {
       "status": "En cours",
       "observedLive": true,
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yf8rgw/match_thread_venezia_vs_sassuolo_serie_a/",
-      "provider": "Fil de match automatisé r/soccer — direct ; LiveScore",
-      "statusBasis": "Direct 0-0 à 4′ ; calendrier LiveScore 3′, score provisoire",
-      "checkedAt": "2026-12-07T17:40:00.000Z"
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-1 à la mi-temps ; score provisoire",
+      "checkedAt": "2026-12-07T18:38:43.000Z"
+    },
+    "recCal20261207L94290": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 2-1 à la mi-temps ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L94394": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-0 à 35′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L93837": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 2-0 à 36′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L94295": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-0 à 36′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L92211": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 1-0 à 33′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L93836": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-0 à 37′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L92830": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-0 à 20′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L92576": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 2-0 à 22′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
+    },
+    "recCal20261207L93013": {
+      "status": "En cours",
+      "provider": "LiveScore — calendrier du 7 décembre en direct",
+      "statusBasis": "Direct 0-0 à 20′ ; score provisoire",
+      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
+      "checkedAt": "2026-12-07T18:38:43.000Z",
+      "observedLive": true
     }
   }
 }
