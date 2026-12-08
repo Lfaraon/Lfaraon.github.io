@@ -21114,92 +21114,230 @@
       "statusCode": "FT"
     },
     "recCal20261208P77192586": {
-      "status": "Reporté",
-      "provider": "ScoreBob — fiche PST; Oddsbook confirme, calendrier officiel encore programmé",
-      "sourceUrl": "https://scorebob.com/en/match/1652074/huddersfield-vs-newcastle-united-u21",
-      "statusBasis": "Report indiqué par deux fiches actuelles, nouveau créneau non confirmé",
+      "status": "Terminé",
+      "provider": "LiveFootball24 — fiche FT ; report antérieur infirmé",
+      "sourceUrl": "https://livefootball24.com/match/huddersfield-townnewcastle-united-fc-u21/2698383",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "previousStatusEvidence": {
+        "status": "Reporté",
+        "provider": "ScoreBob — fiche PST; Oddsbook confirme, calendrier officiel encore programmé",
+        "sourceUrl": "https://scorebob.com/en/match/1652074/huddersfield-vs-newcastle-united-u21",
+        "checkedAt": "2026-12-08T19:32:00.000Z",
+        "statusBasis": "Report indiqué par deux fiches actuelles, nouveau créneau non confirmé"
+      },
+      "regulationGoals": [
+        {
+          "team": "Huddersfield Town",
+          "minute": 17
+        },
+        {
+          "team": "Huddersfield Town",
+          "minute": 74
+        },
+        {
+          "team": "Huddersfield Town",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://livefootball24.com/match/huddersfield-townnewcastle-united-fc-u21/2698383"
     },
     "recCal20261208P77192594": {
-      "status": "Reporté",
-      "provider": "ScoreBob — fiche PST; Oddsbook confirme, calendrier officiel encore programmé",
-      "sourceUrl": "https://scorebob.com/en/match/1652078/oxford-united-vs-brentford-u21",
-      "statusBasis": "Report indiqué par deux fiches actuelles, nouveau créneau non confirmé",
+      "status": "Terminé",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 ; report antérieur infirmé, chronologie OffsideCompass",
+      "sourceUrl": "https://www.footballinfo.net/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "previousStatusEvidence": {
+        "status": "Reporté",
+        "provider": "ScoreBob — fiche PST; Oddsbook confirme, calendrier officiel encore programmé",
+        "sourceUrl": "https://scorebob.com/en/match/1652078/oxford-united-vs-brentford-u21",
+        "checkedAt": "2026-12-08T19:32:00.000Z",
+        "statusBasis": "Report indiqué par deux fiches actuelles, nouveau créneau non confirmé"
+      },
+      "regulationGoals": [
+        {
+          "team": "Oxford United",
+          "minute": 26
+        },
+        {
+          "team": "Oxford United",
+          "minute": 27
+        },
+        {
+          "team": "Oxford United",
+          "minute": 35
+        },
+        {
+          "team": "Oxford United",
+          "minute": 39
+        },
+        {
+          "team": "Brentford",
+          "minute": 44
+        },
+        {
+          "team": "Oxford United",
+          "minute": 47
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://offsidecompass.com/fixture/1652078"
     },
     "recCal20261208P77192574": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261208P72740926": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "SoccerGhost — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://soccerghost.com/match/80284/boreham-wood-vs-sutton-utd",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Boreham Wood FC",
+          "minute": 42
+        },
+        {
+          "team": "Sutton United",
+          "minute": 49
+        },
+        {
+          "team": "Sutton United",
+          "minute": 75
+        },
+        {
+          "team": "Boreham Wood FC",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://soccerghost.com/match/80284/boreham-wood-vs-sutton-utd"
     },
     "recCal20261208P77192580": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "SoccerGhost — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://soccerghost.com/match/371965/cambridge-united-vs-exeter-city",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cambridge United",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://soccerghost.com/match/371965/cambridge-united-vs-exeter-city"
     },
     "recCal20261208P77192582": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261208P77192590": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "RedCardFootball — fiche FULL TIME",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://redcardfootball.com/match/1652076?section=past",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 4
+        },
+        {
+          "team": "Chelsea FC",
+          "minute": 15
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 31
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 40
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://redcardfootball.com/match/1652076?section=past"
     },
     "recCal20261208P77192598": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "Footy Ferret — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://footyferret.com/fixtures/stevenage-v-gillingham-2026-12-08",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT"
     },
     "recCal20261208P77192600": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT"
     },
     "recCal20261208P77192602": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261208P77192578": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/",
       "observedLive": false,
-      "checkedAt": "2026-12-08T21:35:48.000Z"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT"
     },
     "recCal20261208L94276": {
       "status": "Terminé",
@@ -21489,59 +21627,133 @@
     },
     "recCal20261208P72740910": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T22:06:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "sourceUrl": "https://www.footballinfo.net/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261208P72740912": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T22:06:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "sourceUrl": "https://www.footballinfo.net/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261208P72740914": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T22:06:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "sourceUrl": "https://www.footballinfo.net/",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261208P72740916": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
+      "provider": "African Betting Clan — fiche FT, confirmée par FootballInfo ; Vidiprinter contradictoire",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T22:06:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "sourceUrl": "https://www.africanbettingclan.com/results/football/match/66577/hartlepool-vs-forest-green-2026-12-08",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Forest Green Rovers",
+          "minute": 4
+        },
+        {
+          "team": "Hartlepool United",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.africanbettingclan.com/results/football/match/66577/hartlepool-vs-forest-green-2026-12-08"
     },
     "recCal20261208P72740918": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T22:06:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "sourceUrl": "https://www.footballinfo.net/",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 11
+        },
+        {
+          "team": "Carlisle United",
+          "minute": 51
+        },
+        {
+          "team": "Carlisle United",
+          "minute": 63
+        },
+        {
+          "team": "Carlisle United",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Carlisle_United_F.C._season"
     },
     "recCal20261208P72740922": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
+      "provider": "FootballInfo — tableau FT du 08.12.2026 (fiche individuelle finale indisponible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T22:06:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "sourceUrl": "https://www.footballinfo.net/",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT"
     },
     "recCal20261208P72740924": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
+      "provider": "African Betting Clan — fiche FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T22:06:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T22:32:25.000Z",
+      "sourceUrl": "https://www.africanbettingclan.com/results/football/match/66580/southend-vs-boston-united-2026-12-08",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Boston United FC",
+          "minute": 41
+        },
+        {
+          "team": "Southend United",
+          "minute": 71
+        },
+        {
+          "team": "Southend United",
+          "minute": 79
+        },
+        {
+          "team": "Boston United FC",
+          "minute": 84
+        },
+        {
+          "team": "Southend United",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.africanbettingclan.com/results/football/match/66580/southend-vs-boston-united-2026-12-08"
     }
   }
 }
