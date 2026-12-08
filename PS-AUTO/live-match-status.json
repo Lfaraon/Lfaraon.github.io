@@ -21202,179 +21202,345 @@
       "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208L94276": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-1 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563733"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1yg6ayn/match_thread_tuesday_08_december/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563733",
+        "statusBasis": "Début observé ; score provisoire 0-1 (affichage potentiellement retardé)"
+      },
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261208L94296": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563734"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (fiche individuelle Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/SheffieldUnited/comments/1yfxo7v/match_thread_millwall_fc_vs_sheffield_united_live/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563734",
+        "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)"
+      },
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261208L94289": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563735"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (fiche individuelle Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/WWFC/comments/1yg3fhi/match_thread_queens_park_rangers_vs_wolverhampton/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563735",
+        "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)"
+      },
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wolves",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/WWFC/comments/1yg3fhi/match_thread_queens_park_rangers_vs_wolverhampton/"
     },
     "recCal20261208L94278": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-1 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563737"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1yg6ayn/match_thread_tuesday_08_december/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563737",
+        "statusBasis": "Début observé ; score provisoire 0-1 (affichage potentiellement retardé)"
+      },
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261208L94292": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563738"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1yg6ayn/match_thread_tuesday_08_december/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563738",
+        "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)"
+      },
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261208L94277": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563739"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1yg6ayn/match_thread_tuesday_08_december/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563739",
+        "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)"
+      },
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261208L92867": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628357"
+      "status": "Terminé",
+      "provider": "The Guardian — résultats finaux de la soirée UEFA",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4628357",
+        "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)"
+      },
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261208P74166056": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628380"
+      "status": "Terminé",
+      "provider": "The Guardian — résultats finaux de la soirée UEFA",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4628380",
+        "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)"
+      },
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live"
     },
     "recCal20261208P74166058": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628384"
+      "status": "Terminé",
+      "provider": "The Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4628384",
+        "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)"
+      },
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aston Villa",
+          "minute": 35
+        },
+        {
+          "team": "Paris Saint-Germain",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live"
     },
     "recCal20261208P74166062": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 1-1 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628399"
+      "status": "Terminé",
+      "provider": "The Guardian — résultats finaux de la soirée UEFA",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4628399",
+        "statusBasis": "Début observé ; score provisoire 1-1 (affichage potentiellement retardé)"
+      },
+      "score": "3-5",
+      "regulationScore": "3-5",
+      "statusCode": "FT"
     },
     "recCal20261208L94297": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563732"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1yg6ayn/match_thread_tuesday_08_december/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563732",
+        "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)"
+      },
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261208P74166060": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628392"
+      "status": "Terminé",
+      "provider": "The Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4628392",
+        "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)"
+      },
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Barcelona",
+          "minute": 34
+        },
+        {
+          "team": "Manchester City",
+          "minute": 73
+        },
+        {
+          "team": "FC Barcelona",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live"
     },
     "recCal20261208P74166064": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628462"
+      "status": "Terminé",
+      "provider": "The Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4628462",
+        "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)"
+      },
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester United",
+          "minute": 33
+        },
+        {
+          "team": "RB Leipzig",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live"
     },
     "recCal20261208P74166066": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628465"
+      "status": "Terminé",
+      "provider": "The Guardian — résultats finaux de la soirée UEFA",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4628465",
+        "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)"
+      },
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261208L94305": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle et tableau direct",
-      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4563736"
+      "status": "Terminé",
+      "provider": "Flux automatisé Championship (Reddit) — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T22:06:00.000Z",
+      "sourceUrl": "https://www.reddit.com/r/Championship/comments/1yg6ayn/match_thread_tuesday_08_december/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T20:31:19.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4563736",
+        "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)"
+      },
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261208P72740910": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "checkedAt": "2026-12-08T22:06:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P72740912": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "checkedAt": "2026-12-08T22:06:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P72740914": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "checkedAt": "2026-12-08T22:06:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P72740916": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "checkedAt": "2026-12-08T22:06:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P72740918": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "checkedAt": "2026-12-08T22:06:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P72740922": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "checkedAt": "2026-12-08T22:06:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P72740924": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "statusBasis": "141 minutes depuis le coup d’envoi prévu ; fin signalée par utilisateur, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "checkedAt": "2026-12-08T22:06:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     }
   }
