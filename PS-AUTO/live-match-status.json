@@ -20541,6 +20541,14 @@
       "observedLive": false,
       "checkedAt": "2026-12-08T11:38:41.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208L94110": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Horaire de coup d’envoi dépassé, début réel non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T12:30:21.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     }
   }
 }
