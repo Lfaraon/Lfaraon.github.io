@@ -20525,6 +20525,22 @@
       "checkedAt": "2026-12-08T03:32:33.000Z",
       "sourceUrl": "https://www.billericaytownfc.co.uk/diary-change/",
       "scheduledKickoff": "2026-12-08T19:45:00.000Z"
+    },
+    "recCal20261208L94109": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Horaire de coup d’envoi dépassé, début réel non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T11:38:41.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P73093204": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Horaire de coup d’envoi dépassé, début réel non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T11:38:41.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     }
   }
 }
