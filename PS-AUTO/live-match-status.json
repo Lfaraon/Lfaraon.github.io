@@ -20622,58 +20622,152 @@
     },
     "recCal20261208L92458": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "provider": "All Football — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54528080",
       "previousLiveEvidence": {
         "checkedAt": "2026-12-08T15:39:37.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4594745",
         "statusBasis": "Début observé : 2-0 à la 71e minute ; affichage possiblement retardé, aucun score final"
-      }
+      },
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Carrarese",
+          "minute": 51
+        },
+        {
+          "team": "Carrarese",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54528080"
     },
     "recCal20261208L94389": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "provider": "All Football — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54506547",
       "previousLiveEvidence": {
         "checkedAt": "2026-12-08T15:39:37.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4577952",
         "statusBasis": "Début observé : 1-1 à la 60e minute ; affichage possiblement retardé, aucun score final"
-      }
+      },
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AFS",
+          "minute": 2
+        },
+        {
+          "team": "Amarante FC",
+          "minute": 45
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54506547"
     },
     "recCal20261208L92457": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "provider": "TuFutbolero — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/vicenza-virtus-mantova-serie-b-2026-27-matchday-16",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Mantova",
+          "minute": 13
+        },
+        {
+          "team": "Mantova",
+          "minute": 21
+        },
+        {
+          "team": "Mantova",
+          "minute": 32
+        },
+        {
+          "team": "Mantova",
+          "minute": 46
+        },
+        {
+          "team": "LR Vicenza",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/vicenza-virtus-mantova-serie-b-2026-27-matchday-16"
     },
     "recCal20261208P76174744": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "provider": "La Casa di C — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://www.lacasadic.com/news/carpi-cittadella-diretta-live-testuale-formazioni-tabellino-8-dicembre-2026-460918",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AC Carpi",
+          "minute": 6
+        },
+        {
+          "team": "AC Carpi",
+          "minute": 41
+        },
+        {
+          "team": "AS Cittadella",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lacasadic.com/news/carpi-cittadella-diretta-live-testuale-formazioni-tabellino-8-dicembre-2026-460918"
     },
     "recCal20261208P76174742": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "provider": "La Casa di C — compte rendu final après tirs au but",
+      "statusBasis": "2-2 à 90 minutes, Potenza gagne 6-5 aux tirs au but ; score cumulé 8-7",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://www.lacasadic.com/news/potenza-savoia-diretta-live-testuale-formazioni-tabellino-460926",
       "previousLiveEvidence": {
         "checkedAt": "2026-12-08T15:39:37.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4673762",
         "statusBasis": "Début observé : 0-2 à la 67e minute ; affichage possiblement retardé, aucun score final"
-      }
+      },
+      "score": "8-7",
+      "regulationScore": "2-2",
+      "statusCode": "PEN",
+      "regulationGoals": [
+        {
+          "team": "AC Savoia 1908",
+          "minute": 39
+        },
+        {
+          "team": "AC Savoia 1908",
+          "minute": 63
+        },
+        {
+          "team": "Potenza Calcio",
+          "minute": 67
+        },
+        {
+          "team": "Potenza Calcio",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lacasadic.com/news/potenza-savoia-diretta-live-testuale-formazioni-tabellino-460926"
     },
     "recCal20261208L95382": {
       "status": "Terminé",
@@ -20706,19 +20800,43 @@
     },
     "recCal20261208P76407800": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "159 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "provider": "La Casa di C — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://www.lacasadic.com/news/campobasso-spezia-diretta-live-testuale-formazioni-tabellino-8-dicembre-2026-460924",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Campobasso FC",
+          "minute": 75
+        },
+        {
+          "team": "Campobasso FC",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lacasadic.com/news/campobasso-spezia-diretta-live-testuale-formazioni-tabellino-8-dicembre-2026-460924"
     },
     "recCal20261208L94114": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "159 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "provider": "AS — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://as.com/futbol/kuhl-castiga-y-genesis-vuela-f202612-n/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Atletico Madrid F",
+          "minute": 23
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/kuhl-castiga-y-genesis-vuela-f202612-n/"
     },
     "recCal20261208L95383": {
       "status": "Terminé",
@@ -20730,35 +20848,56 @@
     },
     "recCal20261208P76174746": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "129 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "provider": "La Casa di C — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://www.lacasadic.com/news/altamura-desenzano-diretta-live-testuale-formazioni-tabellino-460930",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Altamura Societa Sportiva",
+          "minute": 31
+        },
+        {
+          "team": "Altamura Societa Sportiva",
+          "minute": 71
+        },
+        {
+          "team": "Altamura Societa Sportiva",
+          "minute": 93
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lacasadic.com/news/altamura-desenzano-diretta-live-testuale-formazioni-tabellino-460930"
     },
     "recCal20261208P73093202": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "15 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "status": "Terminé",
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4594743",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261208L92601": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "30 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "152 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208L94113": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "39 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "provider": "All Football — fiche individuelle avec score et minute",
+      "statusBasis": "Début observé : 3-0 à la 68e minute ; score provisoire, affichage potentiellement retardé",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4610499"
     },
     "recCal20261208L95013": {
       "status": "En cours",
@@ -20767,6 +20906,70 @@
       "observedLive": false,
       "checkedAt": "2026-12-08T17:39:16.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P74166050": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle avec score et minute",
+      "statusBasis": "Début observé : 2-0 à la 19e minute ; score provisoire, affichage potentiellement retardé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628549",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": true
+    },
+    "recCal20261208P74166052": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle avec score et minute",
+      "statusBasis": "Début observé : 2-0 à la 22e minute ; score provisoire, affichage potentiellement retardé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628554",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": true
+    },
+    "recCal20261208P77389494": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle avec score et minute",
+      "statusBasis": "Début observé : 0-1 à la 42e minute ; score provisoire, affichage potentiellement retardé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4551933",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": true
+    },
+    "recCal20261208L94138": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle avec score et minute",
+      "statusBasis": "Début observé : 0-0 à la 10e minute ; score provisoire, affichage potentiellement retardé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614748",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": true
+    },
+    "recCal20261208L94243": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle avec score et minute",
+      "statusBasis": "Début observé : 0-0 à la 32e minute ; score provisoire, affichage potentiellement retardé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614749",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": true
+    },
+    "recCal20261208L92468": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "2 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": false
+    },
+    "recCal20261208L92602": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "17 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": false
+    },
+    "recCal20261208L94111": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "observedLive": false
     }
   }
 }
