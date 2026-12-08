@@ -21018,50 +21018,64 @@
     },
     "recCal20261208P77389494": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "166 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/rkc-waalwijk-vs-vvv-venlo/50001306-50001318",
+      "checkedAt": "2026-12-08T21:35:48.000Z",
       "observedLive": false,
       "previousLiveEvidence": {
         "checkedAt": "2026-12-08T18:32:00.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4551933",
         "statusBasis": "Début observé : 0-1 à la 42e minute ; score provisoire, affichage potentiellement retardé"
-      }
+      },
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261208L94138": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "151 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614748",
+      "checkedAt": "2026-12-08T21:35:48.000Z",
       "observedLive": false,
       "previousLiveEvidence": {
         "checkedAt": "2026-12-08T18:32:00.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4614748",
         "statusBasis": "Début observé : 0-0 à la 10e minute ; score provisoire, affichage potentiellement retardé"
-      }
+      },
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261208L94243": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "151 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614749",
+      "checkedAt": "2026-12-08T21:35:48.000Z",
       "observedLive": false,
       "previousLiveEvidence": {
         "checkedAt": "2026-12-08T18:32:00.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4614749",
         "statusBasis": "Début observé : 0-0 à la 32e minute ; score provisoire, affichage potentiellement retardé"
-      }
+      },
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/live/4614749"
     },
     "recCal20261208L92468": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "121 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "observedLive": false
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4594750",
+      "checkedAt": "2026-12-08T21:35:48.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261208L92602": {
       "status": "Terminé",
@@ -21076,11 +21090,14 @@
     },
     "recCal20261208L94111": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "151 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "observedLive": false
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4610502",
+      "checkedAt": "2026-12-08T21:35:48.000Z",
+      "observedLive": false,
+      "score": "8-0",
+      "regulationScore": "8-0",
+      "statusCode": "FT"
     },
     "recCal20261208P77192586": {
       "status": "Reporté",
