@@ -20943,67 +20943,111 @@
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P74166050": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et minute",
-      "statusBasis": "Début observé : 2-0 à la 19e minute ; score provisoire, affichage potentiellement retardé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628549",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Aftenbladet — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.aftenbladet.no/sport/i/JnJ46j/viking-feyenoord-i-champions-league",
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "observedLive": true,
+      "score": "3-2",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 13
+        },
+        {
+          "team": "home",
+          "minute": 19
+        },
+        {
+          "team": "away",
+          "minute": 25
+        },
+        {
+          "team": "home",
+          "minute": 77
+        },
+        {
+          "team": "away",
+          "minute": 87
+        }
+      ],
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoalsSourceUrl": "https://www.aftenbladet.no/sport/i/JnJ46j/viking-feyenoord-i-champions-league"
     },
     "recCal20261208P74166052": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et minute",
-      "statusBasis": "Début observé : 2-0 à la 22e minute ; score provisoire, affichage potentiellement retardé",
+      "status": "Terminé",
+      "provider": "All Football — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4628554",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "observedLive": true,
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT"
     },
     "recCal20261208P77389494": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et minute",
-      "statusBasis": "Début observé : 0-1 à la 42e minute ; score provisoire, affichage potentiellement retardé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4551933",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "166 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "observedLive": false,
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T18:32:00.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4551933",
+        "statusBasis": "Début observé : 0-1 à la 42e minute ; score provisoire, affichage potentiellement retardé"
+      }
     },
     "recCal20261208L94138": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et minute",
-      "statusBasis": "Début observé : 0-0 à la 10e minute ; score provisoire, affichage potentiellement retardé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614748",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "151 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "observedLive": false,
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T18:32:00.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4614748",
+        "statusBasis": "Début observé : 0-0 à la 10e minute ; score provisoire, affichage potentiellement retardé"
+      }
     },
     "recCal20261208L94243": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et minute",
-      "statusBasis": "Début observé : 0-0 à la 32e minute ; score provisoire, affichage potentiellement retardé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614749",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "151 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "observedLive": false,
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T18:32:00.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4614749",
+        "statusBasis": "Début observé : 0-0 à la 32e minute ; score provisoire, affichage potentiellement retardé"
+      }
     },
     "recCal20261208L92468": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "2 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "121 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "checkedAt": "2026-12-08T20:31:19.000Z",
       "observedLive": false
     },
     "recCal20261208L92602": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "17 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "136 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "checkedAt": "2026-12-08T20:31:19.000Z",
       "observedLive": false
     },
     "recCal20261208L94111": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "151 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T18:32:00.000Z",
+      "checkedAt": "2026-12-08T20:31:19.000Z",
       "observedLive": false
     },
     "recCal20261208P77192586": {
@@ -21093,6 +21137,182 @@
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
       "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208L94276": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-1 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563733"
+    },
+    "recCal20261208L94296": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563734"
+    },
+    "recCal20261208L94289": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563735"
+    },
+    "recCal20261208L94278": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-1 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563737"
+    },
+    "recCal20261208L94292": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563738"
+    },
+    "recCal20261208L94277": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563739"
+    },
+    "recCal20261208L92867": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628357"
+    },
+    "recCal20261208P74166056": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628380"
+    },
+    "recCal20261208P74166058": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628384"
+    },
+    "recCal20261208P74166062": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 1-1 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628399"
+    },
+    "recCal20261208L94297": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563732"
+    },
+    "recCal20261208P74166060": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628392"
+    },
+    "recCal20261208P74166064": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628462"
+    },
+    "recCal20261208P74166066": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 1-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628465"
+    },
+    "recCal20261208L94305": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et tableau direct",
+      "statusBasis": "Début observé ; score provisoire 0-0 (affichage potentiellement retardé)",
+      "observedLive": true,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4563736"
+    },
+    "recCal20261208P72740910": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P72740912": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P72740914": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P72740916": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P72740918": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P72740922": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P72740924": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "46 minutes depuis le coup d’envoi prévu ; début présumé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T20:31:19.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     }
   }
 }
