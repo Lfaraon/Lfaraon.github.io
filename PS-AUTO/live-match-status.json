@@ -20621,52 +20621,72 @@
       "regulationGoalsSourceUrl": "https://www.valenciacf.com/cronica-derrota-del-valencia-cf-femenino-frente-al-fc-badalona-women-3-2"
     },
     "recCal20261208L92458": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et phase de jeu",
-      "statusBasis": "Début observé : 2-0 à la 71e minute ; affichage possiblement retardé, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T15:39:37.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4594745"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T16:30:36.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T15:39:37.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4594745",
+        "statusBasis": "Début observé : 2-0 à la 71e minute ; affichage possiblement retardé, aucun score final"
+      }
     },
     "recCal20261208L94389": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et phase de jeu",
-      "statusBasis": "Début observé : 1-1 à la 60e minute ; affichage possiblement retardé, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T15:39:37.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4577952"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T16:30:36.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T15:39:37.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4577952",
+        "statusBasis": "Début observé : 1-1 à la 60e minute ; affichage possiblement retardé, aucun score final"
+      }
     },
     "recCal20261208L92457": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi dépassé de 35 minutes ; absence de suivi suffisamment actualisé",
+      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
       "observedLive": false,
-      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "checkedAt": "2026-12-08T16:30:36.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P76174744": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi dépassé de 35 minutes ; absence de suivi suffisamment actualisé",
+      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
       "observedLive": false,
-      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "checkedAt": "2026-12-08T16:30:36.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P76174742": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et phase de jeu",
-      "statusBasis": "Début observé : 0-2 à la 67e minute ; affichage possiblement retardé, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T15:39:37.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4673762"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T16:30:36.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T15:39:37.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4673762",
+        "statusBasis": "Début observé : 0-2 à la 67e minute ; affichage possiblement retardé, aucun score final"
+      }
     },
     "recCal20261208L95382": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et phase de jeu",
-      "statusBasis": "Début observé : 1-2 à la mi-temps ; affichage possiblement retardé, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T15:39:37.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4676101"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T16:30:36.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-08T15:39:37.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4676101",
+        "statusBasis": "Début observé : 1-2 à la mi-temps ; affichage possiblement retardé, aucun score final"
+      }
     },
     "recCal20261208L94209": {
       "status": "En cours",
@@ -20714,6 +20734,22 @@
       "statusBasis": "Coup d’envoi dépassé de 9 minutes ; absence de suivi suffisamment actualisé",
       "observedLive": false,
       "checkedAt": "2026-12-08T15:39:37.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P73093202": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "15 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T16:30:36.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208L92601": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "30 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T16:30:36.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     }
   }
