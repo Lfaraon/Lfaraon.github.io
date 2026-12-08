@@ -20536,11 +20536,33 @@
     },
     "recCal20261208P73093204": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min dépassé ; dernière fiche Sofascore à 71:09, fin non confirmée et direct non rafraîchi ; score final non vérifié",
+      "provider": "TuFutbolero — fiche Finale et chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T13:33:37.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T13:36:30.000Z",
+      "sourceUrl": "https://www.tufutbolero.com/it/partita/benevento-padova-serie-b-2026-27-giornata-16",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Calcio Padova",
+          "minute": 27
+        },
+        {
+          "team": "Benevento Calcio",
+          "minute": 41
+        },
+        {
+          "team": "Benevento Calcio",
+          "minute": 52
+        },
+        {
+          "team": "Benevento Calcio",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/it/partita/benevento-padova-serie-b-2026-27-giornata-16"
     },
     "recCal20261208L94110": {
       "status": "En cours",
