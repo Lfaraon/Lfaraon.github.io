@@ -72,15 +72,34 @@ function tsuTicketOutcomeTie({dayWon,dayLost}){
   return dayWon>0&&dayWon===dayLost?dayWon:null;
 }
 
+function TsuTicketOverlap({x1,x2,id,winCurve,lossCurve,color}){
+  if(!Number.isFinite(x1)||!Number.isFinite(x2)||x1===x2)return null;
+  const left=Math.min(x1,x2),width=Math.abs(x2-x1);
+  const winMask=id+"-wins",lossMask=id+"-losses";
+  return (0,te.jsxs)("g",{className:"tsukuyomi-outcome-overlap",pointerEvents:"none",children:[
+    (0,te.jsxs)("defs",{children:[[winMask,winCurve],[lossMask,lossCurve]].map(([maskId,curveId])=>
+      (0,te.jsx)("mask",{
+        id:maskId,maskUnits:"userSpaceOnUse",x:left,y:0,width,height:"100%",
+        style:{maskType:"alpha"},
+        children:(0,te.jsx)("use",{href:"#"+curveId,xlinkHref:"#"+curveId})
+      },maskId)
+    )}),
+    (0,te.jsx)("g",{mask:"url(#"+winMask+")",children:(0,te.jsx)("rect",{
+      x:left,y:0,width,height:"100%",fill:color,mask:"url(#"+lossMask+")"
+    })})
+  ]});
+}
+
 function TsuTicketOutcomes({calendar,axis}){
   const {points,minWidth,monthly}=calendar;
+  const chartId="tsu-ticket-outcomes-"+zd.useId().replaceAll(":","");
+  const winCurve=chartId+"-won",lossCurve=chartId+"-lost";
   const tieColor="var(--tsukuyomi-warning)";
   const hasTie=points.some(point=>tsuTicketOutcomeTie(point)!==null);
-  // A flat interval between equal counts is shared by the two monotone curves.
+  // Only highlight the intersection of the original strokes between successive ties.
   const sharedSegments=hasTie?points.slice(1).flatMap((point,index)=>{
-    const previous=points[index],value=tsuTicketOutcomeTie(point);
-    if(value===null||tsuTicketOutcomeTie(previous)!==value)return [];
-    return [[{x:previous.dayNumber,y:value},{x:point.dayNumber,y:value}]];
+    const previous=points[index],start=tsuTicketOutcomeTie(previous),end=tsuTicketOutcomeTie(point);
+    return start===null||end===null?[]:[[{x:previous.dayNumber,y:start},{x:point.dayNumber,y:end}]];
   }):[];
   return (0,te.jsx)(Bn,{
     title:monthly?"Résultats des tickets par mois":"Résultats des tickets par jour",
@@ -93,11 +112,15 @@ function TsuTicketOutcomes({calendar,axis}){
         (0,te.jsx)(We,{...Ln,labelFormatter:monthly?tsuMonthAxis:Is}),
         (0,te.jsx)(Ir,{wrapperStyle:{color:le.muted,fontSize:12}}),
         ...ore.map(({dataKey,name,color,width,dot,activeDot})=>(0,te.jsx)(Sr,{
+          id:dataKey==="dayWon"?winCurve:dataKey==="dayLost"?lossCurve:undefined,
           type:"monotone",dataKey,name,stroke:color,strokeWidth:width,
-          dot:{r:dot,fill:color,strokeWidth:0},activeDot:{r:activeDot},isAnimationActive:false
+          dot:{id:undefined,r:dot,fill:color,strokeWidth:0},activeDot:{id:undefined,r:activeDot},isAnimationActive:false
         },dataKey)),
         ...sharedSegments.map(segment=>(0,te.jsx)(oo,{
-          segment,stroke:tieColor,strokeWidth:2.75,className:"tsukuyomi-outcome-tie-segment",isFront:true
+          segment,className:"tsukuyomi-outcome-tie-segment",
+          shape:({x1,x2})=>(0,te.jsx)(TsuTicketOverlap,{
+            x1,x2,id:chartId+"-"+segment[0].x,winCurve,lossCurve,color:tieColor
+          })
         },segment[0].x)),
         hasTie&&(0,te.jsx)(Sr,{
           dataKey:tsuTicketOutcomeTie,name:"Égalité",stroke:tieColor,strokeWidth:0,tooltipType:"none",
