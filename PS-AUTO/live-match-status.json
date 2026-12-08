@@ -18387,13 +18387,33 @@
     },
     "recCal20261206P76511420": {
       "status": "Terminé",
-      "provider": "Tableau FA Cup — après prolongations",
-      "statusBasis": "Score final après prolongations, score à 90 minutes non confirmé",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_FA_Cup",
+      "provider": "Sky Sports — compte rendu détaillé, AET et score à 90 minutes confirmés",
+      "statusBasis": "Score final après prolongations et score réglementaire confirmés",
+      "sourceUrl": "https://www.skysports.com/football/crewe-alexandra-vs-plymouth-argyle/live/5604973132475930232",
       "observedLive": false,
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "checkedAt": "2026-12-08T00:35:19.000Z",
       "score": "3-2",
-      "statusCode": "AET"
+      "statusCode": "AET",
+      "regulationScore": "2-2",
+      "regulationGoals": [
+        {
+          "team": "Crewe Alexandra",
+          "minute": 20
+        },
+        {
+          "team": "Plymouth Argyle",
+          "minute": 48
+        },
+        {
+          "team": "Plymouth Argyle",
+          "minute": 55
+        },
+        {
+          "team": "Crewe Alexandra",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/crewe-alexandra-vs-plymouth-argyle/live/5604973132475930232"
     },
     "recCal20261206P72531038": {
       "status": "Terminé",
@@ -19053,13 +19073,16 @@
     },
     "recCal20261206P76511416": {
       "status": "Terminé",
-      "provider": "Tableau FA Cup — après prolongations",
-      "checkedAt": "2026-12-06T20:30:20.000Z",
+      "provider": "Sky Sports — compte rendu détaillé, AET et score à 90 minutes confirmés",
+      "checkedAt": "2026-12-08T00:35:19.000Z",
       "observedLive": false,
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_FA_Cup",
-      "statusBasis": "Score final après prolongations, score à 90 minutes non confirmé",
+      "sourceUrl": "https://www.skysports.com/football/plymouth-parkway-vs-barnet/live/7057974054935308232",
+      "statusBasis": "Score final après prolongations et score réglementaire confirmés",
       "score": "0-1",
-      "statusCode": "AET"
+      "statusCode": "AET",
+      "regulationScore": "0-0",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/plymouth-parkway-vs-barnet/live/7057974054935308232"
     },
     "recCal20261206P72477666": {
       "status": "Terminé",
