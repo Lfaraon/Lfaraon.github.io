@@ -20528,11 +20528,33 @@
     },
     "recCal20261208L94109": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min dépassé ; dernière fiche officielle à 90+1, fin non confirmée et direct non rafraîchi ; score final non vérifié",
+      "provider": "Athletic Club — compte rendu officiel final et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T13:33:37.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://www.athletic-club.eus/equipos/athletic-club-femenino/2026-27/liga-femenina/partidos/athletic-club-femenino-vs-deportivo-alaves/2_8566/cronica/",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Alaves F",
+          "minute": 64
+        },
+        {
+          "team": "Athletic Bilbao F",
+          "minute": 73
+        },
+        {
+          "team": "Alaves F",
+          "minute": 76
+        },
+        {
+          "team": "Athletic Bilbao F",
+          "minute": 100
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.athletic-club.eus/equipos/athletic-club-femenino/2026-27/liga-femenina/partidos/athletic-club-femenino-vs-deportivo-alaves/2_8566/cronica/"
     },
     "recCal20261208P73093204": {
       "status": "Terminé",
@@ -20565,12 +20587,86 @@
       "regulationGoalsSourceUrl": "https://www.tufutbolero.com/it/partita/benevento-padova-serie-b-2026-27-giornata-16"
     },
     "recCal20261208L94110": {
+      "status": "Terminé",
+      "provider": "Valencia CF — compte rendu officiel final et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://www.valenciacf.com/cronica-derrota-del-valencia-cf-femenino-frente-al-fc-badalona-women-3-2",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Valence F",
+          "minute": 12
+        },
+        {
+          "team": "Badalona F",
+          "minute": 40
+        },
+        {
+          "team": "Valence F",
+          "minute": 57
+        },
+        {
+          "team": "Badalona F",
+          "minute": 68
+        },
+        {
+          "team": "Badalona F",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.valenciacf.com/cronica-derrota-del-valencia-cf-femenino-frente-al-fc-badalona-women-3-2"
+    },
+    "recCal20261208L92458": {
       "status": "En cours",
-      "provider": "Sofascore — fiche individuelle avec événements de jeu",
-      "statusBasis": "Début réel confirmé ; fiche à la mi-temps, score provisoire non publié comme final",
+      "provider": "Sofascore — fiche individuelle, première période affichée",
+      "statusBasis": "Début observé : 0-0 en première période, minute affichée possiblement retardée ; pas de score final",
       "observedLive": true,
-      "checkedAt": "2026-12-08T13:33:37.000Z",
-      "sourceUrl": "https://www.sofascore.com/football/match/valencia-fc-badalona/ThGsjiG"
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://www.sofascore.com/football/match/carrarese-pisa/MebsVeb"
+    },
+    "recCal20261208L94389": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi dépassé de 35 minutes ; absence de suivi suffisamment actualisé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208L92457": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi dépassé de 35 minutes ; absence de suivi suffisamment actualisé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P76174744": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi dépassé de 35 minutes ; absence de suivi suffisamment actualisé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208P76174742": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi dépassé de 35 minutes ; absence de suivi suffisamment actualisé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+    },
+    "recCal20261208L95382": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi dépassé de 35 minutes ; absence de suivi suffisamment actualisé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T14:35:08.000Z",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     }
   }
 }
