@@ -20425,36 +20425,97 @@
     },
     "recCal20261208L94576": {
       "status": "Terminé",
-      "provider": "All Football — fiche rencontre FT ; LiveScore calendrier indique 0-2, fiche datée précise retenue (à revérifier)",
-      "checkedAt": "2026-12-08T01:31:06.000Z",
+      "provider": "Sports 360 / Visión 360 — compte rendu final détaillant les deux buts ; LiveScore FT 0-2 ; corrige All Football 0-3",
+      "checkedAt": "2026-12-08T02:33:31.000Z",
       "observedLive": false,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/blooming-vs-real-potosi/50000216-50000217",
+      "sourceUrl": "https://www.vision360.bo/noticias/2026/12/07/80771-los-potosinos-nacional-y-real-ganan-sus-partidos-y-sellan-su-presencia-internacional-para-2027",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "score": "0-3",
-      "regulationScore": "0-3",
-      "statusCode": "FT"
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Club Bamin Real Potosi",
+          "minute": 83
+        },
+        {
+          "team": "Club Bamin Real Potosi",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.vision360.bo/noticias/2026/12/07/80771-los-potosinos-nacional-y-real-ganan-sus-partidos-y-sellan-su-presencia-internacional-para-2027"
     },
     "recCal20261208L94582": {
       "status": "Terminé",
-      "provider": "All Football — fiche individuelle FT",
-      "checkedAt": "2026-12-08T01:31:06.000Z",
+      "provider": "Sports 360 / Visión 360 — compte rendu final et chronologie complète",
+      "checkedAt": "2026-12-08T02:33:31.000Z",
       "observedLive": false,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4675415",
+      "sourceUrl": "https://www.vision360.bo/noticias/2026/12/07/80771-los-potosinos-nacional-y-real-ganan-sus-partidos-y-sellan-su-presencia-internacional-para-2027",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "3-0",
       "regulationScore": "3-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CA Nacional Potosi",
+          "minute": 49
+        },
+        {
+          "team": "CA Nacional Potosi",
+          "minute": 60
+        },
+        {
+          "team": "CA Nacional Potosi",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.vision360.bo/noticias/2026/12/07/80771-los-potosinos-nacional-y-real-ganan-sus-partidos-y-sellan-su-presencia-internacional-para-2027"
     },
     "recCal20261208L94577": {
       "status": "Terminé",
-      "provider": "All Football — fiche individuelle FT",
-      "checkedAt": "2026-12-08T01:31:06.000Z",
+      "provider": "Sports 360 / Visión 360 — compte rendu final et chronologie complète",
+      "checkedAt": "2026-12-08T02:33:31.000Z",
       "observedLive": false,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4675414",
+      "sourceUrl": "https://www.vision360.bo/noticias/2026/12/07/80777-con-un-triplete-de-sotomayor-the-strongest-le-gana-a-independiente-y-lo-saca-de-la-sudamericana",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "3-5",
       "regulationScore": "3-5",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "The Strongest",
+          "minute": 8
+        },
+        {
+          "team": "Independiente Petrolero",
+          "minute": 11
+        },
+        {
+          "team": "Independiente Petrolero",
+          "minute": 50
+        },
+        {
+          "team": "The Strongest",
+          "minute": 53
+        },
+        {
+          "team": "The Strongest",
+          "minute": 64
+        },
+        {
+          "team": "The Strongest",
+          "minute": 69
+        },
+        {
+          "team": "The Strongest",
+          "minute": 82
+        },
+        {
+          "team": "Independiente Petrolero",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.vision360.bo/noticias/2026/12/07/80777-con-un-triplete-de-sotomayor-the-strongest-le-gana-a-independiente-y-lo-saca-de-la-sudamericana"
     }
   }
 }
