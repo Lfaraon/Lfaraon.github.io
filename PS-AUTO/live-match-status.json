@@ -20784,11 +20784,14 @@
     },
     "recCal20261208L94209": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "159 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T19:32:00.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614746",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261208L94137": {
       "status": "Terminé",
@@ -20840,11 +20843,14 @@
     },
     "recCal20261208L95383": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "159 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "provider": "All Football — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T19:32:00.000Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676102",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261208P76174746": {
       "status": "Terminé",
@@ -20895,19 +20901,45 @@
       "statusCode": "FT"
     },
     "recCal20261208L94113": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle avec score et minute",
-      "statusBasis": "Début observé : 3-0 à la 68e minute ; score provisoire, affichage potentiellement retardé",
-      "observedLive": true,
-      "checkedAt": "2026-12-08T18:32:00.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4610499"
+      "status": "Terminé",
+      "provider": "AS — compte rendu final et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z",
+      "sourceUrl": "https://as.com/futbol/femenino/pina-golea-en-el-derbi-f202612-n/",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Barcelone F",
+          "minute": 8
+        },
+        {
+          "team": "FC Barcelone F",
+          "minute": 31
+        },
+        {
+          "team": "Espanyol F",
+          "minute": 77
+        },
+        {
+          "team": "FC Barcelone F",
+          "minute": 88
+        },
+        {
+          "team": "FC Barcelone F",
+          "minute": 96
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/femenino/pina-golea-en-el-derbi-f202612-n/"
     },
     "recCal20261208L95013": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "9 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "122 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
+      "checkedAt": "2026-12-08T19:32:00.000Z",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
     },
     "recCal20261208P74166050": {
@@ -20973,6 +21005,94 @@
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-08T18:32:00.000Z",
       "observedLive": false
+    },
+    "recCal20261208P77192586": {
+      "status": "Reporté",
+      "provider": "ScoreBob — fiche PST; Oddsbook confirme, calendrier officiel encore programmé",
+      "sourceUrl": "https://scorebob.com/en/match/1652074/huddersfield-vs-newcastle-united-u21",
+      "statusBasis": "Report indiqué par deux fiches actuelles, nouveau créneau non confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192594": {
+      "status": "Reporté",
+      "provider": "ScoreBob — fiche PST; Oddsbook confirme, calendrier officiel encore programmé",
+      "sourceUrl": "https://scorebob.com/en/match/1652078/oxford-united-vs-brentford-u21",
+      "statusBasis": "Report indiqué par deux fiches actuelles, nouveau créneau non confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192574": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P72740926": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192580": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192582": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192590": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192598": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192600": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192602": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
+    },
+    "recCal20261208P77192578": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "2 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-08T19:32:00.000Z"
     }
   }
 }
