@@ -20771,16 +20771,42 @@
     },
     "recCal20261208L95382": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "150 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié, aucune preuve de direct actuel",
+      "provider": "FlashSport — résultat et chronologie confirmés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T16:30:36.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-08T21:35:48.000Z",
+      "sourceUrl": "https://flashsportapp.com/fr/football/match/samtredia-spaeri-2026-12-08-1654347/",
       "previousLiveEvidence": {
         "checkedAt": "2026-12-08T15:39:37.000Z",
         "sourceUrl": "https://m.dongqiudi.com/en/live/4676101",
         "statusBasis": "Début observé : 1-2 à la mi-temps ; affichage possiblement retardé, aucun score final"
-      }
+      },
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 8
+        },
+        {
+          "team": "away",
+          "minute": 16
+        },
+        {
+          "team": "home",
+          "minute": 21
+        },
+        {
+          "team": "away",
+          "minute": 77
+        },
+        {
+          "team": "home",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://flashsportapp.com/fr/football/match/samtredia-spaeri-2026-12-08-1654347/"
     },
     "recCal20261208L94209": {
       "status": "Terminé",
@@ -20795,11 +20821,14 @@
     },
     "recCal20261208L94137": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "159 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "provider": "MatchOptics — fiche Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T17:39:16.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T21:35:48.000Z",
+      "sourceUrl": "https://matchoptic.com/match/1612290",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261208P76407800": {
       "status": "Terminé",
@@ -21036,11 +21065,14 @@
     },
     "recCal20261208L92602": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "136 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-08T20:31:19.000Z",
-      "observedLive": false
+      "provider": "Reuters — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/late-goals-earn-al-nassr-victory-asian-champions-league-2026-12-08/",
+      "checkedAt": "2026-12-08T21:35:48.000Z",
+      "observedLive": false,
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT"
     },
     "recCal20261208L94111": {
       "status": "Terminé",
@@ -21067,76 +21099,76 @@
       "checkedAt": "2026-12-08T19:32:00.000Z"
     },
     "recCal20261208P77192574": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P72740926": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P77192580": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P77192582": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P77192590": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P77192598": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P77192600": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P77192602": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "32 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208P77192578": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "2 minutes depuis le coup d’envoi prévu ; début présumé, aucun direct vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z"
+      "checkedAt": "2026-12-08T21:35:48.000Z"
     },
     "recCal20261208L94276": {
       "status": "En cours",
