@@ -20424,28 +20424,37 @@
       "regulationGoalsSourceUrl": "https://www.livescores.com/football/portugal/primeira-liga/alverca-vs-moreirense/1816487/?tz=0"
     },
     "recCal20261208L94576": {
-      "status": "En cours",
-      "provider": "LiveScore — début confirmé (minute de jeu et score provisoire)",
-      "checkedAt": "2026-12-07T23:30:43.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Début confirmé par le score en direct"
+      "status": "Terminé",
+      "provider": "All Football — fiche rencontre FT ; LiveScore calendrier indique 0-2, fiche datée précise retenue (à revérifier)",
+      "checkedAt": "2026-12-08T01:31:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/blooming-vs-real-potosi/50000216-50000217",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261208L94582": {
-      "status": "En cours",
-      "provider": "LiveScore — début confirmé (minute de jeu et score provisoire)",
-      "checkedAt": "2026-12-07T23:30:43.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Début confirmé par le score en direct"
+      "status": "Terminé",
+      "provider": "All Football — fiche individuelle FT",
+      "checkedAt": "2026-12-08T01:31:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4675415",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261208L94577": {
-      "status": "En cours",
-      "provider": "LiveScore — début confirmé (minute de jeu et score provisoire)",
-      "checkedAt": "2026-12-07T23:30:43.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.livescores.com/football/2026-12-07/?tz=0",
-      "statusBasis": "Début confirmé par le score en direct"
+      "status": "Terminé",
+      "provider": "All Football — fiche individuelle FT",
+      "checkedAt": "2026-12-08T01:31:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4675414",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-5",
+      "regulationScore": "3-5",
+      "statusCode": "FT"
     }
   }
 }
