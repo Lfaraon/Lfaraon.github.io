@@ -20965,11 +20965,25 @@
     },
     "recCal20261208L95013": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "122 minutes depuis le coup d’envoi prévu ; fin présumée, score non vérifié",
+      "provider": "KickoffHour — score final et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-08T19:32:00.000Z",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-08T21:35:48.000Z",
+      "sourceUrl": "https://kickoffhour.com/fr/football/south-africa-premiership/siwelele-vs-durban-city-2026-12-08/",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 12
+        },
+        {
+          "team": "home",
+          "minute": 38
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://kickoffhour.com/fr/football/south-africa-premiership/siwelele-vs-durban-city-2026-12-08/"
     },
     "recCal20261208P74166050": {
       "status": "Terminé",
