@@ -21980,20 +21980,22 @@
       }
     },
     "recCal20261209P77611222": {
-      "status": "En cours",
-      "provider": "Sofascore — direct vérifié sur la fiche rafraîchie",
-      "statusBasis": "2-4, 2-4, 4-1 ; quatrième set, points 40-40 observés ; score provisoire",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "Sofascore — fiche dynamique FT 2h15",
+      "statusBasis": "Cinq manches confirmées dans l'ordre Kouamé–Basile ; 3-2, tie-breaks détaillés non repris.",
+      "observedLive": false,
       "sourceUrl": "https://www.sofascore.com/tennis/match/pierluigi-basile-moise-kouame/uXiesvWje",
-      "checkedAt": "2026-12-09T14:39:08.000Z"
+      "checkedAt": "2026-12-09T15:36:54.000Z",
+      "score": "3-2",
+      "sets": "2-4, 2-4, 4-1, 4-3, 4-3"
     },
     "recCal20261209L95346": {
       "status": "En cours",
-      "provider": "Meczyki.pl — direct confirmé",
-      "statusBasis": "1-0 à la 41e minute, score provisoire ; nouvelle date et inversion du terrain confirmées par PZPN",
+      "provider": "FotMob — événements de match actualisés",
+      "statusBasis": "Événements jusqu'à la 72e minute, dernier but enregistré 1-0 à la 29e ; score provisoire ; terrain inversé confirmé PZPN.",
       "observedLive": true,
-      "sourceUrl": "https://www.meczyki.pl/wyniki-na-zywo/gornik-zabrze-avia-swidnik/6194243",
-      "checkedAt": "2026-12-09T14:39:08.000Z"
+      "sourceUrl": "https://www.fotmob.com/fr/matches/gornik-zabrze-vs-avia-swidnik/28y0g2qs",
+      "checkedAt": "2026-12-09T15:36:54.000Z"
     }
   }
 }
