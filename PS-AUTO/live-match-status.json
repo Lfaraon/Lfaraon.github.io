@@ -21770,6 +21770,62 @@
       "checkedAt": "2026-12-09T09:34:09.000Z",
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261209L95395": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
+      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261209L94730": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
+      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261209L94356": {
+      "status": "En cours",
+      "provider": "All Football — fiche du match, 23e minute affichée",
+      "statusBasis": "Début confirmé par score et minute affichés, score provisoire non stocké",
+      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/preview/54626823"
+    },
+    "recCal20261209L94728": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
+      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261209L95393": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
+      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261209L94729": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
+      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261209L95317": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
+      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
