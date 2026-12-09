@@ -21991,11 +21991,19 @@
     },
     "recCal20261209L95346": {
       "status": "En cours",
-      "provider": "FotMob — événements de match actualisés",
-      "statusBasis": "Événements jusqu'à la 72e minute, dernier but enregistré 1-0 à la 29e ; score provisoire ; terrain inversé confirmé PZPN.",
+      "provider": "FotMob — événements actualisés ; Dziennik Wschodni — direct",
+      "statusBasis": "Prolongations confirmées, 2-1 provisoire à la 117e ; 1-1 à 90 min ; pas de fin confirmée. Terrain inversé confirmé PZPN.",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/fr/matches/gornik-zabrze-vs-avia-swidnik/28y0g2qs",
-      "checkedAt": "2026-12-09T15:36:54.000Z"
+      "checkedAt": "2026-12-09T16:34:00.000Z"
+    },
+    "recCal20261209P77610966": {
+      "status": "En cours",
+      "provider": "Scores24 — direct confirmé par deux lectures",
+      "statusBasis": "0-2 en manches, 3e set, points évolués de 0-30 à 0-40 ; début réellement observé, horaire indicatif 16h35 suisse.",
+      "observedLive": true,
+      "sourceUrl": "https://scores24.live/en/tennis/m-09-12-2026-sakamoto-rei-kumstat-jan",
+      "checkedAt": "2026-12-09T16:34:00.000Z"
     }
   }
 }
