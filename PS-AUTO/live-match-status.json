@@ -22152,27 +22152,56 @@
     },
     "recCal20261209L94364": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Kadario — résultat final et chronologie",
+      "sourceUrl": "https://kadario.com/pt/football/matches/2594750/eibar-w-vs-logrono-w",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié"
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 35
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://kadario.com/pt/football/matches/2594750/eibar-w-vs-logrono-w"
     },
     "recCal20261209L94368": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "All Football — résultat final",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614751",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié"
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/live/4614751"
     },
     "recCal20261209L94538": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Oddsbook — FT et chronologie",
+      "sourceUrl": "https://oddsbook.com/football/egypt/premier-league/zamalek-sc-vs-al-masry/1612295/?tab=lineups",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié"
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 1
+        },
+        {
+          "team": "away",
+          "minute": 7
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://oddsbook.com/football/egypt/premier-league/zamalek-sc-vs-al-masry/1612295/?tab=lineups"
     },
     "recCal20261209P77611262": {
       "status": "En cours",
@@ -22183,52 +22212,85 @@
       "checkedAt": "2026-12-09T19:35:29.000Z"
     },
     "recCal20261209L92461": {
-      "status": "En cours",
-      "provider": "All Football — fiche de suivi avec minute et score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4594746",
-      "observedLive": true,
-      "statusBasis": "Début confirmé par une fiche de suivi",
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "status": "Terminé",
+      "provider": "TuFutbolero — compte rendu final",
+      "sourceUrl": "https://www.tufutbolero.com/en/news/palermo-held-2-2-by-cremonese-catanzaro-and-sudtirol-win-8d6fee",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261209L92462": {
-      "status": "En cours",
-      "provider": "Sky Sport — première mi-temps confirmée",
-      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-16/palermo-cremonese/risultato-gol",
-      "observedLive": true,
-      "statusBasis": "Début confirmé par une fiche de suivi",
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "status": "Terminé",
+      "provider": "TuFutbolero — compte rendu final",
+      "sourceUrl": "https://www.tufutbolero.com/en/news/palermo-held-2-2-by-cremonese-catanzaro-and-sudtirol-win-8d6fee",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261209P73093210": {
-      "status": "En cours",
-      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "status": "Terminé",
+      "provider": "All Football — full time",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4594747",
-      "observedLive": true,
-      "statusBasis": "Début confirmé par une fiche de suivi",
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261209P77192596": {
-      "status": "En cours",
-      "provider": "All Football — fiche de suivi avec minute et score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4675760",
-      "observedLive": true,
-      "statusBasis": "Début confirmé par une fiche de suivi",
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "status": "Terminé",
+      "provider": "Peterborough season results + All Football — 3-3, TAB 2-4",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Peterborough_United_F.C._season",
+      "observedLive": false,
+      "statusBasis": "Score réglementaire confirmé, qualification aux tirs au but (2-4)",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "PEN"
     },
     "recCal20261209P73093200": {
-      "status": "En cours",
-      "provider": "All Football — fiche de suivi avec minute et score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4594742",
-      "observedLive": true,
-      "statusBasis": "Début confirmé par une fiche de suivi",
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "status": "Terminé",
+      "provider": "Cesena season results + TuFutbolero — résultat final",
+      "sourceUrl": "https://it.wikipedia.org/wiki/Cesena_Football_Club_2026-2027",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 29
+        },
+        {
+          "team": "home",
+          "minute": 35
+        },
+        {
+          "team": "home",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://it.wikipedia.org/wiki/Cesena_Football_Club_2026-2027"
     },
     "recCal20261209L94367": {
-      "status": "En cours",
-      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "status": "Terminé",
+      "provider": "All Football — résultat final",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4610503",
-      "observedLive": true,
-      "statusBasis": "Début confirmé par une fiche de suivi",
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261209L95156": {
       "status": "Suspendu",
@@ -22389,6 +22451,14 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
       "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P77611306": {
+      "status": "En cours",
+      "provider": "Scoreslive — tableau de score live 1-0, 0-0",
+      "sourceUrl": "https://scoreslive.pe/tenis/atp-singles-next-gen-finals-reggio-calabria-world-hard-indoor/m-landaluce-vs-j-j-schwaerzler-2655540",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par tableau de score live (1-0 affiché)"
     }
   }
 }
