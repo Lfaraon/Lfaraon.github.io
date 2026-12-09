@@ -21998,12 +21998,19 @@
       "checkedAt": "2026-12-09T16:34:00.000Z"
     },
     "recCal20261209P77610966": {
-      "status": "En cours",
-      "provider": "Scores24 — direct confirmé par deux lectures",
-      "statusBasis": "0-2 en manches, 3e set, points évolués de 0-30 à 0-40 ; début réellement observé, horaire indicatif 16h35 suisse.",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "Scores24 — fiche rafraîchie Ended",
+      "statusBasis": "Trois manches confirmées dans l'ordre Sakamoto–Kumstat ; 0-3.",
+      "observedLive": false,
       "sourceUrl": "https://scores24.live/en/tennis/m-09-12-2026-sakamoto-rei-kumstat-jan",
-      "checkedAt": "2026-12-09T16:34:00.000Z"
+      "checkedAt": "2026-12-09T16:36:42.990Z",
+      "score": "0-3",
+      "sets": "1-4, 1-4, 1-4",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T16:34:00.000Z",
+        "sourceUrl": "https://scores24.live/en/tennis/m-09-12-2026-sakamoto-rei-kumstat-jan",
+        "statusBasis": "0-2 en manches, 3e set, points évolués de 0-30 à 0-40 ; début réellement observé, horaire indicatif 16h35 suisse."
+      }
     }
   }
 }
