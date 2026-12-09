@@ -22326,11 +22326,29 @@
     },
     "recCal20261209L94542": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "TNT Sports — Finished",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/derby-county-bristol-city_mtc21887684/live.shtml",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-09T23:34:00.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Derby County",
+          "minute": 20
+        },
+        {
+          "team": "Derby County",
+          "minute": 65
+        },
+        {
+          "team": "Derby County",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/derby-county-bristol-city_mtc21887684/live.shtml"
     },
     "recCal20261209L94545": {
       "status": "Terminé",
@@ -22565,19 +22583,40 @@
     },
     "recCal20261209L94972": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "All Football — résultat final du 9 décembre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/holywell-vs-llandudno/50002354-50003897",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-09T23:34:00.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Llandudno FC",
+          "minute": 39
+        },
+        {
+          "team": "Holywell Town",
+          "minute": "45+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://fulltime.zone/matches/2026-12-09/cymru-premier/holywell-vs-llandudno/b87bbda23cd4"
     },
     "recCal20261209P77611306": {
-      "status": "En cours",
-      "provider": "Scoreslive — tableau de score live 1-0, 0-0",
-      "sourceUrl": "https://scoreslive.pe/tenis/atp-singles-next-gen-finals-reggio-calabria-world-hard-indoor/m-landaluce-vs-j-j-schwaerzler-2655540",
-      "checkedAt": "2026-12-09T21:35:40.000Z",
-      "observedLive": true,
-      "statusBasis": "Début confirmé par tableau de score live (1-0 affiché)"
+      "status": "Terminé",
+      "provider": "ATP — compte rendu officiel, résultat final confirmé",
+      "sourceUrl": "https://www.nextgenatpfinals.com/en/news/blanch-cina-landaluce-schwaerzler-next-gen-atp-finals-2026-wednesday",
+      "checkedAt": "2026-12-09T23:34:00.000Z",
+      "observedLive": false,
+      "statusBasis": "Trois manches confirmées dans l'ordre Landaluce–Schwaerzler",
+      "score": "3-0",
+      "sets": "4-1, 4-2, 4-2",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T21:35:40.000Z",
+        "sourceUrl": "https://scoreslive.pe/tenis/atp-singles-next-gen-finals-reggio-calabria-world-hard-indoor/m-landaluce-vs-j-j-schwaerzler-2655540",
+        "statusBasis": "Début confirmé par tableau de score live (1-0 affiché)"
+      }
     },
     "recCal20261210L95922": {
       "status": "À venir",
@@ -22586,6 +22625,14 @@
       "checkedAt": "2026-12-09T23:27:33.504Z",
       "observedLive": false,
       "reversed": false
+    },
+    "recCal20261210P77097054": {
+      "status": "En cours",
+      "provider": "All Football — fiche live, match commencé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4675465",
+      "statusBasis": "Début confirmé par fiche live (10e minute)",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T23:34:00.000Z"
     }
   }
 }
