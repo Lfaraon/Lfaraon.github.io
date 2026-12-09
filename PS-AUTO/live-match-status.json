@@ -21754,6 +21754,22 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.africanbettingclan.com/results/football/match/66580/southend-vs-boston-united-2026-12-08"
+    },
+    "recCal20261209L94727": {
+      "status": "En cours",
+      "provider": "Sofascore — première mi-temps affichée (score provisoire non stocké)",
+      "statusBasis": "Début confirmé par la fiche de match, minute actuelle non vérifiée",
+      "checkedAt": "2026-12-09T09:34:09.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.sofascore.com/football/match/urawa-red-diamonds-gamba-osaka/NmbsVmb"
+    },
+    "recCal20261209L95394": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
+      "checkedAt": "2026-12-09T09:34:09.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
