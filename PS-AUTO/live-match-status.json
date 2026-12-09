@@ -22032,28 +22032,88 @@
       }
     },
     "recCal20261209L93636": {
-      "status": "En cours",
-      "provider": "UOL — début confirmé par commentaire minute par minute",
-      "sourceUrl": "https://placar.uol.com.br/esporte/futebol/copa-intercontinental/2026/12/09/palmeiras-x-toluca.htm",
-      "observedLive": true,
-      "checkedAt": "2026-12-09T17:34:36.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final ; Reuters confirme",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/09/palmeiras-toluca-copa-intercontinental-como-foi-2026.ghtm",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T19:35:29.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Palmeiras",
+          "minute": 13
+        },
+        {
+          "team": "Deportivo Toluca FC",
+          "minute": 18
+        },
+        {
+          "team": "Palmeiras",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/09/palmeiras-toluca-copa-intercontinental-como-foi-2026.ghtm",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T17:34:36.000Z",
+        "sourceUrl": "https://placar.uol.com.br/esporte/futebol/copa-intercontinental/2026/12/09/palmeiras-x-toluca.htm",
+        "statusBasis": "Début confirmé par une fiche de suivi"
+      }
     },
     "recCal20261209L95345": {
-      "status": "En cours",
-      "provider": "FotMob — première mi-temps confirmée",
+      "status": "Terminé",
+      "provider": "FotMob — Full time et événements",
       "sourceUrl": "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-de-coruna/nwqh2pg9",
-      "observedLive": true,
-      "checkedAt": "2026-12-09T17:34:36.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "observedLive": false,
+      "checkedAt": "2026-12-09T19:35:29.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "La Corogne F",
+          "minute": 10
+        },
+        {
+          "team": "La Corogne F",
+          "minute": 34
+        },
+        {
+          "team": "Real Sociedad F",
+          "minute": 66
+        },
+        {
+          "team": "Real Sociedad F",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-de-coruna/nwqh2pg9",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T17:34:36.000Z",
+        "sourceUrl": "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-de-coruna/nwqh2pg9",
+        "statusBasis": "Début confirmé par une fiche de suivi"
+      }
     },
     "recCal20261209L95664": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "FotMob — Full time du 9 décembre, rencontre rejouée",
+      "sourceUrl": "https://www.fotmob.com/matches/amazulu-fc-vs-milford-fc/4e022amp",
       "observedLive": false,
-      "checkedAt": "2026-12-09T17:34:36.000Z",
-      "statusBasis": "Horaire prévu atteint — début présumé"
+      "checkedAt": "2026-12-09T19:35:29.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Amazulu",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/amazulu-fc-vs-milford-fc/4e022amp"
     },
     "recCal20261209P74166068": {
       "status": "En cours",
@@ -22081,11 +22141,11 @@
     },
     "recCal20261209L94364": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-09T18:32:25.000Z",
-      "statusBasis": "Horaire prévu atteint — début présumé"
+      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4610501",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T19:35:29.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
     },
     "recCal20261209L94368": {
       "status": "En cours",
@@ -22102,6 +22162,70 @@
       "observedLive": true,
       "checkedAt": "2026-12-09T18:32:25.000Z",
       "statusBasis": "Début confirmé par une fiche de suivi"
+    },
+    "recCal20261209P77611262": {
+      "status": "En cours",
+      "provider": "Sofascore — fiche rafraîchie, manches et jeux affichés",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/federico-cina-darwin-blanch/RXmdslKtd",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par le tableau des manches affiché sur la fiche actuelle ; pas de score final.",
+      "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209L92461": {
+      "status": "En cours",
+      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4594746",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par une fiche de suivi",
+      "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209L92462": {
+      "status": "En cours",
+      "provider": "Sky Sport — première mi-temps confirmée",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-16/palermo-cremonese/risultato-gol",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par une fiche de suivi",
+      "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209P73093210": {
+      "status": "En cours",
+      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4594747",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par une fiche de suivi",
+      "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209P77192596": {
+      "status": "En cours",
+      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4675760",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par une fiche de suivi",
+      "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209P73093200": {
+      "status": "En cours",
+      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4594742",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par une fiche de suivi",
+      "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209L94367": {
+      "status": "En cours",
+      "provider": "All Football — fiche de suivi avec minute et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4610503",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par une fiche de suivi",
+      "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209L95156": {
+      "status": "Suspendu",
+      "provider": "AS — nouvelle suspension confirmée par compte rendu du 9 décembre",
+      "statusBasis": "Match interrompu à nouveau ; aucun score final.",
+      "sourceUrl": "https://as.com/resultados/futbol/primera/2026_2027/directo/regular_a_8_6a4496c62a78042/",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T19:35:29.000Z"
     }
   }
 }
