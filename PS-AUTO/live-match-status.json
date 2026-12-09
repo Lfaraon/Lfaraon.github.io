@@ -21757,75 +21757,109 @@
     },
     "recCal20261209L94727": {
       "status": "En cours",
-      "provider": "Sofascore — première mi-temps affichée (score provisoire non stocké)",
-      "statusBasis": "Début confirmé par la fiche de match, minute actuelle non vérifiée",
-      "checkedAt": "2026-12-09T09:34:09.000Z",
+      "provider": "J.LEAGUE — prolongations confirmées ; score final non disponible",
+      "statusBasis": "Prolongations confirmées par J.LEAGUE ; pas de clôture horaire",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.sofascore.com/football/match/urawa-red-diamonds-gamba-osaka/NmbsVmb"
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120908/"
     },
     "recCal20261209L95394": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
-      "checkedAt": "2026-12-09T09:34:09.000Z",
+      "status": "Terminé",
+      "provider": "J.LEAGUE — score final réglementaire confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120905/",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tokyo Verdy",
+          "minute": 6
+        },
+        {
+          "team": "Machida Zelvia",
+          "minute": 44
+        },
+        {
+          "team": "Machida Zelvia",
+          "minute": 53
+        },
+        {
+          "team": "Machida Zelvia",
+          "minute": 66
+        },
+        {
+          "team": "Tokyo Verdy",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120905/"
     },
     "recCal20261209L95395": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
-      "checkedAt": "2026-12-09T10:39:14.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120902/"
     },
     "recCal20261209L94730": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
-      "checkedAt": "2026-12-09T10:39:14.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "All Football — 59e minute affichée, score provisoire non stocké",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4659014"
     },
     "recCal20261209L94356": {
       "status": "En cours",
-      "provider": "All Football — fiche du match, 23e minute affichée",
-      "statusBasis": "Début confirmé par score et minute affichés, score provisoire non stocké",
-      "checkedAt": "2026-12-09T10:39:14.000Z",
+      "provider": "All Football — 63e minute affichée, score provisoire non stocké",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
       "observedLive": true,
       "sourceUrl": "https://m.dongqiudi.com/en/preview/54626823"
     },
     "recCal20261209L94728": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
-      "checkedAt": "2026-12-09T10:39:14.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120907/"
     },
     "recCal20261209L95393": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
-      "checkedAt": "2026-12-09T10:39:14.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120901/"
     },
     "recCal20261209L94729": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
-      "checkedAt": "2026-12-09T10:39:14.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120903/"
     },
     "recCal20261209L95317": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, direct non confirmé",
-      "checkedAt": "2026-12-09T10:39:14.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "PlaySift — début confirmé, minute actuelle non vérifiée",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://playsift.com/match/da21bd6e-7707-4049-a72a-b33928a9f0f0/soccer/k-league-1/seoul-e-land-fc-vs-gwangju-fc?date=2026-12-09"
+    },
+    "recCal20261209L94464": {
+      "status": "En cours",
+      "provider": "Footboom — 21e minute affichée, score provisoire non stocké",
+      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
+      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.footboom1.com/en/football/game/siarka-tarnobrzeg-s-rzeszow-2026-12-02"
     }
   }
 }
