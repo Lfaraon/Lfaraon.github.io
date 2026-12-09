@@ -22356,11 +22356,21 @@
     },
     "recCal20261209L94546": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sky Sports — résultat final confirmé, recoupé avec FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/preston-north-end-vs-portsmouth/8357286430758823232",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-09T23:27:08.546Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Portsmouth",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/preston-north-end-vs-portsmouth/8357286430758823232"
     },
     "recCal20261209P74166072": {
       "status": "Terminé",
@@ -22490,11 +22500,25 @@
     },
     "recCal20261209L94349": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sky Sports — résultat final confirmé, recoupé avec FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/southampton-vs-burnley/9115803053238779232",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-09T23:27:08.547Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Southampton",
+          "minute": 63
+        },
+        {
+          "team": "Burnley",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/southampton-vs-burnley/9115803053238779232"
     },
     "recCal20261209P74166084": {
       "status": "Terminé",
