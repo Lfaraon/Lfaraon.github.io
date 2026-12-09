@@ -22162,7 +22162,7 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Logrono F",
           "minute": 35
         }
       ],
@@ -22193,11 +22193,11 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "Zamalek",
           "minute": 1
         },
         {
-          "team": "away",
+          "team": "Al-Masry",
           "minute": 7
         }
       ],
@@ -22226,14 +22226,33 @@
     },
     "recCal20261209L92462": {
       "status": "Terminé",
-      "provider": "TuFutbolero — compte rendu final",
-      "sourceUrl": "https://www.tufutbolero.com/en/news/palermo-held-2-2-by-cremonese-catanzaro-and-sudtirol-win-8d6fee",
+      "provider": "TuFutbolero — fiche FT et chronologie complète",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/palermo-cremonese-serie-b-2026-27-matchday-16",
       "observedLive": false,
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "checkedAt": "2026-12-09T21:35:40.000Z",
       "score": "2-2",
       "regulationScore": "2-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/palermo-cremonese-serie-b-2026-27-matchday-16",
+      "regulationGoals": [
+        {
+          "team": "Palerme",
+          "minute": 3
+        },
+        {
+          "team": "Cremonese",
+          "minute": 14
+        },
+        {
+          "team": "Palerme",
+          "minute": 64
+        },
+        {
+          "team": "Cremonese",
+          "minute": 86
+        }
+      ]
     },
     "recCal20261209P73093210": {
       "status": "Terminé",
@@ -22269,15 +22288,15 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Cesena FC",
           "minute": 29
         },
         {
-          "team": "home",
+          "team": "SS Arezzo",
           "minute": 35
         },
         {
-          "team": "home",
+          "team": "SS Arezzo",
           "minute": 89
         }
       ],
