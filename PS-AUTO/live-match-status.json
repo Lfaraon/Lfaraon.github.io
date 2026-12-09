@@ -21756,12 +21756,26 @@
       "regulationGoalsSourceUrl": "https://www.africanbettingclan.com/results/football/match/66580/southend-vs-boston-united-2026-12-08"
     },
     "recCal20261209L94727": {
-      "status": "En cours",
-      "provider": "J.LEAGUE — prolongations confirmées ; score final non disponible",
-      "statusBasis": "Prolongations confirmées par J.LEAGUE ; pas de clôture horaire",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120908/"
+      "status": "Terminé",
+      "provider": "All Football — résultat final ; Footy.id AET et Playmakerstats 90 min",
+      "statusBasis": "Fin après prolongations ; 1-1 à 90 minutes confirmé par Playmakerstats",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4659015",
+      "score": "2-1",
+      "regulationScore": "1-1",
+      "statusCode": "AET",
+      "regulationGoals": [
+        {
+          "team": "Gamba Osaka",
+          "minute": 15
+        },
+        {
+          "team": "Urawa Red Diamonds",
+          "minute": 18
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.playmakerstats.com/live/2026-12-09-gamba-osaka-urawa-reds/12791198"
     },
     "recCal20261209L95394": {
       "status": "Terminé",
@@ -21798,68 +21812,109 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120905/"
     },
     "recCal20261209L95395": {
-      "status": "En cours",
-      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120902/"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4659018",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261209L94730": {
-      "status": "En cours",
-      "provider": "All Football — 59e minute affichée, score provisoire non stocké",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4659014"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4659014",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 52
+        },
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 63
+        },
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://footy.id/laga/kashiwa-reysol-vs-fagiano-okayama/09122026"
     },
     "recCal20261209L94356": {
-      "status": "En cours",
-      "provider": "All Football — 63e minute affichée, score provisoire non stocké",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/preview/54626823"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/preview/54626823",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT"
     },
     "recCal20261209L94728": {
-      "status": "En cours",
-      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120907/"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4659017",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261209L95393": {
       "status": "En cours",
-      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "provider": "Pitchside Lab — prolongations confirmées ; All Football affiche 120e",
+      "statusBasis": "Phase de jeu confirmée ; score final non disponible",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120901/"
+      "sourceUrl": "https://pitchsidelab.com/football/japan-emperor-cup/vissel-kobe-vs-shimizu-s-pulse-2026-12-09/"
     },
     "recCal20261209L94729": {
       "status": "En cours",
-      "provider": "J.LEAGUE — début confirmé, score provisoire non stocké",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "provider": "All Football / J.LEAGUE — prolongations confirmées",
+      "statusBasis": "Phase de jeu confirmée ; score final non disponible",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120903/"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4659019"
     },
     "recCal20261209L95317": {
-      "status": "En cours",
-      "provider": "PlaySift — début confirmé, minute actuelle non vérifiée",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://playsift.com/match/da21bd6e-7707-4049-a72a-b33928a9f0f0/soccer/k-league-1/seoul-e-land-fc-vs-gwangju-fc?date=2026-12-09"
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676374",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Seoul E-Land FC",
+          "minute": 20
+        },
+        {
+          "team": "Gwangju",
+          "minute": "45+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.starnewskorea.com/en/sports/2026/12/09/2026120917133087811"
     },
     "recCal20261209L94464": {
       "status": "En cours",
-      "provider": "Footboom — 21e minute affichée, score provisoire non stocké",
-      "statusBasis": "Début confirmé par score et phase affichés, minute actuelle non garantie",
-      "checkedAt": "2026-12-09T11:33:16.000Z",
+      "provider": "All Football — 71e minute affichée",
+      "statusBasis": "Phase de jeu confirmée ; score final non disponible",
+      "checkedAt": "2026-12-09T12:33:00.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.footboom1.com/en/football/game/siarka-tarnobrzeg-s-rzeszow-2026-12-02"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4666183"
     }
   }
 }
