@@ -22204,12 +22204,14 @@
       "regulationGoalsSourceUrl": "https://oddsbook.com/football/egypt/premier-league/zamalek-sc-vs-al-masry/1612295/?tab=lineups"
     },
     "recCal20261209P77611262": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche rafraîchie, manches et jeux affichés",
-      "sourceUrl": "https://www.sofascore.com/tennis/match/federico-cina-darwin-blanch/RXmdslKtd",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé par le tableau des manches affiché sur la fiche actuelle ; pas de score final.",
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "status": "Terminé",
+      "provider": "Sporticily — compte rendu complet du 9 décembre, quatre sets",
+      "sourceUrl": "https://www.sporticily.it/atp-next-gen-finals-parte-male-cina-sconfitta-in-quattro-set-contro-blanch/",
+      "observedLive": false,
+      "statusBasis": "Résultat final confirmé (tie-break du 4e set 5-7)",
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "1-3",
+      "sets": "4-2, 2-4, 2-4, 3-4"
     },
     "recCal20261209L92461": {
       "status": "Terminé",
@@ -22293,12 +22295,15 @@
       "statusCode": "FT"
     },
     "recCal20261209L95156": {
-      "status": "Suspendu",
-      "provider": "AS — nouvelle suspension confirmée par compte rendu du 9 décembre",
-      "statusBasis": "Match interrompu à nouveau ; aucun score final.",
-      "sourceUrl": "https://as.com/resultados/futbol/primera/2026_2027/directo/regular_a_8_6a4496c62a78042/",
+      "status": "Terminé",
+      "provider": "Cadena SER — compte rendu final du match repris",
+      "statusBasis": "Score confirmé dans le temps réglementaire après reprise du match interrompu",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/09/rayo-vallecano-0-5-athletic-club-resumen-resultado-y-goles-del-partido-de-la-jornada-8-de-laliga-ea-sports-cadena-ser/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T19:35:29.000Z"
+      "checkedAt": "2026-12-09T21:35:40.000Z",
+      "score": "0-5",
+      "regulationScore": "0-5",
+      "statusCode": "FT"
     },
     "recCal20261209L94542": {
       "status": "En cours",
