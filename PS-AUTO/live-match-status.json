@@ -22054,6 +22054,54 @@
       "observedLive": false,
       "checkedAt": "2026-12-09T17:34:36.000Z",
       "statusBasis": "Horaire prévu atteint — début présumé"
+    },
+    "recCal20261209P74166068": {
+      "status": "En cours",
+      "provider": "All Football — fiche de match, première mi-temps",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628403",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T18:32:25.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
+    },
+    "recCal20261209P74166070": {
+      "status": "En cours",
+      "provider": "All Football — fiche de match, première mi-temps",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/sk-slovan-bratislava-vs-shakhtar/50001723-50001983",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T18:32:25.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
+    },
+    "recCal20261209L92450": {
+      "status": "En cours",
+      "provider": "All Football — fiche de match, première mi-temps",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4594751",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T18:32:25.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
+    },
+    "recCal20261209L94364": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T18:32:25.000Z",
+      "statusBasis": "Horaire prévu atteint — début présumé"
+    },
+    "recCal20261209L94368": {
+      "status": "En cours",
+      "provider": "All Football — fiche de match, première mi-temps",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614751",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T18:32:25.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
+    },
+    "recCal20261209L94538": {
+      "status": "En cours",
+      "provider": "Ahram Online — suivi de première mi-temps et buteurs",
+      "sourceUrl": "https://english.ahram.org.eg/News/585481.aspx",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T18:32:25.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
     }
   }
 }
