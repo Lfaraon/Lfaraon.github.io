@@ -21990,12 +21990,31 @@
       "sets": "2-4, 2-4, 4-1, 4-3, 4-3"
     },
     "recCal20261209L95346": {
-      "status": "En cours",
-      "provider": "FotMob — événements actualisés ; Dziennik Wschodni — direct",
-      "statusBasis": "Prolongations confirmées, 2-1 provisoire à la 117e ; 1-1 à 90 min ; pas de fin confirmée. Terrain inversé confirmé PZPN.",
-      "observedLive": true,
-      "sourceUrl": "https://www.fotmob.com/fr/matches/gornik-zabrze-vs-avia-swidnik/28y0g2qs",
-      "checkedAt": "2026-12-09T16:34:00.000Z"
+      "status": "Terminé",
+      "provider": "Rotascore — Full-Time ; FotMob — chronologie confirmée",
+      "statusBasis": "Fin après prolongations ; 1-1 à 90 minutes confirmé, 2-1 après prolongations.",
+      "observedLive": false,
+      "sourceUrl": "https://www.rotascore.com/en/match/gornik-zabrze-avia-swidnik/965mkyh87klzr1g",
+      "checkedAt": "2026-12-09T16:37:42.852Z",
+      "score": "2-1",
+      "regulationScore": "1-1",
+      "statusCode": "AET",
+      "regulationGoals": [
+        {
+          "team": "Gornik Zabrze",
+          "minute": 29
+        },
+        {
+          "team": "Avia Swidnik",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/fr/matches/gornik-zabrze-vs-avia-swidnik/28y0g2qs",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T16:34:00.000Z",
+        "sourceUrl": "https://www.fotmob.com/fr/matches/gornik-zabrze-vs-avia-swidnik/28y0g2qs",
+        "statusBasis": "Prolongations confirmées, 2-1 provisoire à la 117e ; 1-1 à 90 min ; pas de fin confirmée. Terrain inversé confirmé PZPN."
+      }
     },
     "recCal20261209P77610966": {
       "status": "Terminé",
