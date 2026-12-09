@@ -22030,6 +22030,30 @@
         "sourceUrl": "https://scores24.live/en/tennis/m-09-12-2026-sakamoto-rei-kumstat-jan",
         "statusBasis": "0-2 en manches, 3e set, points évolués de 0-30 à 0-40 ; début réellement observé, horaire indicatif 16h35 suisse."
       }
+    },
+    "recCal20261209L93636": {
+      "status": "En cours",
+      "provider": "UOL — début confirmé par commentaire minute par minute",
+      "sourceUrl": "https://placar.uol.com.br/esporte/futebol/copa-intercontinental/2026/12/09/palmeiras-x-toluca.htm",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T17:34:36.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
+    },
+    "recCal20261209L95345": {
+      "status": "En cours",
+      "provider": "FotMob — première mi-temps confirmée",
+      "sourceUrl": "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-de-coruna/nwqh2pg9",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T17:34:36.000Z",
+      "statusBasis": "Début confirmé par une fiche de suivi"
+    },
+    "recCal20261209L95664": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T17:34:36.000Z",
+      "statusBasis": "Horaire prévu atteint — début présumé"
     }
   }
 }
