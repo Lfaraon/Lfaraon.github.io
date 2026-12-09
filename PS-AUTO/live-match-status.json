@@ -21871,20 +21871,60 @@
       "statusCode": "FT"
     },
     "recCal20261209L95393": {
-      "status": "En cours",
-      "provider": "Pitchside Lab — prolongations confirmées ; All Football affiche 120e",
-      "statusBasis": "Phase de jeu confirmée ; score final non disponible",
-      "checkedAt": "2026-12-09T12:33:00.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://pitchsidelab.com/football/japan-emperor-cup/vissel-kobe-vs-shimizu-s-pulse-2026-12-09/"
+      "status": "Terminé",
+      "provider": "J.LEAGUE — résultat final officiel après tirs au but",
+      "statusBasis": "1-1 à 90 min et après prolongations ; Shimizu qualifié 3-2 aux tirs au but",
+      "checkedAt": "2026-12-09T13:33:08.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120901/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN",
+      "penalties": "2-3",
+      "regulationGoals": [
+        {
+          "team": "Shimizu S-Pulse",
+          "minute": 18
+        },
+        {
+          "team": "Vissel Kobe",
+          "minute": 28
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/emperor/2026/120901/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T12:33:00.000Z",
+        "sourceUrl": "https://pitchsidelab.com/football/japan-emperor-cup/vissel-kobe-vs-shimizu-s-pulse-2026-12-09/",
+        "statusBasis": "Phase de jeu confirmée ; score final non disponible"
+      }
     },
     "recCal20261209L94729": {
-      "status": "En cours",
-      "provider": "All Football / J.LEAGUE — prolongations confirmées",
-      "statusBasis": "Phase de jeu confirmée ; score final non disponible",
-      "checkedAt": "2026-12-09T12:33:00.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4659019"
+      "status": "Terminé",
+      "provider": "Betstudy — résultat détaillé après tirs au but",
+      "statusBasis": "1-1 à 90 min, 2-2 après prolongations ; Yokohama qualifié 4-3 aux tirs au but. All Football affiche le total cumulé 6-5.",
+      "checkedAt": "2026-12-09T13:33:08.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.betstudy.com/soccer-stats/result/yokohama-tokyo-19897653/",
+      "score": "2-2",
+      "regulationScore": "1-1",
+      "statusCode": "PEN",
+      "penalties": "4-3",
+      "regulationGoals": [
+        {
+          "team": "FC Tokyo",
+          "minute": 32
+        },
+        {
+          "team": "Yokohama FC",
+          "minute": 41
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.betstudy.com/soccer-stats/result/yokohama-tokyo-19897653/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T12:33:00.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4659019",
+        "statusBasis": "Phase de jeu confirmée ; score final non disponible"
+      }
     },
     "recCal20261209L95317": {
       "status": "Terminé",
@@ -21909,12 +21949,43 @@
       "regulationGoalsSourceUrl": "https://www.starnewskorea.com/en/sports/2026/12/09/2026120917133087811"
     },
     "recCal20261209L94464": {
+      "status": "Terminé",
+      "provider": "Footboom — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-09T13:33:08.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.footboom1.com/en/football/game/siarka-tarnobrzeg-s-rzeszow-2026-12-02",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Siarka Tarnobrzeg",
+          "minute": "45+4"
+        },
+        {
+          "team": "Siarka Tarnobrzeg",
+          "minute": 78
+        },
+        {
+          "team": "Siarka Tarnobrzeg",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footboom1.com/en/football/game/siarka-tarnobrzeg-s-rzeszow-2026-12-02",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-09T12:33:00.000Z",
+        "sourceUrl": "https://m.dongqiudi.com/en/live/4666183",
+        "statusBasis": "Phase de jeu confirmée ; score final non disponible"
+      }
+    },
+    "recCal20261209P77611222": {
       "status": "En cours",
-      "provider": "All Football — 71e minute affichée",
-      "statusBasis": "Phase de jeu confirmée ; score final non disponible",
-      "checkedAt": "2026-12-09T12:33:00.000Z",
+      "provider": "Sofascore — direct vérifié sur la fiche rafraîchie",
+      "statusBasis": "2e set en cours, 1er set 2-4, points et statistiques de service observés",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4666183"
+      "sourceUrl": "https://www.sofascore.com/tennis/match/pierluigi-basile-moise-kouame/uXiesvWje",
+      "checkedAt": "2026-12-09T13:33:08.000Z"
     }
   }
 }
