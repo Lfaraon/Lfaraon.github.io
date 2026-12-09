@@ -22325,156 +22325,227 @@
       "statusCode": "FT"
     },
     "recCal20261209L94542": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209L94545": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Résultat de saison recoupé avec le fil de scores FT — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Stoke_City_F.C._season",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lincoln",
+          "minute": "24"
+        },
+        {
+          "team": "Lincoln",
+          "minute": "44"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co20/championship/ma12169510/lincoln-city_stoke-city/live-commentary/"
     },
     "recCal20261209L94546": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209P74166072": {
-      "status": "En cours",
-      "provider": "Bleacher Report — événements et minute de jeu",
-      "statusBasis": "Début confirmé par suivi de match",
-      "sourceUrl": "https://bleacherreport.com/game/arsenal-vs-real-madrid-2026-12-9-20-00",
+      "status": "Terminé",
+      "provider": "The Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
       "observedLive": true,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "2-4",
+      "regulationScore": "2-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Madrid",
+          "minute": "2"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "4"
+        },
+        {
+          "team": "Arsenal FC",
+          "minute": "13"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "19"
+        },
+        {
+          "team": "Arsenal FC",
+          "minute": "38"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "45+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live"
     },
     "recCal20261209P74166074": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "CBS Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261209P76775186": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "AS — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/suero-y-gala-ponen-lider-a-un-castellon-con-olor-a-primera-f202612-n/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261209P76775200": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "AS — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/segunda/el-andorra-sale-del-descenso-gracias-a-hugo-lopez-y-a-soumahoro-f202612-n/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261209P76897228": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Maratón Fútbol — résultat vérifié — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://maratonfutbol.com/competiciones-oficiales/partido/b8b4189d-fecf-41d1-9423-1ac9b7bcee44",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261209P74166076": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "CBS Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261209P74166078": {
-      "status": "En cours",
-      "provider": "All Football — fiche de match en direct",
-      "statusBasis": "Statut présumé selon horaire ; fiche de suivi disponible",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628453",
+      "status": "Terminé",
+      "provider": "The Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261209P74166080": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "CBS Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261209P74166082": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "CBS Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT"
     },
     "recCal20261209L94349": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209P74166084": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "CBS Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.cbssports.com/soccer/news/champions-league-matchday-6-wednesday-scores-kylian-mbappe-powers-4-2-real-madrid-win-over-arsenal-plus-more/live/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261209P72740928": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209P72740930": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209P72740920": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209P72740932": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209L94972": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-09T20:32:36.000Z"
+      "checkedAt": "2026-12-09T22:34:13.000Z"
     },
     "recCal20261209P77611306": {
       "status": "En cours",
