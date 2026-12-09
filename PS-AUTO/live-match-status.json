@@ -21982,10 +21982,18 @@
     "recCal20261209P77611222": {
       "status": "En cours",
       "provider": "Sofascore — direct vérifié sur la fiche rafraîchie",
-      "statusBasis": "2e set en cours, 1er set 2-4, points et statistiques de service observés",
+      "statusBasis": "2-4, 2-4, 4-1 ; quatrième set, points 40-40 observés ; score provisoire",
       "observedLive": true,
       "sourceUrl": "https://www.sofascore.com/tennis/match/pierluigi-basile-moise-kouame/uXiesvWje",
-      "checkedAt": "2026-12-09T13:33:08.000Z"
+      "checkedAt": "2026-12-09T14:39:08.000Z"
+    },
+    "recCal20261209L95346": {
+      "status": "En cours",
+      "provider": "Meczyki.pl — direct confirmé",
+      "statusBasis": "1-0 à la 41e minute, score provisoire ; nouvelle date et inversion du terrain confirmées par PZPN",
+      "observedLive": true,
+      "sourceUrl": "https://www.meczyki.pl/wyniki-na-zywo/gornik-zabrze-avia-swidnik/6194243",
+      "checkedAt": "2026-12-09T14:39:08.000Z"
     }
   }
 }
