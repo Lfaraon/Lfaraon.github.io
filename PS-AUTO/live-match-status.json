@@ -22116,52 +22116,63 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/amazulu-fc-vs-milford-fc/4e022amp"
     },
     "recCal20261209P74166068": {
-      "status": "En cours",
-      "provider": "All Football — fiche de match, première mi-temps",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4628403",
+      "status": "Terminé",
+      "provider": "UEFA — résultats officiels, fiche Real Betis–Como",
+      "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/",
       "observedLive": true,
-      "checkedAt": "2026-12-09T18:32:25.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "checkedAt": "2026-12-09T20:32:36.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/"
     },
     "recCal20261209P74166070": {
-      "status": "En cours",
-      "provider": "All Football — fiche de match, première mi-temps",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/sk-slovan-bratislava-vs-shakhtar/50001723-50001983",
+      "status": "Terminé",
+      "provider": "UEFA — résultats officiels, fiche Slovan–Shakhtar",
+      "sourceUrl": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/",
       "observedLive": true,
-      "checkedAt": "2026-12-09T18:32:25.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "checkedAt": "2026-12-09T20:32:36.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261209L92450": {
-      "status": "En cours",
-      "provider": "All Football — fiche de match, première mi-temps",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4594751",
+      "status": "Terminé",
+      "provider": "Spotip — FT et chronologie",
+      "sourceUrl": "https://www.spotip.app/match/hellas-verona-vs-avellino-965mkyhkv1ppr1g",
       "observedLive": true,
-      "checkedAt": "2026-12-09T18:32:25.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "checkedAt": "2026-12-09T20:32:36.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261209L94364": {
-      "status": "En cours",
-      "provider": "All Football — fiche de suivi avec minute et score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4610501",
-      "observedLive": true,
-      "checkedAt": "2026-12-09T19:35:29.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié"
     },
     "recCal20261209L94368": {
-      "status": "En cours",
-      "provider": "All Football — fiche de match, première mi-temps",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614751",
-      "observedLive": true,
-      "checkedAt": "2026-12-09T18:32:25.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié"
     },
     "recCal20261209L94538": {
-      "status": "En cours",
-      "provider": "Ahram Online — suivi de première mi-temps et buteurs",
-      "sourceUrl": "https://english.ahram.org.eg/News/585481.aspx",
-      "observedLive": true,
-      "checkedAt": "2026-12-09T18:32:25.000Z",
-      "statusBasis": "Début confirmé par une fiche de suivi"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié"
     },
     "recCal20261209P77611262": {
       "status": "En cours",
@@ -22226,6 +22237,158 @@
       "sourceUrl": "https://as.com/resultados/futbol/primera/2026_2027/directo/regular_a_8_6a4496c62a78042/",
       "observedLive": false,
       "checkedAt": "2026-12-09T19:35:29.000Z"
+    },
+    "recCal20261209L94542": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209L94545": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209L94546": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P74166072": {
+      "status": "En cours",
+      "provider": "Bleacher Report — événements et minute de jeu",
+      "statusBasis": "Début confirmé par suivi de match",
+      "sourceUrl": "https://bleacherreport.com/game/arsenal-vs-real-madrid-2026-12-9-20-00",
+      "observedLive": true,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P74166074": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P76775186": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P76775200": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P76897228": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P74166076": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P74166078": {
+      "status": "En cours",
+      "provider": "All Football — fiche de match en direct",
+      "statusBasis": "Statut présumé selon horaire ; fiche de suivi disponible",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4628453",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P74166080": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P74166082": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209L94349": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P74166084": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P72740928": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P72740930": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P72740920": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209P72740932": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
+    },
+    "recCal20261209L94972": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon horaire du calendrier, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-09T20:32:36.000Z"
     }
   }
 }
