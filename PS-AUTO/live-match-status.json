@@ -22599,11 +22599,53 @@
     },
     "recCal20261209P72740920": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "FotMob — fiche actualisée, FT confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/scunthorpe-united-vs-afc-fylde/jfba0oo",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-10T01:37:12.000Z",
+      "score": "4-5",
+      "regulationScore": "4-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Scunthorpe United",
+          "minute": 4
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 30
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 48
+        },
+        {
+          "team": "Scunthorpe United",
+          "minute": 52
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 59
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 60
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 64
+        },
+        {
+          "team": "Scunthorpe United",
+          "minute": 79
+        },
+        {
+          "team": "Scunthorpe United",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/scunthorpe-united-vs-afc-fylde/jfba0oo"
     },
     "recCal20261209P72740932": {
       "status": "Terminé",
@@ -22673,12 +22715,34 @@
       "reversed": false
     },
     "recCal20261210P77097054": {
-      "status": "En cours",
-      "provider": "All Football — fiche live, match commencé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4675465",
-      "statusBasis": "Début confirmé par fiche live (10e minute)",
-      "observedLive": true,
-      "checkedAt": "2026-12-09T23:34:00.000Z"
+      "status": "Terminé",
+      "provider": "Sky Sports — commentaire final, FT confirmé",
+      "sourceUrl": "https://www.skysports.com/football/peru-vs-panama/live/7378308493113635232",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-10T01:37:12.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Peru",
+          "minute": 41
+        },
+        {
+          "team": "Peru",
+          "minute": "45+3"
+        },
+        {
+          "team": "Peru",
+          "minute": 60
+        },
+        {
+          "team": "Peru",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/peru-vs-panama/live/7378308493113635232"
     },
     "recCal20261210L95921": {
       "status": "À venir",
