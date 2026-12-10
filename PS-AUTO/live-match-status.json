@@ -22902,28 +22902,67 @@
       "regulationGoalsSourceUrl": "https://french.ajel.sa/sport/gf07qjqn2"
     },
     "recCal20261210L93140": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
+      "provider": "All Football — fiche FT",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4630502",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT"
     },
     "recCal20261210L93143": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630504",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Résultat FT détaillé concordant avec MondoCalcio et tableau de compétition",
+      "sourceUrl": "https://www.reddit.com/r/ArmeniaNT/comments/1yhrpas/postmatch_thread_araratarmenia_vs_nec_nijmegen/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ararat-Armenia",
+          "minute": 6
+        },
+        {
+          "team": "Nijmegen",
+          "minute": 32
+        },
+        {
+          "team": "Ararat-Armenia",
+          "minute": 35
+        },
+        {
+          "team": "Nijmegen",
+          "minute": 72
+        },
+        {
+          "team": "Nijmegen",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/ArmeniaNT/comments/1yhrpas/postmatch_thread_araratarmenia_vs_nec_nijmegen/"
     },
     "recCal20261210L93142": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630509",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Résultat FT détaillé concordant avec MondoCalcio et tableau de compétition",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yhoenp/match_thread_az_alkmaar_vs_sk_sturm_graz_uefa/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AZ Alkmaar",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yhoenp/match_thread_az_alkmaar_vs_sk_sturm_graz_uefa/"
     },
     "recCal20261210L93144": {
       "status": "Terminé",
@@ -22937,100 +22976,260 @@
       "statusCode": "FT"
     },
     "recCal20261210L93127": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630552",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Résultat FT détaillé concordant avec MondoCalcio et tableau de compétition",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yhoks9/match_thread_hapoel_beer_vs_juventus_uefa_europa/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-5",
+      "regulationScore": "1-5",
+      "statusCode": "FT"
     },
     "recCal20261210L93135": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630693",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Tableau détaillé de compétition et MondoCalcio (90e)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Etoile Rouge",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210L93147": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630560",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Tableau détaillé de compétition et MondoCalcio (90e)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261210L93079": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630722",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Tableau détaillé de compétition et MondoCalcio (90e)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CSKA Sofia",
+          "minute": 15
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210L93126": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630601",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Résultat FT détaillé concordant avec MondoCalcio",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yhoeo3/match_thread_marseille_vs_celta_vigo_uefa_europa/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Celta Vigo",
+          "minute": 70
+        },
+        {
+          "team": "Marseille",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yhoeo3/match_thread_marseille_vs_celta_vigo_uefa_europa/"
     },
     "recCal20261210L93146": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
+      "provider": "All Football — fiche FT",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4630626",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT"
     },
     "recCal20261210L93122": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
+      "provider": "All Football — fiche FT",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4630648",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261210L93145": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630627",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Tableau détaillé de compétition et MondoCalcio (90e)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-6",
+      "regulationScore": "1-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Atalanta",
+          "minute": 14
+        },
+        {
+          "team": "Atalanta",
+          "minute": 38
+        },
+        {
+          "team": "Atalanta",
+          "minute": 53
+        },
+        {
+          "team": "Atalanta",
+          "minute": 64
+        },
+        {
+          "team": "Atalanta",
+          "minute": 75
+        },
+        {
+          "team": "Riga FC",
+          "minute": 88
+        },
+        {
+          "team": "Atalanta",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173350": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
+      "provider": "All Football — fiche FT",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4630634",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Lugano",
+          "minute": 5
+        },
+        {
+          "team": "FC Copenhagen",
+          "minute": 10
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173354": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — flux collectif avec minute de jeu",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614755",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Tableau détaillé de compétition et MondoCalcio (90e)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Inter Club de Escaldes",
+          "minute": 22
+        },
+        {
+          "team": "Getafe CF",
+          "minute": 54
+        },
+        {
+          "team": "Getafe CF",
+          "minute": 60
+        },
+        {
+          "team": "Getafe CF",
+          "minute": 63
+        },
+        {
+          "team": "Getafe CF",
+          "minute": 71
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173358": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4630683",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Tableau détaillé de compétition et MondoCalcio (90e)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Midtjylland",
+          "minute": 17
+        },
+        {
+          "team": "FC Midtjylland",
+          "minute": 60
+        },
+        {
+          "team": "FC Midtjylland",
+          "minute": 80
+        },
+        {
+          "team": "FC Midtjylland",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173362": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
+      "provider": "All Football — fiche FT",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4630594",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Panathinaikos Athens",
+          "minute": 32
+        },
+        {
+          "team": "SC Freiburg",
+          "minute": 49
+        },
+        {
+          "team": "SC Freiburg",
+          "minute": 53
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173364": {
       "status": "Terminé",
@@ -23044,44 +23243,205 @@
       "statusCode": "FT"
     },
     "recCal20261210P74173366": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — flux collectif avec minute de jeu",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614755",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "provider": "Sporx — compte rendu final",
+      "sourceUrl": "https://www.sporx.com/trabzonspor-dan-avrupa-da-kritik-galibiyet-SXHBQ1186095SXQ",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Trabzonspor",
+          "minute": 34
+        },
+        {
+          "team": "Trabzonspor",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sporx.com/trabzonspor-dan-avrupa-da-kritik-galibiyet-SXHBQ1186095SXQ"
     },
     "recCal20261210L94714": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
-      "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614754",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée selon horaire, score non vérifié"
     },
     "recCal20261210L94715": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T19:37:38.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche de match en direct",
+      "provider": "All Football — fiche FT",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4614755",
-      "statusBasis": "Début réel confirmé par score et minute de jeu"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261210L95923": {
       "status": "En cours",
-      "sourceUrl": "https://www.tennislive.net/atp/match/federico-cina-VS-joel-josef-schwarzler/next-gen-atp-finals-reggio-calabria-2026/",
-      "provider": "Tennislive.net — fiche point par point",
-      "statusBasis": "Début réel confirmé : premier set 1-1, 15-0, Cinà au service",
+      "sourceUrl": "https://www.tennisnet.com/at/live/atp/einzel/2026-12-10",
+      "provider": "Tennisnet — tableau des jeux, confirmation complémentaire TNS",
+      "statusBasis": "Direct affiché, première manche au tie-break ; horaire exact du dernier point non vérifié",
       "observedLive": true,
-      "checkedAt": "2026-12-10T19:37:38.000Z"
+      "checkedAt": "2026-12-10T20:30:28.000Z"
     },
     "recCal20261210L95498": {
       "status": "En cours",
-      "sourceUrl": "https://sportnewsafrica.com/en/fixtures/algerian-ligue-1/",
-      "provider": "Sport News Africa — calendrier actualisé à 19:10 UTC",
-      "statusBasis": "Début réel confirmé : 6e minute, 0-0",
+      "sourceUrl": "https://scorwave.com/football/match/mc-alger-vs-es-setif-2026-12-10/",
+      "provider": "Scorwave — fiche de match",
+      "statusBasis": "Direct observé 40e minute, score provisoire 0-1",
       "observedLive": true,
-      "checkedAt": "2026-12-10T19:37:38.000Z"
+      "checkedAt": "2026-12-10T20:30:28.000Z"
+    },
+    "recCal20261210L93139": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93138": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93124": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93150": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93085": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93141": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93125": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93149": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93081": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93148": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210L93082": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210P74173368": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210P74173370": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210P74173374": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210P74173380": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210P72341462": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210P74173382": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
+    },
+    "recCal20261210P74173378": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé selon horaire"
     }
   }
 }
