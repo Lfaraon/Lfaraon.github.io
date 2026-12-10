@@ -17,6 +17,12 @@ const resultDisplayGroups = [
     "TSU-TK-20261125-7C74-LORO-T2",
   ]),
 ];
+const december9PlayedIds = new Set([
+  "TSU-TK-20261209-366C-LORO-D1",
+  "TSU-TK-20261209-366C-LORO-D2",
+  "TSU-TK-20261209-366C-LORO-D3",
+  "TSU-TK-20261209-366C-LORO-T3-GRENADE",
+]);
 const selectionOutcomes = { won: "Gagnée", lost: "Perdue", void: "Remboursée" };
 const decimal = new Intl.NumberFormat("fr-FR", {
   minimumFractionDigits: 2,
@@ -605,6 +611,7 @@ function renderFeed(mount, {
   if (played || view === "latest") {
     for (const ticketIds of resultDisplayGroups) orderResultCards(rows, ticketIds);
   }
+  if (played) orderResultCards(rows, december9PlayedIds);
   if (followingError) {
     const notice = element(doc, "p", "tsukuyomi-ticket-follow-error", followingError);
     notice.setAttribute("role", "status");
