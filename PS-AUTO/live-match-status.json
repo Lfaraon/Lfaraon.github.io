@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-09T23:27:33.504Z",
+  "checkedAt": "2026-12-10T00:40:48.239Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2026-12-09T23:27:33.504Z"
+      "checkedAt": "2026-12-10T00:40:48.239Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "24 directs, 200 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2026-12-09T23:27:33.504Z"
+      "detail": "22 directs, 200 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2026-12-10T00:40:48.239Z"
     }
   },
   "matches": {
@@ -22650,7 +22650,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "230150",
-      "checkedAt": "2026-12-09T23:27:33.504Z",
+      "checkedAt": "2026-12-10T00:40:48.239Z",
       "observedLive": false,
       "reversed": false
     },
@@ -22661,6 +22661,14 @@
       "statusBasis": "Début confirmé par fiche live (10e minute)",
       "observedLive": true,
       "checkedAt": "2026-12-09T23:34:00.000Z"
+    },
+    "recCal20261210L95921": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "230146",
+      "checkedAt": "2026-12-10T00:40:48.239Z",
+      "observedLive": false,
+      "reversed": false
     }
   }
 }
