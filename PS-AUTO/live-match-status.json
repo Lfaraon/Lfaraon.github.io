@@ -22708,14 +22708,15 @@
     },
     "recCal20261210L95922": {
       "status": "Terminé",
-      "provider": "SBK Scores — Full time, score en manches confirmé ; détail complet des sets à vérifier",
+      "provider": "SBK Scores — résultat final et trois manches confirmés (OA Sport concordant)",
       "providerId": "230150",
-      "checkedAt": "2026-12-10T14:39:55.000Z",
+      "checkedAt": "2026-12-10T14:42:48.000Z",
       "observedLive": true,
       "reversed": false,
       "sourceUrl": "https://sbkscores.com/en-US/tennis/2026-12-10/rei-sakamoto-vs-pierluigi-basile",
-      "statusBasis": "Score final en manches confirmé",
-      "score": "3-0"
+      "statusBasis": "Résultat final confirmé, premier set gagné au tie-break 7-2",
+      "score": "3-0",
+      "sets": "4-3, 4-2, 4-1"
     },
     "recCal20261210P77097054": {
       "status": "Terminé",
@@ -22749,11 +22750,13 @@
     },
     "recCal20261210L95921": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "Onlajny.com — début réel confirmé, points horodatés et jeux du premier set (horaire décalé, followed by)",
       "providerId": "230146",
-      "checkedAt": "2026-12-10T14:42:15.533Z",
+      "checkedAt": "2026-12-10T14:42:48.000Z",
       "observedLive": true,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://m.onlajny.com/match/index/date/2026-12-10/id/558454",
+      "statusBasis": "Premier set, 0-2 en jeux, 0-30 ; point horodaté 15h41m33s, début réel confirmé. Horaire suivi après Sakamoto–Basile."
     },
     "recCal20261210L95924": {
       "status": "À venir",
