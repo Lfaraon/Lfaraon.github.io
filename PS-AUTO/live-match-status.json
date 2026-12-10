@@ -22759,6 +22759,13 @@
       "checkedAt": "2026-12-10T09:39:00.603Z",
       "observedLive": false,
       "reversed": false
+    },
+    "recCal20261210L94583": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-10T12:38:40.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
