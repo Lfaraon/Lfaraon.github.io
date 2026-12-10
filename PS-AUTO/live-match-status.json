@@ -22781,35 +22781,35 @@
     },
     "recCal20261210L94693": {
       "status": "En cours",
-      "provider": "Soccerstats — fiche live ; Sportybet confirme la première mi-temps",
-      "sourceUrl": "https://www.soccerstats.com/en-gb/leagues/saudiarabia/professional-league/saudiarabia/matches/al-faisaly-vs-al-khaleej/40193",
+      "provider": "YSscores — fiche de match, deuxième mi-temps",
+      "sourceUrl": "https://www.ysscores.com/es/match/5970218/Al-Faisaly-FC-vs-Al-Khaleej-FC-events",
       "observedLive": true,
-      "statusBasis": "Première mi-temps observée dans le flux Sportybet (32:16 H1), fiche Soccerstats Live ; aucun score final.",
-      "checkedAt": "2026-12-10T15:38:57.000Z"
+      "statusBasis": "Deuxième mi-temps affichée à 50:56 (2-0 provisoire), corroborée par Scores24 à 46e ; aucun résultat final.",
+      "checkedAt": "2026-12-10T16:32:19.000Z"
     },
     "recCal20261210L94698": {
       "status": "En cours",
-      "provider": "Sportybet — flux direct première mi-temps (Asyut Petroleum–ZED)",
-      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A77533580&marketGroupsName=Main&marketId=1&odds=19.00&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
+      "provider": "YSscores — flux championnat, deuxième mi-temps",
+      "sourceUrl": "https://www.ysscores.com/en/championship/58553/Egyptian-League",
       "observedLive": true,
-      "statusBasis": "Flux collectif avec score provisoire et chronomètre 16:46 H1 ; fiche Sofascore encore sans score, aucun score final.",
-      "checkedAt": "2026-12-10T15:38:57.000Z"
+      "statusBasis": "Flux championnat identifie Petrol Asyut–ZED, 58:17, 0-2 provisoire. Fiche individuelle https://www.ysscores.com/en/match/5996779/Petrol-Asyut-vs-Zed-FC encore mise en cache ; aucun résultat final.",
+      "checkedAt": "2026-12-10T16:32:19.000Z"
     },
     "recCal20261210L94369": {
       "status": "En cours",
-      "provider": "Sportybet — flux direct première mi-temps (Petrojet–Pyramids)",
-      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A77533580&marketGroupsName=Main&marketId=1&odds=19.00&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
+      "provider": "YSscores — fiche de match et flux championnat, deuxième mi-temps",
+      "sourceUrl": "https://www.ysscores.com/en/match/5996776/Suez-Petrojet-FC-vs-Pyramids-FC",
       "observedLive": true,
-      "statusBasis": "Flux collectif avec score provisoire et chronomètre 17:46 H1 ; fiche FotMob encore programmée, aucun score final.",
-      "checkedAt": "2026-12-10T15:38:57.000Z"
+      "statusBasis": "Fiche indexée deuxième mi-temps 0-2, confirmée à 60:23 par le flux championnat https://www.ysscores.com/en/championship/58553/Egyptian-League ; ouverture individuelle renvoie une ancienne version ; aucun résultat final.",
+      "checkedAt": "2026-12-10T16:32:19.000Z"
     },
     "recCal20261210P74173348": {
       "status": "En cours",
-      "provider": "Sky Sports — commentaire de match, première mi-temps commencée",
+      "provider": "Sky Sports — commentaire de match, mi-temps confirmée",
       "sourceUrl": "https://www.skysports.com/football/kairat-almaty-vs-cs-universitatea-craiova/577966",
       "observedLive": true,
-      "statusBasis": "Coup d'envoi et actions à la 2e minute confirmés ; aucun score final.",
-      "checkedAt": "2026-12-10T15:38:57.000Z"
+      "statusBasis": "Commentaire à 45+2 : fin de la première mi-temps, 0-2 provisoire ; aucun résultat final.",
+      "checkedAt": "2026-12-10T16:32:19.000Z"
     }
   }
 }
