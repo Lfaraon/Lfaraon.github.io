@@ -188,6 +188,7 @@ function lineKey(value) {
 function canonicalTotalPick(pick, participant, line, unit) {
   const total = /^(?:(.+?)\s+)?(under|over|moins\s+de|plus\s+de)(?:\s*(\d+(?:[.,]\d+)?))?(?:\s*(?:buts?|goals?|jeux|games?))?$/i.exec(pick);
   if (!total || (total[1] && fixtureKey(total[1]) !== fixtureKey(participant))) return "";
+  if (total[3] && line && Number(total[3].replace(",", ".")) !== Number(line.replace(",", "."))) return "";
   const threshold = total[3] ? decimalComma(total[3]) : line;
   if (!/^\d+(,\d+)?$/.test(threshold)) return "";
   const direction = /^(?:under|moins)/i.test(total[2]) ? "Moins" : "Plus";
@@ -195,32 +196,92 @@ function canonicalTotalPick(pick, participant, line, unit) {
   return `${direction} de ${threshold} ${quantity}`;
 }
 
+function clubComplement(team) {
+  return /^[aeiouy]/i.test(team.normalize("NFD")) ? `d’${team}` : `de ${team}`;
+}
+
+function historicalFootballChoice(leg, market, pick) {
+  if (!/^football$/i.test(leg.sport)) return null;
+  const teams = Array.isArray(leg.participants) && leg.participants.length === 2 ? leg.participants : [];
+  const sideOf = (name) => name ? teams.findIndex((team) => fixtureKey(team) === fixtureKey(name)) : -1;
+  const selected = sideOf(pick);
+  const cleanSheet = /^(.+?)\s+clean sheet$/i.exec(market);
+  const nativeHandicap = /^1x2 handicap\s+([+−-]\d+(?:[.,]0+)?)$/i.exec(market);
+  if (cleanSheet && /^(?:oui|non)$/i.test(pick)) {
+    const side = sideOf(cleanSheet[1]);
+    if (side < 0) return null;
+    const team = teams[side];
+    const choice = /^oui$/i.test(pick) ? `${team} n’encaisse pas de but` : `${teams[1 - side]} marque`;
+    return { market: `Cage inviolée ${clubComplement(team)}`, choice };
+  }
+  if (nativeHandicap && selected >= 0) {
+    // The native 1X2 line is signed for the home side, even for an away pick.
+    const homeLine = Number(nativeHandicap[1].replace(",", ".").replace("−", "-"));
+    const selectedLine = selected === 0 ? homeLine : -homeLine;
+    const declared = leg.line == null ? selectedLine : Number(String(leg.line).replace(",", ".").replace("−", "-"));
+    if (!Number.isSafeInteger(homeLine) || homeLine === 0 || ![homeLine, selectedLine].includes(declared)
+      || (leg.participant && sideOf(leg.participant) !== selected)) return null;
+    const sign = selectedLine > 0 ? "+" : "−";
+    const unit = Math.abs(selectedLine) === 1 ? "but" : "buts";
+    return { market: "Handicap 1X2", choice: `${teams[selected]} ${sign}${Math.abs(selectedLine)} ${unit}`, line: "" };
+  }
+  if (/^(?:1x2|vainqueur du match)$/i.test(market)) {
+    const side = /^[12]$/.test(pick) ? Number(pick) - 1 : selected;
+    if (/^(?:x|nul|match nul)$/i.test(pick)) return { market: "Vainqueur du match", choice: "Match nul" };
+    if (teams[side]) return { market: "Vainqueur du match", choice: `${teams[side]} gagne` };
+  }
+  if (/^double chance$/i.test(market)) {
+    const wording = pick.replace(/\s*\((?:1x|x2)\)$/i, "");
+    const teamOrDraw = /^(.+?)\s+ou\s+(?:x|(?:match )?nul)$/i.exec(wording);
+    const drawOrTeam = /^(?:x|(?:match )?nul)\s+ou\s+(.+?)$/i.exec(wording);
+    const team = teamOrDraw?.[1] ?? drawOrTeam?.[1];
+    if (sideOf(team) >= 0) return { market: "Double chance", choice: `${team} ou nul` };
+  }
+  if (/^les (?:deux|2) équipes (?:marquent|marqueront-elles\s*\?)$/i.test(market) && /^(?:oui|non)$/i.test(pick)) {
+    const choice = /^oui$/i.test(pick) ? "Les deux équipes marquent" : "Au moins une équipe ne marque pas";
+    return { market: "Buts de chaque équipe", choice };
+  }
+  return null;
+}
+
 export function canonicalSelectionParts(leg) {
   const sourceMarket = leg.market?.trim() ?? "";
   const sourcePick = leg.selection?.trim() || "Sélection non renseignée";
-  const participant = leg.participant ? canonicalParticipantLabel(leg.participant, leg.sport) : "";
-  const line = leg.line == null ? "" : decimalComma(String(leg.line));
+  const nativeGoals = /^\s*(?:(.+?)\s+)?plus\s*\/\s*moins\s*\(buts\)\s+(\d+(?:[.,]\d+)?)$/i.exec(sourceMarket);
+  const canonicalTeamGoals = /^total de buts (?:par équipe|de l[’']équipe (?:à domicile|à l[’']extérieur))$/i.test(sourceMarket);
+  const namedTeamGoals = canonicalTeamGoals ? null : /^total de buts (?:de |d[’'])(.+?)(?:\s+·\s+temps réglementaire)?$/i.exec(sourceMarket);
+  const target = leg.participant || nativeGoals?.[1] || namedTeamGoals?.[1] || "";
+  const participant = target ? canonicalParticipantLabel(target, leg.sport) : "";
+  let line = decimalComma(String(leg.line ?? nativeGoals?.[2] ?? ""));
   let market = sentenceCase(sourceMarket);
   let choice = decimalComma(sourcePick);
-  const teamGoals = /^total de buts (?:par équipe|de l[’']équipe (?:à domicile|à l[’']extérieur))$/i.test(sourceMarket);
-  const matchGoals = /^total de buts(?: du match)?$/i.test(sourceMarket);
+  const teamGoals = canonicalTeamGoals || Boolean(nativeGoals?.[1] || namedTeamGoals);
+  const matchGoals = /^total de buts(?: du match)?$/i.test(sourceMarket) || Boolean(nativeGoals && !nativeGoals[1]);
   const matchGames = /^total de jeux(?: du match)?$/i.test(sourceMarket);
   const setHandicap = /^handicap (?:de|en) sets?$/i.test(sourceMarket);
   const period = sentenceCase(leg.period ?? "");
   const perMatch = /^(?:match|temps réglementaire)$/i.test(period);
 
-  if (teamGoals || matchGoals || matchGames) {
-    if (teamGoals && participant) market = "Buts de " + participant;
+  const sourceLine = nativeGoals?.[2];
+  const conflictingLine = sourceLine && Number(sourceLine.replace(",", ".")) !== Number(line.replace(",", "."));
+  const conflictingTarget = nativeGoals && leg.participant && fixtureKey(nativeGoals[1]) !== fixtureKey(leg.participant);
+  const historical = historicalFootballChoice(leg, sourceMarket, sourcePick);
+  if (historical) {
+    ({ market, choice } = historical);
+    line = historical.line ?? line;
+  } else if ((teamGoals || matchGoals || matchGames) && !conflictingLine && !conflictingTarget) {
+    if (teamGoals && participant) market = "Buts " + clubComplement(participant);
     if (matchGoals) market = "Total de buts";
     if (matchGames) market = "Total de jeux";
     if ((matchGoals || matchGames) && (!period || perMatch)) market += " · match";
-    choice = canonicalTotalPick(sourcePick, leg.participant, line, matchGames ? "jeux" : "buts") || choice;
+    const totalPick = sourcePick.replace(/\s*[·–]\s*(?=(?:under|over|moins\s+de|plus\s+de)\b)/i, " ");
+    choice = canonicalTotalPick(totalPick, target, line, matchGames ? "jeux" : "buts") || choice;
   } else if (setHandicap) {
     market = "Handicap en sets";
     const handicap = /^(.+?)\s+([+−-])\s*(\d+(?:[.,]\d+)?)\s*(?:sets?)?$/i.exec(sourcePick);
     if (handicap) choice = `${canonicalParticipantLabel(handicap[1], leg.sport)} ${handicap[2]}${decimalComma(handicap[3])}`;
   }
-  if (participant && leg.participant && participant !== leg.participant) choice = choice.replace(leg.participant, participant);
+  if (participant && target && participant !== target) choice = choice.replace(target, participant);
 
   const details = [market];
   const labels = [market, choice].join(" ").toLocaleLowerCase("fr");

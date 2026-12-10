@@ -1,4 +1,4 @@
-import { nextTicketKickoff, renderFollowedTickets, renderLatestTickets, renderPlayedTickets, renderTickets, ticketsForView } from "./tickets.js?rev=tickets-played-20261209";
+import { nextTicketKickoff, renderFollowedTickets, renderLatestTickets, renderPlayedTickets, renderTickets, ticketsForView } from "./tickets.js?rev=clear-ticket-selections";
 import { readFollowingState } from "./following.js?rev=personal-stakes";
 import { createTicketFilters } from "./ticketFilters.js?rev=three-bars-20261202";
 import { buildFollowedMatches } from "./followedMatches.js?rev=followed-matches-search";
