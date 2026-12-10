@@ -22551,11 +22551,29 @@
     },
     "recCal20261209P72740928": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sky Sports — commentaire intégral, fin du match confirmée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/barrow-vs-tamworth/live/5729225242647005232",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-10T00:39:18.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Barrow AFC",
+          "minute": 6
+        },
+        {
+          "team": "Barrow AFC",
+          "minute": 26
+        },
+        {
+          "team": "Barrow AFC",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/barrow-vs-tamworth/live/5729225242647005232"
     },
     "recCal20261209P72740930": {
       "status": "Terminé",
