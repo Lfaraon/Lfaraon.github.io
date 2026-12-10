@@ -22559,11 +22559,25 @@
     },
     "recCal20261209P72740930": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Halifax Courier — compte rendu du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.halifaxcourier.co.uk/sport/football/substitute-carty-scores-late-as-town-draw-1-1-at-bottom-club-gateshead-9496888",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-10T00:39:18.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gateshead FC",
+          "minute": 3
+        },
+        {
+          "team": "FC Halifax Town",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.halifaxcourier.co.uk/sport/football/substitute-carty-scores-late-as-town-draw-1-1-at-bottom-club-gateshead-9496888"
     },
     "recCal20261209P72740920": {
       "status": "Terminé",
@@ -22575,11 +22589,25 @@
     },
     "recCal20261209P72740932": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Gloverscast — compte rendu du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://gloverscast.co.uk/match-report-yeovil-town-1-wealdstone-1/",
       "observedLive": false,
-      "checkedAt": "2026-12-09T22:34:13.000Z"
+      "checkedAt": "2026-12-10T00:39:18.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Yeovil Town",
+          "minute": 3
+        },
+        {
+          "team": "Wealdstone FC",
+          "minute": 57
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://gloverscast.co.uk/match-report-yeovil-town-1-wealdstone-1/"
     },
     "recCal20261209L94972": {
       "status": "Terminé",
