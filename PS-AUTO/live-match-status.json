@@ -22761,12 +22761,14 @@
       "sets": "0-4, 1-4, 2-4"
     },
     "recCal20261210L95924": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "En cours",
+      "provider": "AS — suivi point par point actualisé à 22h35 CET",
       "providerId": "230149",
-      "checkedAt": "2026-12-10T20:33:45.135Z",
-      "observedLive": false,
-      "reversed": false
+      "checkedAt": "2026-12-10T21:38:27.000Z",
+      "observedLive": true,
+      "reversed": false,
+      "sourceUrl": "https://as.com/tenis/mas_tenis/landaluce-blanch-en-directo-nextgen-atp-finals-en-vivo-hoy-f202612-d/",
+      "statusBasis": "Direct observé : 4-1, 4-2, 1-2 au troisième set ; score provisoire"
     },
     "recCal20261210L94583": {
       "status": "Terminé",
@@ -23266,11 +23268,21 @@
     },
     "recCal20261210L94714": {
       "status": "Terminé",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
+      "checkedAt": "2026-12-10T21:38:27.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée selon horaire, score non vérifié"
+      "provider": "Rotascore — fiche finale et chronologie",
+      "sourceUrl": "https://www.rotascore.com/en/match/abou-qir-fertilizers-smouha/4wyrn4h6kp1lq86",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Abo Qair Semads",
+          "minute": 50
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.rotascore.com/en/match/abou-qir-fertilizers-smouha/4wyrn4h6kp1lq86"
     },
     "recCal20261210L94715": {
       "status": "Terminé",
@@ -23284,12 +23296,14 @@
       "statusCode": "FT"
     },
     "recCal20261210L95923": {
-      "status": "En cours",
-      "sourceUrl": "https://www.tennisnet.com/at/live/atp/einzel/2026-12-10",
-      "provider": "Tennisnet — tableau des jeux, confirmation complémentaire TNS",
-      "statusBasis": "Direct affiché, première manche au tie-break ; horaire exact du dernier point non vérifié",
+      "status": "Terminé",
+      "sourceUrl": "https://www.nextgenatpfinals.com/en/news/landaluce-blanch-cina-schwaerzler-next-gen-atp-finals-2026-thursday",
+      "provider": "ATP Next Gen Finals — compte rendu officiel",
+      "statusBasis": "Résultat final confirmé ; deux premiers tie-breaks perdus 5-7",
       "observedLive": true,
-      "checkedAt": "2026-12-10T20:30:28.000Z"
+      "checkedAt": "2026-12-10T21:38:27.000Z",
+      "score": "1-3",
+      "sets": "3-4, 3-4, 4-2, 1-4"
     },
     "recCal20261210L95498": {
       "status": "En cours",
