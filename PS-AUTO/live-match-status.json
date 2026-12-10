@@ -22707,12 +22707,14 @@
       }
     },
     "recCal20261210L95922": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "En cours",
+      "provider": "Sofascore — direct confirmé, deuxième set et points observés",
       "providerId": "230150",
-      "checkedAt": "2026-12-10T12:40:26.351Z",
-      "observedLive": false,
-      "reversed": false
+      "checkedAt": "2026-12-10T13:39:41.000Z",
+      "observedLive": true,
+      "reversed": false,
+      "statusBasis": "Début réel confirmé par jeux et points",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/pierluigi-basile-rei-sakamoto/WppdsvWje"
     },
     "recCal20261210P77097054": {
       "status": "Terminé",
@@ -22762,10 +22764,11 @@
     },
     "recCal20261210L94583": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-10T12:38:40.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "All Football — direct confirmé (mi-temps, score provisoire)",
+      "checkedAt": "2026-12-10T13:39:41.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599666",
+      "statusBasis": "Début réel confirmé par suivi de la rencontre"
     }
   }
 }
