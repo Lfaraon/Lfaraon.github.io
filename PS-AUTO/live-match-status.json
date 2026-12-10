@@ -22749,14 +22749,20 @@
       "regulationGoalsSourceUrl": "https://www.skysports.com/football/peru-vs-panama/live/7378308493113635232"
     },
     "recCal20261210L95921": {
-      "status": "En cours",
-      "provider": "Onlajny.com — début réel confirmé, points horodatés et jeux du premier set (horaire décalé, followed by)",
+      "status": "Terminé",
+      "provider": "Onlajny.com — résultat final et trois manches confirmés",
       "providerId": "230146",
-      "checkedAt": "2026-12-10T14:42:48.000Z",
+      "checkedAt": "2026-12-10T15:38:57.000Z",
       "observedLive": true,
       "reversed": false,
-      "sourceUrl": "https://m.onlajny.com/match/index/date/2026-12-10/id/558454",
-      "statusBasis": "Premier set, 0-2 en jeux, 0-30 ; point horodaté 15h41m33s, début réel confirmé. Horaire suivi après Sakamoto–Basile."
+      "sourceUrl": "https://www.onlajny.com/match/index/date/2026-12-10/id/558454",
+      "statusBasis": "Fin confirmée à 16h37m41s, score et sets dans l'ordre Kouamé–Kumstát.",
+      "score": "0-3",
+      "sets": [
+        "0-4",
+        "1-4",
+        "2-4"
+      ]
     },
     "recCal20261210L95924": {
       "status": "À venir",
@@ -22776,6 +22782,38 @@
       "score": "0-0",
       "regulationScore": "0-0",
       "statusCode": "FT"
+    },
+    "recCal20261210L94693": {
+      "status": "En cours",
+      "provider": "Soccerstats — fiche live ; Sportybet confirme la première mi-temps",
+      "sourceUrl": "https://www.soccerstats.com/en-gb/leagues/saudiarabia/professional-league/saudiarabia/matches/al-faisaly-vs-al-khaleej/40193",
+      "observedLive": true,
+      "statusBasis": "Première mi-temps observée dans le flux Sportybet (32:16 H1), fiche Soccerstats Live ; aucun score final.",
+      "checkedAt": "2026-12-10T15:38:57.000Z"
+    },
+    "recCal20261210L94698": {
+      "status": "En cours",
+      "provider": "Sportybet — flux direct première mi-temps (Asyut Petroleum–ZED)",
+      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A77533580&marketGroupsName=Main&marketId=1&odds=19.00&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
+      "observedLive": true,
+      "statusBasis": "Flux collectif avec score provisoire et chronomètre 16:46 H1 ; fiche Sofascore encore sans score, aucun score final.",
+      "checkedAt": "2026-12-10T15:38:57.000Z"
+    },
+    "recCal20261210L94369": {
+      "status": "En cours",
+      "provider": "Sportybet — flux direct première mi-temps (Petrojet–Pyramids)",
+      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A77533580&marketGroupsName=Main&marketId=1&odds=19.00&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
+      "observedLive": true,
+      "statusBasis": "Flux collectif avec score provisoire et chronomètre 17:46 H1 ; fiche FotMob encore programmée, aucun score final.",
+      "checkedAt": "2026-12-10T15:38:57.000Z"
+    },
+    "recCal20261210P74173348": {
+      "status": "En cours",
+      "provider": "Sky Sports — commentaire de match, première mi-temps commencée",
+      "sourceUrl": "https://www.skysports.com/football/kairat-almaty-vs-cs-universitatea-craiova/577966",
+      "observedLive": true,
+      "statusBasis": "Coup d'envoi et actions à la 2e minute confirmés ; aucun score final.",
+      "checkedAt": "2026-12-10T15:38:57.000Z"
     }
   }
 }
