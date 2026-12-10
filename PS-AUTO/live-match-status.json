@@ -23306,156 +23306,170 @@
       "sets": "3-4, 3-4, 4-2, 1-4"
     },
     "recCal20261210L95498": {
-      "status": "En cours",
-      "sourceUrl": "https://scorwave.com/football/match/mc-alger-vs-es-setif-2026-12-10/",
-      "provider": "Scorwave — fiche de match",
-      "statusBasis": "Direct observé 40e minute, score provisoire 0-1",
+      "status": "Terminé",
+      "sourceUrl": "https://halascore.com/en/games/mc-alger-vs-es-setif-1611423/",
+      "provider": "HalaScore — fiche finale dynamique",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-10T20:30:28.000Z"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "ES Setif",
+          "minute": 24
+        },
+        {
+          "team": "MC Alger",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://halascore.com/en/games/mc-alger-vs-es-setif-1611423/"
     },
     "recCal20261210L93139": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 77e minute, score provisoire 3-0"
     },
     "recCal20261210L93138": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 67e minute, score provisoire 2-0"
     },
     "recCal20261210L93124": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 81e minute, score provisoire 5-1"
     },
     "recCal20261210L93150": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 82e minute, score provisoire 2-3"
     },
     "recCal20261210L93085": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 79e minute, score provisoire 0-4"
     },
     "recCal20261210L93141": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 83e minute, score provisoire 2-1"
     },
     "recCal20261210L93125": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-3"
     },
     "recCal20261210L93149": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 80e minute, score provisoire 2-1"
     },
     "recCal20261210L93081": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 82e minute, score provisoire 1-0"
     },
     "recCal20261210L93148": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-2"
     },
     "recCal20261210L93082": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-3"
     },
     "recCal20261210P74173368": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 83e minute, score provisoire 1-0"
     },
     "recCal20261210P74173370": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-2"
     },
     "recCal20261210P74173374": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 84e minute, score provisoire 0-0"
     },
     "recCal20261210P74173380": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 82e minute, score provisoire 2-1"
     },
     "recCal20261210P72341462": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "All Football — fiche du match",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4562596",
+      "statusBasis": "Direct observé à la 75e minute, score provisoire 2-0"
     },
     "recCal20261210P74173382": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "SportMetric — flux collectif actualisé",
+      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
+      "statusBasis": "Direct observé à la 81e minute, score provisoire 0-1"
     },
     "recCal20261210P74173378": {
       "status": "En cours",
-      "checkedAt": "2026-12-10T20:30:28.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Début présumé selon horaire"
+      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — commentaire du match",
+      "sourceUrl": "https://www.skysports.com/football/sint-truidense-vv-vs-ajax/live/5514647619434975232",
+      "statusBasis": "Direct observé à la 82e minute, score provisoire 2-0"
     }
   }
 }
