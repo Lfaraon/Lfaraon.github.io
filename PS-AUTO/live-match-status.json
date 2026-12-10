@@ -22780,36 +22780,112 @@
       "statusCode": "FT"
     },
     "recCal20261210L94693": {
-      "status": "En cours",
-      "provider": "YSscores — fiche de match, deuxième mi-temps",
-      "sourceUrl": "https://www.ysscores.com/es/match/5970218/Al-Faisaly-FC-vs-Al-Khaleej-FC-events",
+      "status": "Terminé",
+      "provider": "All Football — résultat final FT confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599669",
       "observedLive": true,
-      "statusBasis": "Deuxième mi-temps affichée à 50:56 (2-0 provisoire), corroborée par Scores24 à 46e ; aucun résultat final.",
-      "checkedAt": "2026-12-10T16:32:19.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-10T17:39:04.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Faisaly",
+          "minute": 36
+        },
+        {
+          "team": "Al Faisaly",
+          "minute": "45+1"
+        },
+        {
+          "team": "Al Khaleej",
+          "minute": 69
+        },
+        {
+          "team": "Al Faisaly",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.soccerpunter.com/match/19778809/Al-Faisaly-vs-Al-Khaleej"
     },
     "recCal20261210L94698": {
-      "status": "En cours",
-      "provider": "YSscores — flux championnat, deuxième mi-temps",
-      "sourceUrl": "https://www.ysscores.com/en/championship/58553/Egyptian-League",
+      "status": "Terminé",
+      "provider": "All Football — résultat final FT confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614753",
       "observedLive": true,
-      "statusBasis": "Flux championnat identifie Petrol Asyut–ZED, 58:17, 0-2 provisoire. Fiche individuelle https://www.ysscores.com/en/match/5996779/Petrol-Asyut-vs-Zed-FC encore mise en cache ; aucun résultat final.",
-      "checkedAt": "2026-12-10T16:32:19.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-10T17:39:04.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "ZED",
+          "minute": 17
+        },
+        {
+          "team": "ZED",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585256"
     },
     "recCal20261210L94369": {
-      "status": "En cours",
-      "provider": "YSscores — fiche de match et flux championnat, deuxième mi-temps",
-      "sourceUrl": "https://www.ysscores.com/en/match/5996776/Suez-Petrojet-FC-vs-Pyramids-FC",
+      "status": "Terminé",
+      "provider": "All Football — résultat final FT confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614750",
       "observedLive": true,
-      "statusBasis": "Fiche indexée deuxième mi-temps 0-2, confirmée à 60:23 par le flux championnat https://www.ysscores.com/en/championship/58553/Egyptian-League ; ouverture individuelle renvoie une ancienne version ; aucun résultat final.",
-      "checkedAt": "2026-12-10T16:32:19.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-10T17:39:04.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Pyramids",
+          "minute": 6
+        },
+        {
+          "team": "Pyramids",
+          "minute": "45+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585256"
     },
     "recCal20261210P74173348": {
-      "status": "En cours",
-      "provider": "Sky Sports — commentaire de match, mi-temps confirmée",
+      "status": "Terminé",
+      "provider": "Sky Sports — fin du temps réglementaire confirmée",
       "sourceUrl": "https://www.skysports.com/football/kairat-almaty-vs-cs-universitatea-craiova/577966",
       "observedLive": true,
-      "statusBasis": "Commentaire à 45+2 : fin de la première mi-temps, 0-2 provisoire ; aucun résultat final.",
-      "checkedAt": "2026-12-10T16:32:19.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-10T17:39:04.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CS Universitatea Craiova",
+          "minute": 6
+        },
+        {
+          "team": "CS Universitatea Craiova",
+          "minute": 12
+        },
+        {
+          "team": "CS Universitatea Craiova",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/kairat-almaty-vs-cs-universitatea-craiova/577966"
+    },
+    "recCal20261210L94584": {
+      "status": "En cours",
+      "checkedAt": "2026-12-10T17:39:04.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 18h30 (heure suisse) ; début réel non confirmé"
     }
   }
 }
