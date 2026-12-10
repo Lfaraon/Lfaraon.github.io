@@ -22761,14 +22761,16 @@
       "sets": "0-4, 1-4, 2-4"
     },
     "recCal20261210L95924": {
-      "status": "En cours",
-      "provider": "AS — suivi point par point actualisé à 22h35 CET",
+      "status": "Terminé",
+      "provider": "AS — compte rendu final, El País concordant",
       "providerId": "230149",
-      "checkedAt": "2026-12-10T21:38:27.000Z",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
       "reversed": false,
-      "sourceUrl": "https://as.com/tenis/mas_tenis/landaluce-blanch-en-directo-nextgen-atp-finals-en-vivo-hoy-f202612-d/",
-      "statusBasis": "Direct observé : 4-1, 4-2, 1-2 au troisième set ; score provisoire"
+      "sourceUrl": "https://as.com/tenis/mas_tenis/landaluce-tercer-semifinalista-espanol-en-la-historia-del-torneo-f202612-n/",
+      "statusBasis": "Résultat final confirmé ; troisième tie-break 7-4",
+      "score": "3-0",
+      "sets": "4-1, 4-2, 4-3"
     },
     "recCal20261210L94583": {
       "status": "Terminé",
@@ -23328,148 +23330,473 @@
       "regulationGoalsSourceUrl": "https://halascore.com/en/games/mc-alger-vs-es-setif-1611423/"
     },
     "recCal20261210L93139": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 77e minute, score provisoire 3-0"
+      "provider": "The Guardian — compte rendu final",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AC Milan",
+          "minute": 12
+        },
+        {
+          "team": "AC Milan",
+          "minute": 34
+        },
+        {
+          "team": "AC Milan",
+          "minute": 38
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93138": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 67e minute, score provisoire 2-0"
+      "provider": "The Guardian — résultat final",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bayer Leverkusen",
+          "minute": 18
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "minute": 55
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "minute": 86
+        },
+        {
+          "team": "Bayer Leverkusen",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93124": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 81e minute, score provisoire 5-1"
+      "provider": "Tableau détaillé des résultats Europa League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "6-1",
+      "regulationScore": "6-1",
+      "statusCode": "FT"
     },
     "recCal20261210L93150": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 82e minute, score provisoire 2-3"
+      "provider": "The Guardian — compte rendu final",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bournemouth",
+          "minute": 7
+        },
+        {
+          "team": "Viktoria Plzen",
+          "minute": 17
+        },
+        {
+          "team": "Bournemouth",
+          "minute": 40
+        },
+        {
+          "team": "Viktoria Plzen",
+          "minute": 46
+        },
+        {
+          "team": "Viktoria Plzen",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93085": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 79e minute, score provisoire 0-4"
+      "provider": "Tableau détaillé des résultats Conference League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Nordsjaelland",
+          "minute": 34
+        },
+        {
+          "team": "Nordsjaelland",
+          "minute": "45+4"
+        },
+        {
+          "team": "Nordsjaelland",
+          "minute": 68
+        },
+        {
+          "team": "Nordsjaelland",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210L93141": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 83e minute, score provisoire 2-1"
+      "provider": "Tableau détaillé des résultats Europa League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lech Poznan",
+          "minute": 5
+        },
+        {
+          "team": "Ferencvaros",
+          "minute": 37
+        },
+        {
+          "team": "Lech Poznan",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93125": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-3"
+      "provider": "Tableau détaillé des résultats Europa League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Levski Sofia",
+          "minute": 7
+        },
+        {
+          "team": "Lillestrom",
+          "minute": 21
+        },
+        {
+          "team": "Levski Sofia",
+          "minute": 49
+        },
+        {
+          "team": "Lillestrom",
+          "minute": 71
+        },
+        {
+          "team": "Lillestrom",
+          "minute": 86
+        },
+        {
+          "team": "Levski Sofia",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93149": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 80e minute, score provisoire 2-1"
+      "provider": "Tableau détaillé des résultats Europa League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Union Saint-Gilloise",
+          "minute": 22
+        },
+        {
+          "team": "Lyon",
+          "minute": 33
+        },
+        {
+          "team": "Lyon",
+          "minute": 62
+        },
+        {
+          "team": "Union Saint-Gilloise",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93081": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 82e minute, score provisoire 1-0"
+      "provider": "Tableau détaillé des résultats Europa League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RB Salzbourg",
+          "minute": 43
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93148": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-2"
+      "provider": "The Guardian — résultat final",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Torreense",
+          "minute": 43
+        },
+        {
+          "team": "Torreense",
+          "minute": 67
+        },
+        {
+          "team": "Real Sociedad",
+          "minute": 73
+        },
+        {
+          "team": "Real Sociedad",
+          "minute": 75
+        },
+        {
+          "team": "Real Sociedad",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Europa_League_league_phase#Matchday_6"
     },
     "recCal20261210L93082": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-3"
+      "provider": "Tableau détaillé des résultats Conference League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Thoune",
+          "minute": 21
+        },
+        {
+          "team": "Thoune",
+          "minute": 30
+        },
+        {
+          "team": "La Gantoise",
+          "minute": 34
+        },
+        {
+          "team": "La Gantoise",
+          "minute": 36
+        },
+        {
+          "team": "La Gantoise",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173368": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 83e minute, score provisoire 1-0"
+      "provider": "All Football — fiche FT",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4630700",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AGF Aarhus",
+          "minute": 71
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173370": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 81e minute, score provisoire 2-2"
+      "provider": "Tableau détaillé des résultats Conference League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Brighton & Hove Albion",
+          "minute": 6
+        },
+        {
+          "team": "Brighton & Hove Albion",
+          "minute": 54
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 73
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173374": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 84e minute, score provisoire 0-0"
+      "provider": "Tableau détaillé des résultats Conference League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Heart of Midlothian FC",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173380": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 82e minute, score provisoire 2-1"
+      "provider": "Tableau détaillé des résultats Conference League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "KF Egnatia Rrogozhine",
+          "minute": 24
+        },
+        {
+          "team": "KF Egnatia Rrogozhine",
+          "minute": 59
+        },
+        {
+          "team": "FK Kauno Zalgiris",
+          "minute": 66
+        },
+        {
+          "team": "KF Egnatia Rrogozhine",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P72341462": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche du match",
+      "provider": "All Football — fiche FT",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4562596",
-      "statusBasis": "Direct observé à la 75e minute, score provisoire 2-0"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leicester City",
+          "minute": 50
+        },
+        {
+          "team": "Leicester City",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scorwave.com/football/match/leicester-city-vs-sheffield-wednesday-2026-12-10/"
     },
     "recCal20261210P74173382": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "SportMetric — flux collectif actualisé",
-      "sourceUrl": "https://sportmetric.ro/en/meciuri/2026-12-10",
-      "statusBasis": "Direct observé à la 81e minute, score provisoire 0-1"
+      "provider": "Tableau détaillé des résultats Conference League",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Pafos FC",
+          "minute": 21
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261210P74173378": {
-      "status": "En cours",
-      "checkedAt": "2026-12-10T21:42:00.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-10T22:32:21.000Z",
       "observedLive": true,
-      "provider": "Sky Sports — commentaire du match",
-      "sourceUrl": "https://www.skysports.com/football/sint-truidense-vv-vs-ajax/live/5514647619434975232",
-      "statusBasis": "Direct observé à la 82e minute, score provisoire 2-0"
+      "provider": "Tableau détaillé des résultats Conference League — FT concordant avec suivi du match",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "St. Truidense VV",
+          "minute": 52
+        },
+        {
+          "team": "St. Truidense VV",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     }
   }
 }
