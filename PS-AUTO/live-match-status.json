@@ -24516,43 +24516,43 @@
     },
     "recCal20261211P72514042": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T17:38:18.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "FotMob — suivi du match",
+      "statusBasis": "Mi-temps, 0-0 provisoire et statistiques",
+      "sourceUrl": "https://www.fotmob.com/matches/1-fc-nurnberg-vs-magdeburg/27m85p",
+      "observedLive": true
     },
     "recCal20261211P72514040": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T17:38:18.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "Eurosport — suivi du match",
+      "statusBasis": "33e minute, 0-1 provisoire et but à la 22e",
+      "sourceUrl": "https://www.eurosport.de/fussball/2.-bundesliga/2026-2027/dsc-arminia-bielefeld-1-fc-kaiserslautern_mtc21894056/live-commentary.shtml",
+      "observedLive": true
     },
     "recCal20261211L93982": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T17:38:18.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "Rotascore — suivi du match",
+      "statusBasis": "Début réel confirmé par tirs et commentaires (flux retardé)",
+      "sourceUrl": "https://www.rotascore.com/en/match/corum-amedspor/y39mp1h6gwgzmoj",
+      "observedLive": true
     },
     "recCal20261211L94700": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T17:38:18.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "All Football — suivi du match",
+      "statusBasis": "66e minute, 0-1 provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4559407",
+      "observedLive": true
     },
     "recCal20261211L94743": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T17:38:18.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "All Football — suivi du match",
+      "statusBasis": "40e minute, 0-1 provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4599670",
+      "observedLive": true
     },
     "recCal20261211L95561": {
       "status": "En cours",
@@ -24564,11 +24564,35 @@
     },
     "recCal20261211L95562": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T17:38:18.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "SportyTV — suivi du match",
+      "statusBasis": "Mi-temps, 2-0 provisoire et statistiques",
+      "sourceUrl": "https://sporty.com/football/ligue-1/match/usm-alger-vs-mc-oran/sr%3Amatch%3A77467614",
+      "observedLive": true
+    },
+    "recCal20261211P72680358": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "All Football — suivi du match",
+      "statusBasis": "33e minute, 0-0 provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4580657",
+      "observedLive": true
+    },
+    "recCal20261211L93227": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "All Football — suivi du match",
+      "statusBasis": "30e minute, 0-0 provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4567917",
+      "observedLive": true
+    },
+    "recCal20261211L93732": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T18:35:00.000Z",
+      "provider": "All Football — suivi du match",
+      "statusBasis": "2e minute, 0-0 provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4567119",
+      "observedLive": true
     }
   }
 }
