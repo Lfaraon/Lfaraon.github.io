@@ -25547,19 +25547,63 @@
     },
     "recCal20261211P72531054": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Diário de Viseu — compte rendu final",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T22:34:49.000Z",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié, flux antérieur à la fin"
+      "sourceUrl": "https://www.diarioviseu.pt/2026/12/11/academico-de-viseu-empata-em-casa-com-o-arouca/",
+      "checkedAt": "2026-12-11T23:33:03.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Arouca",
+          "minute": 20
+        },
+        {
+          "team": "Academico de Viseu FC",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.diarioviseu.pt/2026/12/11/academico-de-viseu-empata-em-casa-com-o-arouca/"
     },
     "recCal20261211L95978": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Paris FC — compte rendu officiel",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T22:34:49.000Z",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié, flux antérieur à la fin"
+      "sourceUrl": "https://parisfc.fr/pro-feminin/nos-parisiennes-signent-un-grand-succes-face-aux-marseillaises-5-1/",
+      "checkedAt": "2026-12-11T23:33:03.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paris FC F",
+          "minute": 6
+        },
+        {
+          "team": "Paris FC F",
+          "minute": 31
+        },
+        {
+          "team": "Marseille F",
+          "minute": 35
+        },
+        {
+          "team": "Paris FC F",
+          "minute": 50
+        },
+        {
+          "team": "Paris FC F",
+          "minute": 57
+        },
+        {
+          "team": "Paris FC F",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofoot.com/breves/premiere-ligue-le-paris-fc-bat-lolympique-de-marseille"
     }
   }
 }
