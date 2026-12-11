@@ -24515,60 +24515,153 @@
       "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-kholood-al-hilal_mtc21923622/live.shtml"
     },
     "recCal20261211P72514042": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Mi-temps, 0-0 provisoire et statistiques",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/1-fc-nurnberg-vs-magdeburg/27m85p",
-      "observedLive": true
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "1. FC Magdeburg",
+          "minute": 88
+        },
+        {
+          "team": "1 FC Nuremberg",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/1-fc-nurnberg-vs-magdeburg/27m85p"
     },
     "recCal20261211P72514040": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "Eurosport — suivi du match",
-      "statusBasis": "33e minute, 0-1 provisoire et but à la 22e",
-      "sourceUrl": "https://www.eurosport.de/fussball/2.-bundesliga/2026-2027/dsc-arminia-bielefeld-1-fc-kaiserslautern_mtc21894056/live-commentary.shtml",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/kaiserslautern-vs-arminia-bielefeld/2rag2d",
+      "observedLive": true,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "1 FC Kaiserslautern",
+          "minute": 21
+        },
+        {
+          "team": "Arminia Bielefeld",
+          "minute": 46
+        },
+        {
+          "team": "Arminia Bielefeld",
+          "minute": 61
+        },
+        {
+          "team": "1 FC Kaiserslautern",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/kaiserslautern-vs-arminia-bielefeld/2rag2d"
     },
     "recCal20261211L93982": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "Rotascore — suivi du match",
-      "statusBasis": "Début réel confirmé par tirs et commentaires (flux retardé)",
-      "sourceUrl": "https://www.rotascore.com/en/match/corum-amedspor/y39mp1h6gwgzmoj",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Haber.com / Referans Gazetesi — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.referansgazetesi.com.tr/corum-fk-0-amedspor-4-mac-ozeti",
+      "observedLive": true,
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Amed Sportif Faaliyetler",
+          "minute": 18
+        },
+        {
+          "team": "Amed Sportif Faaliyetler",
+          "minute": 39
+        },
+        {
+          "team": "Amed Sportif Faaliyetler",
+          "minute": 51
+        },
+        {
+          "team": "Amed Sportif Faaliyetler",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.referansgazetesi.com.tr/corum-fk-0-amedspor-4-mac-ozeti"
     },
     "recCal20261211L94700": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "All Football — suivi du match",
-      "statusBasis": "66e minute, 0-1 provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4559407",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Tylko Śląsk — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://tylkoslask.pl/wisla-plock-rakow-czestochowa-wynik-11-12-2026/",
+      "observedLive": true,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rakow",
+          "minute": 64
+        },
+        {
+          "team": "Rakow",
+          "minute": 75
+        },
+        {
+          "team": "Wisla Plock",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://tylkoslask.pl/wisla-plock-rakow-czestochowa-wynik-11-12-2026/"
     },
     "recCal20261211L94743": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "All Football — suivi du match",
-      "statusBasis": "40e minute, 0-1 provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4599670",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/al-ahli-vs-al-ittihad/10qdlj",
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ahli SC",
+          "minute": 10
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/al-ahli-vs-al-ittihad/10qdlj"
     },
     "recCal20261211L95561": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T17:38:18.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Welt — compte rendu — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.welt.de/article6b1c4eeb8324fcf23b740f41",
+      "observedLive": false,
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT"
     },
     "recCal20261211L95562": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "SportyTV — suivi du match",
-      "statusBasis": "Mi-temps, 2-0 provisoire et statistiques",
-      "sourceUrl": "https://sporty.com/football/ligue-1/match/usm-alger-vs-mc-oran/sr%3Amatch%3A77467614",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Seuil de 120 minutes dépassé ; fin présumée, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     },
     "recCal20261211P72680358": {
       "status": "En cours",
@@ -24593,6 +24686,198 @@
       "statusBasis": "2e minute, 0-0 provisoire",
       "sourceUrl": "https://m.dongqiudi.com/de/live/4567119",
       "observedLive": true
+    },
+    "recCal20261211L93778": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L93777": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L93776": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L93779": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L93775": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L93807": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044890": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044894": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044892": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044896": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044898": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044900": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044902": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044904": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044906": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72044908": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72477670": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L95215": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L92782": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L94888": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L92781": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L94723": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L94725": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L94701": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T19:35:45.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     }
   }
 }
