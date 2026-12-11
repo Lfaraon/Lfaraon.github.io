@@ -24339,11 +24339,30 @@
       "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League_league_phase#Matchday_5"
     },
     "recCal20261211L95318": {
-      "status": "En cours",
-      "provider": "Excélsior — direct détaillé, 64e minute, début réel confirmé",
-      "checkedAt": "2026-12-11T03:40:01.000Z",
+      "status": "Terminé",
+      "provider": "RÉCORD — résultat final et chronologie confirmés",
+      "checkedAt": "2026-12-11T04:38:28.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.excelsior.com.mx/deportes/cruz-azul-vs-chivas-vivo-sigue-gran-final-apertura-2026-desde-estadio-banorte"
+      "sourceUrl": "https://www.record.com.mx/futbol/partido/cruz-azul-chivas-rayadas-12377113/cobertura-en-vivo",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "Guadalajara Chivas",
+          "minute": 11
+        },
+        {
+          "team": "Cruz Azul",
+          "minute": 55
+        },
+        {
+          "team": "Cruz Azul",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.record.com.mx/futbol/partido/cruz-azul-chivas-rayadas-12377113/cobertura-en-vivo"
     }
   }
 }
