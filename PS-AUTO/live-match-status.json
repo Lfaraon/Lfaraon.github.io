@@ -24756,11 +24756,11 @@
     },
     "recCal20261211L93807": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:32:00.000Z",
+      "provider": "Suivi communautaire détaillé — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yiju3m/match_thread_hamburg_sv_vs_schalke_04_bundesliga/",
+      "observedLive": true
     },
     "recCal20261211P72044890": {
       "status": "En cours",
@@ -24844,11 +24844,11 @@
     },
     "recCal20261211P72477670": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:32:00.000Z",
+      "provider": "GoalSignal — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://goalsignal.com/ie/matches/almeria-vs-albacete?game=00a8b7ed-aa7c-4fae-917b-8e4c975050df",
+      "observedLive": true
     },
     "recCal20261211L95215": {
       "status": "En cours",
@@ -24892,19 +24892,19 @@
     },
     "recCal20261211L94725": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:32:00.000Z",
+      "provider": "Nau.ch — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www.nau.ch/sport/matchcenter/challenge-league-stade-lausanne-ouchy-gegen-fc-aarau-ab-2015-live-67214595",
+      "observedLive": true
     },
     "recCal20261211L94701": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:32:00.000Z",
+      "provider": "Worldfootball — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co35/ekstraklasa/ma12137605/legia-warszawa_pogon-szczecin/live-commentary/",
+      "observedLive": true
     },
     "recCal20261211L93768": {
       "status": "En cours",
@@ -24923,10 +24923,11 @@
     },
     "recCal20261211L93725": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T20:30:26.000Z"
+      "provider": "Suivi communautaire détaillé — activité de jeu observée",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yik6y6/match_thread_udinese_vs_frosinone_serie_a/",
+      "checkedAt": "2026-12-11T20:32:00.000Z",
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20261211L93712": {
       "status": "En cours",
