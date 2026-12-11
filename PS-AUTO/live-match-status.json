@@ -24383,27 +24383,37 @@
       "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/adelaide-united-macarthur-fc-a-league-2026-27-matchday-8"
     },
     "recCal20261211L92307": {
-      "status": "En cours",
-      "provider": "FotMob — actions détaillées ; r/Aleague 87e",
-      "checkedAt": "2026-12-11T12:35:03.000Z",
+      "status": "Terminé",
+      "provider": "FotMob — Full time, chronologie confirmée",
+      "checkedAt": "2026-12-11T13:30:06.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/perth-glory-vs-melbourne-city-fc/aa0xuz6",
-      "statusBasis": "But à la 60e confirmé, suivi à la 87e ; score provisoire 0-1"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Melbourne City FC",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/perth-glory-vs-melbourne-city-fc/aa0xuz6"
     },
     "recCal20261211L94742": {
       "status": "En cours",
-      "provider": "All Football — direct 43e, actualisé 12:23 UTC",
-      "checkedAt": "2026-12-11T12:35:03.000Z",
+      "provider": "All Football — direct 83e, actualisé 13:23 UTC",
+      "checkedAt": "2026-12-11T13:30:06.000Z",
       "observedLive": true,
       "sourceUrl": "https://m.dongqiudi.com/en/live/al-qadisiya-vs-al-fateh/50002900-50006354",
       "statusBasis": "Début réel confirmé, score provisoire 1-1"
     },
     "recCal20261211L94762": {
       "status": "En cours",
-      "provider": "All Football — fiche compositions et score direct 29e",
-      "sourceUrl": "https://m.dongqiudi.com/en/lineups/54482027",
-      "statusBasis": "Début réel confirmé, score provisoire 1-0",
-      "checkedAt": "2026-12-11T12:35:03.000Z",
+      "provider": "All Football — direct 67e",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557017",
+      "statusBasis": "Début réel confirmé, score provisoire 3-1",
+      "checkedAt": "2026-12-11T13:30:06.000Z",
       "observedLive": true
     }
   }
