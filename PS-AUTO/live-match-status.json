@@ -6023,12 +6023,33 @@
     },
     "recCal20261123L88342": {
       "status": "Terminé",
-      "provider": "YS Scores — fiche du match terminée avec score final et buteurs",
-      "checkedAt": "2026-11-23T16:43:26.136Z",
+      "provider": "YSscores — résultat final confirmé",
+      "checkedAt": "2026-12-11T02:33:34.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.ysscores.com/fr/match/6050096/Neftchi-Fergana-vs-Al-Hilal-SFC-statics",
-      "statusBasis": "YS Scores, 23.11.2026: Terminé 2-2 ; Watkins 21e, Martinelli 28e, Ismoilov 50e, Akçiçek csc 71e. La mi-temps 0-2 était provisoire.",
-      "score": "2-2"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Hilal",
+          "minute": "21"
+        },
+        {
+          "team": "Al Hilal",
+          "minute": "28"
+        },
+        {
+          "team": "Neftchi Fargona",
+          "minute": "50"
+        },
+        {
+          "team": "Neftchi Fargona",
+          "minute": "71"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ysscores.com/fr/match/6050096/Neftchi-Fergana-vs-Al-Hilal-SFC-statics"
     },
     "recCal20261123L92346": {
       "status": "Terminé",
@@ -6463,13 +6484,43 @@
     },
     "recCal20261124P74166028": {
       "status": "Terminé",
-      "provider": "UEFA — résultat vérifié",
+      "provider": "PSV — site officiel — résultat final confirmé",
       "providerId": "1635715",
-      "checkedAt": "2026-11-24T22:35:03.000Z",
+      "checkedAt": "2026-12-11T02:33:34.000Z",
       "observedLive": false,
       "reversed": false,
-      "sourceUrl": "https://www.uefa.com/uefachampionsleague/match/2049625--real-madrid-vs-psv/",
-      "score": "5-1"
+      "sourceUrl": "https://www.psv.nl/en/match-center/wedstrijd/real-madrid-psv-24-11-2026?toplevel=timeline",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "PSV Eindhoven",
+          "minute": "32"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "50"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "60"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "64"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "84"
+        },
+        {
+          "team": "Real Madrid",
+          "minute": "87"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.psv.nl/en/match-center/wedstrijd/real-madrid-psv-24-11-2026?toplevel=timeline"
     },
     "recCal20261123P66887190": {
       "status": "Terminé",
@@ -6642,9 +6693,23 @@
       "provider": "FotMob — résultat final confirmé",
       "sourceUrl": "https://www.fotmob.com/matches/orlando-pirates-vs-lamontville-golden-arrows/2rzmmgs",
       "observedLive": true,
-      "checkedAt": "2026-11-24T20:35:14.000Z",
+      "checkedAt": "2026-12-11T02:33:34.000Z",
       "reversed": false,
-      "score": "2-0"
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "Orlando Pirates FC",
+          "minute": "90"
+        },
+        {
+          "team": "Orlando Pirates FC",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/orlando-pirates-vs-lamontville-golden-arrows/2rzmmgs"
     },
     "recCal20261124L92543": {
       "status": "Terminé",
@@ -7018,8 +7083,34 @@
       "provider": "Sky Sports — résultat final confirmé",
       "sourceUrl": "https://www.skysports.com/football/rangers-vs-aberdeen/report/578619",
       "observedLive": false,
-      "checkedAt": "2026-11-24T23:35:02.000Z",
-      "score": "3-2"
+      "checkedAt": "2026-12-11T02:33:34.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "Aberdeen",
+          "minute": "31"
+        },
+        {
+          "team": "Glasgow Rangers",
+          "minute": "46"
+        },
+        {
+          "team": "Glasgow Rangers",
+          "minute": "47"
+        },
+        {
+          "team": "Glasgow Rangers",
+          "minute": "56"
+        },
+        {
+          "team": "Aberdeen",
+          "minute": "58"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/rangers-vs-aberdeen/report/578619"
     },
     "recCal20261124P74166024": {
       "status": "Terminé",
@@ -7088,11 +7179,29 @@
     },
     "recCal20261125L91348": {
       "status": "Terminé",
-      "provider": "FotMob — résultat final confirmé (Full time)",
-      "checkedAt": "2026-11-25T12:39:06.000Z",
+      "provider": "J.League — site officiel — résultat final confirmé",
+      "checkedAt": "2026-12-11T02:33:34.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.fotmob.com/matches/kashima-antlers-vs-jeonbuk-hyundai-motors-fc/l19kkc",
-      "score": "3-0"
+      "sourceUrl": "https://www.jleague.jp/en/match/acle/2026/112528/lineup/",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "Kashima Antlers",
+          "minute": "17"
+        },
+        {
+          "team": "Kashima Antlers",
+          "minute": "60"
+        },
+        {
+          "team": "Kashima Antlers",
+          "minute": "73"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/acle/2026/112528/lineup/"
     },
     "recCal20261125L91958": {
       "status": "Terminé",
@@ -7370,11 +7479,33 @@
     },
     "recCal20261125P74166048": {
       "status": "Terminé",
-      "provider": "The Guardian — résultats définitifs — score final confirmé",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/nov/25/club-brugge-v-liverpool-lille-v-bayern-munich-and-more-champions-league-clockwatch-live",
+      "provider": "The Guardian — fiche détaillée — résultat final confirmé",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/nov/25/sporting-v-manchester-united-champions-league-live",
       "observedLive": false,
-      "checkedAt": "2026-11-25T22:39:50.000Z",
-      "score": "2-2"
+      "checkedAt": "2026-12-11T02:33:34.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationGoals": [
+        {
+          "team": "Sporting CP",
+          "minute": "33"
+        },
+        {
+          "team": "Manchester United",
+          "minute": "48"
+        },
+        {
+          "team": "Manchester United",
+          "minute": "50"
+        },
+        {
+          "team": "Sporting CP",
+          "minute": "80"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/nov/25/sporting-v-manchester-united-champions-league-live"
     },
     "recCal20261125P74166036": {
       "status": "Terminé",
