@@ -25217,7 +25217,34 @@
       "observedLive": false,
       "score": "3-3",
       "regulationScore": "3-3",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Albacete Balompie",
+          "minute": 6
+        },
+        {
+          "team": "UD Almeria",
+          "minute": 20
+        },
+        {
+          "team": "UD Almeria",
+          "minute": "45+3"
+        },
+        {
+          "team": "Albacete Balompie",
+          "minute": 62
+        },
+        {
+          "team": "UD Almeria",
+          "minute": 64
+        },
+        {
+          "team": "Albacete Balompie",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mundodeportivo.com/futbol/liga-segunda-division/20261211/1004260053/almeria-albacete-directo-laliga-hypermotion-segunda-division-futbol.html"
     },
     "recCal20261211L95215": {
       "status": "Terminé",
