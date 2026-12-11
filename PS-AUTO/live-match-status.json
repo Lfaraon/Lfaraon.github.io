@@ -24481,6 +24481,14 @@
       "checkedAt": "2026-12-11T14:36:00.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé : premier set 3-3, tie-break 2-4 ; score provisoire."
+    },
+    "recCal20261211L94744": {
+      "status": "En cours",
+      "provider": "Alsaudinews — début réel confirmé (statistiques de jeu)",
+      "sourceUrl": "https://alsaudinews.com/en/match/13180",
+      "checkedAt": "2026-12-11T15:38:04.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : fiche à 34e minute, 0-0 provisoire ; possible retard du flux."
     }
   }
 }
