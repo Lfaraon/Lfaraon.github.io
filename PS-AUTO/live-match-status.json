@@ -3050,12 +3050,25 @@
     },
     "recCal20261121P71945410": {
       "status": "Terminé",
-      "provider": "Quotidiano Sportivo — compte rendu FT publié 21.11.2026 à 17:09",
+      "provider": "Quotidiano Sportivo — compte rendu final",
       "observedLive": true,
       "sourceUrl": "https://sport.quotidiano.net/calcio/como/como-cagliari-2-0-le-incornate-di-ramon-e-da-cunha-stendono-i-rossoblu-cfc9587e",
-      "checkedAt": "2026-11-21T16:40:43.313Z",
-      "statusBasis": "Quotidiano Sportivo — compte rendu FT publié 21.11.2026 à 17:09 confirme résultat final du 21.11.2026 : 2-0 domicile–extérieur",
-      "score": "2-0"
+      "checkedAt": "2026-12-11T00:31:55.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "statusCode": "FT",
+      "regulationScore": "2-0",
+      "regulationGoals": [
+        {
+          "team": "Como 1907",
+          "minute": 24
+        },
+        {
+          "team": "Como 1907",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.quotidiano.net/calcio/como/como-cagliari-2-0-le-incornate-di-ramon-e-da-cunha-stendono-i-rossoblu-cfc9587e"
     },
     "recCal20261121P73093088": {
       "status": "Terminé",
@@ -3068,12 +3081,29 @@
     },
     "recCal20261121P71945414": {
       "status": "Terminé",
-      "provider": "Italpress — rapport de fin 21.11.2026",
+      "provider": "Italpress — compte rendu final",
       "observedLive": true,
       "sourceUrl": "https://www.italpress.com/lazio-lecce-3-0-voti-tabellino-gol-cronaca-serie-a/",
-      "checkedAt": "2026-11-21T16:40:43.313Z",
-      "statusBasis": "Italpress — rapport de fin 21.11.2026 confirme résultat final du 21.11.2026 : 3-0 domicile–extérieur",
-      "score": "3-0"
+      "checkedAt": "2026-12-11T00:31:55.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "statusCode": "FT",
+      "regulationScore": "3-0",
+      "regulationGoals": [
+        {
+          "team": "Lazio Rome",
+          "minute": 25
+        },
+        {
+          "team": "Lazio Rome",
+          "minute": 68
+        },
+        {
+          "team": "Lazio Rome",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.italpress.com/lazio-lecce-3-0-voti-tabellino-gol-cronaca-serie-a/"
     },
     "recCal20261121L89777": {
       "status": "Terminé",
@@ -3545,12 +3575,25 @@
     },
     "recCal20261121P72340038": {
       "status": "Terminé",
-      "checkedAt": "2026-11-21T17:36:13.600Z",
-      "provider": "Football Web Pages — FT, classement des résultats 21.11.2026",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results/november",
+      "checkedAt": "2026-12-11T00:31:55.000Z",
+      "provider": "Sky Sports — fiche FT",
+      "sourceUrl": "https://www.skysports.com/football/middlesbrough-vs-bristol-city/report/9166629392433557232",
       "observedLive": false,
-      "statusBasis": "Score définitif établi par résultat FT de la rencontre précise le 21 novembre 2026",
-      "score": "2-0"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "statusCode": "FT",
+      "regulationScore": "2-0",
+      "regulationGoals": [
+        {
+          "team": "Middlesbrough FC",
+          "minute": 40
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/middlesbrough-vs-bristol-city/report/9166629392433557232"
     },
     "recCal20261121P72342398": {
       "status": "Terminé",
@@ -4003,12 +4046,25 @@
     },
     "recCal20261121P72477608": {
       "status": "Terminé",
-      "provider": "Escore — ended 21.11.2026",
-      "statusBasis": "Résultat final établi sur fiche du match du 21.11.2026, non déduit de l'horaire",
+      "provider": "Escore — fiche ended",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-11-21T20:33:30.000Z",
+      "checkedAt": "2026-12-11T00:31:55.000Z",
       "sourceUrl": "https://escore.com/en/en/game/cd-castellon-club-deportivo-eldense/569756/summary",
-      "score": "2-0"
+      "score": "2-0",
+      "statusCode": "FT",
+      "regulationScore": "2-0",
+      "regulationGoals": [
+        {
+          "team": "CD Castellon",
+          "minute": 39
+        },
+        {
+          "team": "CD Castellon",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://escore.com/en/en/game/cd-castellon-club-deportivo-eldense/569756/summary"
     },
     "recCal20261121L90775": {
       "status": "Terminé",
@@ -4021,12 +4077,33 @@
     },
     "recCal20261121P72221408": {
       "status": "Terminé",
-      "provider": "The Guardian — fin du match, 2-2",
-      "statusBasis": "Score final confirmé sur fiche du match; domicile-extérieur",
+      "provider": "The Guardian — compte rendu FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-11-21T19:38:00.000Z",
+      "checkedAt": "2026-12-11T00:31:55.000Z",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/nov/21/newcastle-united-v-arsenal-premier-league-live",
-      "score": "2-2"
+      "score": "2-2",
+      "statusCode": "FT",
+      "regulationScore": "2-2",
+      "regulationGoals": [
+        {
+          "team": "Arsenal FC",
+          "minute": 33
+        },
+        {
+          "team": "Newcastle United",
+          "minute": 49
+        },
+        {
+          "team": "Newcastle United",
+          "minute": 62
+        },
+        {
+          "team": "Arsenal FC",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/nov/21/newcastle-united-v-arsenal-premier-league-live"
     },
     "recCal20261121L87710": {
       "status": "Terminé",
@@ -4039,12 +4116,16 @@
     },
     "recCal20261121P72513324": {
       "status": "Terminé",
-      "provider": "Welt — compte rendu final 0-0",
-      "statusBasis": "Score final confirmé dans compte rendu après match",
+      "provider": "DFB — fiche officielle",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-11-21T19:46:00.000Z",
-      "sourceUrl": "https://www.welt.de/article6b01f12639a3e8110f0e5c3a",
-      "score": "0-0"
+      "checkedAt": "2026-12-11T00:31:55.000Z",
+      "sourceUrl": "https://datencenter.dfb.de/datencenter/bundesliga/2026-2027/10/fc-schalke-04-vfb-stuttgart-2419443",
+      "score": "0-0",
+      "statusCode": "FT",
+      "regulationScore": "0-0",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://datencenter.dfb.de/datencenter/bundesliga/2026-2027/10/fc-schalke-04-vfb-stuttgart-2419443"
     },
     "recCal20261121P72478724": {
       "status": "Terminé",
@@ -4327,12 +4408,29 @@
     },
     "recCal20261121P72478722": {
       "status": "Terminé",
-      "checkedAt": "2026-11-21T22:37:19.165Z",
+      "checkedAt": "2026-12-11T00:31:55.000Z",
       "provider": "UOL Esporte — compte rendu final",
       "observedLive": false,
       "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/21/real-madrid-x-celta-de-vigo.ghtm",
-      "statusBasis": "Score final confirmé sur fiche du match ou compte rendu après-match, pas déduit de l'horaire",
-      "score": "2-1"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "statusCode": "FT",
+      "regulationScore": "2-1",
+      "regulationGoals": [
+        {
+          "team": "RC Celta de Vigo",
+          "minute": 5
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 66
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/21/real-madrid-x-celta-de-vigo.ghtm"
     },
     "recCal20261121P72041264": {
       "status": "Terminé",
