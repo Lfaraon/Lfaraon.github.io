@@ -24708,51 +24708,179 @@
     },
     "recCal20261211L93732": {
       "status": "Terminé",
-      "checkedAt": "2026-12-11T20:30:26.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/austria-lustenau-vs-hartberg/3bjfeb",
+      "observedLive": false,
+      "score": "0-5",
+      "regulationScore": "0-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hartberg",
+          "minute": 9
+        },
+        {
+          "team": "Hartberg",
+          "minute": 33
+        },
+        {
+          "team": "Hartberg",
+          "minute": 44
+        },
+        {
+          "team": "Hartberg",
+          "minute": 53
+        },
+        {
+          "team": "Hartberg",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/austria-lustenau-vs-hartberg/3bjfeb"
     },
     "recCal20261211L93778": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 1-0 provisoire, 21e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/rodez-vs-boulogne/kgocd",
-      "observedLive": true
+      "observedLive": true,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Boulogne",
+          "minute": 7
+        },
+        {
+          "team": "Boulogne",
+          "minute": 28
+        },
+        {
+          "team": "Rodez",
+          "minute": 32
+        },
+        {
+          "team": "Rodez",
+          "minute": 55
+        },
+        {
+          "team": "Boulogne",
+          "minute": 61
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/rodez-vs-boulogne/kgocd"
     },
     "recCal20261211L93777": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 33e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/guingamp-vs-dijon/366818",
-      "observedLive": true
+      "observedLive": true,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Dijon",
+          "minute": 69
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/guingamp-vs-dijon/366818"
     },
     "recCal20261211L93776": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:30:26.000Z",
-      "provider": "MatchesNow — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://matchesnow.co.uk/leagues/ligue-2/2026/laval-dunkerque",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/laval-vs-dunkerque/p2pwvb",
+      "observedLive": true,
+      "score": "2-4",
+      "regulationScore": "2-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Laval",
+          "minute": 10
+        },
+        {
+          "team": "Laval",
+          "minute": 12
+        },
+        {
+          "team": "Dunkerque",
+          "minute": 48
+        },
+        {
+          "team": "Dunkerque",
+          "minute": 55
+        },
+        {
+          "team": "Dunkerque",
+          "minute": 59
+        },
+        {
+          "team": "Dunkerque",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/laval-vs-dunkerque/p2pwvb"
     },
     "recCal20261211L93779": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 33e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/clermont-foot-vs-nancy/2by68d",
-      "observedLive": true
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Clermont",
+          "minute": 68
+        },
+        {
+          "team": "Nancy",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/clermont-foot-vs-nancy/2by68d"
     },
     "recCal20261211L93775": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 17e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/nantes-vs-annecy-fc/l43aj5b",
-      "observedLive": true
+      "observedLive": true,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Annecy",
+          "minute": 22
+        },
+        {
+          "team": "Nantes",
+          "minute": 25
+        },
+        {
+          "team": "Nantes",
+          "minute": 42
+        },
+        {
+          "team": "Annecy",
+          "minute": 44
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/nantes-vs-annecy-fc/l43aj5b"
     },
     "recCal20261211L93807": {
       "status": "En cours",
@@ -24763,84 +24891,300 @@
       "observedLive": true
     },
     "recCal20261211P72044890": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 1-1 provisoire, 27e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/almere-city-fc-vs-vvv-venlo/1lzcxh",
-      "observedLive": true
+      "observedLive": true,
+      "score": "6-2",
+      "regulationScore": "6-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "VVV Venlo",
+          "minute": 11
+        },
+        {
+          "team": "Almere City FC",
+          "minute": 19
+        },
+        {
+          "team": "Almere City FC",
+          "minute": 38
+        },
+        {
+          "team": "Almere City FC",
+          "minute": 48
+        },
+        {
+          "team": "Almere City FC",
+          "minute": 61
+        },
+        {
+          "team": "Almere City FC",
+          "minute": 80
+        },
+        {
+          "team": "Almere City FC",
+          "minute": 87
+        },
+        {
+          "team": "VVV Venlo",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/almere-city-fc-vs-vvv-venlo/1lzcxh"
     },
     "recCal20261211P72044894": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 16e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/fc-dordrecht-vs-de-graafschap/1wecmd",
-      "observedLive": true
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "De Graafschap",
+          "minute": 43
+        },
+        {
+          "team": "De Graafschap",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/fc-dordrecht-vs-de-graafschap/1wecmd"
     },
     "recCal20261211P72044892": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 2-0 provisoire, 23e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/fc-emmen-vs-jong-psv/1d2614yj",
-      "observedLive": true
+      "observedLive": true,
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Emmen",
+          "minute": 9
+        },
+        {
+          "team": "FC Emmen",
+          "minute": 12
+        },
+        {
+          "team": "FC Emmen",
+          "minute": 38
+        },
+        {
+          "team": "FC Emmen",
+          "minute": 61
+        },
+        {
+          "team": "Jong PSV Eindhoven",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/fc-emmen-vs-jong-psv/1d2614yj"
     },
     "recCal20261211P72044896": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 1-0 provisoire, 17e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/fc-volendam-vs-heracles/27zy3n",
-      "observedLive": true
+      "observedLive": true,
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Heracles Almelo",
+          "minute": 17
+        },
+        {
+          "team": "Heracles Almelo",
+          "minute": 26
+        },
+        {
+          "team": "Heracles Almelo",
+          "minute": 33
+        },
+        {
+          "team": "Heracles Almelo",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/fc-volendam-vs-heracles/27zy3n"
     },
     "recCal20261211P72044898": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 24e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/mvv-maastricht-vs-jong-ajax/6w28z47",
-      "observedLive": true
+      "observedLive": true,
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Jong Ajax Amsterdam",
+          "minute": 29
+        },
+        {
+          "team": "Jong Ajax Amsterdam",
+          "minute": 39
+        },
+        {
+          "team": "Jong Ajax Amsterdam",
+          "minute": 55
+        },
+        {
+          "team": "Jong Ajax Amsterdam",
+          "minute": 74
+        },
+        {
+          "team": "MVV Maastricht",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/mvv-maastricht-vs-jong-ajax/6w28z47"
     },
     "recCal20261211P72044900": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 18e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/nac-breda-vs-jong-az-alkmaar/31o3394k",
-      "observedLive": true
+      "observedLive": true,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "NAC Breda",
+          "minute": 44
+        },
+        {
+          "team": "NAC Breda",
+          "minute": 50
+        },
+        {
+          "team": "Jong AZ Alkmaar",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/nac-breda-vs-jong-az-alkmaar/31o3394k"
     },
     "recCal20261211P72044902": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 17e (flux potentiellement retardé)",
-      "sourceUrl": "https://www.fotmob.com/en-GB/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e",
+      "observedLive": true,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RKC Waalwijk",
+          "minute": 30
+        },
+        {
+          "team": "Jong FC Utrecht",
+          "minute": 78
+        },
+        {
+          "team": "RKC Waalwijk",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e"
     },
     "recCal20261211P72044904": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 2-0 provisoire, 25e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/roda-jc-kerkrade-vs-fc-den-bosch/36tcag",
-      "observedLive": true
+      "observedLive": true,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Roda JC Kerkrade",
+          "minute": 1
+        },
+        {
+          "team": "Roda JC Kerkrade",
+          "minute": 13
+        },
+        {
+          "team": "Roda JC Kerkrade",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/roda-jc-kerkrade-vs-fc-den-bosch/36tcag"
     },
     "recCal20261211P72044906": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-0 provisoire, 22e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/fc-eindhoven-vs-top-oss/1o0bto",
-      "observedLive": true
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "TOP Oss",
+          "minute": 41
+        },
+        {
+          "team": "TOP Oss",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/fc-eindhoven-vs-top-oss/1o0bto"
     },
     "recCal20261211P72044908": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 2-0 provisoire, 32e (flux potentiellement retardé)",
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/helmond-sport-vs-vitesse/1sa82i",
-      "observedLive": true
+      "observedLive": true,
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vitesse Arnhem",
+          "minute": 20
+        },
+        {
+          "team": "Vitesse Arnhem",
+          "minute": 30
+        },
+        {
+          "team": "Vitesse Arnhem",
+          "minute": 39
+        },
+        {
+          "team": "Vitesse Arnhem",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/helmond-sport-vs-vitesse/1sa82i"
     },
     "recCal20261211P72477670": {
       "status": "En cours",
@@ -24851,12 +25195,42 @@
       "observedLive": true
     },
     "recCal20261211L95215": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/eupen-vs-gent-u23/c8ybrzjp",
+      "observedLive": false,
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Eupen",
+          "minute": 10
+        },
+        {
+          "team": "Eupen",
+          "minute": 28
+        },
+        {
+          "team": "KAA Gent II",
+          "minute": "45+1"
+        },
+        {
+          "team": "Eupen",
+          "minute": 51
+        },
+        {
+          "team": "KAA Gent II",
+          "minute": 71
+        },
+        {
+          "team": "Eupen",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/eupen-vs-gent-u23/c8ybrzjp"
     },
     "recCal20261211L92782": {
       "status": "En cours",
