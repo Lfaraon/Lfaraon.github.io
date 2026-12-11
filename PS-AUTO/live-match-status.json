@@ -24473,6 +24473,14 @@
       "statusBasis": "Résultat final confirmé par ATP",
       "score": "3-0",
       "sets": "4-1, 4-0, 4-1"
+    },
+    "recCal20261211P77613622": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi point par point en direct (Flashscore concordant)",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/moise-kouame-rei-sakamoto/WppdsuXie",
+      "checkedAt": "2026-12-11T14:36:00.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : premier set 3-3, tie-break 2-4 ; score provisoire."
     }
   }
 }
