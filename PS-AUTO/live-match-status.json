@@ -7837,11 +7837,37 @@
     },
     "recCal20261126L88787": {
       "status": "Terminé",
-      "provider": "UEFA — résultat final officiel (liste des résultats et fiche liée)",
-      "sourceUrl": "https://www.uefa.com/uefaconferenceleague/match/2050375--nordsj%C3%A6lland-vs-panathinaikos/",
-      "checkedAt": "2026-11-26T22:32:35.000Z",
+      "provider": "LaLiga — fiche détaillée, fin du temps réglementaire confirmée",
+      "sourceUrl": "https://www.laliga.com/en-GB/match/temporada-2026-2027-europa-conference-league-nordsjaelland-panathinaikos-4",
+      "checkedAt": "2026-12-11T03:40:01.000Z",
       "observedLive": false,
-      "score": "3-2"
+      "score": "3-2",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Panathinaikos",
+          "minute": 45
+        },
+        {
+          "team": "Panathinaikos",
+          "minute": 55
+        },
+        {
+          "team": "Nordsjaelland",
+          "minute": 61
+        },
+        {
+          "team": "Nordsjaelland",
+          "minute": 78
+        },
+        {
+          "team": "Nordsjaelland",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.laliga.com/en-GB/match/temporada-2026-2027-europa-conference-league-nordsjaelland-panathinaikos-4"
     },
     "recCal20261126P74173086": {
       "status": "Terminé",
