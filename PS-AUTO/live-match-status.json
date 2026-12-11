@@ -24883,12 +24883,34 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/nantes-vs-annecy-fc/l43aj5b"
     },
     "recCal20261211L93807": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:32:00.000Z",
-      "provider": "Suivi communautaire détaillé — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yiju3m/match_thread_hamburg_sv_vs_schalke_04_bundesliga/",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/hamburger-sv-vs-schalke-04/3au4cg",
+      "observedLive": true,
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Schalke 04",
+          "minute": 10
+        },
+        {
+          "team": "Schalke 04",
+          "minute": 11
+        },
+        {
+          "team": "Schalke 04",
+          "minute": "45+4"
+        },
+        {
+          "team": "Hambourg",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/hamburger-sv-vs-schalke-04/3au4cg"
     },
     "recCal20261211P72044890": {
       "status": "Terminé",
@@ -25187,12 +25209,12 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/helmond-sport-vs-vitesse/1sa82i"
     },
     "recCal20261211P72477670": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:32:00.000Z",
-      "provider": "GoalSignal — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://goalsignal.com/ie/matches/almeria-vs-albacete?game=00a8b7ed-aa7c-4fae-917b-8e4c975050df",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié, dernier flux antérieur à la fin",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     },
     "recCal20261211L95215": {
       "status": "Terminé",
@@ -25233,103 +25255,194 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/eupen-vs-gent-u23/c8ybrzjp"
     },
     "recCal20261211L92782": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:30:26.000Z",
-      "provider": "Sky Sports — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www.skysports.com/football/everton-women-vs-arsenal-women/video/7292330035966614232",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/arsenal-vs-everton/1pgzbl63",
+      "observedLive": true,
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Arsenal F",
+          "minute": 11
+        },
+        {
+          "team": "Arsenal F",
+          "minute": 60
+        },
+        {
+          "team": "Everton F",
+          "minute": 65
+        },
+        {
+          "team": "Arsenal F",
+          "minute": 67
+        },
+        {
+          "team": "Arsenal F",
+          "minute": 69
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/arsenal-vs-everton/1pgzbl63"
     },
     "recCal20261211L94888": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:30:26.000Z",
-      "provider": "Zerozero — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-12-11-excelsior-virton-rfc-liege/12255249",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/fc-liege-vs-virton/1qx1dn",
+      "observedLive": true,
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RFC Liège",
+          "minute": 8
+        },
+        {
+          "team": "RFC Liège",
+          "minute": 66
+        },
+        {
+          "team": "RFC Liège",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/fc-liege-vs-virton/1qx1dn"
     },
     "recCal20261211L92781": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:30:26.000Z",
-      "provider": "Playmakerstats — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www.playmakerstats.com/live/2026-12-11-tottenham-charlton-athletic/12366427",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/charlton-vs-tottenham-hotspur/4pqeyqej",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tottenham F",
+          "minute": 3
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/charlton-vs-tottenham-hotspur/4pqeyqej"
     },
     "recCal20261211L94723": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:30:26.000Z",
-      "provider": "KQBĐTT — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://ketquatructuyen.net/en/tran-dau/etoile-carouge-vs-stade-nyonnais-12-12-2026",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/etoile-carouge-vs-stade-nyonnais/4unw4",
+      "observedLive": true,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Etoile Carouge",
+          "minute": 9
+        },
+        {
+          "team": "Etoile Carouge",
+          "minute": 29
+        },
+        {
+          "team": "Etoile Carouge",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/etoile-carouge-vs-stade-nyonnais/4unw4"
     },
     "recCal20261211L94725": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:32:00.000Z",
-      "provider": "Nau.ch — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www.nau.ch/sport/matchcenter/challenge-league-stade-lausanne-ouchy-gegen-fc-aarau-ab-2015-live-67214595",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié, dernier flux antérieur à la fin",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     },
     "recCal20261211L94701": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T20:32:00.000Z",
-      "provider": "Worldfootball — activité de jeu observée",
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co35/ekstraklasa/ma12137605/legia-warszawa_pogon-szczecin/live-commentary/",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié, dernier flux antérieur à la fin",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     },
     "recCal20261211L93768": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T20:30:26.000Z"
+      "provider": "FotMob — activité de jeu observée",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/auxerre-vs-toulouse/2u5qiz",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "statusBasis": "Dernière observation du flux : 1-1, 81e (score provisoire)"
     },
     "recCal20261211L93953": {
-      "status": "En cours",
-      "provider": "GoalSignal — activité de jeu observée",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "observedLive": true,
-      "sourceUrl": "https://goalsignal.com/uk/matches/genk-vs-oh-leuven?game=c786a430-e379-4845-9e40-600a767eab90",
-      "checkedAt": "2026-12-11T20:30:26.000Z",
-      "statusBasis": "Début réel confirmé"
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-genk/156fsr",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "OH Louvain",
+          "minute": 79
+        },
+        {
+          "team": "OH Louvain",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-genk/156fsr"
     },
     "recCal20261211L93725": {
       "status": "En cours",
-      "provider": "Suivi communautaire détaillé — activité de jeu observée",
+      "provider": "FotMob — activité de jeu observée",
       "observedLive": true,
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yik6y6/match_thread_udinese_vs_frosinone_serie_a/",
-      "checkedAt": "2026-12-11T20:32:00.000Z",
-      "statusBasis": "Début réel confirmé"
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/udinese-vs-frosinone/2tsn7x",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "statusBasis": "Dernière observation du flux : 2-2, 90e+ (score provisoire)"
     },
     "recCal20261211L93712": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T20:30:26.000Z"
+      "provider": "FotMob — activité de jeu observée",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/sevilla-vs-elche/2unzl1",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "statusBasis": "Dernière observation du flux : 0-0, 69e (score provisoire)"
     },
     "recCal20261211P72340154": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T20:30:26.000Z"
+      "provider": "FotMob — activité de jeu observée",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/bolton-wanderers-vs-wrexham/2ssnz5",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "statusBasis": "Dernière observation du flux : 1-0, 57e (score provisoire)"
     },
     "recCal20261211P72531054": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T20:30:26.000Z"
+      "provider": "FotMob — activité de jeu observée",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/academico-viseu-vs-arouca/5vcjyre",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "statusBasis": "Dernière observation du flux : 0-1, 59e (score provisoire)"
     },
     "recCal20261211L95978": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T20:30:26.000Z"
+      "provider": "FotMob — activité de jeu observée",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/marseille-vs-paris-fc/e5co2pho",
+      "checkedAt": "2026-12-11T21:36:14.000Z",
+      "statusBasis": "Dernière observation du flux : 4-1, 65e (score provisoire)"
     }
   }
 }
