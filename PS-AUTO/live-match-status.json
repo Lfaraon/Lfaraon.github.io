@@ -24389,6 +24389,14 @@
       "observedLive": true,
       "sourceUrl": "https://www.sportinglife.com/football/live/240012/perth-glory-vs-melbourne-city?scrollTo=match-tabs",
       "statusBasis": "Début réel confirmé par statistiques de jeu"
+    },
+    "recCal20261211L94742": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-11T11:42:15.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu atteint ; début non vérifié"
     }
   }
 }
