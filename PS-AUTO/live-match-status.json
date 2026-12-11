@@ -25416,19 +25416,47 @@
     },
     "recCal20261211L94701": {
       "status": "Terminé",
-      "checkedAt": "2026-12-11T21:36:14.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié, dernier flux antérieur à la fin",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T22:34:49.000Z",
+      "provider": "Interia — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sport.interia.pl/pilka-nozna/ekstraklasa/news-legia-zatrzymana-w-warszawie-fatalna-seria-przerwana-cios-za%2CnId%2C23587040",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "MKS Pogon Szczecin",
+          "minute": 21
+        },
+        {
+          "team": "Legia Warszawa",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.interia.pl/pilka-nozna/ekstraklasa/news-legia-zatrzymana-w-warszawie-fatalna-seria-przerwana-cios-za%2CnId%2C23587040"
     },
     "recCal20261211L93768": {
-      "status": "En cours",
-      "provider": "FotMob — activité de jeu observée",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/auxerre-vs-toulouse/2u5qiz",
-      "checkedAt": "2026-12-11T21:36:14.000Z",
-      "statusBasis": "Dernière observation du flux : 1-1, 81e (score provisoire)"
+      "checkedAt": "2026-12-11T22:34:49.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Toulouse",
+          "minute": 49
+        },
+        {
+          "team": "Auxerre",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/auxerre-vs-toulouse/2u5qiz"
     },
     "recCal20261211L93953": {
       "status": "Terminé",
@@ -25453,44 +25481,85 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-genk/156fsr"
     },
     "recCal20261211L93725": {
-      "status": "En cours",
-      "provider": "FotMob — activité de jeu observée",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/udinese-vs-frosinone/2tsn7x",
-      "checkedAt": "2026-12-11T21:36:14.000Z",
-      "statusBasis": "Dernière observation du flux : 2-2, 90e+ (score provisoire)"
+      "checkedAt": "2026-12-11T22:34:49.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Frosinone",
+          "minute": 3
+        },
+        {
+          "team": "Frosinone",
+          "minute": 10
+        },
+        {
+          "team": "Udinese",
+          "minute": 32
+        },
+        {
+          "team": "Udinese",
+          "minute": 75
+        },
+        {
+          "team": "Frosinone",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/udinese-vs-frosinone/2tsn7x"
     },
     "recCal20261211L93712": {
-      "status": "En cours",
-      "provider": "FotMob — activité de jeu observée",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/sevilla-vs-elche/2unzl1",
-      "checkedAt": "2026-12-11T21:36:14.000Z",
-      "statusBasis": "Dernière observation du flux : 0-0, 69e (score provisoire)"
+      "checkedAt": "2026-12-11T22:34:49.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/sevilla-vs-elche/2unzl1"
     },
     "recCal20261211P72340154": {
-      "status": "En cours",
-      "provider": "FotMob — activité de jeu observée",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/bolton-wanderers-vs-wrexham/2ssnz5",
-      "checkedAt": "2026-12-11T21:36:14.000Z",
-      "statusBasis": "Dernière observation du flux : 1-0, 57e (score provisoire)"
+      "checkedAt": "2026-12-11T22:34:49.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bolton Wanderers",
+          "minute": 39
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/bolton-wanderers-vs-wrexham/2ssnz5"
     },
     "recCal20261211P72531054": {
-      "status": "En cours",
-      "provider": "FotMob — activité de jeu observée",
-      "observedLive": true,
-      "sourceUrl": "https://www.fotmob.com/matches/academico-viseu-vs-arouca/5vcjyre",
-      "checkedAt": "2026-12-11T21:36:14.000Z",
-      "statusBasis": "Dernière observation du flux : 0-1, 59e (score provisoire)"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-11T22:34:49.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié, flux antérieur à la fin"
     },
     "recCal20261211L95978": {
-      "status": "En cours",
-      "provider": "FotMob — activité de jeu observée",
-      "observedLive": true,
-      "sourceUrl": "https://www.fotmob.com/matches/marseille-vs-paris-fc/e5co2pho",
-      "checkedAt": "2026-12-11T21:36:14.000Z",
-      "statusBasis": "Dernière observation du flux : 4-1, 65e (score provisoire)"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-11T22:34:49.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié, flux antérieur à la fin"
     }
   }
 }
