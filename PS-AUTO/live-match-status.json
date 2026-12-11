@@ -24485,12 +24485,90 @@
       "sets": "3-4, 2-4, 1-4"
     },
     "recCal20261211L94744": {
+      "status": "Terminé",
+      "provider": "TNT Sports — résultat final confirmé",
+      "sourceUrl": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-kholood-al-hilal_mtc21923622/live.shtml",
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Khlood",
+          "minute": 34
+        },
+        {
+          "team": "Al Hilal",
+          "minute": 66
+        },
+        {
+          "team": "Al Hilal",
+          "minute": 84
+        },
+        {
+          "team": "Al Khlood",
+          "minute": 93
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-kholood-al-hilal_mtc21923622/live.shtml"
+    },
+    "recCal20261211P72514042": {
       "status": "En cours",
-      "provider": "Alsaudinews — direct actualisé (statistiques et 90e minute)",
-      "sourceUrl": "https://alsaudinews.com/en/match/13180",
-      "checkedAt": "2026-12-11T16:39:01.000Z",
-      "observedLive": true,
-      "statusBasis": "Direct observé à 90e minute, 1-1 provisoire ; FotMob confirme les deux buts."
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211P72514040": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L93982": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L94700": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L94743": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L95561": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261211L95562": {
+      "status": "En cours",
+      "checkedAt": "2026-12-11T17:38:18.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     }
   }
 }
