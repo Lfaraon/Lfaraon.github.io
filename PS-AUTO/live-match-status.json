@@ -24384,19 +24384,27 @@
     },
     "recCal20261211L92307": {
       "status": "En cours",
-      "provider": "Sporting Life — statistiques de jeu ; suivi r/Aleague à la mi-temps",
-      "checkedAt": "2026-12-11T11:39:40.000Z",
+      "provider": "FotMob — actions détaillées ; r/Aleague 87e",
+      "checkedAt": "2026-12-11T12:35:03.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.sportinglife.com/football/live/240012/perth-glory-vs-melbourne-city?scrollTo=match-tabs",
-      "statusBasis": "Début réel confirmé par statistiques de jeu"
+      "sourceUrl": "https://www.fotmob.com/matches/perth-glory-vs-melbourne-city-fc/aa0xuz6",
+      "statusBasis": "But à la 60e confirmé, suivi à la 87e ; score provisoire 0-1"
     },
     "recCal20261211L94742": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-11T11:42:15.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu atteint ; début non vérifié"
+      "provider": "All Football — direct 43e, actualisé 12:23 UTC",
+      "checkedAt": "2026-12-11T12:35:03.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/al-qadisiya-vs-al-fateh/50002900-50006354",
+      "statusBasis": "Début réel confirmé, score provisoire 1-1"
+    },
+    "recCal20261211L94762": {
+      "status": "En cours",
+      "provider": "All Football — fiche compositions et score direct 29e",
+      "sourceUrl": "https://m.dongqiudi.com/en/lineups/54482027",
+      "statusBasis": "Début réel confirmé, score provisoire 1-0",
+      "checkedAt": "2026-12-11T12:35:03.000Z",
+      "observedLive": true
     }
   }
 }
