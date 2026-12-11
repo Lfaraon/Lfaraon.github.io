@@ -8008,12 +8008,25 @@
     },
     "recCal20261127L91760": {
       "status": "Terminé",
-      "provider": "FotMob — résultat final confirmé (Full time)",
-      "checkedAt": "2026-11-27T14:31:30.000Z",
+      "provider": "FotMob — fiche détaillée Full time",
+      "checkedAt": "2026-12-11T03:40:01.000Z",
       "observedLive": false,
       "sourceUrl": "https://www.fotmob.com/matches/maccabi-petach-tikva-vs-hapoel-tel-aviv/2pn5ju",
       "score": "2-0",
-      "statusBasis": "FT 2-0 le 27/11/2026 ; Hadida 44e, Spence 74e."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Maccabi Ironi Petah Tikva FC",
+          "minute": 44
+        },
+        {
+          "team": "Maccabi Ironi Petah Tikva FC",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/maccabi-petach-tikva-vs-hapoel-tel-aviv/2pn5ju"
     },
     "recCal20261127L90657": {
       "status": "Terminé",
@@ -8440,13 +8453,29 @@
     },
     "recCal20261127L92732": {
       "status": "Terminé",
-      "provider": "TheFishy — FT",
+      "provider": "TheFishy — fiche détaillée FT",
       "sourceUrl": "https://www.thefishy.uk/livematch2/colwyn-bay-v-ammanford-afc-1576024",
       "observedLive": false,
-      "statusBasis": "Score final vérifié, 27.11.2026",
-      "checkedAt": "2026-11-28T00:35:00.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-11T03:40:01.000Z",
       "score": "3-0",
-      "statusCode": "finished"
+      "statusCode": "FT",
+      "regulationScore": "3-0",
+      "regulationGoals": [
+        {
+          "team": "Colwyn Bay",
+          "minute": 16
+        },
+        {
+          "team": "Colwyn Bay",
+          "minute": 19
+        },
+        {
+          "team": "Colwyn Bay",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.uk/livematch2/colwyn-bay-v-ammanford-afc-1576024"
     },
     "recCal20261127L92358": {
       "status": "Terminé",
@@ -8470,13 +8499,33 @@
     },
     "recCal20261127L91652": {
       "status": "Terminé",
-      "provider": "TheFishy — FT",
+      "provider": "TheFishy — fiche détaillée FT",
       "sourceUrl": "https://www.thefishy.uk/livematch2/leuven-v-kortrijk-1558692",
       "observedLive": false,
-      "statusBasis": "Score final vérifié, 27.11.2026",
-      "checkedAt": "2026-11-28T00:35:00.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-11T03:40:01.000Z",
       "score": "2-2",
-      "statusCode": "finished"
+      "statusCode": "FT",
+      "regulationScore": "2-2",
+      "regulationGoals": [
+        {
+          "team": "OH Louvain",
+          "minute": 14
+        },
+        {
+          "team": "Courtrai",
+          "minute": 54
+        },
+        {
+          "team": "Courtrai",
+          "minute": 70
+        },
+        {
+          "team": "OH Louvain",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.uk/livematch2/leuven-v-kortrijk-1558692"
     },
     "recCal20261127P72740862": {
       "status": "Terminé",
@@ -9128,12 +9177,37 @@
     },
     "recCal20261128L91872": {
       "status": "Terminé",
-      "provider": "The Fishy — FT confirmé",
+      "provider": "TheFishy — fiche détaillée FT",
       "sourceUrl": "https://thefishy.uk/livematch2/mlada-boleslav-v-sigma-olomouc-1560085",
-      "checkedAt": "2026-11-28T17:36:57.000Z",
+      "checkedAt": "2026-12-11T03:40:01.000Z",
       "observedLive": false,
-      "statusBasis": "Score final vérifié",
-      "score": "3-2"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Mlada Boleslav",
+          "minute": 17
+        },
+        {
+          "team": "Mlada Boleslav",
+          "minute": 23
+        },
+        {
+          "team": "Mlada Boleslav",
+          "minute": 38
+        },
+        {
+          "team": "Sigma Olomouc",
+          "minute": 83
+        },
+        {
+          "team": "Sigma Olomouc",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://thefishy.uk/livematch2/mlada-boleslav-v-sigma-olomouc-1560085"
     },
     "recCal20261128L92530": {
       "status": "Terminé",
@@ -11647,11 +11721,16 @@
     },
     "recCal20261130L92972": {
       "status": "Terminé",
-      "provider": "0264Noticias — résultat final après prolongation (0-0 à 90 min)",
+      "provider": "0264Noticias — score confirmé à 90 min et après prolongation",
       "sourceUrl": "https://www.0264noticias.com.ar/noticias/2026/11/29/118971-valencia-adelanta-a-boca-que-le-gana-1-0-a-gimnasia-en-la-bombonera",
       "observedLive": true,
-      "checkedAt": "2026-11-30T02:39:22.000Z",
-      "score": "1-0"
+      "checkedAt": "2026-12-11T03:40:01.000Z",
+      "score": "1-0",
+      "regulationScore": "0-0",
+      "statusCode": "AET",
+      "statusBasis": "Score à 90 minutes et résultat après prolongations confirmés",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.0264noticias.com.ar/noticias/2026/11/29/118971-valencia-adelanta-a-boca-que-le-gana-1-0-a-gimnasia-en-la-bombonera"
     },
     "recCal20261130P67682130": {
       "status": "Terminé",
