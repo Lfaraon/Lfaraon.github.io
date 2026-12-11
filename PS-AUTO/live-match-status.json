@@ -24657,35 +24657,62 @@
     },
     "recCal20261211L95562": {
       "status": "Terminé",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil de 120 minutes dépassé ; fin présumée, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "YSScores — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ysscores.com/fr/match/5989875/USM-Alger-vs-MC-Oran-events",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "USM Alger",
+          "minute": 44
+        },
+        {
+          "team": "USM Alger",
+          "minute": "45+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ysscores.com/fr/match/5989875/USM-Alger-vs-MC-Oran-events"
     },
     "recCal20261211P72680358": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "All Football — suivi du match",
-      "statusBasis": "33e minute, 0-0 provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4580657",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "Sky Sport — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sport.sky.de/fussball/artikel/viktoria-koeln-besiegt-fortuna-duesseldorf-am-17-spieltag-der-3-liga/13622802/34130",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Viktoria Cologne",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.de/fussball/artikel/viktoria-koeln-besiegt-fortuna-duesseldorf-am-17-spieltag-der-3-liga/13622802/34130"
     },
     "recCal20261211L93227": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T18:35:00.000Z",
-      "provider": "All Football — suivi du match",
-      "statusBasis": "30e minute, 0-0 provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4567917",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "ProSport — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.prosport.ro/fotbal-intern/superliga/universitatea-cluj-cfr-cluj-derby-miruiti-cronica-catalin-muresanu-20586702",
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261211L93732": {
-      "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "FotMob — suivi du match",
-      "statusBasis": "Début réel confirmé : 0-3 provisoire, mi-temps (flux potentiellement retardé)",
-      "sourceUrl": "https://www.fotmob.com/matches/austria-lustenau-vs-hartberg/3bjfeb",
-      "observedLive": true
+      "status": "Terminé",
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     },
     "recCal20261211L93778": {
       "status": "En cours",
@@ -24705,11 +24732,11 @@
     },
     "recCal20261211L93776": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "MatchesNow — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://matchesnow.co.uk/leagues/ligue-2/2026/laval-dunkerque",
+      "observedLive": true
     },
     "recCal20261211L93779": {
       "status": "En cours",
@@ -24833,35 +24860,35 @@
     },
     "recCal20261211L92782": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "Sky Sports — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www.skysports.com/football/everton-women-vs-arsenal-women/video/7292330035966614232",
+      "observedLive": true
     },
     "recCal20261211L94888": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "Zerozero — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-12-11-excelsior-virton-rfc-liege/12255249",
+      "observedLive": true
     },
     "recCal20261211L92781": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "Playmakerstats — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www.playmakerstats.com/live/2026-12-11-tottenham-charlton-athletic/12366427",
+      "observedLive": true
     },
     "recCal20261211L94723": {
       "status": "En cours",
-      "checkedAt": "2026-12-11T19:35:45.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "provider": "KQBĐTT — activité de jeu observée",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://ketquatructuyen.net/en/tran-dau/etoile-carouge-vs-stade-nyonnais-12-12-2026",
+      "observedLive": true
     },
     "recCal20261211L94725": {
       "status": "En cours",
@@ -24888,10 +24915,11 @@
     },
     "recCal20261211L93953": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-11T20:30:26.000Z"
+      "provider": "GoalSignal — activité de jeu observée",
+      "observedLive": true,
+      "sourceUrl": "https://goalsignal.com/uk/matches/genk-vs-oh-leuven?game=c786a430-e379-4845-9e40-600a767eab90",
+      "checkedAt": "2026-12-11T20:30:26.000Z",
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20261211L93725": {
       "status": "En cours",
