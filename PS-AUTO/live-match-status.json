@@ -24415,6 +24415,14 @@
       "statusBasis": "Début réel confirmé, score provisoire 3-1",
       "checkedAt": "2026-12-11T13:30:06.000Z",
       "observedLive": true
+    },
+    "recCal20261211P77611220": {
+      "status": "En cours",
+      "provider": "Onlajny.eu — point par point, 2e set",
+      "observedLive": true,
+      "sourceUrl": "https://m.onlajny.eu/match/index/date/2026-12-11/id/558769",
+      "checkedAt": "2026-12-11T13:32:00.000Z",
+      "statusBasis": "Début réel 14:09 suisse ; 4-1, 2-0, 30-30 observés à 14:31:59 (score provisoire)"
     }
   }
 }
