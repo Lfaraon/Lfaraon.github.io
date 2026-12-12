@@ -25884,11 +25884,11 @@
     },
     "recCal20261212P72514044": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
-      "provider": "Sky Sport — fiche rafraîchie",
+      "provider": "Sky Sport — direct rafraîchi",
       "sourceUrl": "https://sport.sky.de/fussball/braunschweig-vs-karlsruhe/live/7630294217678658232",
-      "statusBasis": "3-0 provisoire, buts de Sturm et Heußer observés"
+      "statusBasis": "4-1 provisoire ; pas de fin explicite dans le commentaire"
     },
     "recCal20261212P72514032": {
       "status": "En cours",
@@ -25900,83 +25900,83 @@
     },
     "recCal20261212P72514038": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
       "provider": "Bundesliga — direct officiel rafraîchi",
       "sourceUrl": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/holstein-kiel-vs-hannover-96/liveticker/",
-      "statusBasis": "35e minute, 3-0 provisoire"
+      "statusBasis": "4-0 provisoire ; événements à 70e"
     },
     "recCal20261212L96256": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
-      "provider": "Rotascore — fiche rafraîchie",
+      "provider": "Rotascore — direct rafraîchi",
       "sourceUrl": "https://www.rotascore.com/en/match/gagra-dinamo-batumi/3glrw7h41o7gqdy",
-      "statusBasis": "39e minute, 1-0 provisoire, but de Davit Mujiri à la 23e"
+      "statusBasis": "1-1 provisoire à 74e"
     },
     "recCal20261212P72341456": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
       "provider": "Sky Sports — statistiques rafraîchies",
       "sourceUrl": "https://www.skysports.com/football/burton-albion-vs-reading/stats/9098457242735550232",
-      "statusBasis": "Tirs et possession observés"
+      "statusBasis": "1-3 provisoire ; buts et statistiques observés"
     },
     "recCal20261212P72342460": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi dépassé ; Sky, Sofascore et SoccerStats sans événement précis"
+      "checkedAt": "2026-12-12T13:34:32.000Z",
+      "observedLive": true,
+      "provider": "The Fishy — direct rafraîchi",
+      "sourceUrl": "https://www.thefishy.uk/livematch2/chesterfield-v-grimsby-1563902",
+      "statusBasis": "0-0 à la mi-temps ; seconde période et statistiques confirmées"
     },
     "recCal20261212P72340164": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
       "provider": "Sky Sports — direct rafraîchi",
       "sourceUrl": "https://www.skysports.com/football/preston-north-end-vs-middlesbrough/7682780306450410232",
-      "statusBasis": "Première période confirmée, tirs et fautes observés, 0-0 provisoire"
+      "statusBasis": "0-1 provisoire à la mi-temps"
     },
     "recCal20261212P72340166": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
       "provider": "Sky Sports — direct rafraîchi",
       "sourceUrl": "https://www.skysports.com/football/queens-park-rangers-vs-watford/8096443461042465232",
-      "statusBasis": "1-0 provisoire, but de Chair à la 4e"
+      "statusBasis": "2-1 provisoire, seconde période"
     },
     "recCal20261212P72341476": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
       "provider": "Sky Sports — direct rafraîchi",
       "sourceUrl": "https://www.skysports.com/football/stevenage-vs-stockport-county/7849687133705781232",
-      "statusBasis": "Première période confirmée, tirs observés, 0-0 provisoire"
+      "statusBasis": "0-1 provisoire, seconde période"
     },
     "recCal20261212P72340170": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
       "provider": "Sky Sports — statistiques rafraîchies",
       "sourceUrl": "https://www.skysports.com/football/stoke-city-vs-west-bromwich-albion/stats/8123079702055504232",
-      "statusBasis": "Tirs et possession observés"
+      "statusBasis": "Statistiques de tirs rafraîchies, aucun score final"
     },
     "recCal20261212P72342476": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
       "provider": "Sky Sports — direct rafraîchi",
       "sourceUrl": "https://www.skysports.com/football/tranmere-rovers-vs-york-city/561277",
-      "statusBasis": "Première période confirmée, tirs observés, 0-0 provisoire"
+      "statusBasis": "0-0 provisoire, seconde période"
     },
     "recCal20261212L93244": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "checkedAt": "2026-12-12T13:34:32.000Z",
       "observedLive": true,
-      "provider": "Fanatik — fiche rafraîchie",
+      "provider": "Fanatik — direct rafraîchi",
       "sourceUrl": "https://www.fanatik.ro/csikszereda-farul-live-in-superliga-etapa-19-informatii-de-ultima-ora-statistici-opta-desfasurarea-meciului-in-timp-real-21611656",
-      "statusBasis": "Début explicitement confirmé par le direct : A început meciul, 0-0 provisoire"
+      "statusBasis": "1-1 provisoire ; but à 34e"
     },
     "recCal20261212L94026": {
       "status": "En cours",
@@ -25988,27 +25988,27 @@
     },
     "recCal20261212L93700": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "Soccer Scoreboard — fil de match",
+      "statusBasis": "2-0 provisoire à 29e ; buts à 5e et 18e",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yj3mco/match_thread_levante_vs_alavés_laliga/",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L93774": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "Le Progrès — direct rafraîchi",
+      "statusBasis": "0-1 provisoire ; événements à 28e",
+      "sourceUrl": "https://www.leprogres.fr/sport/2026/12/12/les-verts-a-la-relance-en-terre-bearnaise-suivez-pau-asse-en-direct",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L93773": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "Red Star FC — fiche officielle rafraîchie",
+      "statusBasis": "DIRECT LIVE 0-0 ; statut explicite du club",
+      "sourceUrl": "https://www.redstar.fr/match/2026-2027-15e-journee-red-star-fc-grenoble/",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212P72680362": {
       "status": "En cours",
@@ -26052,35 +26052,35 @@
     },
     "recCal20261212L94986": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "Worldfootball — début explicite",
+      "statusBasis": "Coup d’envoi observé ; 0-0 à 35e selon ScoreSportsX",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1169/saudi-pro-league/ma12371279/neom-sc_al-taawoun/live-commentary/",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L94989": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux des matchs",
+      "statusBasis": "2-0 provisoire à 30e ; fiche Soccerway dynamique sans données",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L92779": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "Guardian — direct rafraîchi",
+      "statusBasis": "Mi-temps 3-0 provisoire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L94941": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux des matchs",
+      "statusBasis": "0-1 provisoire à 30e ; fiche Sofascore bloquée",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L95391": {
       "status": "En cours",
@@ -26092,19 +26092,19 @@
     },
     "recCal20261212L95639": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "Sportschau — direct rafraîchi",
+      "statusBasis": "2-0 provisoire à 31e",
+      "sourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/liveticker",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L94987": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "AS — direct rafraîchi",
+      "statusBasis": "0-1 provisoire ; but validé à 25e",
+      "sourceUrl": "https://as.com/futbol/segunda/cd-leganes-ad-ceuta-fc-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+      "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L94990": {
       "status": "En cours",
