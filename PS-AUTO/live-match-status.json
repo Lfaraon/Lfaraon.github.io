@@ -25634,36 +25634,54 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/oriente-petrolero-vs-cdt-real-oruro/ehdsjlpr"
     },
     "recCal20261212L92300": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé, 33e minute",
-      "checkedAt": "2026-12-12T04:40:00.000Z",
+      "status": "Terminé",
+      "provider": "All Football — Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-12T06:39:59.000Z",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4590422",
-      "statusBasis": "Début effectif confirmé par la fiche live : 0-0 à la 33e minute (score provisoire)."
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54522378",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54522378"
     },
     "recCal20261212L95134": {
       "status": "En cours",
-      "provider": "VsisLiveScore — fiche individuelle, but à la 5e minute",
-      "checkedAt": "2026-12-12T05:40:00.000Z",
+      "provider": "All Football — Direct : 1-2 à la 77e minute (provisoire), flux live lié à la fiche",
+      "checkedAt": "2026-12-12T06:39:59.000Z",
       "observedLive": true,
-      "sourceUrl": "https://livescores.vsis.net/tran/1795882",
-      "statusBasis": "Début réel confirmé par les événements de la fiche (1-0 à la 7e minute, observation provisoire)."
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555346",
+      "statusBasis": "Direct : 1-2 à la 77e minute (provisoire), flux live lié à la fiche"
     },
     "recCal20261212L95660": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-12T05:40:00.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 06h00 heure suisse ; FotMob et FBref ne confirment pas encore le direct."
+      "provider": "All Football — Direct : 0-1 à la 81e minute (provisoire), flux live lié à la fiche",
+      "checkedAt": "2026-12-12T06:39:59.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676375",
+      "statusBasis": "Direct : 0-1 à la 81e minute (provisoire), flux live lié à la fiche"
     },
     "recCal20261212L95120": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-12T05:40:00.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 06h00 heure suisse ; J.League et Sofascore ne confirment pas encore le direct."
+      "provider": "All Football — Direct : 3-2 à la 78e minute (provisoire)",
+      "checkedAt": "2026-12-12T06:39:59.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555321",
+      "statusBasis": "Direct : 3-2 à la 78e minute (provisoire)"
+    },
+    "recCal20261212L92298": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4590439",
+      "statusBasis": "Direct : 0-1 à la 39e minute (provisoire)",
+      "provider": "All Football — Direct : 0-1 à la 39e minute (provisoire)",
+      "checkedAt": "2026-12-12T06:39:59.000Z",
+      "observedLive": true
     }
   }
 }
