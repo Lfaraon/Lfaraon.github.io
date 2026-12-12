@@ -28647,76 +28647,134 @@
       "regulationGoalsSourceUrl": "https://livesoccer.planetsport.com/live/soccer/match-detail/hungary-nb-i-vasas-budapest-vs-ujpest/2026-12-12/3301264/overview"
     },
     "recCal20261212L93771": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": true,
-      "provider": "Plusbet — direct, 11e minute",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://plusbet.eu/en/match/metz-reims-1552552/"
-    },
-    "recCal20261212P72514036": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
-      "observedLive": true,
-      "provider": "All Football — début réel confirmé (mi-temps, flux collectif All Football)",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174"
-    },
-    "recCal20261212L95026": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
-      "observedLive": true,
-      "provider": "All Football — début réel confirmé (69e minute)",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174"
-    },
-    "recCal20261212L94704": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
-      "observedLive": true,
-      "provider": "All Football — début réel confirmé (50e minute)",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559405"
-    },
-    "recCal20261212L94917": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "statusBasis": "Fin présumée à +120 minutes ; score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
-    "recCal20261212L95030": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+    "recCal20261212P72514036": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
       "observedLive": true,
-      "provider": "All Football — début réel confirmé (mi-temps)",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4556731"
+      "provider": "Welt/dpa — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.welt.de/regionales/berlin/article6b1dbd3ec406446a2f00497b/dresden-singt-wieder-3-0-sieg-gegen-energie-cottbus.html",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 3
+        },
+        {
+          "team": "home",
+          "minute": 10
+        },
+        {
+          "team": "home",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/regionales/berlin/article6b1dbd3ec406446a2f00497b/dresden-singt-wieder-3-0-sieg-gegen-energie-cottbus.html"
+    },
+    "recCal20261212L95026": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
+      "observedLive": true,
+      "provider": "All Football — fin confirmée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/fr/live/4561174",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
+    },
+    "recCal20261212L94704": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
+      "observedLive": true,
+      "provider": "All Football — fin confirmée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4559405",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
+    },
+    "recCal20261212L94917": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
+      "observedLive": false,
+      "provider": "365Scores — résultat final explicitement indiqué",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.365scores.com/es-mx/football/match/liga-f-6220/alaves-%28w%29-real-madrid-%28w%29-56903-68733-6220",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 11
+        },
+        {
+          "team": "home",
+          "minute": 21
+        },
+        {
+          "team": "home",
+          "minute": 25
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co2737/spain-women-primera-division/ma12213811/cd-alaves_real-madrid/live-commentary/"
+    },
+    "recCal20261212L95030": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes ; score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261212L95456": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
       "observedLive": true,
-      "provider": "All Football — début réel confirmé (activité deuxième période)",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4676110"
+      "provider": "Brújula Digital — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://brujuladigital.net/deportes/2026/12/12/como-el-ano-pasado-abb-va-de-nuevo-al-descenso-indirecto-70389",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 53
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://brujuladigital.net/deportes/2026/12/12/como-el-ano-pasado-abb-va-de-nuevo-al-descenso-indirecto-70389"
     },
     "recCal20261212L95786": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
       "observedLive": true,
-      "provider": "All Football — début réel confirmé (66e minute, flux collectif All Football)",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174"
+      "provider": "Brújula Digital — compte rendu final (All Football divergent 2-6 ; Rotascore 2-6 à 77e)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://brujuladigital.net/deportes/2026/12/12/como-el-ano-pasado-abb-va-de-nuevo-al-descenso-indirecto-70389",
+      "score": "3-6",
+      "regulationScore": "3-6",
+      "statusCode": "FT"
     },
     "recCal20261212L95455": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
       "observedLive": true,
-      "provider": "Footzaro — direct, 11e minute",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://footzaro.com/fr/match/1654205-real-tomayapo-universitario-de-vinto-2026-12-12"
+      "provider": "Brújula Digital — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://brujuladigital.net/deportes/2026/12/12/como-el-ano-pasado-abb-va-de-nuevo-al-descenso-indirecto-70389",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261212L93763": {
       "status": "En cours",
@@ -28800,11 +28858,11 @@
     },
     "recCal20261212P72531060": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
-      "observedLive": false,
-      "statusBasis": "Début présumé à l’heure du coup d’envoi"
+      "provider": "Golmetra — activité à 18e minute, tirs et corners",
+      "sourceUrl": "https://golmetra.com/en/matches/gil-vicente-vs-sporting-cp-702512",
+      "checkedAt": "2026-12-12T21:34:45.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     }
   }
 }
