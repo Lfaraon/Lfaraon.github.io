@@ -26830,11 +26830,29 @@
     },
     "recCal20261212L94702": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Ekstraklasa officielle — résultat final confirmé",
+      "sourceUrl": "https://ekstraklasa.org/mecz/06937e9d-2a84-49ae-8b2f-a4412daf4395/wieczysta-krakow-radomiak-radom/przeglad/",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wieczysta Krakow",
+          "minute": 1
+        },
+        {
+          "team": "Radomiak Radom",
+          "minute": 32
+        },
+        {
+          "team": "Wieczysta Krakow",
+          "minute": 36
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://ekstraklasa.org/mecz/06937e9d-2a84-49ae-8b2f-a4412daf4395/wieczysta-krakow-radomiak-radom/przeglad/"
     },
     "recCal20261212L94923": {
       "status": "Terminé",
@@ -26849,19 +26867,55 @@
     },
     "recCal20261212L95640": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Siamo la Roma — résultat final confirmé",
+      "sourceUrl": "https://www.siamolaroma.it/2026/12/12/roma-femminile-pesante-ko-contro-linter-le-giallorosse-cadono-4-0/",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Inter Milan F",
+          "minute": 28
+        },
+        {
+          "team": "Inter Milan F",
+          "minute": 36
+        },
+        {
+          "team": "Inter Milan F",
+          "minute": 59
+        },
+        {
+          "team": "Inter Milan F",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.siamolaroma.it/2026/12/12/roma-femminile-pesante-ko-contro-linter-le-giallorosse-cadono-4-0/"
     },
     "recCal20261212L94946": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Fédération croate HNS — résultat final confirmé",
+      "sourceUrl": "https://semafor.hns.family/utakmice/114147911/hnk-gorica-sdd-nk-istra-1961-2-0/",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gorica",
+          "minute": 52
+        },
+        {
+          "team": "Gorica",
+          "minute": 72
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://semafor.hns.family/utakmice/114147911/hnk-gorica-sdd-nk-istra-1961-2-0/"
     },
     "recCal20261212L94907": {
       "status": "Terminé",
@@ -26887,11 +26941,21 @@
     },
     "recCal20261212L94909": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Sportnet TASR — résultat final confirmé",
+      "sourceUrl": "https://sportnet.sme.sk/spravy/futbal-trencin-michalovce-vysledok-dnes-18-kolo-nike-liga-2026-2027/",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AS Trencin",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sportnet.sme.sk/spravy/futbal-trencin-michalovce-vysledok-dnes-18-kolo-nike-liga-2026-2027/"
     },
     "recCal20261212L94910": {
       "status": "Terminé",
@@ -26906,11 +26970,25 @@
     },
     "recCal20261212L94899": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Liga F officielle — fiche rafraîchie — résultat final confirmé",
+      "sourceUrl": "https://en.ligaf.es/match/madrid-cf-femenino/levante-las-planas-femenino/202723738/detail",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Madrid CFF F",
+          "minute": 5
+        },
+        {
+          "team": "Badalona F",
+          "minute": 32
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.ligaf.es/match/madrid-cf-femenino/levante-las-planas-femenino/202723738/detail"
     },
     "recCal20261212L94911": {
       "status": "Terminé",
@@ -26925,11 +27003,41 @@
     },
     "recCal20261212L96282": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Skorizma — résultat final confirmé",
+      "sourceUrl": "https://skorizma.com.tr/en/match/1368142-barry-town-connah-s-quay-nomads/match-centre",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-4",
+      "regulationScore": "2-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 2
+        },
+        {
+          "team": "Barry Town United FC",
+          "minute": 11
+        },
+        {
+          "team": "Barry Town United FC",
+          "minute": 52
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 66
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 80
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://skorizma.com.tr/en/match/1368142-barry-town-connah-s-quay-nomads/match-centre"
     },
     "recCal20261212L96283": {
       "status": "Reporté",
@@ -26949,395 +27057,739 @@
     },
     "recCal20261212L96263": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "BTA — résultat final confirmé",
+      "sourceUrl": "https://www.bta.bg/bg/news/sport/1266327-cherno-more-pobedi-lokomotiv-plovdiv-i-se-klasira-za-chetvartfinalite-ot-turnira",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "PFC Cherno More Varna",
+          "minute": 31
+        },
+        {
+          "team": "PFC Cherno More Varna",
+          "minute": 57
+        },
+        {
+          "team": "PFC Lokomotiv Plovdiv",
+          "minute": 61
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.bta.bg/bg/news/sport/1266327-cherno-more-pobedi-lokomotiv-plovdiv-i-se-klasira-za-chetvartfinalite-ot-turnira"
     },
     "recCal20261212L93954": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 41e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / ScoreSportsX — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://scoresportsx.com/match/kortrijk-vs-lommel-united-193393",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261212L93737": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-2 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Guardian / Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/fulham-vs-brentford/5430002873509181232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261212L93736": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-3 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Guardian / Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/8703591778879727232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261212L93743": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Guardian / Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/liverpool-vs-leeds-united/6266000463448121232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/liverpool-vs-leeds-united/6266000463448121232"
     },
     "recCal20261212L93708": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 28e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/villarreal-vs-rayo-vallecano/8284707807503865232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261212L93652": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 10e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports — flux FT rafraîchi — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Utrecht",
+          "minute": 6
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12"
     },
     "recCal20261212P72342454": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/barnet-vs-northampton-town/7420531936848248232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Barnet FC",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results"
     },
     "recCal20261212P72340152": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/blackburn-rovers-vs-derby-county/8282765022176606232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Derby County",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results"
     },
     "recCal20261212P72341454": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/bradford-city-vs-afc-wimbledon/5219053473883033232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bradford City FC",
+          "minute": 11
+        },
+        {
+          "team": "Bradford City FC",
+          "minute": 48
+        },
+        {
+          "team": "AFC Wimbledon",
+          "minute": 58
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261212P72342456": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/bristol-rovers-vs-accrington-stanley/8457948223772461232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Accrington Stanley",
+          "minute": 10
+        },
+        {
+          "team": "Accrington Stanley",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results"
     },
     "recCal20261212P72340156": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/cardiff-city-vs-southampton/6955342574911502232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT"
     },
     "recCal20261212P72340158": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/charlton-athletic-vs-swansea-city/5606243460007313232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Charlton Athletic",
+          "minute": 40
+        },
+        {
+          "team": "Swansea City",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results"
     },
     "recCal20261212P72342458": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-1 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/cheltenham-town-vs-crewe-alexandra/6272672082099552232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT"
     },
     "recCal20261212P72342462": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/crawley-town-vs-newport-county-afc/8349630247460908232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Newport County",
+          "minute": 2
+        },
+        {
+          "team": "Crawley Town",
+          "minute": 56
+        },
+        {
+          "team": "Crawley Town",
+          "minute": 83
+        },
+        {
+          "team": "Newport County",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results"
     },
     "recCal20261212P72341458": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/doncaster-rovers-vs-bromley/8119815407951756232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261212P72342464": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/exeter-city-vs-rochdale/7620243454629157232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261212P72341464": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/luton-town-vs-wigan-athletic/6485172884883770232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261212P72341466": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/mansfield-town-vs-wycombe-wanderers/5031683752671908232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wycombe Wanderers",
+          "minute": 31
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261212P72341468": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/milton-keynes-dons-vs-cambridge-united/5630958849319030232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cambridge United",
+          "minute": 35
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 46
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 54
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 56
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261212P72341470": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/notts-county-vs-plymouth-argyle/7660659343997823232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261212P72341472": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/oxford-united-vs-blackpool/8593498133487360232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Oxford United",
+          "minute": 24
+        },
+        {
+          "team": "Oxford United",
+          "minute": 62
+        },
+        {
+          "team": "Blackpool FC",
+          "minute": 72
+        },
+        {
+          "team": "Oxford United",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261212P72341474": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/peterborough-united-vs-barnsley/8610863283051966232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261212P72340162": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/portsmouth-vs-birmingham-city/5233923893639818232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Birmingham City",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results"
     },
     "recCal20261212P72342470": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/rotherham-united-vs-walsall/5801157178607954232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261212P72342472": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/salford-city-vs-colchester-united/9210366402741150232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Salford City",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results"
     },
     "recCal20261212P72340168": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 3-0 à 44e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/sheffield-united-vs-burnley/6078367709411371232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sheffield United",
+          "minute": 20
+        },
+        {
+          "team": "Sheffield United",
+          "minute": 22
+        },
+        {
+          "team": "Sheffield United",
+          "minute": 35
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results"
     },
     "recCal20261212P72342474": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/shrewsbury-town-vs-port-vale/9208313850962775232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT"
     },
     "recCal20261212P72340172": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/west-ham-united-vs-bristol-city/7380679294789551232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "West Ham United",
+          "minute": 70
+        },
+        {
+          "team": "West Ham United",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results"
     },
     "recCal20261212P72340174": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/wolverhampton-wanderers-vs-millwall/6893172147275716232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wolverhampton Wanderers",
+          "minute": 56
+        },
+        {
+          "team": "Millwall FC",
+          "minute": 58
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results"
     },
     "recCal20261212P72477672": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 27e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "ScoreSportsX — flux FT actualisé — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://scoresportsx.com/match/cadiz-vs-sabadell-202870",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261212P72531058": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 11e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports — flux FT rafraîchi — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261212P72680348": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 14e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false
     },
     "recCal20261212L94831": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 2-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false
     },
     "recCal20261212L93224": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false
     },
     "recCal20261212L93654": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/dundee-united-vs-st-mirren/9193974283910679232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261212L93657": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 41e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/falkirk-vs-aberdeen/7005530309054323232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/falkirk-vs-aberdeen/7005530309054323232"
     },
     "recCal20261212L94475": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/fleetwood-town-vs-swindon-town/8269472532630861232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261212L94448": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/huddersfield-town-vs-leyton-orient/7783835802572262232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Huddersfield Town",
+          "minute": 12
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261212L93656": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/kilmarnock-vs-dundee/6533883931744894232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261212L94477": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Sky Sports / Football Web Pages — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/oldham-athletic-vs-gillingham/9207886757557335232",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Oldham Athletic",
+          "minute": 25
+        },
+        {
+          "team": "Oldham Athletic",
+          "minute": 60
+        },
+        {
+          "team": "Gillingham FC",
+          "minute": 81
+        },
+        {
+          "team": "Oldham Athletic",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results"
     },
     "recCal20261212L93695": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 2-0 à 43e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "ScoreSportsX — flux FT actualisé — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://scoresportsx.com/match/kalamata-vs-panetolikos-223339",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261212L95216": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-1 à 41e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false
     },
     "recCal20261212L95248": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 41e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false
     },
     "recCal20261212L94936": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à 12e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false
     },
     "recCal20261212L95017": {
       "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 12e ; score provisoire",
+      "provider": "ScoreSportsX — direct actualisé",
+      "statusBasis": "Direct confirmé, 58e minute, 0-2 ; score provisoire",
       "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
       "observedLive": true
     },
     "recCal20261212L93689": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 13e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "ScoreSportsX — flux FT actualisé — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://scoresportsx.com/match/iraklis-1908-vs-aris-thessalonikis-223345",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261212L94905": {
       "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 13e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "provider": "ScoreSportsX — direct actualisé",
+      "statusBasis": "Direct confirmé, 90+12, 1-2 ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/match/valencia-w-vs-barcelona-w-206576",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
       "observedLive": true
     },
     "recCal20261212L95657": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0 à 42e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false
     },
     "recCal20261212L94019": {
       "status": "En cours",
@@ -27357,11 +27809,11 @@
     },
     "recCal20261212L93765": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — direct actualisé",
+      "statusBasis": "Direct confirmé, 59e minute, 2-0 ; score provisoire",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12"
     },
     "recCal20261212L95000": {
       "status": "En cours",
@@ -27402,6 +27854,166 @@
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Début présumé à l'heure du calendrier, non observé",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L93721": {
+      "status": "En cours",
+      "provider": "Sky Sports — direct actualisé",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "statusBasis": "Direct confirmé, 32e minute, 0-0 ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T17:33:32.000Z"
+    },
+    "recCal20261212L93955": {
+      "status": "En cours",
+      "provider": "Sky Sports — direct actualisé",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "statusBasis": "Direct confirmé, 18e minute, 1-0 ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T17:33:32.000Z"
+    },
+    "recCal20261212L93697": {
+      "status": "En cours",
+      "provider": "Sky Sports — direct actualisé",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "statusBasis": "Direct confirmé, 2e minute, 0-0 ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T17:33:32.000Z"
+    },
+    "recCal20261212L93742": {
+      "status": "En cours",
+      "provider": "Sky Sports — direct actualisé",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "statusBasis": "Direct confirmé, 3e minute, 0-0 ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T17:33:32.000Z"
+    },
+    "recCal20261212L93814": {
+      "status": "En cours",
+      "provider": "Sky Sports — direct actualisé",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "statusBasis": "Direct confirmé, 4e minute, 0-0 ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T17:33:32.000Z"
+    },
+    "recCal20261212P72477688": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95015": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L94898": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95857": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L94904": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95845": {
+      "status": "En cours",
+      "provider": "Sky Sports — direct actualisé",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "statusBasis": "Direct confirmé, score provisoire 0-1 ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T17:33:32.000Z"
+    },
+    "recCal20261212L95002": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95959": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95956": {
+      "status": "En cours",
+      "provider": "Sky Sports — direct actualisé",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "statusBasis": "Direct confirmé, 34e minute, 0-0 ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T17:33:32.000Z"
+    },
+    "recCal20261212L95016": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95858": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L94916": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L94948": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95859": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95434": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
     }
   }
 }
