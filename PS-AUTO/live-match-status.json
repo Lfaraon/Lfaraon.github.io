@@ -25652,36 +25652,100 @@
       "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54522378"
     },
     "recCal20261212L95134": {
-      "status": "En cours",
-      "provider": "All Football — Direct : 1-2 à la 77e minute (provisoire), flux live lié à la fiche",
-      "checkedAt": "2026-12-12T06:39:59.000Z",
+      "status": "Terminé",
+      "provider": "J.League — résultat final confirmé",
+      "checkedAt": "2026-12-12T07:38:33.000Z",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555346",
-      "statusBasis": "Direct : 1-2 à la 77e minute (provisoire), flux live lié à la fiche"
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121202/live-commentary/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cerezo Osaka",
+          "minute": 5
+        },
+        {
+          "team": "Machida Zelvia",
+          "minute": 48
+        },
+        {
+          "team": "Machida Zelvia",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.aksam.com.tr/canli-skor/futbol/mac-detay/loHyqBvzjWv4KfngnAynZY/"
     },
     "recCal20261212L95660": {
       "status": "En cours",
-      "provider": "All Football — Direct : 0-1 à la 81e minute (provisoire), flux live lié à la fiche",
-      "checkedAt": "2026-12-12T06:39:59.000Z",
+      "provider": "ChosunBiz / OSEN",
+      "checkedAt": "2026-12-12T07:38:33.000Z",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4676375",
-      "statusBasis": "Direct : 0-1 à la 81e minute (provisoire), flux live lié à la fiche"
+      "sourceUrl": "https://biz.chosun.com/en/en-sports/2026/12/12/7EON3VAUWBCMBK4JBCTJI2KT6E/",
+      "statusBasis": "1-1 à 90 min confirmé, prolongations annoncées ; fin non vérifiée",
+      "regulationScore": "1-1",
+      "regulationGoals": [
+        {
+          "team": "Seoul E-Land FC",
+          "minute": 61
+        },
+        {
+          "team": "Gwangju",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://biz.chosun.com/en/en-sports/2026/12/12/7EON3VAUWBCMBK4JBCTJI2KT6E/"
     },
     "recCal20261212L95120": {
-      "status": "En cours",
-      "provider": "All Football — Direct : 3-2 à la 78e minute (provisoire)",
-      "checkedAt": "2026-12-12T06:39:59.000Z",
+      "status": "Terminé",
+      "provider": "J.League — résultat final confirmé",
+      "checkedAt": "2026-12-12T07:38:33.000Z",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555321",
-      "statusBasis": "Direct : 3-2 à la 78e minute (provisoire)"
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121201/live-commentary/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vissel Kobe",
+          "minute": 6
+        },
+        {
+          "team": "Vissel Kobe",
+          "minute": 25
+        },
+        {
+          "team": "Shimizu S-Pulse",
+          "minute": 48
+        },
+        {
+          "team": "Shimizu S-Pulse",
+          "minute": 50
+        },
+        {
+          "team": "Shimizu S-Pulse",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.aksam.com.tr/canli-skor/futbol/mac-detay/vTWpDgxdyYA4qrdQnAynZY/"
     },
     "recCal20261212L92298": {
       "status": "En cours",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4590439",
-      "statusBasis": "Direct : 0-1 à la 39e minute (provisoire)",
-      "provider": "All Football — Direct : 0-1 à la 39e minute (provisoire)",
-      "checkedAt": "2026-12-12T06:39:59.000Z",
+      "sourceUrl": "https://gioscore.com/football/match/brisbane-roar-central-coast-mariners/19577501",
+      "statusBasis": "Direct : 0-1 provisoire, activité jusqu’à 84e",
+      "provider": "GioScore",
+      "checkedAt": "2026-12-12T07:38:33.000Z",
       "observedLive": true
+    },
+    "recCal20261212L95128": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T07:38:33.000Z",
+      "observedLive": true,
+      "provider": "Gamba Osaka — site officiel",
+      "statusBasis": "Direct : 1-0 à la 35e minute (provisoire)",
+      "sourceUrl": "https://www.gamba-osaka.net/c/game/2627/1049.html"
     }
   }
 }
