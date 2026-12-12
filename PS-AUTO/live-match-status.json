@@ -28206,11 +28206,29 @@
     },
     "recCal20261212P72477688": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "provider": "LaLiga officiel — résultat final confirmé",
+      "sourceUrl": "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-hypermotion-real-oviedo-r-sociedad-b-18",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Oviedo",
+          "minute": 43
+        },
+        {
+          "team": "Real Oviedo",
+          "minute": 81
+        },
+        {
+          "team": "Real Sociedad San Sebastian B",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-hypermotion-real-oviedo-r-sociedad-b-18"
     },
     "recCal20261212L95015": {
       "status": "Terminé",
@@ -28247,27 +28265,86 @@
     },
     "recCal20261212L95857": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "provider": "WBookie — résultat final confirmé",
+      "sourceUrl": "https://www.wbookie.com/en/soccer/match/1580959",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "6-2",
+      "regulationScore": "6-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Fleury 91 F",
+          "minute": 6
+        },
+        {
+          "team": "Fleury 91 F",
+          "minute": 11
+        },
+        {
+          "team": "Le Havre F",
+          "minute": 14
+        },
+        {
+          "team": "Le Havre F",
+          "minute": 50
+        },
+        {
+          "team": "Fleury 91 F",
+          "minute": 54
+        },
+        {
+          "team": "Fleury 91 F",
+          "minute": 63
+        },
+        {
+          "team": "Fleury 91 F",
+          "minute": 72
+        },
+        {
+          "team": "Fleury 91 F",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.wbookie.com/en/soccer/match/1580959"
     },
     "recCal20261212L94904": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "provider": "Eurofotbal — résultat final confirmé",
+      "sourceUrl": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/fc-hradec-kralove-zbrojovka-brno-1095889/",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Zbrojovka Brno",
+          "minute": 21
+        },
+        {
+          "team": "Zbrojovka Brno",
+          "minute": 34
+        },
+        {
+          "team": "Hradec Kralove",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/fc-hradec-kralove-zbrojovka-brno-1095889/"
     },
     "recCal20261212L95845": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "provider": "Juventus officiel — résultat final confirmé",
+      "sourceUrl": "https://www.juventus.com/it/news/articoli/serie-a-women-juventus-women-como-women-la-partita",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-12T19:31:06.000Z"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261212L95002": {
       "status": "Terminé",
@@ -28284,19 +28361,42 @@
     },
     "recCal20261212L95959": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "provider": "GoalBot — résultat final confirmé",
+      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-montpellier-w-france-strasbourg-w-france-feminine-division-1-france",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Montpellier F",
+          "minute": 11
+        },
+        {
+          "team": "Strasbourg F",
+          "minute": 37
+        },
+        {
+          "team": "Strasbourg F",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-montpellier-w-france-strasbourg-w-france-feminine-division-1-france"
     },
     "recCal20261212L95956": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "provider": "FIFA officiel — résultat final confirmé",
+      "sourceUrl": "https://www.fifa.com/en/articles/palmeiras-mamelodi-sundowns-match-report-highlights",
+      "statusBasis": "0-0 après prolongations ; Mamelodi gagne 5-4 aux tirs au but ; score à 90 minutes confirmé",
       "observedLive": false,
-      "checkedAt": "2026-12-12T19:31:06.000Z"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "PEN",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.fifa.com/en/articles/palmeiras-mamelodi-sundowns-match-report-highlights"
     },
     "recCal20261212L95016": {
       "status": "Terminé",
@@ -28329,11 +28429,14 @@
     },
     "recCal20261212L94916": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "provider": "Nau — résultat final confirmé",
+      "sourceUrl": "https://zurich.nau.ch/sport/matchcenter/challenge-league-fc-winterthur-gegen-sc-kriens-ab-1800-live-67214743",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT"
     },
     "recCal20261212L94948": {
       "status": "Terminé",
@@ -28374,51 +28477,103 @@
     },
     "recCal20261212L95434": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "provider": "Fédération bosnienne — résultat final confirmé",
+      "sourceUrl": "https://www.nfsbih.ba/en/takmicenja/nogomet-muskarci/wwin-liga-bih?id=54152361%3Ahsk-zrinjski-fk-sloga-doboj&view=match",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261212L93653": {
-      "status": "En cours",
-      "provider": "FCUpdate — début réel confirmé, dernier relevé à la mi-temps",
-      "sourceUrl": "https://www.fcupdate.nl/voetbalcompetities/nederland/eredivisie/programma-uitslagen/2026-2027/heerenveen-go-ahead-12-12/live-verslag",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "status": "Terminé",
+      "provider": "StatVector / Eurofotbal — résultat final confirmé",
+      "sourceUrl": "https://statvector.app/match-centre/401875513?league=eredivisie&sport=football",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Heerenveen",
+          "minute": 56
+        },
+        {
+          "team": "Heerenveen",
+          "minute": 77
+        },
+        {
+          "team": "Heerenveen",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://statvector.app/match-centre/401875513?league=eredivisie&sport=football"
     },
     "recCal20261212P72531730": {
-      "status": "En cours",
-      "provider": "Golmetra — direct, 27e minute",
-      "sourceUrl": "https://golmetra.com/en/matches/lusitania-lourosa-vs-tondela-722751",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212P72531062": {
-      "status": "En cours",
-      "provider": "Veja — direct, seconde période",
-      "sourceUrl": "https://veja.abril.com.br/campeonato-portugues-202627/12-12-2026/maritimo-e-rio-ave/",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "status": "Terminé",
+      "provider": "RTP Madeira — résultat final confirmé",
+      "sourceUrl": "https://madeira.rtp.pt/desporto/maritimo-perde-com-o-rio-ave-com-um-golo-ao-cair-do-pano/",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261212P73093234": {
-      "status": "En cours",
-      "provider": "Virgilio — direct, 7e minute",
-      "sourceUrl": "https://www.virgilio.it/sport/dirette/live/serie-b/12-12-2026/sampdoria-vicenza/2670836/",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "status": "Terminé",
+      "provider": "Sampdoria officiel — résultat final confirmé",
+      "sourceUrl": "https://www.sampdoria.it/match/serie-b-2026-2027-sampdoria-vicenza/",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sampdoria Genoa",
+          "minute": 31
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sampdoria.it/match/serie-b-2026-2027-sampdoria-vicenza/"
     },
     "recCal20261212L93245": {
-      "status": "En cours",
-      "provider": "Iamsport — direct, buts confirmés",
-      "sourceUrl": "https://iamsport.ro/fotbal/superliga/fcsb-sepsi-2-0-acum-pe-iamsport-ro-ros-albastrii-si-au-dublat-avantajul-la-jumatatea-primei-reprize-id63908.html",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "status": "Terminé",
+      "provider": "News.ro — résultat final confirmé",
+      "sourceUrl": "https://www.news.ro/sport/superliga-victorie-confortabila-pentru-fcsb-3-0-cu-sepsi-la-bucuresti-1922405112212026122123051123",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FCSB",
+          "minute": 5
+        },
+        {
+          "team": "FCSB",
+          "minute": 23
+        },
+        {
+          "team": "FCSB",
+          "minute": 33
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.news.ro/sport/superliga-victorie-confortabila-pentru-fcsb-3-0-cu-sepsi-la-bucuresti-1922405112212026122123051123"
     },
     "recCal20261212L93730": {
       "status": "En cours",
@@ -28429,12 +28584,12 @@
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212L95021": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-12T18:36:22.000Z",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L93771": {
       "status": "En cours",
@@ -28446,27 +28601,27 @@
     },
     "recCal20261212P72514036": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "provider": "All Football — début réel confirmé (mi-temps, flux collectif All Football)",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566695"
     },
     "recCal20261212L95026": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "provider": "All Football — début réel confirmé (69e minute)",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174"
     },
     "recCal20261212L94704": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "provider": "All Football — début réel confirmé (50e minute)",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4559405"
     },
     "recCal20261212L94917": {
       "status": "En cours",
@@ -28478,27 +28633,27 @@
     },
     "recCal20261212L95030": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "provider": "All Football — début réel confirmé (mi-temps)",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4556731"
     },
     "recCal20261212L95456": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "provider": "All Football — début réel confirmé (activité deuxième période)",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676110"
     },
     "recCal20261212L95786": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "provider": "All Football — début réel confirmé (66e minute, flux collectif All Football)",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676111"
     },
     "recCal20261212L95455": {
       "status": "En cours",
@@ -28507,6 +28662,94 @@
       "provider": "Footzaro — direct, 11e minute",
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
       "sourceUrl": "https://footzaro.com/fr/match/1654205-real-tomayapo-universitario-de-vinto-2026-12-12"
+    },
+    "recCal20261212L93763": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (41e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L93957": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (41e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L93770": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (41e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L93718": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (40e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L93769": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (41e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L93764": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (42e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L93704": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (23e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L93647": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (24e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212P72477684": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (26e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212L96182": {
+      "status": "En cours",
+      "provider": "All Football — début réel confirmé (26e minute)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+    },
+    "recCal20261212P72531060": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "observedLive": false,
+      "statusBasis": "Début présumé à l’heure du coup d’envoi"
     }
   }
 }
