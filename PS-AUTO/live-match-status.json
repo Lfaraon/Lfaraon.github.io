@@ -28576,12 +28576,15 @@
       "regulationGoalsSourceUrl": "https://www.news.ro/sport/superliga-victorie-confortabila-pentru-fcsb-3-0-cu-sepsi-la-bucuresti-1922405112212026122123051123"
     },
     "recCal20261212L93730": {
-      "status": "En cours",
-      "provider": "Zerozero — direct, 26e minute",
-      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-12-12-rapid-wien-sv-ried/12263960",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T19:31:06.000Z",
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "status": "Terminé",
+      "provider": "All Football — résultat final explicite sur flux collectif (fiche individuelle inaccessible)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT"
     },
     "recCal20261212L95021": {
       "status": "Terminé",
@@ -28605,7 +28608,7 @@
       "observedLive": true,
       "provider": "All Football — début réel confirmé (mi-temps, flux collectif All Football)",
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566695"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174"
     },
     "recCal20261212L95026": {
       "status": "En cours",
@@ -28653,7 +28656,7 @@
       "observedLive": true,
       "provider": "All Football — début réel confirmé (66e minute, flux collectif All Football)",
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4676111"
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174"
     },
     "recCal20261212L95455": {
       "status": "En cours",
@@ -28666,14 +28669,14 @@
     "recCal20261212L93763": {
       "status": "En cours",
       "provider": "All Football — début réel confirmé (41e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550959",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212L93957": {
       "status": "En cours",
-      "provider": "All Football — début réel confirmé (41e minute)",
+      "provider": "All Football — début réel confirmé (41e minute) ; flux collectif, fiche individuelle inaccessible",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
@@ -28681,7 +28684,7 @@
     },
     "recCal20261212L93770": {
       "status": "En cours",
-      "provider": "All Football — début réel confirmé (41e minute)",
+      "provider": "All Football — début réel confirmé (41e minute) ; flux collectif, fiche individuelle inaccessible",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
@@ -28690,7 +28693,7 @@
     "recCal20261212L93718": {
       "status": "En cours",
       "provider": "All Football — début réel confirmé (40e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4549219",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
@@ -28698,7 +28701,7 @@
     "recCal20261212L93769": {
       "status": "En cours",
       "provider": "All Football — début réel confirmé (41e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550962",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
@@ -28706,7 +28709,7 @@
     "recCal20261212L93764": {
       "status": "En cours",
       "provider": "All Football — début réel confirmé (42e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550964",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
@@ -28714,7 +28717,7 @@
     "recCal20261212L93704": {
       "status": "En cours",
       "provider": "All Football — début réel confirmé (23e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4565664",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
@@ -28722,7 +28725,7 @@
     "recCal20261212L93647": {
       "status": "En cours",
       "provider": "All Football — début réel confirmé (24e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4552290",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
@@ -28730,14 +28733,14 @@
     "recCal20261212P72477684": {
       "status": "En cours",
       "provider": "All Football — début réel confirmé (26e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4567407",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212L96182": {
       "status": "En cours",
-      "provider": "All Football — début réel confirmé (26e minute)",
+      "provider": "All Football — début réel confirmé (26e minute) ; flux collectif, fiche individuelle inaccessible",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
       "checkedAt": "2026-12-12T20:32:55.000Z",
       "observedLive": true,
