@@ -25606,12 +25606,14 @@
       "regulationGoalsSourceUrl": "https://www.sofoot.com/breves/premiere-ligue-le-paris-fc-bat-lolympique-de-marseille"
     },
     "recCal20261212L95454": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T01:39:42.000Z",
-      "observedLive": true,
-      "provider": "FotMob — début réel confirmé (mi-temps, statistiques et événements)",
-      "statusBasis": "Début réel confirmé : 0-0 à la mi-temps sur la fiche du match ; score provisoire, non définitif.",
-      "sourceUrl": "https://www.fotmob.com/matches/oriente-petrolero-vs-cdt-real-oruro/ehdsjlpr"
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T02:33:45.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Clôture présumée à +120 min (123 min écoulées). Début réel antérieurement confirmé par FotMob ; dernière observation 2-1 dans le temps additionnel, flux inchangé lors de la nouvelle lecture, sans fin explicite. Aucun score final vérifié.",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "previousLiveSourceUrl": "https://www.fotmob.com/matches/oriente-petrolero-vs-cdt-real-oruro/ehdsjlpr",
+      "previousLiveCheckedAt": "2026-12-12T01:39:42.000Z"
     }
   }
 }
