@@ -28007,11 +28007,16 @@
     },
     "recCal20261212L95446": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "Sporteden — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sporteden.com/es-ES/football/match/1478238/ironi-kiryat-shmona-vs-maccabi-petah-tikva",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://sporteden.com/es-ES/football/match/1478238/ironi-kiryat-shmona-vs-maccabi-petah-tikva"
     },
     "recCal20261212L93729": {
       "status": "Terminé",
@@ -28122,11 +28127,41 @@
     },
     "recCal20261212L93697": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "provider": "Cadena SER — résultat final confirmé",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/12/malaga-cf-0-6-fc-barcelona-resumen-resultado-y-goles-del-partido-de-la-jornada-16-de-laliga-ea-sports-cadena-ser/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-12T19:31:06.000Z"
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Barcelone",
+          "minute": 15
+        },
+        {
+          "team": "FC Barcelone",
+          "minute": 33
+        },
+        {
+          "team": "FC Barcelone",
+          "minute": 49
+        },
+        {
+          "team": "FC Barcelone",
+          "minute": 76
+        },
+        {
+          "team": "FC Barcelone",
+          "minute": 79
+        },
+        {
+          "team": "FC Barcelone",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://cadenaser.com/nacional/2026/12/12/malaga-cf-0-6-fc-barcelona-resumen-resultado-y-goles-del-partido-de-la-jornada-16-de-laliga-ea-sports-cadena-ser/"
     },
     "recCal20261212L93742": {
       "status": "Terminé",
@@ -28141,11 +28176,33 @@
     },
     "recCal20261212L93814": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "provider": "Welt — compte rendu de la 13e journée — résultat final confirmé",
+      "sourceUrl": "https://www.welt.de/article6b1d9f7a8324fcf23b742205",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-12T19:31:06.000Z"
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Monchengladbach",
+          "minute": 6
+        },
+        {
+          "team": "Eintracht Francfort",
+          "minute": 36
+        },
+        {
+          "team": "Monchengladbach",
+          "minute": 67
+        },
+        {
+          "team": "Eintracht Francfort",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/article6b1d9f7a8324fcf23b742205"
     },
     "recCal20261212P72477688": {
       "status": "Terminé",
@@ -28254,11 +28311,21 @@
     },
     "recCal20261212L95858": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "GoalBot / Scoreline Oracle — résultat final confirmé",
+      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-toulouse-w-france-paris-saint-germain-w-france-feminine-division-1-france",
       "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paris SG F",
+          "minute": 24
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-toulouse-w-france-paris-saint-germain-w-france-feminine-division-1-france"
     },
     "recCal20261212L94916": {
       "status": "Terminé",
@@ -28296,11 +28363,14 @@
     },
     "recCal20261212L95859": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "GoalBot — score final explicite, chronologie incohérente non reprise — résultat final confirmé",
+      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-saint-malo-w-france-lens-w-france-feminine-division-1-france",
       "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261212L95434": {
       "status": "Terminé",
