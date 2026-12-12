@@ -27094,14 +27094,25 @@
     },
     "recCal20261212L93737": {
       "status": "Terminé",
-      "provider": "Guardian / Sky Sports — résultat final confirmé",
+      "provider": "Sky Sports — résultat final confirmé",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.skysports.com/football/fulham-vs-brentford/5430002873509181232",
       "checkedAt": "2026-12-12T17:33:32.000Z",
       "observedLive": true,
       "score": "0-2",
       "regulationScore": "0-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Brentford",
+          "minute": 5
+        },
+        {
+          "team": "Brentford",
+          "minute": 12
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/fulham-vs-brentford/5430002873509181232"
     },
     "recCal20261212L93736": {
       "status": "Terminé",
@@ -27140,9 +27151,9 @@
     },
     "recCal20261212L93652": {
       "status": "Terminé",
-      "provider": "Sky Sports — flux FT rafraîchi — résultat final confirmé",
+      "provider": "Eredivisie.io — résultat final confirmé",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "sourceUrl": "https://eredivisie.io/wedstrijden/2026-12-12-fc-utrecht-fortuna-sittard",
       "checkedAt": "2026-12-12T17:33:32.000Z",
       "observedLive": true,
       "score": "1-0",
@@ -27154,7 +27165,7 @@
           "minute": 6
         }
       ],
-      "regulationGoalsSourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12"
+      "regulationGoalsSourceUrl": "https://eredivisie.io/wedstrijden/2026-12-12-fc-utrecht-fortuna-sittard"
     },
     "recCal20261212P72342454": {
       "status": "Terminé",
@@ -27605,27 +27616,62 @@
     },
     "recCal20261212P72680348": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "LiveScores — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/germany/3-liga/preussen-muenster-vs-meppen/1822645/?tz=0",
       "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Preussen 06 Munster",
+          "minute": 18
+        },
+        {
+          "team": "SC Preussen 06 Munster",
+          "minute": 37
+        },
+        {
+          "team": "SV Meppen 1912",
+          "minute": 43
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/germany/3-liga/preussen-muenster-vs-meppen/1822645/?tz=0"
     },
     "recCal20261212L94831": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Fodbold i Danmark — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://fodboldidanmark.dk/turnering/dbu-pokalen/kampe/?team=423",
       "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Broendby IF",
+          "minute": 13
+        },
+        {
+          "team": "Broendby IF",
+          "minute": 40
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://fodboldidanmark.dk/turnering/dbu-pokalen/kampe/?team=423"
     },
     "recCal20261212L93224": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "LiveScores — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/romania/liga-1/corvinul-hunedoara-vs-botosani/1807343/?tz=0",
       "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261212L93654": {
       "status": "Terminé",
@@ -27734,27 +27780,47 @@
     },
     "recCal20261212L95216": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "LiveScores — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/belgium/challenger-pro-league/rfc-seraing-vs-beerschot/1810488/?tz=0",
       "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261212L95248": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "LiveScores — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/belgium/challenger-pro-league/sporting-hasselt-vs-rsca-futures/1810494/?tz=0",
       "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261212L94936": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "LiveScores — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/united-arab-emirates/uae-league/al-wasl-vs-sharjah-cultural-club/1901385/?tz=0",
       "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Wasl FC",
+          "minute": 11
+        },
+        {
+          "team": "Sharjah FC",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/united-arab-emirates/uae-league/al-wasl-vs-sharjah-cultural-club/1901385/?tz=0"
     },
     "recCal20261212L95017": {
       "status": "En cours",
@@ -27785,11 +27851,21 @@
     },
     "recCal20261212L95657": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "LiveScores — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/bosnia/premier-league/siroki-brijeg-vs-fk-velez-mostar/1885527/?tz=0",
       "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "NK Siroki Brijeg",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/bosnia/premier-league/siroki-brijeg-vs-fk-velez-mostar/1885527/?tz=0"
     },
     "recCal20261212L94019": {
       "status": "En cours",
