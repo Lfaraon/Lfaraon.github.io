@@ -26231,76 +26231,219 @@
       "regulationGoalsSourceUrl": "https://www.fanatik.ro/csikszereda-farul-live-in-superliga-etapa-19-informatii-de-ultima-ora-statistici-opta-desfasurarea-meciului-in-timp-real-21611656"
     },
     "recCal20261212L94026": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — activité à la 55e minute",
-      "statusBasis": "Direct confirmé, score provisoire 0-2",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4581395",
-      "checkedAt": "2026-12-12T14:38:15.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Canlı Gaste — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.canligaste.com/alanyaspor-samsunspor-macinda-kazanan-belli-oldu-iste-sonuc-1-2/970479/",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Samsunspor",
+          "minute": 31
+        },
+        {
+          "team": "Samsunspor",
+          "minute": 45
+        },
+        {
+          "team": "Alanyaspor",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.canligaste.com/alanyaspor-samsunspor-macinda-kazanan-belli-oldu-iste-sonuc-1-2/970479/"
     },
     "recCal20261212L93700": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "Sky Sports — flux daté rafraîchi",
-      "statusBasis": "3-2 à 83e ; score provisoire",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "checkedAt": "2026-12-12T14:47:00.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Sky Sport — fiche finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sport.sky.it/calcio/liga/partite/2026/giornata-16/levante-alaves/risultato-gol",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Levante",
+          "minute": 5
+        },
+        {
+          "team": "Levante",
+          "minute": 18
+        },
+        {
+          "team": "Levante",
+          "minute": 51
+        },
+        {
+          "team": "Alaves",
+          "minute": 56
+        },
+        {
+          "team": "Alaves",
+          "minute": 64
+        },
+        {
+          "team": "Alaves",
+          "minute": 102
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/liga/partite/2026/giornata-16/levante-alaves/risultato-gol"
     },
     "recCal20261212L93774": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "Le Progrès — direct rafraîchi",
-      "statusBasis": "0-1 provisoire ; événements à 28e",
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Le Progrès — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.leprogres.fr/sport/2026/12/12/les-verts-a-la-relance-en-terre-bearnaise-suivez-pau-asse-en-direct",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261212L93773": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "Red Star FC — fiche officielle rafraîchie",
-      "statusBasis": "DIRECT LIVE 0-0 ; statut explicite du club",
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Red Star FC — fin du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.redstar.fr/match/2026-2027-15e-journee-red-star-fc-grenoble/",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Red Star",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.redstar.fr/match/2026-2027-15e-journee-red-star-fc-grenoble/"
     },
     "recCal20261212P72680362": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "ScoreSportsX — flux collectif rafraîchi",
-      "statusBasis": "Direct confirmé, 3-1 à la 80e provisoire",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T14:42:45.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Süddeutsche Zeitung — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sueddeutsche.de/sport-liveticker/fussball/deutschland-3-liga/ma12242779/1-fc-saarbruecken_wuerzburger-kickers/liveticker/",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Wurzburger Kickers",
+          "minute": 22
+        },
+        {
+          "team": "1. FC Saarbrucken",
+          "minute": 26
+        },
+        {
+          "team": "1. FC Saarbrucken",
+          "minute": 45
+        },
+        {
+          "team": "1. FC Saarbrucken",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sueddeutsche.de/sport-liveticker/fussball/deutschland-3-liga/ma12242779/1-fc-saarbruecken_wuerzburger-kickers/liveticker/"
     },
     "recCal20261212P72680350": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "ScoreSportsX — flux collectif rafraîchi",
-      "statusBasis": "Direct confirmé, 2-1 à la 81e provisoire",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T14:42:45.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Süddeutsche Zeitung — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sueddeutsche.de/sport-liveticker/fussball/deutschland-3-liga/ma12242743/rot-weiss-essen_msv-duisburg/liveticker/",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rot-Weiss Essen",
+          "minute": 41
+        },
+        {
+          "team": "MSV Duisburg",
+          "minute": 60
+        },
+        {
+          "team": "Rot-Weiss Essen",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sueddeutsche.de/sport-liveticker/fussball/deutschland-3-liga/ma12242743/rot-weiss-essen_msv-duisburg/liveticker/"
     },
     "recCal20261212P72680356": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "ScoreSportsX — flux collectif rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à la 86e provisoire",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T14:42:45.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "SWR — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.swr.de/sport/fussball/sv-waldhof-mannheim-jahn-regensburg-3-liga-spielbericht-100.html",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SV Waldhof Mannheim 07",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.swr.de/sport/fussball/sv-waldhof-mannheim-jahn-regensburg-3-liga-spielbericht-100.html"
     },
     "recCal20261212P72680354": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "ScoreSportsX — flux collectif rafraîchi",
-      "statusBasis": "Direct confirmé, 3-0 à la 86e provisoire",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T14:42:45.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Sport.de — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www--sport--de.c.hs-data.com/fussball/deutschland-3-liga/ma12242755/sv-wehen-wiesbaden_vfb-stuttgart-ii/liveticker/",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SV Wehen Wiesbaden",
+          "minute": 37
+        },
+        {
+          "team": "SV Wehen Wiesbaden",
+          "minute": 60
+        },
+        {
+          "team": "SV Wehen Wiesbaden",
+          "minute": 70
+        },
+        {
+          "team": "VfB Stuttgart II",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--sport--de.c.hs-data.com/fussball/deutschland-3-liga/ma12242755/sv-wehen-wiesbaden_vfb-stuttgart-ii/liveticker/"
     },
     "recCal20261212P72680364": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "ScoreSportsX — flux collectif rafraîchi",
-      "statusBasis": "Direct confirmé, 1-0 à la 83e provisoire",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T14:42:45.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Süddeutsche Zeitung — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sueddeutsche.de/sport-liveticker/fussball/deutschland-3-liga/ma12242785/tsv-havelse_tsg-hoffenheim-ii/liveticker/",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "TSV Havelse",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sueddeutsche.de/sport-liveticker/fussball/deutschland-3-liga/ma12242785/tsv-havelse_tsg-hoffenheim-ii/liveticker/"
     },
     "recCal20261212L94986": {
       "status": "Terminé",
@@ -26414,36 +26557,65 @@
       "regulationGoalsSourceUrl": "https://www.scoreupdate.live/football/united-arab-emirates-pro-league/baniyas-vs-shabab-al-ahli-dubai-fc-2026-12-12"
     },
     "recCal20261212L95391": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "ScoreSportsX — flux daté des matchs",
-      "statusBasis": "0-0 à 84e ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T14:47:00.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z"
     },
     "recCal20261212L95639": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "Sportschau — direct rafraîchi",
-      "statusBasis": "Direct confirmé, 4-0 à la 83e provisoire",
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Sportschau — Spielende",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/liveticker",
-      "checkedAt": "2026-12-12T14:42:45.000Z"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hoffenheim F",
+          "minute": 2
+        },
+        {
+          "team": "Hoffenheim F",
+          "minute": 19
+        },
+        {
+          "team": "Hoffenheim F",
+          "minute": 71
+        },
+        {
+          "team": "Hoffenheim F",
+          "minute": 73
+        },
+        {
+          "team": "Hoffenheim F",
+          "minute": 93
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/liveticker"
     },
     "recCal20261212L94987": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "AS — direct rafraîchi",
-      "statusBasis": "Direct confirmé, 3-2 à la 78e provisoire",
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "AS — final confirmado",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://as.com/futbol/segunda/cd-leganes-ad-ceuta-fc-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-      "checkedAt": "2026-12-12T14:42:45.000Z"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261212L94990": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "KQBĐTT — fiche individuelle indexée",
-      "statusBasis": "Début observé à 9e dans le relevé indexé ; rafraîchissement dynamique bloqué",
-      "sourceUrl": "https://ketquatructuyen.net/en/tran-dau/paks-vs-nyiregyhaza-12-12-2026",
-      "checkedAt": "2026-12-12T14:47:00.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z"
     },
     "recCal20261212L93719": {
       "status": "En cours",
@@ -26559,11 +26731,11 @@
     },
     "recCal20261212L94947": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "ScoreSportsX — flux rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 0-0 à 55e ; score provisoire"
     },
     "recCal20261212L94909": {
       "status": "En cours",
@@ -26628,6 +26800,390 @@
       "observedLive": false,
       "checkedAt": "2026-12-12T14:38:15.000Z",
       "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+    },
+    "recCal20261212L93954": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93737": {
+      "status": "En cours",
+      "provider": "Guardian — direct rafraîchi",
+      "statusBasis": "Direct confirmé, 0-2 à 12e ; score provisoire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261212L93736": {
+      "status": "En cours",
+      "provider": "Guardian — direct rafraîchi",
+      "statusBasis": "Direct confirmé, 0-3 à 9e ; score provisoire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261212L93743": {
+      "status": "En cours",
+      "provider": "Guardian — direct rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0, tir observé ; score provisoire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261212L93708": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93652": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72342454": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72340152": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341454": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72342456": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72340156": {
+      "status": "En cours",
+      "provider": "Guardian — direct rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0, carton rouge observé ; score provisoire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261212P72340158": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72342458": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72342462": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341458": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72342464": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341464": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341466": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341468": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341470": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341472": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72341474": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72340162": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72342470": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72342472": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72340168": {
+      "status": "En cours",
+      "provider": "Guardian — direct rafraîchi",
+      "statusBasis": "Direct confirmé, 3-0, but observé ; score provisoire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261212P72342474": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72340172": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72340174": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72477672": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72531058": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212P72680348": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L94831": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93224": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93654": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93657": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L94475": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L94448": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93656": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L94477": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93695": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L95216": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L95248": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L94936": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L95017": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L93689": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L94905": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
+    },
+    "recCal20261212L95657": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "observedLive": false
     }
   }
 }
