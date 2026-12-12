@@ -28514,11 +28514,33 @@
     },
     "recCal20261212P72531730": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Golmetra / Livefutbol — résultat final confirmé après actualisation dynamique",
+      "sourceUrl": "https://golmetra.com/en/matches/lusitania-lourosa-vs-tondela-722751",
       "observedLive": false,
       "checkedAt": "2026-12-12T20:32:55.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lusitania FC Lourosa",
+          "minute": 2
+        },
+        {
+          "team": "Lusitania FC Lourosa",
+          "minute": 49
+        },
+        {
+          "team": "Lusitania FC Lourosa",
+          "minute": 58
+        },
+        {
+          "team": "Lusitania FC Lourosa",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--livefutbol--com.c.hs-data.com/match-report/co68/portugal-segunda-liga/ma12223003/lfc-lourosa_cd-tondela/live-commentary/"
     },
     "recCal20261212P72531062": {
       "status": "Terminé",
@@ -28588,11 +28610,41 @@
     },
     "recCal20261212L95021": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "PlanetSport — résultat final confirmé après actualisation dynamique",
+      "sourceUrl": "https://livesoccer.planetsport.com/live/soccer/match-detail/hungary-nb-i-vasas-budapest-vs-ujpest/2026-12-12/3301264/overview",
       "observedLive": false,
       "checkedAt": "2026-12-12T20:32:55.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ujpest FC",
+          "minute": 20
+        },
+        {
+          "team": "Ujpest FC",
+          "minute": 22
+        },
+        {
+          "team": "Ujpest FC",
+          "minute": 47
+        },
+        {
+          "team": "Vasas FC",
+          "minute": 50
+        },
+        {
+          "team": "Vasas FC",
+          "minute": 81
+        },
+        {
+          "team": "Vasas FC",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://livesoccer.planetsport.com/live/soccer/match-detail/hungary-nb-i-vasas-budapest-vs-ujpest/2026-12-12/3301264/overview"
     },
     "recCal20261212L93771": {
       "status": "En cours",
