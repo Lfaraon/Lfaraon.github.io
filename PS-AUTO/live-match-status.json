@@ -27842,12 +27842,30 @@
       "statusCode": "FT"
     },
     "recCal20261212L94905": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — direct actualisé",
-      "statusBasis": "Direct confirmé, 90+12, 1-2 ; score provisoire",
+      "status": "Terminé",
+      "provider": "ScoreSportsX — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://scoresportsx.com/match/valencia-w-vs-barcelona-w-206576",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-12T17:38:07.012Z",
+      "observedLive": true,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Barcelone F",
+          "minute": 16
+        },
+        {
+          "team": "Valence F",
+          "minute": 44
+        },
+        {
+          "team": "FC Barcelone F",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoresportsx.com/match/valencia-w-vs-barcelona-w-206576"
     },
     "recCal20261212L95657": {
       "status": "Terminé",
@@ -27877,10 +27895,10 @@
     },
     "recCal20261212L92465": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "checkedAt": "2026-12-12T17:38:07.012Z",
       "observedLive": true,
-      "provider": "Lega B — 20e minute",
-      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
+      "provider": "Lega B — direct officiel, 64e minute",
+      "statusBasis": "Direct confirmé par les événements de jeu à la 64e minute",
       "sourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/cesena-vs-palermo"
     },
     "recCal20261212L93765": {
