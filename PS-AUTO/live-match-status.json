@@ -26641,164 +26641,252 @@
       "regulationGoalsSourceUrl": "https://www.nemzetisport.hu/merkozes/20261212-paksi-fc-nyiregyhaza-spartacus-fc/elo"
     },
     "recCal20261212L93719": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
+      "status": "Terminé",
+      "provider": "Askanews — résultat final confirmé",
+      "sourceUrl": "https://askanews.it/2026/12/12/calcio-cagliari-venezia-0-0-poche-emozioni-e-fischi/",
       "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-0 à 88e ; score provisoire"
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://askanews.it/2026/12/12/calcio-cagliari-venezia-0-0-poche-emozioni-e-fischi/"
     },
     "recCal20261212L92454": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
+      "status": "Terminé",
+      "provider": "Triveneto Goal — résultat final confirmé",
+      "sourceUrl": "https://www.trivenetogoal.it/2026/12/12/juve-stabia-padova-2-1-di-nardo-dal-dischetto-non-sbaglia-altra-sconfitta-per-i-biancoscudati-il-racconto-dallo-stadio-romeo-menti/270798/",
       "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-1 à 80e ; score provisoire"
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Juve Stabia",
+          "minute": 34
+        },
+        {
+          "team": "Padova",
+          "minute": 45
+        },
+        {
+          "team": "Juve Stabia",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.trivenetogoal.it/2026/12/12/juve-stabia-padova-2-1-di-nardo-dal-dischetto-non-sbaglia-altra-sconfitta-per-i-biancoscudati-il-racconto-dallo-stadio-romeo-menti/270798/"
     },
     "recCal20261212L92471": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-1 à 85e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L93808": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
+      "status": "Terminé",
+      "provider": "Bulinews — résultat final confirmé",
+      "sourceUrl": "https://bulinews.com/veerman-set-piece-prowess-sees-dortmund-down-augsburg-six-goal-thriller",
       "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 4-1 à 53e ; score provisoire"
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Dortmund",
+          "minute": 17
+        },
+        {
+          "team": "Dortmund",
+          "minute": 27
+        },
+        {
+          "team": "Dortmund",
+          "minute": 36
+        },
+        {
+          "team": "Dortmund",
+          "minute": 41
+        },
+        {
+          "team": "Augsbourg",
+          "minute": 46
+        },
+        {
+          "team": "Augsbourg",
+          "minute": 69
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://bulinews.com/veerman-set-piece-prowess-sees-dortmund-down-augsburg-six-goal-thriller"
     },
     "recCal20261212L93813": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
+      "status": "Terminé",
+      "provider": "Bulinews — résultat final confirmé",
+      "sourceUrl": "https://bulinews.com/koln-leipzig",
       "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 3-1 à 55e ; score provisoire"
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Cologne",
+          "minute": 5
+        },
+        {
+          "team": "FC Cologne",
+          "minute": 32
+        },
+        {
+          "team": "FC Cologne",
+          "minute": 36
+        },
+        {
+          "team": "RB Leipzig",
+          "minute": 45
+        },
+        {
+          "team": "FC Cologne",
+          "minute": 72
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://bulinews.com/koln-leipzig"
     },
     "recCal20261212L93809": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
+      "status": "Terminé",
+      "provider": "Bulinews — résultat final confirmé",
+      "sourceUrl": "https://bulinews.com/elversberg-thrash-paderborn-clash-newcomers",
       "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-3 à 51e ; score provisoire"
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT"
     },
     "recCal20261212L93816": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
+      "status": "Terminé",
+      "provider": "Bulinews — résultat final confirmé",
+      "sourceUrl": "https://bulinews.com/stuttgart-union",
       "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-0 à 54e ; score provisoire"
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261212P72531732": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-1 à 81e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212P73093228": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-0 à 86e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94702": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 2-1 à 82e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94923": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
+      "status": "Terminé",
+      "provider": "Ruik — résultat final confirmé",
+      "sourceUrl": "https://www.ruik.cz/artis-brno-banik-ostrava-14-musak-dvema-goly-za-tri-minuty-otocil-zapas/",
       "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-4 à 87e ; score provisoire"
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT"
     },
     "recCal20261212L95640": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-4 à 83e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94946": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 2-0 à 82e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94907": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-1 à 87e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94947": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-0 à 58e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94909": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-0 à 57e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94910": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-1 à 55e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94899": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-1 à 56e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94911": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-1 à 57e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L96282": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 2-2 à 79e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L96283": {
       "status": "Reporté",
@@ -26809,20 +26897,20 @@
       "statusBasis": "Report confirmé ; nouveau créneau non établi"
     },
     "recCal20261212L96284": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-2 à 86e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L96263": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux daté rafraîchi",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 1-0 à 54e ; score provisoire"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L93954": {
       "status": "En cours",
@@ -27207,6 +27295,70 @@
       "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
       "observedLive": true
+    },
+    "recCal20261212L94019": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L92465": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L93765": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95000": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95446": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L93729": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L93691": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L94703": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
