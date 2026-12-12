@@ -25607,13 +25607,31 @@
     },
     "recCal20261212L95454": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T02:33:45.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Clôture présumée à +120 min (123 min écoulées). Début réel antérieurement confirmé par FotMob ; dernière observation 2-1 dans le temps additionnel, flux inchangé lors de la nouvelle lecture, sans fin explicite. Aucun score final vérifié.",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T03:30:52.000Z",
+      "observedLive": true,
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/oriente-petrolero-vs-cdt-real-oruro/ehdsjlpr",
       "previousLiveSourceUrl": "https://www.fotmob.com/matches/oriente-petrolero-vs-cdt-real-oruro/ehdsjlpr",
-      "previousLiveCheckedAt": "2026-12-12T01:39:42.000Z"
+      "previousLiveCheckedAt": "2026-12-12T01:39:42.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Oriente Petrolero",
+          "minute": 68
+        },
+        {
+          "team": "Oriente Petrolero",
+          "minute": 73
+        },
+        {
+          "team": "Cdt Real Oruro",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/oriente-petrolero-vs-cdt-real-oruro/ehdsjlpr"
     }
   }
 }
