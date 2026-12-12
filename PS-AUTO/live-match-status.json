@@ -26241,10 +26241,10 @@
     "recCal20261212L93700": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "Soccer Scoreboard — fil de match",
-      "statusBasis": "2-0 provisoire à 29e ; buts à 5e et 18e",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yj3mco/match_thread_levante_vs_alavés_laliga/",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "provider": "Sky Sports — flux daté rafraîchi",
+      "statusBasis": "3-2 à 83e ; score provisoire",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "checkedAt": "2026-12-12T14:47:00.000Z"
     },
     "recCal20261212L93774": {
       "status": "En cours",
@@ -26316,12 +26316,34 @@
       "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1169/saudi-pro-league/ma12371279/neom-sc_al-taawoun/live-commentary/"
     },
     "recCal20261212L94989": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "ScoreSportsX — flux des matchs",
-      "statusBasis": "2-0 provisoire à 30e ; fiche Soccerway dynamique sans données",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "provider": "ScoresFeed — FT rafraîchi, confirmé par Oddsmith",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.scoresfeed.com/united-arab-emirates-premier-league/al-ain-vs-hatta-dubai-2026-12-12/live-scores/",
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ain FC",
+          "minute": 11
+        },
+        {
+          "team": "Al Ain FC",
+          "minute": 26
+        },
+        {
+          "team": "Al Ain FC",
+          "minute": 31
+        },
+        {
+          "team": "Al Ain FC",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://oddsmithhq.com/predictions/al-ain-vs-hatta-sc-2026-12-12"
     },
     "recCal20261212L92779": {
       "status": "Terminé",
@@ -26362,20 +26384,42 @@
       "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live"
     },
     "recCal20261212L94941": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "ScoreSportsX — flux des matchs",
-      "statusBasis": "0-1 provisoire à 30e ; fiche Sofascore bloquée",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "provider": "ScoreUpdate — fiche FT actualisée à 14:45 UTC",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.scoreupdate.live/football/united-arab-emirates-pro-league/baniyas-vs-shabab-al-ahli-dubai-fc-2026-12-12",
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Shabab Al Ahli Dubai Club",
+          "minute": 15
+        },
+        {
+          "team": "Shabab Al Ahli Dubai Club",
+          "minute": 36
+        },
+        {
+          "team": "Shabab Al Ahli Dubai Club",
+          "minute": 55
+        },
+        {
+          "team": "FC Baniyas",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.scoreupdate.live/football/united-arab-emirates-pro-league/baniyas-vs-shabab-al-ahli-dubai-fc-2026-12-12"
     },
     "recCal20261212L95391": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux daté des matchs",
+      "statusBasis": "0-0 à 84e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T14:47:00.000Z"
     },
     "recCal20261212L95639": {
       "status": "En cours",
@@ -26395,83 +26439,83 @@
     },
     "recCal20261212L94990": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "KQBĐTT — fiche individuelle indexée",
+      "statusBasis": "Début observé à 9e dans le relevé indexé ; rafraîchissement dynamique bloqué",
+      "sourceUrl": "https://ketquatructuyen.net/en/tran-dau/paks-vs-nyiregyhaza-12-12-2026",
+      "checkedAt": "2026-12-12T14:47:00.000Z"
     },
     "recCal20261212L93719": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Sky Sports — flux daté rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "0-0 à 42e ; score provisoire"
     },
     "recCal20261212L92454": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Sky Sports — flux daté rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "1-0 à 40e ; score provisoire"
     },
     "recCal20261212L92471": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Sky Sports — flux daté rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "1-1 à 41e ; score provisoire"
     },
     "recCal20261212L93808": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Bundesliga — flux officiel rafraîchi",
+      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "0-0 à 12e ; score provisoire"
     },
     "recCal20261212L93813": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Bundesliga — flux officiel rafraîchi",
+      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "1-0 à 12e ; score provisoire"
     },
     "recCal20261212L93809": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Bundesliga — flux officiel rafraîchi",
+      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "0-0 à 12e ; score provisoire"
     },
     "recCal20261212L93816": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Bundesliga — flux officiel rafraîchi",
+      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "0-0 à 11e ; score provisoire"
     },
     "recCal20261212P72531732": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Scorwave — fiche individuelle rafraîchie",
+      "sourceUrl": "https://scorwave.com/football/match/penafiel-vs-leixoes-2026-12-12/",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "1-1 à 37e, carton à 41e ; score provisoire"
     },
     "recCal20261212P73093228": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Sky Sports — flux daté rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "0-0 à 40e ; score provisoire"
     },
     "recCal20261212L94702": {
       "status": "En cours",
@@ -26491,11 +26535,11 @@
     },
     "recCal20261212L95640": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "Sky Sports — flux daté rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "0-2, in play ; score provisoire"
     },
     "recCal20261212L94946": {
       "status": "En cours",
@@ -26555,27 +26599,27 @@
     },
     "recCal20261212L96282": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "ScoreSportsX — flux daté des matchs",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "1-1 à 39e ; score provisoire"
     },
     "recCal20261212L96283": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Reporté",
+      "provider": "ScoreBob — report confirmé",
+      "sourceUrl": "https://scorebob.com/en/match/1650493/caernarfon-town-vs-cambrian-clydach",
       "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "Report confirmé ; nouveau créneau non établi"
     },
     "recCal20261212L96284": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "ScoreSportsX — flux daté des matchs",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T14:47:00.000Z",
+      "statusBasis": "0-0 à 44e ; score provisoire"
     },
     "recCal20261212L96263": {
       "status": "En cours",
