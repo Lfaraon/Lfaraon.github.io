@@ -29039,11 +29039,19 @@
     },
     "recCal20261212L95659": {
       "status": "En cours",
-      "provider": "All Football — début réel confirmé à la 27e minute",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4676721",
-      "checkedAt": "2026-12-12T22:31:14.000Z",
+      "provider": "Clarín — activité confirmée à la 69e minute",
+      "sourceUrl": "https://www.clarin.com/deportes/river-plate-vs-rosario-central-final-apertura-vivo-ver-hora-formaciones_0_d8gkMSay4N.html",
+      "checkedAt": "2026-12-12T23:38:21.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Activité réelle confirmée à la 69e minute ; score provisoire non enregistré"
+    },
+    "recCal20261213P76760656": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T23:38:21.000Z",
+      "observedLive": false,
+      "statusBasis": "Statut présumé à partir de l'horaire ; début réel non vérifié"
     }
   }
 }
