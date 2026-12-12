@@ -28748,11 +28748,41 @@
     },
     "recCal20261212L95030": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T21:34:45.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes ; score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T21:39:00.000Z",
+      "observedLive": true,
+      "provider": "Worldfootball — fiche rafraîchie, fin confirmée à 90+3 (RWE concordant)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co115/super-league/ma12134086/bsc-young-boys_fc-lausanne-sport/live-commentary/",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Young Boys",
+          "minute": 44
+        },
+        {
+          "team": "Young Boys",
+          "minute": 50
+        },
+        {
+          "team": "Young Boys",
+          "minute": 57
+        },
+        {
+          "team": "Young Boys",
+          "minute": 59
+        },
+        {
+          "team": "Young Boys",
+          "minute": 71
+        },
+        {
+          "team": "Lausanne-Sport",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co115/super-league/ma12134086/bsc-young-boys_fc-lausanne-sport/live-commentary/"
     },
     "recCal20261212L95456": {
       "status": "Terminé",
