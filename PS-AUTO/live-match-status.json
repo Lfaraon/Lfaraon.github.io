@@ -25607,11 +25607,11 @@
     },
     "recCal20261212L95454": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T00:30:16.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu atteint, début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T01:39:42.000Z",
+      "observedLive": true,
+      "provider": "FotMob — début réel confirmé (mi-temps, statistiques et événements)",
+      "statusBasis": "Début réel confirmé : 0-0 à la mi-temps sur la fiche du match ; score provisoire, non définitif.",
+      "sourceUrl": "https://www.fotmob.com/matches/oriente-petrolero-vs-cdt-real-oruro/ehdsjlpr"
     }
   }
 }
