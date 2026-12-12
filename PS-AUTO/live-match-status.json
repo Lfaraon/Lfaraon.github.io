@@ -25678,12 +25678,12 @@
       "regulationGoalsSourceUrl": "https://www.aksam.com.tr/canli-skor/futbol/mac-detay/loHyqBvzjWv4KfngnAynZY/"
     },
     "recCal20261212L95660": {
-      "status": "En cours",
-      "provider": "ChosunBiz / OSEN",
-      "checkedAt": "2026-12-12T07:38:33.000Z",
+      "status": "Terminé",
+      "provider": "SBS News — résultat final après prolongations",
+      "checkedAt": "2026-12-12T08:32:18.000Z",
       "observedLive": true,
-      "sourceUrl": "https://biz.chosun.com/en/en-sports/2026/12/12/7EON3VAUWBCMBK4JBCTJI2KT6E/",
-      "statusBasis": "1-1 à 90 min confirmé, prolongations annoncées ; fin non vérifiée",
+      "sourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008889988",
+      "statusBasis": "Fin après prolongations confirmée ; 1-1 à 90 minutes",
       "regulationScore": "1-1",
       "regulationGoals": [
         {
@@ -25695,7 +25695,9 @@
           "minute": 92
         }
       ],
-      "regulationGoalsSourceUrl": "https://biz.chosun.com/en/en-sports/2026/12/12/7EON3VAUWBCMBK4JBCTJI2KT6E/"
+      "regulationGoalsSourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008889988",
+      "score": "2-1",
+      "statusCode": "AET"
     },
     "recCal20261212L95120": {
       "status": "Terminé",
@@ -25732,12 +25734,22 @@
       "regulationGoalsSourceUrl": "https://www.aksam.com.tr/canli-skor/futbol/mac-detay/vTWpDgxdyYA4qrdQnAynZY/"
     },
     "recCal20261212L92298": {
-      "status": "En cours",
-      "sourceUrl": "https://gioscore.com/football/match/brisbane-roar-central-coast-mariners/19577501",
-      "statusBasis": "Direct : 0-1 provisoire, activité jusqu’à 84e",
-      "provider": "GioScore",
-      "checkedAt": "2026-12-12T07:38:33.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/central-coast-mariners-brisbane-roar-a-league-2026-27-matchday-8",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "provider": "Tu Futbolero — fiche Full time",
+      "checkedAt": "2026-12-12T08:32:18.000Z",
+      "observedLive": true,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Brisbane Roar FC",
+          "minute": 36
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/central-coast-mariners-brisbane-roar-a-league-2026-27-matchday-8"
     },
     "recCal20261212L95128": {
       "status": "En cours",
