@@ -27963,19 +27963,47 @@
     },
     "recCal20261212L93765": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "Reuters / Deux-Zéro — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.deux-zero.com/ligue-1/fiche/edition/2026-2027/match/25244",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paris SG",
+          "minute": 10
+        },
+        {
+          "team": "Paris SG",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.deux-zero.com/ligue-1/fiche/edition/2026-2027/match/25244"
     },
     "recCal20261212L95000": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "Flashscore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.flashscore.es/partido/futbol/gyor-4WnsYev9/kisvarda-fc-W8WY1Eze/",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Győr",
+          "minute": 3
+        },
+        {
+          "team": "Győr",
+          "minute": 71
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.es/partido/futbol/gyor-4WnsYev9/kisvarda-fc-W8WY1Eze/"
     },
     "recCal20261212L95446": {
       "status": "Terminé",
@@ -27987,195 +28015,308 @@
     },
     "recCal20261212L93729": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "Ligaportal — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ligaportal.at/bundesliga/spielberichte/23192-hrstic-doppelpack-scr-altach-schlaegt-wsg-tirol-klar-mit-3-0",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Altach",
+          "minute": 40
+        },
+        {
+          "team": "Altach",
+          "minute": 64
+        },
+        {
+          "team": "Altach",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ligaportal.at/bundesliga/spielberichte/23192-hrstic-doppelpack-scr-altach-schlaegt-wsg-tirol-klar-mit-3-0"
     },
     "recCal20261212L93691": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "Sporteden — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://sporteden.com/es-ES/football/match/1518499/levadiakos-vs-asteras-tripolis",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Asteras Tripolis",
+          "minute": 5
+        },
+        {
+          "team": "Levadiakos",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sporteden.com/es-ES/football/match/1518499/levadiakos-vs-asteras-tripolis"
     },
     "recCal20261212L94703": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "Piłka Nożna — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://pilkanozna.pl/widzew-wygrywa-z-motorem/",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261212L93721": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "statusBasis": "Direct confirmé, 32e minute, 0-0 ; score provisoire",
+      "status": "Terminé",
+      "provider": "Football Italia — résultat final confirmé",
+      "sourceUrl": "https://football-italia.net/serie-a-lecce-0-1-sassuolo-thorstvedt-drought/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-12T17:33:32.000Z"
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sassuolo",
+          "minute": 34
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://football-italia.net/serie-a-lecce-0-1-sassuolo-thorstvedt-drought/"
     },
     "recCal20261212L93955": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "statusBasis": "Direct confirmé, 18e minute, 1-0 ; score provisoire",
+      "status": "Terminé",
+      "provider": "GoalBot — résultat final confirmé",
+      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-raal-la-louviere-belgium-antwerp-belgium-jupiler-pro-league-belgium",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-12T17:33:32.000Z"
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RAAL La Louviere",
+          "minute": 18
+        },
+        {
+          "team": "RAAL La Louviere",
+          "minute": 65
+        },
+        {
+          "team": "Antwerp",
+          "minute": 80
+        },
+        {
+          "team": "Antwerp",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-raal-la-louviere-belgium-antwerp-belgium-jupiler-pro-league-belgium"
     },
     "recCal20261212L93697": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "statusBasis": "Direct confirmé, 2e minute, 0-0 ; score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T17:33:32.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T19:31:06.000Z"
     },
     "recCal20261212L93742": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "statusBasis": "Direct confirmé, 3e minute, 0-0 ; score provisoire",
+      "status": "Terminé",
+      "provider": "The Times — résultat final confirmé",
+      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-liverpool-leeds-united-manchester-city-chelsea-latest-news-sp52gvxsc",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-12T17:33:32.000Z"
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261212L93814": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "statusBasis": "Direct confirmé, 4e minute, 0-0 ; score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T17:33:32.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T19:31:06.000Z"
     },
     "recCal20261212P72477688": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L95015": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4556732",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261212L94898": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "status": "Terminé",
+      "provider": "GoalBot — résultat final confirmé",
+      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-podbrezova-slovakia-zilina-slovakia-super-liga-slovakia",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "MSK Zilina",
+          "minute": 51
+        },
+        {
+          "team": "MSK Zilina",
+          "minute": 61
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-12-podbrezova-slovakia-zilina-slovakia-super-liga-slovakia"
     },
     "recCal20261212L95857": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94904": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L95845": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "statusBasis": "Direct confirmé, score provisoire 0-1 ; score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T17:33:32.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T19:31:06.000Z"
     },
     "recCal20261212L95002": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "status": "Terminé",
+      "provider": "Maccabi Tel Aviv — résultats officiels — résultat final confirmé",
+      "sourceUrl": "https://www.maccabi-tlv.co.il/en/result-fixtures/first-team/results/",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.maccabi-tlv.co.il/en/result-fixtures/first-team/results/"
     },
     "recCal20261212L95959": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L95956": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "statusBasis": "Direct confirmé, 34e minute, 0-0 ; score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T17:33:32.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T19:31:06.000Z"
     },
     "recCal20261212L95016": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "status": "Terminé",
+      "provider": "St. Galler Nachrichten — résultat final confirmé",
+      "sourceUrl": "https://st-galler-nachrichten.ch/sport/fussball/fc-stgallen-wird-von-vaduz-dupiert-und-verliert-12-67214710",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261212L95858": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94916": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L94948": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "status": "Terminé",
+      "provider": "StatixFC — résultat final confirmé",
+      "sourceUrl": "https://statixfc.com/fr/match/al-nassr-vs-al-shabab-1603104/",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Shabab",
+          "minute": 28
+        },
+        {
+          "team": "Al Nassr",
+          "minute": 58
+        },
+        {
+          "team": "Al Nassr",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://statixfc.com/fr/match/al-nassr-vs-al-shabab-1603104/"
     },
     "recCal20261212L95859": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L95434": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
       "observedLive": false,
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
     },
     "recCal20261212L93653": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T18:36:22.000Z",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "provider": "FCUpdate — début réel confirmé, dernier relevé à la mi-temps",
+      "sourceUrl": "https://www.fcupdate.nl/voetbalcompetities/nederland/eredivisie/programma-uitslagen/2026-2027/heerenveen-go-ahead-12-12/live-verslag",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212P72531730": {
       "status": "En cours",
@@ -28224,6 +28365,78 @@
       "observedLive": false,
       "checkedAt": "2026-12-12T18:36:22.000Z",
       "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L93771": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212P72514036": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95026": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L94704": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L94917": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95030": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95456": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95786": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95455": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé à l'heure du coup d'envoi",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
