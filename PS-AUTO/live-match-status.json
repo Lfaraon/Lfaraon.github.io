@@ -25752,12 +25752,30 @@
       "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/central-coast-mariners-brisbane-roar-a-league-2026-27-matchday-8"
     },
     "recCal20261212L95128": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T08:32:18.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T09:35:28.000Z",
       "observedLive": true,
-      "provider": "Gamba Osaka — direct officiel rafraîchi",
-      "statusBasis": "Direct : 1-0 à la 73e minute (provisoire)",
-      "sourceUrl": "https://www.gamba-osaka.net/c/game/2627/1049.html"
+      "provider": "All Football — fiche individuelle Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555283",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gamba Osaka",
+          "minute": 23
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://champslig.com/fixtures/gamba-osaka-vs-tokyo-verdy-12122026"
+    },
+    "recCal20261212L92302": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T09:35:28.000Z",
+      "observedLive": true,
+      "provider": "All Football — fiche individuelle en direct",
+      "statusBasis": "Direct : 1-0 à la 45e minute (provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4590384"
     }
   }
 }
