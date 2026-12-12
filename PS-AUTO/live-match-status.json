@@ -25770,20 +25770,78 @@
       "regulationGoalsSourceUrl": "https://champslig.com/fixtures/gamba-osaka-vs-tokyo-verdy-12122026"
     },
     "recCal20261212L92302": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T10:37:50.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T11:34:11.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche individuelle en direct",
-      "statusBasis": "Direct : 2-1 à la 87e minute, 90e signalée dans le flux associé (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4590384"
+      "provider": "All Football — compte rendu définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54522341",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Melbourne Victory FC",
+          "minute": 5
+        },
+        {
+          "team": "Melbourne Victory FC",
+          "minute": 49
+        },
+        {
+          "team": "Newcastle United Jets",
+          "minute": 72
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54522341"
     },
     "recCal20261212L94027": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T10:37:50.000Z",
+      "checkedAt": "2026-12-12T11:34:11.000Z",
       "observedLive": true,
-      "provider": "All Football — fiche individuelle en direct",
-      "statusBasis": "Direct : 0-0 à la 6e minute (provisoire)",
+      "provider": "All Football — direct individuel et flux associé",
+      "statusBasis": "Direct individuel à la 6e ; flux associé plus récent : 0-1 à la 32e (provisoire)",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4581397"
+    },
+    "recCal20261212P72531726": {
+      "status": "En cours",
+      "observedLive": true,
+      "provider": "Tu Futbolero — fiche individuelle en direct",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/feirense-uniao-de-leiria-liga-portugal-2-2026-27-matchday-14",
+      "statusBasis": "Direct : 0-0 provisoire, tirs et possession observés",
+      "checkedAt": "2026-12-12T11:34:11.000Z"
+    },
+    "recCal20261212L95638": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T11:34:11.000Z"
+    },
+    "recCal20261212L95736": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T11:34:11.000Z"
+    },
+    "recCal20261212L94942": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T11:34:11.000Z"
+    },
+    "recCal20261212L96262": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-12T11:34:11.000Z"
     }
   }
 }
