@@ -25877,10 +25877,25 @@
     "recCal20261212L96262": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T14:38:15.000Z"
+      "provider": "Futbolbro — fin confirmée aux tirs au but 5-4",
+      "statusBasis": "1-1 à 90 min et après prolongations ; Dunav gagne 5-4 aux tirs au but",
+      "sourceUrl": "https://futbolbro.com/machove/1648213",
+      "checkedAt": "2026-12-12T14:42:45.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN",
+      "penalties": "5-4",
+      "regulationGoals": [
+        {
+          "team": "FC Lokomotiv 1929 Sofia",
+          "minute": 75
+        },
+        {
+          "team": "FC Dunav Ruse",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://futbolbro.com/machove/1648213"
     },
     "recCal20261212P72514044": {
       "status": "Terminé",
@@ -26004,19 +26019,56 @@
     },
     "recCal20261212P72341456": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T14:38:15.000Z",
+      "checkedAt": "2026-12-12T14:42:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié"
+      "provider": "The Fishy — fiche rafraîchie, Match Finished",
+      "sourceUrl": "https://www.thefishy.uk/livematch2/burton-albion-v-reading-1564452",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-5",
+      "regulationScore": "2-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Reading FC",
+          "minute": 3
+        },
+        {
+          "team": "Reading FC",
+          "minute": 8
+        },
+        {
+          "team": "Burton Albion",
+          "minute": 21
+        },
+        {
+          "team": "Reading FC",
+          "minute": 38
+        },
+        {
+          "team": "Reading FC",
+          "minute": 76
+        },
+        {
+          "team": "Reading FC",
+          "minute": 85
+        },
+        {
+          "team": "Burton Albion",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Reading_F.C._season"
     },
     "recCal20261212P72342460": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T14:38:15.000Z",
+      "checkedAt": "2026-12-12T14:42:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié"
+      "provider": "The Fishy — fiche rafraîchie, Match Finished",
+      "sourceUrl": "https://www.thefishy.uk/livematch2/chesterfield-v-grimsby-1563902",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261212P72340164": {
       "status": "Terminé",
@@ -26084,11 +26136,25 @@
     },
     "recCal20261212P72341476": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T14:38:15.000Z",
+      "checkedAt": "2026-12-12T14:42:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié"
+      "provider": "Sky Sports — compte rendu définitif rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football/stevenage-vs-stockport-county/7849687133705781232",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stockport County FC",
+          "minute": 19
+        },
+        {
+          "team": "Stevenage FC",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/stevenage-vs-stockport-county/7849687133705781232"
     },
     "recCal20261212P72340170": {
       "status": "Terminé",
@@ -26140,11 +26206,29 @@
     },
     "recCal20261212L93244": {
       "status": "Terminé",
-      "checkedAt": "2026-12-12T14:38:15.000Z",
+      "checkedAt": "2026-12-12T14:42:45.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié"
+      "provider": "Fanatik — fiche rafraîchie, Final",
+      "sourceUrl": "https://www.fanatik.ro/csikszereda-farul-live-in-superliga-etapa-19-informatii-de-ultima-ora-statistici-opta-desfasurarea-meciului-in-timp-real-21611656",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Farul Constanta",
+          "minute": 14
+        },
+        {
+          "team": "FK Csikszereda Miercurea Ciuc",
+          "minute": 34
+        },
+        {
+          "team": "FK Csikszereda Miercurea Ciuc",
+          "minute": 61
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fanatik.ro/csikszereda-farul-live-in-superliga-etapa-19-informatii-de-ultima-ora-statistici-opta-desfasurarea-meciului-in-timp-real-21611656"
     },
     "recCal20261212L94026": {
       "status": "En cours",
@@ -26180,51 +26264,56 @@
     },
     "recCal20261212P72680362": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux collectif rafraîchi",
+      "statusBasis": "Direct confirmé, 3-1 à la 80e provisoire",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T14:42:45.000Z"
     },
     "recCal20261212P72680350": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux collectif rafraîchi",
+      "statusBasis": "Direct confirmé, 2-1 à la 81e provisoire",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T14:42:45.000Z"
     },
     "recCal20261212P72680356": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux collectif rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à la 86e provisoire",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T14:42:45.000Z"
     },
     "recCal20261212P72680354": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux collectif rafraîchi",
+      "statusBasis": "Direct confirmé, 3-0 à la 86e provisoire",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T14:42:45.000Z"
     },
     "recCal20261212P72680364": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T13:30:21.000Z"
+      "observedLive": true,
+      "provider": "ScoreSportsX — flux collectif rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à la 83e provisoire",
+      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "checkedAt": "2026-12-12T14:42:45.000Z"
     },
     "recCal20261212L94986": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "Worldfootball — début explicite",
-      "statusBasis": "Coup d’envoi observé ; 0-0 à 35e selon ScoreSportsX",
+      "provider": "Worldfootball — fiche rafraîchie, End à 90+4",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1169/saudi-pro-league/ma12371279/neom-sc_al-taawoun/live-commentary/",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "checkedAt": "2026-12-12T14:42:45.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1169/saudi-pro-league/ma12371279/neom-sc_al-taawoun/live-commentary/"
     },
     "recCal20261212L94989": {
       "status": "En cours",
@@ -26235,12 +26324,42 @@
       "checkedAt": "2026-12-12T13:34:32.000Z"
     },
     "recCal20261212L92779": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "Guardian — direct rafraîchi",
-      "statusBasis": "Mi-temps 3-0 provisoire",
+      "provider": "Guardian — direct rafraîchi, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "checkedAt": "2026-12-12T14:42:45.000Z",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Chelsea F",
+          "minute": 5
+        },
+        {
+          "team": "Chelsea F",
+          "minute": 16
+        },
+        {
+          "team": "Chelsea F",
+          "minute": 19
+        },
+        {
+          "team": "Chelsea F",
+          "minute": 51
+        },
+        {
+          "team": "London City Lionesses F",
+          "minute": 74
+        },
+        {
+          "team": "Chelsea F",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live"
     },
     "recCal20261212L94941": {
       "status": "En cours",
@@ -26262,17 +26381,17 @@
       "status": "En cours",
       "observedLive": true,
       "provider": "Sportschau — direct rafraîchi",
-      "statusBasis": "2-0 provisoire à 31e",
+      "statusBasis": "Direct confirmé, 4-0 à la 83e provisoire",
       "sourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306349/tsg-hoffenheim_hamburger-sv/liveticker",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "checkedAt": "2026-12-12T14:42:45.000Z"
     },
     "recCal20261212L94987": {
       "status": "En cours",
       "observedLive": true,
       "provider": "AS — direct rafraîchi",
-      "statusBasis": "0-1 provisoire ; but validé à 25e",
+      "statusBasis": "Direct confirmé, 3-2 à la 78e provisoire",
       "sourceUrl": "https://as.com/futbol/segunda/cd-leganes-ad-ceuta-fc-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-      "checkedAt": "2026-12-12T13:34:32.000Z"
+      "checkedAt": "2026-12-12T14:42:45.000Z"
     },
     "recCal20261212L94990": {
       "status": "En cours",
