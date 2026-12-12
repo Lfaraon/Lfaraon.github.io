@@ -28825,90 +28825,223 @@
       "statusCode": "FT"
     },
     "recCal20261212L93763": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (41e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4550959",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "Footeo — compte rendu final du multiplex",
+      "sourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Angers",
+          "minute": "45+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071"
     },
     "recCal20261212L93957": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (41e minute) ; flux collectif, fiche individuelle inaccessible",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "Skorizma — fiche finale",
+      "sourceUrl": "https://skorizma.com.tr/en/match/1367391-beveren-cercle-brugge/match-centre",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Beveren",
+          "minute": 43
+        },
+        {
+          "team": "Beveren",
+          "minute": 60
+        },
+        {
+          "team": "Beveren",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://skorizma.com.tr/en/match/1367391-beveren-cercle-brugge/match-centre"
     },
     "recCal20261212L93770": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (41e minute) ; flux collectif, fiche individuelle inaccessible",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "Footeo — compte rendu final du multiplex",
+      "sourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Troyes",
+          "minute": "90+10"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071"
     },
     "recCal20261212L93718": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (40e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4549219",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "Sky Sport — fiche finale",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/como-bologna/video-highlights",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bologne",
+          "minute": 31
+        },
+        {
+          "team": "Côme",
+          "minute": 70
+        },
+        {
+          "team": "Côme",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/como-bologna/video-highlights"
     },
     "recCal20261212L93769": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (41e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4550962",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "Footeo — compte rendu final du multiplex",
+      "sourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Le Havre",
+          "minute": 18
+        },
+        {
+          "team": "Le Havre",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071"
     },
     "recCal20261212L93764": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (42e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4550964",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "Footeo — compte rendu final du multiplex",
+      "sourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lens",
+          "minute": 13
+        },
+        {
+          "team": "Lens",
+          "minute": 53
+        },
+        {
+          "team": "Nice",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/12/ligue-1-lens-simpose-a-nice-troyes-arrache-la-victoire-a-brest-gros-coup-du-havre-et-dangers-20071"
     },
     "recCal20261212L93704": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (23e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4565664",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "Europa Press — fiche finalisée",
+      "sourceUrl": "https://www.europapress.es/deportes/estadisticas-deportivas/noticia-betis-racing-resumen-goles-resultado-partido-hoy-20261212225956.html",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Racing Santander",
+          "minute": 30
+        },
+        {
+          "team": "Betis",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.europapress.es/deportes/estadisticas-deportivas/noticia-betis-racing-resumen-goles-resultado-partido-hoy-20261212225956.html"
     },
     "recCal20261212L93647": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (24e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552290",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "All Football — FT explicite dans flux collectif ; fiche individuelle encore live",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676721",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Excelsior",
+          "minute": 2
+        },
+        {
+          "team": "Excelsior",
+          "minute": 22
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co37/eredivisie/ma12126244/pec-zwolle_sbv-excelsior/live-commentary/"
     },
     "recCal20261212P72477684": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (26e minute)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4567407",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "AS — compte rendu final",
+      "sourceUrl": "https://as.com/futbol/segunda/jefte-contiene-el-flechazo-de-arcos-f202612-n/",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261212L96182": {
-      "status": "En cours",
-      "provider": "All Football — début réel confirmé (26e minute) ; flux collectif, fiche individuelle inaccessible",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4561174",
-      "checkedAt": "2026-12-12T20:32:55.000Z",
+      "status": "Terminé",
+      "provider": "All Football — fiche terminée",
+      "sourceUrl": "https://m.dongqiudi.com/fr/live/4580115",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT"
     },
     "recCal20261212P72531060": {
+      "status": "Terminé",
+      "provider": "All Football — FT explicite dans flux collectif plus récent ; fiche individuelle encore live",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676721",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
+      "observedLive": true,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT"
+    },
+    "recCal20261212L95659": {
       "status": "En cours",
-      "provider": "Golmetra — activité à 18e minute, tirs et corners",
-      "sourceUrl": "https://golmetra.com/en/matches/gil-vicente-vs-sporting-cp-702512",
-      "checkedAt": "2026-12-12T21:34:45.000Z",
+      "provider": "All Football — début réel confirmé à la 27e minute",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4676721",
+      "checkedAt": "2026-12-12T22:31:14.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     }
