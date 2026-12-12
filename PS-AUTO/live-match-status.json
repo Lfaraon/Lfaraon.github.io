@@ -27049,11 +27049,25 @@
     },
     "recCal20261212L96284": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "SoccerPunter — résultat final confirmé",
+      "sourceUrl": "https://www.soccerpunter.com/head-to-head-stats/all/27935/14083/579/Haverfordwest-County-vs-The-New-Saints-in-Wales-Welsh-Cup-2026-2027",
       "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "The New Saints FC",
+          "minute": 47
+        },
+        {
+          "team": "The New Saints FC",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.statarea.com/match/info/Haverfordwest%2BCounty%20%28Wales%29/The%2BNew%2BSaints%20%28Wales%29/2026-12-12"
     },
     "recCal20261212L96263": {
       "status": "Terminé",
@@ -27823,12 +27837,26 @@
       "regulationGoalsSourceUrl": "https://www.livescores.com/football/united-arab-emirates/uae-league/al-wasl-vs-sharjah-cultural-club/1901385/?tz=0"
     },
     "recCal20261212L95017": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — direct actualisé",
-      "statusBasis": "Direct confirmé, 58e minute, 0-2 ; score provisoire",
-      "sourceUrl": "https://scoresportsx.com/matches",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "AXION — compte rendu définitif",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://axionsport.fr/en/match/hapoel-ramat-gan-maccabi-haifa-1555573",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "observedLive": true,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 51
+        },
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://axionsport.fr/en/match/hapoel-ramat-gan-maccabi-haifa-1555573"
     },
     "recCal20261212L93689": {
       "status": "Terminé",
@@ -27886,67 +27914,99 @@
       "regulationGoalsSourceUrl": "https://www.livescores.com/football/bosnia/premier-league/siroki-brijeg-vs-fk-velez-mostar/1885527/?tz=0"
     },
     "recCal20261212L94019": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
       "observedLive": true,
-      "provider": "All Football — 38e minute",
-      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
-      "sourceUrl": "https://m.dongqiudi.com/fr/live/4581398"
+      "provider": "Anadolu / Haber.com — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.haber.com/spor/super-lig-eyupspor-0-galatasaray-4-mac-sonucu-12-aralik-2026-36676",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Galatasaray",
+          "minute": 17
+        },
+        {
+          "team": "Galatasaray",
+          "minute": 32
+        },
+        {
+          "team": "Galatasaray",
+          "minute": 34
+        },
+        {
+          "team": "Galatasaray",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.haber.com/spor/super-lig-eyupspor-0-galatasaray-4-mac-sonucu-12-aralik-2026-36676"
     },
     "recCal20261212L92465": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T17:38:07.012Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
       "observedLive": true,
-      "provider": "Lega B — direct officiel, 64e minute",
-      "statusBasis": "Direct confirmé par les événements de jeu à la 64e minute",
-      "sourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/cesena-vs-palermo"
+      "provider": "Lega B — fin officielle à 90+5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/cesena-vs-palermo",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Palerme",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/cesena-vs-palermo"
     },
     "recCal20261212L93765": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T17:33:32.000Z",
-      "observedLive": true,
-      "provider": "Sky Sports — direct actualisé",
-      "statusBasis": "Direct confirmé, 59e minute, 2-0 ; score provisoire",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12"
-    },
-    "recCal20261212L95000": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T16:42:27.095Z",
-      "observedLive": true,
-      "provider": "All Football — 38e minute",
-      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4568991"
-    },
-    "recCal20261212L95446": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T16:42:27.095Z",
-      "observedLive": true,
-      "provider": "All Football — 39e minute",
-      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4557019"
-    },
-    "recCal20261212L93729": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T16:42:27.095Z",
-      "observedLive": true,
-      "provider": "All Football — 38e minute",
-      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
-      "sourceUrl": "https://m.dongqiudi.com/fr/live/4567124"
-    },
-    "recCal20261212L93691": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95000": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L95446": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L93729": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261212L93691": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261212L94703": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T18:36:22.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "statusBasis": "Fin présumée à +120 minutes, score non vérifié",
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261212L93721": {
@@ -28107,6 +28167,62 @@
       "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-12T17:33:32.000Z",
       "observedLive": false,
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L93653": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212P72531730": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212P72531062": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212P73093234": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L93245": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L93730": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T18:36:22.000Z",
+      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+    },
+    "recCal20261212L95021": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-12T18:36:22.000Z",
       "statusBasis": "Début présumé à l'heure du calendrier, non observé"
     }
   }
