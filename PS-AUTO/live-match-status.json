@@ -26681,11 +26681,25 @@
     },
     "recCal20261212L92471": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "provider": "Lega B — résultat final confirmé",
+      "sourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/pisa-vs-ascoli",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Pisa",
+          "minute": 24
+        },
+        {
+          "team": "Ascoli",
+          "minute": 36
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/pisa-vs-ascoli"
     },
     "recCal20261212L93808": {
       "status": "Terminé",
@@ -26783,19 +26797,36 @@
     },
     "recCal20261212P72531732": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/fr/live/4577967",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261212P73093228": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "provider": "Lega B — résultat final confirmé",
+      "sourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/mantova-vs-benevento",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Mantova 1911",
+          "minute": 73
+        },
+        {
+          "team": "Benevento Calcio",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/mantova-vs-benevento"
     },
     "recCal20261212L94702": {
       "status": "Terminé",
@@ -26834,19 +26865,25 @@
     },
     "recCal20261212L94907": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4568994",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261212L94947": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "provider": "Al Saudi News — résultat final confirmé",
+      "sourceUrl": "https://alsaudinews.com/en/match/13229",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261212L94909": {
       "status": "Terminé",
@@ -26858,11 +26895,14 @@
     },
     "recCal20261212L94910": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/fr/live/4559213",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261212L94899": {
       "status": "Terminé",
@@ -26874,11 +26914,14 @@
     },
     "recCal20261212L94911": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "statusBasis": "Fin présumée à +120 minutes, score non vérifié"
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4559210",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261212L96282": {
       "status": "Terminé",
@@ -27298,19 +27341,19 @@
     },
     "recCal20261212L94019": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "observedLive": true,
+      "provider": "All Football — 38e minute",
+      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
+      "sourceUrl": "https://m.dongqiudi.com/fr/live/4581398"
     },
     "recCal20261212L92465": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "observedLive": true,
+      "provider": "Lega B — 20e minute",
+      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
+      "sourceUrl": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/cesena-vs-palermo"
     },
     "recCal20261212L93765": {
       "status": "En cours",
@@ -27322,27 +27365,27 @@
     },
     "recCal20261212L95000": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "observedLive": true,
+      "provider": "All Football — 38e minute",
+      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4568991"
     },
     "recCal20261212L95446": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "observedLive": true,
+      "provider": "All Football — 39e minute",
+      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557019"
     },
     "recCal20261212L93729": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T16:35:27.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-12T16:42:27.095Z",
+      "observedLive": true,
+      "provider": "All Football — 38e minute",
+      "statusBasis": "Début réel confirmé par la fiche de match avec minute de jeu",
+      "sourceUrl": "https://m.dongqiudi.com/fr/live/4567124"
     },
     "recCal20261212L93691": {
       "status": "En cours",
