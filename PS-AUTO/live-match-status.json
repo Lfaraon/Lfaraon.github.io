@@ -26559,10 +26559,15 @@
     "recCal20261212L95391": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T15:39:26.000Z"
+      "provider": "Worldfootball — Finished",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co70/israel-ligat-haal/ma12163264/bnei-sachnin-fc_maccabi-netanya/live-commentary/",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co70/israel-ligat-haal/ma12163264/bnei-sachnin-fc_maccabi-netanya/live-commentary/"
     },
     "recCal20261212L95639": {
       "status": "Terminé",
@@ -26612,170 +26617,188 @@
     "recCal20261212L94990": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 minutes ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T15:39:26.000Z"
+      "provider": "Nemzeti Sport — Végeredmény",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.nemzetisport.hu/merkozes/20261212-paksi-fc-nyiregyhaza-spartacus-fc/elo",
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paksi FC",
+          "minute": 19
+        },
+        {
+          "team": "Nyiregyhaza Spartacus FC",
+          "minute": 40
+        },
+        {
+          "team": "Paksi FC",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.nemzetisport.hu/merkozes/20261212-paksi-fc-nyiregyhaza-spartacus-fc/elo"
     },
     "recCal20261212L93719": {
       "status": "En cours",
-      "provider": "Sky Sports — flux daté rafraîchi",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "0-0 à 42e ; score provisoire"
-    },
-    "recCal20261212L92454": {
-      "status": "En cours",
-      "provider": "Sky Sports — flux daté rafraîchi",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "1-0 à 40e ; score provisoire"
-    },
-    "recCal20261212L92471": {
-      "status": "En cours",
-      "provider": "Sky Sports — flux daté rafraîchi",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "1-1 à 41e ; score provisoire"
-    },
-    "recCal20261212L93808": {
-      "status": "En cours",
-      "provider": "Bundesliga — flux officiel rafraîchi",
-      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "0-0 à 12e ; score provisoire"
-    },
-    "recCal20261212L93813": {
-      "status": "En cours",
-      "provider": "Bundesliga — flux officiel rafraîchi",
-      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "1-0 à 12e ; score provisoire"
-    },
-    "recCal20261212L93809": {
-      "status": "En cours",
-      "provider": "Bundesliga — flux officiel rafraîchi",
-      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "0-0 à 12e ; score provisoire"
-    },
-    "recCal20261212L93816": {
-      "status": "En cours",
-      "provider": "Bundesliga — flux officiel rafraîchi",
-      "sourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "0-0 à 11e ; score provisoire"
-    },
-    "recCal20261212P72531732": {
-      "status": "En cours",
-      "provider": "Scorwave — fiche individuelle rafraîchie",
-      "sourceUrl": "https://scorwave.com/football/match/penafiel-vs-leixoes-2026-12-12/",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "1-1 à 37e, carton à 41e ; score provisoire"
-    },
-    "recCal20261212P73093228": {
-      "status": "En cours",
-      "provider": "Sky Sports — flux daté rafraîchi",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "0-0 à 40e ; score provisoire"
-    },
-    "recCal20261212L94702": {
-      "status": "En cours",
-      "provider": "Przegląd Sportowy — direct individuel rafraîchi",
-      "sourceUrl": "https://przegladsportowy.onet.pl/pilka-nozna/ekstraklasa/wieczysta-krakow-radomiak-radom-relacja-na-zywo-ekstraklasa-live/bhg3vmy",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:49:13.000Z",
-      "statusBasis": "2-1 à la pause ; score provisoire"
-    },
-    "recCal20261212L94923": {
-      "status": "En cours",
-      "provider": "iSport — direct individuel rafraîchi",
-      "sourceUrl": "https://isport.blesk.cz/fotbal/chance-liga-zakladni-cast-2026-2027/karvina-banik/online-prenos?match=383188",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:49:13.000Z",
-      "statusBasis": "1-2 à la pause ; score provisoire"
-    },
-    "recCal20261212L95640": {
-      "status": "En cours",
-      "provider": "Sky Sports — flux daté rafraîchi",
-      "sourceUrl": "https://www.skysports.com/football-scores-fixtures/2026-12-12",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "0-2, in play ; score provisoire"
-    },
-    "recCal20261212L94946": {
-      "status": "En cours",
-      "provider": "Sportnet — direct individuel rafraîchi",
-      "sourceUrl": "https://sportnet.hr/uzivo/gorica-istra-1961/135614/",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:49:13.000Z",
-      "statusBasis": "0-0 à 45e ; score provisoire"
-    },
-    "recCal20261212L94907": {
-      "status": "En cours",
-      "provider": "iSport — direct individuel rafraîchi",
-      "sourceUrl": "https://isport.blesk.cz/fotbal/chance-liga-zakladni-cast-2026-2027/ml-boleslav-pardubice/online-prenos?match=383189",
-      "observedLive": true,
-      "checkedAt": "2026-12-12T14:49:13.000Z",
-      "statusBasis": "0-0 à la pause ; score provisoire"
-    },
-    "recCal20261212L94947": {
-      "status": "En cours",
-      "provider": "ScoreSportsX — flux rafraîchi",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
       "sourceUrl": "https://scoresportsx.com/matches",
       "observedLive": true,
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "statusBasis": "Direct confirmé, 0-0 à 55e ; score provisoire"
+      "statusBasis": "Direct confirmé, 0-0 à 88e ; score provisoire"
+    },
+    "recCal20261212L92454": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-1 à 80e ; score provisoire"
+    },
+    "recCal20261212L92471": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-1 à 85e ; score provisoire"
+    },
+    "recCal20261212L93808": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 4-1 à 53e ; score provisoire"
+    },
+    "recCal20261212L93813": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 3-1 à 55e ; score provisoire"
+    },
+    "recCal20261212L93809": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 0-3 à 51e ; score provisoire"
+    },
+    "recCal20261212L93816": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-0 à 54e ; score provisoire"
+    },
+    "recCal20261212P72531732": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-1 à 81e ; score provisoire"
+    },
+    "recCal20261212P73093228": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-0 à 86e ; score provisoire"
+    },
+    "recCal20261212L94702": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 2-1 à 82e ; score provisoire"
+    },
+    "recCal20261212L94923": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-4 à 87e ; score provisoire"
+    },
+    "recCal20261212L95640": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 0-4 à 83e ; score provisoire"
+    },
+    "recCal20261212L94946": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 2-0 à 82e ; score provisoire"
+    },
+    "recCal20261212L94907": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-1 à 87e ; score provisoire"
+    },
+    "recCal20261212L94947": {
+      "status": "En cours",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 0-0 à 58e ; score provisoire"
     },
     "recCal20261212L94909": {
       "status": "En cours",
-      "provider": "Šport.sk — direct individuel rafraîchi",
-      "sourceUrl": "https://sport.aktuality.sk/futbal/clanok/online-trencin-michalovce-nike-liga-live-2026121212120581054",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "observedLive": true,
-      "checkedAt": "2026-12-12T14:49:13.000Z",
-      "statusBasis": "0-0 à 17e ; score provisoire"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 0-0 à 57e ; score provisoire"
     },
     "recCal20261212L94910": {
       "status": "En cours",
-      "provider": "Šport.sk — direct individuel rafraîchi",
-      "sourceUrl": "https://sport.aktuality.sk/futbal/clanok/online-trnava-ruzomberok-nike-liga-live-2026121212194222563",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "observedLive": true,
-      "checkedAt": "2026-12-12T14:49:13.000Z",
-      "statusBasis": "0-0 à 13e ; score provisoire"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 0-1 à 55e ; score provisoire"
     },
     "recCal20261212L94899": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-1 à 56e ; score provisoire"
     },
     "recCal20261212L94911": {
       "status": "En cours",
-      "provider": "Šport.sk — direct individuel rafraîchi",
-      "sourceUrl": "https://sport.aktuality.sk/futbal/clanok/online-skalica-komarno-nike-liga-live-2026121212175953863",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "observedLive": true,
-      "checkedAt": "2026-12-12T14:49:13.000Z",
-      "statusBasis": "1-0 à 17e ; score provisoire"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-1 à 57e ; score provisoire"
     },
     "recCal20261212L96282": {
       "status": "En cours",
-      "provider": "ScoreSportsX — flux daté des matchs",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "1-1 à 39e ; score provisoire"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 2-2 à 79e ; score provisoire"
     },
     "recCal20261212L96283": {
       "status": "Reporté",
@@ -26787,403 +26810,403 @@
     },
     "recCal20261212L96284": {
       "status": "En cours",
-      "provider": "ScoreSportsX — flux daté des matchs",
-      "sourceUrl": "https://scoresportsx.com/ar/matches",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "observedLive": true,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "0-0 à 44e ; score provisoire"
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 0-2 à 86e ; score provisoire"
     },
     "recCal20261212L96263": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T14:38:15.000Z",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié"
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "sourceUrl": "https://scoresportsx.com/matches",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T15:39:26.000Z",
+      "statusBasis": "Direct confirmé, 1-0 à 54e ; score provisoire"
     },
     "recCal20261212L93954": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 41e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93737": {
       "status": "En cours",
-      "provider": "Guardian — direct rafraîchi",
-      "statusBasis": "Direct confirmé, 0-2 à 12e ; score provisoire",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-2 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
       "observedLive": true
     },
     "recCal20261212L93736": {
       "status": "En cours",
-      "provider": "Guardian — direct rafraîchi",
-      "statusBasis": "Direct confirmé, 0-3 à 9e ; score provisoire",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-3 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
       "observedLive": true
     },
     "recCal20261212L93743": {
       "status": "En cours",
-      "provider": "Guardian — direct rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0, tir observé ; score provisoire",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
       "observedLive": true
     },
     "recCal20261212L93708": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 28e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93652": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 10e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72342454": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72340152": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341454": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72342456": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72340156": {
       "status": "En cours",
-      "provider": "Guardian — direct rafraîchi",
-      "statusBasis": "Direct confirmé, 0-0, carton rouge observé ; score provisoire",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
       "observedLive": true
     },
     "recCal20261212P72340158": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72342458": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-1 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72342462": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341458": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72342464": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341464": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341466": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341468": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341470": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341472": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72341474": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72340162": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72342470": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72342472": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72340168": {
       "status": "En cours",
-      "provider": "Guardian — direct rafraîchi",
-      "statusBasis": "Direct confirmé, 3-0, but observé ; score provisoire",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 3-0 à 44e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
       "observedLive": true
     },
     "recCal20261212P72342474": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72340172": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72340174": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72477672": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 27e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72531058": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 11e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212P72680348": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 14e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L94831": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 2-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93224": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93654": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93657": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 41e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L94475": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L94448": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93656": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L94477": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93695": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 2-0 à 43e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L95216": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-1 à 41e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L95248": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 41e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L94936": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 1-0 à 12e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L95017": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 12e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L93689": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 13e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L94905": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 13e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     },
     "recCal20261212L95657": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "ScoreSportsX — flux daté rafraîchi",
+      "statusBasis": "Direct confirmé, 0-0 à 42e ; score provisoire",
+      "sourceUrl": "https://scoresportsx.com/matches",
       "checkedAt": "2026-12-12T15:39:26.000Z",
-      "observedLive": false
+      "observedLive": true
     }
   }
 }
