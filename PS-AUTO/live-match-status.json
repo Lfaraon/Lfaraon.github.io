@@ -25798,10 +25798,20 @@
     "recCal20261212L94027": {
       "status": "Terminé",
       "checkedAt": "2026-12-12T12:35:51.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "125 minutes écoulées ; dernière activité documentée en première période (beIN, Worldfootball) ; fin et score non vérifiés",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "provider": "Worldfootball — fiche rafraîchie : Finished, End à 90+5 (Rotascore concordant)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co116/sueperlig/ma12280333/erzurumspor-fk_kasimpasa-sk/live-commentary/",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kasimpasa",
+          "minute": 8
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co116/sueperlig/ma12280333/erzurumspor-fk_kasimpasa-sk/live-commentary/"
     },
     "recCal20261212P72531726": {
       "status": "En cours",
@@ -25870,10 +25880,10 @@
     "recCal20261212L96256": {
       "status": "En cours",
       "checkedAt": "2026-12-12T12:35:51.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi dépassé ; fiche du club rafraîchie sans événements"
+      "observedLive": true,
+      "provider": "Rotascore — fiche rafraîchie",
+      "sourceUrl": "https://www.rotascore.com/en/match/gagra-dinamo-batumi/3glrw7h41o7gqdy",
+      "statusBasis": "39e minute, 1-0 provisoire, but de Davit Mujiri à la 23e"
     },
     "recCal20261212P72341456": {
       "status": "En cours",
@@ -25934,10 +25944,10 @@
     "recCal20261212L93244": {
       "status": "En cours",
       "checkedAt": "2026-12-12T12:35:51.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi dépassé ; LPF et Fanatik sans activité confirmée"
+      "observedLive": true,
+      "provider": "Fanatik — fiche rafraîchie",
+      "sourceUrl": "https://www.fanatik.ro/csikszereda-farul-live-in-superliga-etapa-19-informatii-de-ultima-ora-statistici-opta-desfasurarea-meciului-in-timp-real-21611656",
+      "statusBasis": "Début explicitement confirmé par le direct : A început meciul, 0-0 provisoire"
     }
   }
 }
