@@ -28390,43 +28390,43 @@
     },
     "recCal20261212P72531730": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T18:36:22.000Z",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "provider": "Golmetra — direct, 27e minute",
+      "sourceUrl": "https://golmetra.com/en/matches/lusitania-lourosa-vs-tondela-722751",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212P72531062": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T18:36:22.000Z",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "provider": "Veja — direct, seconde période",
+      "sourceUrl": "https://veja.abril.com.br/campeonato-portugues-202627/12-12-2026/maritimo-e-rio-ave/",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212P73093234": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T18:36:22.000Z",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "provider": "Virgilio — direct, 7e minute",
+      "sourceUrl": "https://www.virgilio.it/sport/dirette/live/serie-b/12-12-2026/sampdoria-vicenza/2670836/",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212L93245": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T18:36:22.000Z",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "provider": "Iamsport — direct, buts confirmés",
+      "sourceUrl": "https://iamsport.ro/fotbal/superliga/fcsb-sepsi-2-0-acum-pe-iamsport-ro-ros-albastrii-si-au-dublat-avantajul-la-jumatatea-primei-reprize-id63908.html",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212L93730": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-12T18:36:22.000Z",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé"
+      "provider": "Zerozero — direct, 26e minute",
+      "sourceUrl": "https://www.zerozero.pt/live-ao-minuto/2026-12-12-rapid-wien-sv-ried/12263960",
+      "observedLive": true,
+      "checkedAt": "2026-12-12T19:31:06.000Z",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré"
     },
     "recCal20261212L95021": {
       "status": "En cours",
@@ -28439,10 +28439,10 @@
     "recCal20261212L93771": {
       "status": "En cours",
       "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "provider": "Plusbet — direct, 11e minute",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://plusbet.eu/en/match/metz-reims-1552552/"
     },
     "recCal20261212P72514036": {
       "status": "En cours",
@@ -28503,10 +28503,10 @@
     "recCal20261212L95455": {
       "status": "En cours",
       "checkedAt": "2026-12-12T19:31:06.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du coup d'envoi",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "observedLive": true,
+      "provider": "Footzaro — direct, 11e minute",
+      "statusBasis": "Début réel confirmé ; score provisoire non enregistré",
+      "sourceUrl": "https://footzaro.com/fr/match/1654205-real-tomayapo-universitario-de-vinto-2026-12-12"
     }
   }
 }
