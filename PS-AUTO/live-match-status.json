@@ -25796,52 +25796,148 @@
       "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54522341"
     },
     "recCal20261212L94027": {
-      "status": "En cours",
-      "checkedAt": "2026-12-12T11:34:11.000Z",
-      "observedLive": true,
-      "provider": "All Football — direct individuel et flux associé",
-      "statusBasis": "Direct individuel à la 6e ; flux associé plus récent : 0-1 à la 32e (provisoire)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4581397"
+      "status": "Terminé",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "125 minutes écoulées ; dernière activité documentée en première période (beIN, Worldfootball) ; fin et score non vérifiés",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261212P72531726": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "Tu Futbolero — fiche individuelle en direct",
+      "provider": "Tu Futbolero — fiche rafraîchie",
       "sourceUrl": "https://www.tufutbolero.com/en/match/feirense-uniao-de-leiria-liga-portugal-2-2026-27-matchday-14",
-      "statusBasis": "Direct : 0-0 provisoire, tirs et possession observés",
-      "checkedAt": "2026-12-12T11:34:11.000Z"
+      "statusBasis": "Direct : 0-0 provisoire, substitutions à la 74e",
+      "checkedAt": "2026-12-12T12:35:51.000Z"
     },
     "recCal20261212L95638": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T11:34:11.000Z"
+      "observedLive": true,
+      "provider": "Sky Sports — fiche rafraîchie",
+      "statusBasis": "Direct : 1-2 provisoire, buts 8e, 49e et 57e",
+      "sourceUrl": "https://www.skysports.com/football/sv-werder-bremen-women-vs-eintracht-frankfurt-women/teams/7409805011022592232",
+      "checkedAt": "2026-12-12T12:35:51.000Z"
     },
     "recCal20261212L95736": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T11:34:11.000Z"
+      "observedLive": true,
+      "provider": "The Fishy — fiche rafraîchie",
+      "statusBasis": "51e minute, 1-0 à la mi-temps, statistiques observées",
+      "sourceUrl": "https://www.thefishy.uk/livematch2/ac-milan-w-v-fiorentina-w-1601296",
+      "checkedAt": "2026-12-12T12:35:51.000Z"
     },
     "recCal20261212L94942": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T11:34:11.000Z"
+      "observedLive": true,
+      "provider": "SportScore — fiche individuelle",
+      "statusBasis": "45+ ; 1-1 provisoire affiché, événements à 42e et 44e ; flux dynamique bloqué",
+      "sourceUrl": "https://www.sportscore.es/football/match/rudes-vs-slaven-belupo/dn1m1ghldk2emoe/",
+      "checkedAt": "2026-12-12T12:35:51.000Z"
     },
     "recCal20261212L96262": {
       "status": "En cours",
+      "observedLive": true,
+      "provider": "ScoreMondo — fiche rafraîchie",
+      "statusBasis": "47e minute, 0-0 provisoire",
+      "sourceUrl": "https://scoremondo.com/sq/ndeshje/fc-dunav-ruse-lokomotiv-sofia-31769950",
+      "checkedAt": "2026-12-12T12:35:51.000Z"
+    },
+    "recCal20261212P72514044": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Sky Sport — fiche rafraîchie",
+      "sourceUrl": "https://sport.sky.de/fussball/braunschweig-vs-karlsruhe/live/7630294217678658232",
+      "statusBasis": "3-0 provisoire, buts de Sturm et Heußer observés"
+    },
+    "recCal20261212P72514032": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Bundesliga — direct officiel rafraîchi",
+      "sourceUrl": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/hertha-bsc-vs-sv-darmstadt-98/liveticker/",
+      "statusBasis": "33e minute, 1-0 provisoire"
+    },
+    "recCal20261212P72514038": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Bundesliga — direct officiel rafraîchi",
+      "sourceUrl": "https://www.bundesliga.com/en/2bundesliga/matchday/2026-2027/15/holstein-kiel-vs-hannover-96/liveticker/",
+      "statusBasis": "35e minute, 3-0 provisoire"
+    },
+    "recCal20261212L96256": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
       "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T11:34:11.000Z"
+      "statusBasis": "Coup d’envoi dépassé ; fiche du club rafraîchie sans événements"
+    },
+    "recCal20261212P72341456": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — statistiques rafraîchies",
+      "sourceUrl": "https://www.skysports.com/football/burton-albion-vs-reading/stats/9098457242735550232",
+      "statusBasis": "Tirs et possession observés"
+    },
+    "recCal20261212P72342460": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi dépassé ; Sky, Sofascore et SoccerStats sans événement précis"
+    },
+    "recCal20261212P72340164": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — direct rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football/preston-north-end-vs-middlesbrough/7682780306450410232",
+      "statusBasis": "Première période confirmée, tirs et fautes observés, 0-0 provisoire"
+    },
+    "recCal20261212P72340166": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — direct rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football/queens-park-rangers-vs-watford/8096443461042465232",
+      "statusBasis": "1-0 provisoire, but de Chair à la 4e"
+    },
+    "recCal20261212P72341476": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — direct rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football/stevenage-vs-stockport-county/7849687133705781232",
+      "statusBasis": "Première période confirmée, tirs observés, 0-0 provisoire"
+    },
+    "recCal20261212P72340170": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — statistiques rafraîchies",
+      "sourceUrl": "https://www.skysports.com/football/stoke-city-vs-west-bromwich-albion/stats/8123079702055504232",
+      "statusBasis": "Tirs et possession observés"
+    },
+    "recCal20261212P72342476": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": true,
+      "provider": "Sky Sports — direct rafraîchi",
+      "sourceUrl": "https://www.skysports.com/football/tranmere-rovers-vs-york-city/561277",
+      "statusBasis": "Première période confirmée, tirs observés, 0-0 provisoire"
+    },
+    "recCal20261212L93244": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T12:35:51.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi dépassé ; LPF et Fanatik sans activité confirmée"
     }
   }
 }
