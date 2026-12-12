@@ -25604,6 +25604,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.sofoot.com/breves/premiere-ligue-le-paris-fc-bat-lolympique-de-marseille"
+    },
+    "recCal20261212L95454": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T00:30:16.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu atteint, début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
