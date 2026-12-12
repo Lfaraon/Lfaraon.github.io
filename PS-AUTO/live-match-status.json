@@ -25771,11 +25771,19 @@
     },
     "recCal20261212L92302": {
       "status": "En cours",
-      "checkedAt": "2026-12-12T09:35:28.000Z",
+      "checkedAt": "2026-12-12T10:37:50.000Z",
       "observedLive": true,
       "provider": "All Football — fiche individuelle en direct",
-      "statusBasis": "Direct : 1-0 à la 45e minute (provisoire)",
+      "statusBasis": "Direct : 2-1 à la 87e minute, 90e signalée dans le flux associé (provisoire)",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4590384"
+    },
+    "recCal20261212L94027": {
+      "status": "En cours",
+      "checkedAt": "2026-12-12T10:37:50.000Z",
+      "observedLive": true,
+      "provider": "All Football — fiche individuelle en direct",
+      "statusBasis": "Direct : 0-0 à la 6e minute (provisoire)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4581397"
     }
   }
 }
