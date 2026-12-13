@@ -30391,11 +30391,14 @@
     },
     "recCal20261213L96232": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T16:37:15.000Z",
+      "provider": "FIGC — résultat final confirmé",
+      "sourceUrl": "https://www.figc.it/it/serie-a-women/news/tre-pareggi-chiudono-il-2026-0-0-tra-sassuolo-e-lazio-2-2-tra-ternana-e-napoli-1-1-tra-como-1907-parma-ckn51rr7",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261213L92784": {
       "status": "Terminé",
@@ -30458,27 +30461,38 @@
     },
     "recCal20261213P72477680": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "AS — résultat final confirmé",
+      "sourceUrl": "https://as.com/futbol/sin-goles-no-hay-paraiso-f202612-n/",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/sin-goles-no-hay-paraiso-f202612-n/"
     },
     "recCal20261213P72531056": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4578269",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261213P72680360": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "All Football — résultat final confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4580651",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261213P72531064": {
       "status": "Terminé",
@@ -30490,27 +30504,62 @@
     },
     "recCal20261213L95209": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "M4 Sport — résultat final confirmé",
+      "sourceUrl": "https://m4sport.hu/?p=4032885",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Debreceni Vsc",
+          "minute": 2
+        },
+        {
+          "team": "Debreceni Vsc",
+          "minute": 27
+        },
+        {
+          "team": "MTK Budapest FC",
+          "minute": 28
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m4sport.hu/?p=4032885"
     },
     "recCal20261213L93690": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "Ta Nea — résultat final confirmé",
+      "sourceUrl": "https://www.tanea.gr/2026/12/13/sports/football/atromitos-olympiakos-1-2-me-magiko-fortouni-oi-erythroleykoi-perasan-apo-to-peristeri/",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261213L95864": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "El 1900 — résultat final confirmé",
+      "sourceUrl": "https://el1900.com/espanyol-femenino-sevilla-fc-inmejorable-cerrar-ano/",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Espanyol F",
+          "minute": 30
+        },
+        {
+          "team": "Espanyol F",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://el1900.com/espanyol-femenino-sevilla-fc-inmejorable-cerrar-ano/"
     },
     "recCal20261213L95247": {
       "status": "Terminé",
@@ -30525,11 +30574,25 @@
     },
     "recCal20261213L95862": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "SWR — résultat final confirmé",
+      "sourceUrl": "https://www.swr.de/sport/fussball/sc-freiburg-vfl-wolfsburg-frauen-bundesliga-spielbericht-100.html",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wolfsburg F",
+          "minute": 10
+        },
+        {
+          "team": "Wolfsburg F",
+          "minute": 27
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.swr.de/sport/fussball/sc-freiburg-vfl-wolfsburg-frauen-bundesliga-spielbericht-100.html"
     },
     "recCal20261213L93655": {
       "status": "Terminé",
@@ -30563,19 +30626,47 @@
     },
     "recCal20261213L95224": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "AXION — résultat final confirmé",
+      "sourceUrl": "https://axionsport.fr/en/match/dubai-united-al-jazira-1643082",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Jazira (UAE)",
+          "minute": 61
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://axionsport.fr/en/match/dubai-united-al-jazira-1643082"
     },
     "recCal20261213L95222": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "provider": "20 Minuten — résultat final confirmé",
+      "sourceUrl": "https://www.20min.ch/sport/football/super-league/lugano-vs-thun-2eo229w3w3p4k77vbzfpetvdg/info",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lugano",
+          "minute": 52
+        },
+        {
+          "team": "Thoune",
+          "minute": 56
+        },
+        {
+          "team": "Lugano",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.20min.ch/sport/football/super-league/lugano-vs-thun-2eo229w3w3p4k77vbzfpetvdg/info"
     },
     "recCal20261213L95223": {
       "status": "Terminé",
@@ -30608,148 +30699,207 @@
       "regulationGoalsSourceUrl": "https://pglive.ph/football/match/yverdon-vs-fc-rapperswil-jona-3000989/"
     },
     "recCal20261213L93648": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "Flux match FT — résultat final confirmé",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yjxju4/match_thread_az_alkmaar_vs_nec_nijmegen_dutch/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Nijmegen",
+          "minute": 32
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yjxju4/match_thread_az_alkmaar_vs_nec_nijmegen_dutch/"
     },
     "recCal20261213L94022": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "Haberler — résultat final confirmé",
+      "sourceUrl": "https://www.haberler.com/spor/fenerbahce-super-lig-in-15-haftasinda-trabzonspor-20522303-haberi/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Trabzonspor",
+          "minute": 10
+        },
+        {
+          "team": "Fenerbahce",
+          "minute": 44
+        },
+        {
+          "team": "Fenerbahce",
+          "minute": 46
+        },
+        {
+          "team": "Fenerbahce",
+          "minute": 51
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.haberler.com/spor/fenerbahce-super-lig-in-15-haftasinda-trabzonspor-20522303-haberi/"
     },
     "recCal20261213L93766": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z"
     },
     "recCal20261213L93738": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z"
     },
     "recCal20261213L93810": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z"
     },
     "recCal20261213P67015514": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986361",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261213P67015518": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986363",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261213P67015526": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986367",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261213P67015520": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986364",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261213P67015522": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986365",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT"
     },
     "recCal20261213P67015524": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986366",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261213P67015516": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986362",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261213P67015528": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "NFF — résultat final confirmé",
+      "sourceUrl": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986368",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261213P73093220": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z"
     },
     "recCal20261213L93225": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "status": "Terminé",
+      "provider": "iAM Sport — résultat final confirmé",
+      "sourceUrl": "https://iamsport.ro/fotbal/superliga/voluntari-dinamo-0-2-cainii-au-defilat-in-fata-nou-promovatei-si-incheie-anul-pe-podium-id64007.html",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261213L93728": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z"
     },
     "recCal20261213L94707": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z"
     },
     "recCal20261213L95056": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-13T16:37:15.000Z"
+      "checkedAt": "2026-12-13T18:32:44.000Z"
     },
     "recCal20261213L93724": {
       "status": "En cours",
@@ -30854,6 +31004,54 @@
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+    },
+    "recCal20261213L92451": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "observedLive": false
+    },
+    "recCal20261213L93811": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "observedLive": false
+    },
+    "recCal20261213P72531070": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "observedLive": false
+    },
+    "recCal20261213P72680352": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "observedLive": false
+    },
+    "recCal20261213L95249": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "observedLive": false
+    },
+    "recCal20261213L93226": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T18:32:44.000Z",
+      "observedLive": false
     }
   }
 }
