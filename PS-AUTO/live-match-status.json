@@ -31037,130 +31037,226 @@
     },
     "recCal20261213L95056": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "provider": "365Scores — Final, fin des 90 minutes",
+      "sourceUrl": "https://www.365scores.com/en-us/football/match/liga-f-6220/cd-tenerife-%28w%29-eibar-%28w%29-26333-67120-6220",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T18:32:44.000Z"
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.365scores.com/en-us/football/match/liga-f-6220/cd-tenerife-%28w%29-eibar-%28w%29-26333-67120-6220"
     },
     "recCal20261213L93724": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (81e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Sky Sport — Fine",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/parma-fiorentina/video-highlights",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Parme",
+          "minute": 38
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/parma-fiorentina/video-highlights"
     },
     "recCal20261213L93960": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (49e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
     },
     "recCal20261213L93702": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (mi-temps)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Cadena SER — compte rendu final",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/13/real-sociedad-2-0-getafe-cf-resumen-resultado-y-goles-del-partido-de-la-jornada-16-de-laliga-ea-sports-cadena-ser/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Sociedad",
+          "minute": 36
+        },
+        {
+          "team": "Real Sociedad",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://cadenaser.com/nacional/2026/12/13/real-sociedad-2-0-getafe-cf-resumen-resultado-y-goles-del-partido-de-la-jornada-16-de-laliga-ea-sports-cadena-ser/"
     },
     "recCal20261213P72477674": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (mi-temps)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Cadena SER — compte rendu final",
+      "sourceUrl": "https://cadenaser.com/comunitat-valenciana/2026/12/13/ni-la-historia-puede-con-este-castellon-el-conjunto-albinegro-golea-1-4-en-cordoba-y-es-todavia-mas-lider-de-segunda-radio-castellon/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT"
     },
     "recCal20261213P72477686": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (49e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "AS — compte rendu final, seul but de John Donald",
+      "sourceUrl": "https://as.com/futbol/el-rcd-mallorca-le-pone-cabeza-y-se-lleva-el-partido-frente-al-burgos-f202612-n/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261213L93688": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (78e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "365LS — Finished",
+      "sourceUrl": "https://365ls.org/match/football/206056634",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AEK Athènes",
+          "minute": 27
+        },
+        {
+          "team": "AEK Athènes",
+          "minute": 41
+        },
+        {
+          "team": "AEK Athènes",
+          "minute": 79
+        },
+        {
+          "team": "AEK Athènes",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://365ls.org/match/football/206056634"
     },
     "recCal20261213L94638": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "Flashscore — mi-temps",
-      "sourceUrl": "https://www.flashscore.se/match/fotboll/fc-kopenhamn-hSPZwbEh/midtjylland-8GZDmdbB/",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
     },
     "recCal20261213L95071": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (77e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Varazdinski — compte rendu final",
+      "sourceUrl": "https://varazdinski.net.hr/vijesti/sport/13476559/varazdin-poveo-pa-pao-na-opus-areni-osijek-slavio-21/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261213L95051": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — fiche en cours (67e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4568998",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "ČTK — compte rendu final",
+      "sourceUrl": "https://www.ceskenoviny.cz/zpravy/slavia-podlehla-doma-liberci-a-v-lize-prisla-o-neporazitelnost/2915074",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Slovan Liberec",
+          "minute": 7
+        },
+        {
+          "team": "Slovan Liberec",
+          "minute": 35
+        },
+        {
+          "team": "Slavia Prague",
+          "minute": "45+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ceskenoviny.cz/zpravy/slavia-podlehla-doma-liberci-a-v-lize-prisla-o-neporazitelnost/2915074"
     },
     "recCal20261213L95054": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "Pravda — 48e minute",
-      "sourceUrl": "https://www.pravda.sk/sportweb/futbal/nazivo/12761-slovan-bratislava-dunajska-streda",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Sportnet/TASR — résultat définitif",
+      "sourceUrl": "https://sportnet.sme.sk/spravy/futbal-slovan-bratislava-dunajska-streda-vysledok-dnes-18-kolo-nike-liga-2026-2027/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Slovan Bratislava",
+          "minute": 28
+        },
+        {
+          "team": "Slovan Bratislava",
+          "minute": 51
+        },
+        {
+          "team": "Slovan Bratislava",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sportnet.sme.sk/spravy/futbal-slovan-bratislava-dunajska-streda-vysledok-dnes-18-kolo-nike-liga-2026-2027/"
     },
     "recCal20261213L95979": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "Liga F — fiche en cours (19e)",
-      "sourceUrl": "https://www.ligaf.es/partido/logrono/deportivo-femenino/202723739/detalle",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
     },
     "recCal20261213L93687": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "All Football — flux collectif (mi-temps)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
     },
     "recCal20261213L95855": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true,
-      "provider": "Sport.de — direct (30e)",
-      "sourceUrl": "https://www--sport--de.c.hs-data.com/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker/",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
     },
     "recCal20261213L92451": {
       "status": "En cours",
-      "provider": "All Football — flux collectif (5e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
+      "provider": "Sky Sport — direct, 20e minute",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-17/modena-catanzaro/risultato-gol",
       "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
       "observedLive": true
     },
     "recCal20261213L93811": {
       "status": "En cours",
-      "provider": "All Football — flux collectif (6e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
+      "provider": "Express — direct, 10e minute",
+      "sourceUrl": "https://www.express.de/sport/fussball/liveticker-werder-bremen-vs-bayer-leverkusen-1439349",
       "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
       "observedLive": true
     },
     "recCal20261213P72531070": {
@@ -31173,10 +31269,10 @@
     },
     "recCal20261213P72680352": {
       "status": "En cours",
-      "provider": "All Football — flux collectif (7e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
+      "provider": "Club officiel Hansa — direct, 16e minute",
+      "sourceUrl": "https://www.fch.de/index.php?id=154&oid=19058",
       "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
       "observedLive": true
     },
     "recCal20261213L95249": {
@@ -31189,11 +31285,27 @@
     },
     "recCal20261213L93226": {
       "status": "En cours",
-      "provider": "All Football — flux collectif (6e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
+      "provider": "All Football — fiche individuelle, 13e minute",
+      "sourceUrl": "https://m.dongqiudi.com/ro/live/4567901",
       "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
       "observedLive": true
+    },
+    "recCal20261213L93651": {
+      "status": "En cours",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": true,
+      "provider": "Flux match Eredivisie — 38e minute",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk22nn/match_thread_ajax_amsterdam_vs_sc_cambuur_dutch/",
+      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+    },
+    "recCal20261213L93739": {
+      "status": "En cours",
+      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "observedLive": true,
+      "provider": "The Guardian — mi-temps",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live",
+      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
     }
   }
 }
