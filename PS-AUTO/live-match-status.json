@@ -29196,28 +29196,96 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/match/j1/2026/121305/live-commentary/"
     },
     "recCal20261213L95130": {
-      "status": "En cours",
-      "provider": "J.League — fiche officielle rafraîchie hors cache",
-      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121306/live-commentary/",
+      "status": "Terminé",
+      "provider": "Eurosport — fiche individuelle, résultat final confirmé",
+      "sourceUrl": "https://www.eurosport.es/futbol/meiji-yasuda-j1-100-year-vision-league/2026-2027/urawa-red-diamonds-kawasaki-frontale_mtc21879351/live.shtml",
       "observedLive": true,
-      "statusBasis": "Dernier relevé provisoire : 0-2 à la 75e minute",
-      "checkedAt": "2026-12-13T07:37:36.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T08:38:09.000Z",
+      "previousLiveSourceUrl": "https://www.jleague.jp/match/j1/2026/121306/live-commentary/",
+      "previousLiveCheckedAt": "2026-12-13T07:37:36.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kawasaki Frontale",
+          "minute": 18
+        },
+        {
+          "team": "Kawasaki Frontale",
+          "minute": 49
+        },
+        {
+          "team": "Kawasaki Frontale",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurosport.es/futbol/meiji-yasuda-j1-100-year-vision-league/2026-2027/urawa-red-diamonds-kawasaki-frontale_mtc21879351/live.shtml"
     },
     "recCal20261213L95131": {
-      "status": "En cours",
-      "provider": "J.League — fiche officielle rafraîchie hors cache",
-      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121307/live-commentary/",
+      "status": "Terminé",
+      "provider": "All Football — compte rendu définitif",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54479997",
       "observedLive": true,
-      "statusBasis": "Dernier relevé provisoire : 1-1 à la 78e minute",
-      "checkedAt": "2026-12-13T07:37:36.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T08:38:09.000Z",
+      "previousLiveSourceUrl": "https://www.jleague.jp/match/j1/2026/121307/live-commentary/",
+      "previousLiveCheckedAt": "2026-12-13T07:37:36.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Nagoya Grampus Eight",
+          "minute": "45+1"
+        },
+        {
+          "team": "Mito Hollyhock",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://ninjascore.com/ja/match/nagoya-grampus-mito-hollyhock-35391"
     },
     "recCal20261213L95133": {
-      "status": "En cours",
-      "provider": "J.League — fiche officielle rafraîchie hors cache",
-      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121308/live-commentary/",
+      "status": "Terminé",
+      "provider": "All Football — compte rendu définitif",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54480040",
       "observedLive": true,
-      "statusBasis": "Dernier relevé provisoire : 1-2 à la 77e minute",
-      "checkedAt": "2026-12-13T07:37:36.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T08:38:09.000Z",
+      "previousLiveSourceUrl": "https://www.jleague.jp/match/j1/2026/121308/live-commentary/",
+      "previousLiveCheckedAt": "2026-12-13T07:37:36.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Avispa Fukuoka",
+          "minute": 49
+        },
+        {
+          "team": "FC Tokyo",
+          "minute": 60
+        },
+        {
+          "team": "FC Tokyo",
+          "minute": 66
+        },
+        {
+          "team": "FC Tokyo",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54480040"
+    },
+    "recCal20261213L92303": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle et flux collectif actualisé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4590379",
+      "checkedAt": "2026-12-13T08:38:09.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; fiche individuelle 6e minute, flux collectif 32e minute (1-1 provisoire). Horaire 08:00 UTC confirmé par club."
     }
   }
 }
