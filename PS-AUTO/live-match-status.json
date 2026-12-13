@@ -29057,12 +29057,36 @@
       }
     },
     "recCal20261213P76760656": {
-      "status": "En cours",
-      "provider": "Bleacher Report — fiche actualisée hors cache",
-      "sourceUrl": "https://bleacherreport.com/game/new-england-revolution-vs-charlotte-fc-2026-12-12-18-30",
-      "checkedAt": "2026-12-13T01:33:26.000Z",
+      "status": "Terminé",
+      "provider": "MLS — compte rendu officiel, résultat final confirmé",
+      "sourceUrl": "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-awaits-new-england-revolution-cruise-past-charlotte-fc-in-eastern-confer",
+      "checkedAt": "2026-12-13T02:36:04.000Z",
       "observedLive": true,
-      "statusBasis": "2-0 à 90+2 ; activité réelle confirmée, résultat définitif non établi."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "previousLiveSourceUrl": "https://bleacherreport.com/game/new-england-revolution-vs-charlotte-fc-2026-12-12-18-30",
+      "previousLiveCheckedAt": "2026-12-13T01:33:26.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "New England Revolution",
+          "minute": 13
+        },
+        {
+          "team": "New England Revolution",
+          "minute": 35
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-awaits-new-england-revolution-cruise-past-charlotte-fc-in-eastern-confer"
+    },
+    "recCal20261213P76760658": {
+      "status": "En cours",
+      "provider": "MLS — fiche dynamique officielle hors cache",
+      "sourceUrl": "https://www.mlssoccer.com/competitions/mls-cup-playoffs/2026/matches/vanvsstl-12-12-2026/",
+      "checkedAt": "2026-12-13T02:36:04.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : 1-0 à la 23e minute, Brian White 7e ; score provisoire, pas de score final."
     }
   }
 }
