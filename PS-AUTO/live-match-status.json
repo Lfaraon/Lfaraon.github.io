@@ -29038,20 +29038,31 @@
       "statusCode": "FT"
     },
     "recCal20261212L95659": {
-      "status": "En cours",
-      "provider": "La Página Millonaria — seconde période de prolongation confirmée",
-      "sourceUrl": "https://lapaginamillonaria.com/torneo-clausura/river-vs-rosario-central-a-que-hora-juegan-como-ver-y-minuto-a-minuto-por-la-final-del-torneo-clausura-2026",
-      "checkedAt": "2026-12-13T00:35:33.000Z",
-      "observedLive": true,
-      "statusBasis": "Dernier événement à 21h28 ART en seconde période de prolongation ; 0-0 à 90 minutes confirmé ; résultat final non vérifié."
+      "status": "Terminé",
+      "provider": "La Capital — résultat final confirmé après tirs au but",
+      "sourceUrl": "https://www.lacapital.com.ar/ovacion/central-dio-todo-pero-no-le-alcanzo-perdio-la-final-la-definicion-penales-4-2-n10297216.html",
+      "checkedAt": "2026-12-13T01:33:26.000Z",
+      "observedLive": false,
+      "statusBasis": "0-0 à 90 minutes et après prolongations ; River Plate gagne 4-2 aux tirs au but",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "PEN",
+      "penalties": "2-4",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.lacapital.com.ar/ovacion/central-dio-todo-pero-no-le-alcanzo-perdio-la-final-la-definicion-penales-4-2-n10297216.html",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-13T00:35:33.000Z",
+        "sourceUrl": "https://lapaginamillonaria.com/torneo-clausura/river-vs-rosario-central-a-que-hora-juegan-como-ver-y-minuto-a-minuto-por-la-final-del-torneo-clausura-2026",
+        "statusBasis": "Dernier événement à 21h28 ART en seconde période de prolongation ; 0-0 à 90 minutes confirmé ; résultat final non vérifié."
+      }
     },
     "recCal20261213P76760656": {
       "status": "En cours",
-      "provider": "Bleacher Report — activité réelle confirmée",
+      "provider": "Bleacher Report — fiche actualisée hors cache",
       "sourceUrl": "https://bleacherreport.com/game/new-england-revolution-vs-charlotte-fc-2026-12-12-18-30",
-      "checkedAt": "2026-12-13T00:35:33.000Z",
+      "checkedAt": "2026-12-13T01:33:26.000Z",
       "observedLive": true,
-      "statusBasis": "Deux buts confirmés à la 13e et 35e minute ; score provisoire non enregistré."
+      "statusBasis": "2-0 à 90+2 ; activité réelle confirmée, résultat définitif non établi."
     }
   }
 }
