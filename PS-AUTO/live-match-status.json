@@ -29324,76 +29324,148 @@
       "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54522336"
     },
     "recCal20261213L94028": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4581402",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
-      "observedLive": true,
-      "statusBasis": "Direct observé : 1-1 à 34 min (relevé non actuel à la minute)."
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "observedLive": false,
+      "statusBasis": "120 minutes dépassées. Un flux communautaire indique FT 2-1 mais aucune fiche de scores fiable ne confirme encore la fin ; score non vérifié."
     },
     "recCal20261213P72531724": {
       "status": "En cours",
-      "provider": "FotMob — fiche individuelle",
-      "sourceUrl": "https://www.fotmob.com/matches/farense-vs-amarante-fc/itf6dvm",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4577968",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
       "observedLive": true,
-      "statusBasis": "Activité réelle : but à 4 min et chronomètre 10:26 ; score d'en-tête divergent, aucun score retenu."
+      "statusBasis": "Dernier relevé trouvé : 0-1 à la mi-temps ; minute actuelle non vérifiée."
     },
     "recCal20261213P72531734": {
       "status": "En cours",
-      "provider": "Bet Insider — fiche individuelle",
-      "sourceUrl": "https://betinsider.tips/scores/match/1576565-sporting-cp-b-vs-academica",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "provider": "Sporteden — fiche individuelle",
+      "sourceUrl": "https://sporteden.com/football/match/1497556/sporting-cp-b-vs-academica",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
       "observedLive": true,
-      "statusBasis": "Direct observé : 0-0 à 5 min (relevé non actuel à la minute)."
+      "statusBasis": "Dernier relevé trouvé : 1-1 à 30 min ; minute actuelle non vérifiée."
     },
     "recCal20261213L95802": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
-      "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 11:00 UTC dépassé ; début réel non confirmé."
+      "provider": "Ceroacero — fiche individuelle",
+      "sourceUrl": "https://www.ceroacero.es/en-vivo/2026-12-13-granada-athletic-bilbao/12312872",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "observedLive": true,
+      "statusBasis": "Début observé, tirs et chronomètre 6 min ; relevé ancien."
     },
     "recCal20261213L95801": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
-      "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 11:00 UTC dépassé ; début réel non confirmé."
+      "provider": "Worldfootball — commentaire individuel",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co2737/spain-women-primera-division/ma12213829/real-sociedad_atletico-madrid/live-commentary/",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "observedLive": true,
+      "statusBasis": "Événements de match jusqu'à 20 min, dernier score 0-0 ; relevé ancien."
     },
     "recCal20261213L93649": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
-      "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 11:15 UTC dépassé ; début réel non confirmé."
+      "provider": "Flux de match automatisé (Reddit)",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yjsfsp/match_thread_psv_eindhoven_vs_telstar_dutch/",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "observedLive": true,
+      "statusBasis": "Flux de match 2-0 à 53 min avec buts à 26 et 29 min ; Sofascore confirme identité et horaire, pas le score."
     },
     "recCal20261213L94705": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
-      "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 11:15 UTC dépassé ; début réel non confirmé."
+      "provider": "Bet Insider — fiche individuelle",
+      "sourceUrl": "https://betinsider.tips/scores/match/1553256-korona-kielce-vs-jagiellonia",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "observedLive": true,
+      "statusBasis": "Début observé, 1-0 à 6 min ; relevé ancien."
     },
     "recCal20261213L93748": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
-      "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 11:30 UTC dépassé ; début réel non confirmé."
+      "provider": "Footmercato — fiche individuelle",
+      "sourceUrl": "https://www.footmercato.net/live/5763648600116408253-lazio-vs-rome",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "observedLive": true,
+      "statusBasis": "But à 4 min et jeu à 15 min ; Guardian confirme égalisation et VAR, score actuel non fixé."
     },
     "recCal20261213L95863": {
       "status": "En cours",
+      "provider": "Worldfootball — commentaire individuel",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co3420/italy-women-serie-a/ma12382055/us-sassuolo_lazio-roma/live-commentary/",
+      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "observedLive": true,
+      "statusBasis": "Début explicitement signalé à 12:31 heure locale ; minute actuelle non vérifiée."
+    },
+    "recCal20261213L92783": {
+      "status": "En cours",
+      "observedLive": true,
+      "provider": "The Guardian — suivi du jour",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
+      "statusBasis": "Début réel explicitement signalé à 12:00 UTC ; aucun score vérifié.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213L92780": {
+      "status": "En cours",
+      "observedLive": true,
+      "provider": "The Guardian — suivi du jour",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
+      "statusBasis": "Début réel explicitement signalé à 12:00 UTC ; aucun score vérifié.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213L95055": {
+      "status": "En cours",
+      "observedLive": false,
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "statusBasis": "Coup d'envoi dépassé ; club et iRozhlas sans activité datée.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213L95182": {
+      "status": "En cours",
       "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 11:30 UTC dépassé ; début réel non confirmé."
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi dépassé ; pas de fiche active fiable trouvée.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213L93959": {
+      "status": "En cours",
+      "observedLive": true,
+      "provider": "Le Soir — fiche individuelle",
+      "sourceUrl": "https://sports.lesoir.be/sport/football/division-1a/rencontre/546671/rsc-anderlecht-sporting-charleroi",
+      "statusBasis": "Fiche indique explicitement que le match a démarré à 13:30 heure suisse ; aucun score vérifié.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213P72514046": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi dépassé ; calendrier DFB confirmé, aucun événement live récent disponible.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213P72680366": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi dépassé ; calendrier DFB confirmé, aucun événement live récent disponible.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213P72514048": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi dépassé ; calendrier DFB confirmé, aucun événement live récent disponible.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
+    },
+    "recCal20261213P72514034": {
+      "status": "En cours",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi dépassé ; calendrier DFB confirmé, aucun événement live récent disponible.",
+      "checkedAt": "2026-12-13T12:33:02.000Z"
     }
   }
 }
