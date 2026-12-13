@@ -31628,11 +31628,33 @@
     },
     "recCal20261213L91389": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T22:31:25.000Z",
+      "checkedAt": "2026-12-13T23:37:02.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié ; dernier flux non final"
+      "provider": "Bleacher Report — fiche Final et chronologie confirmée",
+      "sourceUrl": "https://bleacherreport.com/game/united-states-vs-jamaica-2026-12-13-20-30",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Etats-Unis",
+          "minute": 28
+        },
+        {
+          "team": "Etats-Unis",
+          "minute": 54
+        },
+        {
+          "team": "Etats-Unis",
+          "minute": 76
+        },
+        {
+          "team": "Etats-Unis",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://bleacherreport.com/game/united-states-vs-jamaica-2026-12-13-20-30"
     }
   }
 }
