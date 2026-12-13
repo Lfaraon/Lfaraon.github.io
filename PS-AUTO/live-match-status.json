@@ -29280,12 +29280,56 @@
       "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54480040"
     },
     "recCal20261213L92303": {
-      "status": "En cours",
-      "provider": "BetMines — fiche individuelle avec événements en seconde période",
-      "sourceUrl": "https://betmines.com/matches/predictions-western-sydney-wanderers-wellington-phoenix_19758783",
-      "checkedAt": "2026-12-13T09:41:41.000Z",
+      "status": "Terminé",
+      "provider": "All Football — compte rendu définitif et BetMines FT",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54522336",
+      "checkedAt": "2026-12-13T10:33:38.000Z",
       "observedLive": true,
-      "statusBasis": "Activité réelle en 2e période : BetMines (fiche individuelle, 1-4 à 64e), relevé communautaire horodaté 09:36 UTC à 72e, même score provisoire. Flashscore à la pause et All Football à 6e plus anciens. Aucun score final confirmé. Horaire 08:00 UTC confirmé."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "previousLiveSourceUrl": "https://betmines.com/matches/predictions-western-sydney-wanderers-wellington-phoenix_19758783",
+      "previousLiveCheckedAt": "2026-12-13T09:41:41.000Z",
+      "score": "1-6",
+      "regulationScore": "1-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wellington Phoenix",
+          "minute": 7
+        },
+        {
+          "team": "Western Sydney Wanderers",
+          "minute": 20
+        },
+        {
+          "team": "Wellington Phoenix",
+          "minute": 43
+        },
+        {
+          "team": "Wellington Phoenix",
+          "minute": 49
+        },
+        {
+          "team": "Wellington Phoenix",
+          "minute": 58
+        },
+        {
+          "team": "Wellington Phoenix",
+          "minute": 76
+        },
+        {
+          "team": "Wellington Phoenix",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54522336"
+    },
+    "recCal20261213L94028": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T10:33:38.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 10:30 UTC dépassé ; début réel non confirmé."
     }
   }
 }
