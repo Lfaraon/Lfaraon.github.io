@@ -29891,10 +29891,15 @@
     "recCal20261213P72477676": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Clôture horaire +120 min ; score non vérifié. Ceroacero 0-0 à 89 min, sans FT.",
-      "checkedAt": "2026-12-13T15:34:56.000Z"
+      "provider": "EFE — compte rendu final",
+      "sourceUrl": "https://www.infobae.com/espana/agencias/2026/12/13/0-0-eibar-y-sporting-firman-unas-tablas-con-sabor-a-derrota/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T16:37:15.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.infobae.com/espana/agencias/2026/12/13/0-0-eibar-y-sporting-firman-unas-tablas-con-sabor-a-derrota/"
     },
     "recCal20261213L96264": {
       "status": "Terminé",
@@ -30184,11 +30189,21 @@
     },
     "recCal20261213P72531718": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "provider": "Dia de Jogo — compte rendu final",
+      "sourceUrl": "https://diadejogo.pt/noticias/cronica-avs-futebol-sad-portimonense-2026-12-13",
       "checkedAt": "2026-12-13T16:37:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AVS Futebol SAD",
+          "minute": 55
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://diadejogo.pt/noticias/cronica-avs-futebol-sad-portimonense-2026-12-13"
     },
     "recCal20261213P72340160": {
       "status": "Terminé",
