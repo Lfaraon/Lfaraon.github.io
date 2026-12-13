@@ -29325,27 +29325,45 @@
     },
     "recCal20261213L94028": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T12:33:02.000Z",
-      "observedLive": false,
-      "statusBasis": "120 minutes dépassées. Un flux communautaire indique FT 2-1 mais aucune fiche de scores fiable ne confirme encore la fin ; score non vérifié."
+      "provider": "All Football — fiche individuelle FT",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4581402",
+      "checkedAt": "2026-12-13T12:40:30.000Z",
+      "observedLive": true,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kocaelispor",
+          "minute": 3
+        },
+        {
+          "team": "Genclerbirligi",
+          "minute": 31
+        },
+        {
+          "team": "Kocaelispor",
+          "minute": 37
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/turkey/super-lig/kocaelispor-vs-genlerbirlii/1821100/?tz=-7"
     },
     "recCal20261213P72531724": {
       "status": "En cours",
       "provider": "All Football — fiche individuelle",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4577968",
-      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "checkedAt": "2026-12-13T12:40:30.000Z",
       "observedLive": true,
-      "statusBasis": "Dernier relevé trouvé : 0-1 à la mi-temps ; minute actuelle non vérifiée."
+      "statusBasis": "Dernier relevé 0-1 à 71 min ; score provisoire."
     },
     "recCal20261213P72531734": {
       "status": "En cours",
-      "provider": "Sporteden — fiche individuelle",
-      "sourceUrl": "https://sporteden.com/football/match/1497556/sporting-cp-b-vs-academica",
-      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "provider": "Camel Live — fiche individuelle",
+      "sourceUrl": "https://www.camel1.to/pt-PT/football/match/sporting-cp-b-vs-academica-coimbra/l7oqdehgw4pzr51",
+      "checkedAt": "2026-12-13T12:40:30.000Z",
       "observedLive": true,
-      "statusBasis": "Dernier relevé trouvé : 1-1 à 30 min ; minute actuelle non vérifiée."
+      "statusBasis": "Dernier relevé 2-1 à la mi-temps ; minute actuelle non vérifiée."
     },
     "recCal20261213L95802": {
       "status": "En cours",
@@ -29375,17 +29393,17 @@
       "status": "En cours",
       "provider": "Bet Insider — fiche individuelle",
       "sourceUrl": "https://betinsider.tips/scores/match/1553256-korona-kielce-vs-jagiellonia",
-      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "checkedAt": "2026-12-13T12:40:30.000Z",
       "observedLive": true,
-      "statusBasis": "Début observé, 1-0 à 6 min ; relevé ancien."
+      "statusBasis": "Dernier relevé 1-0 à 24 min ; relevé ancien, minute actuelle non vérifiée."
     },
     "recCal20261213L93748": {
       "status": "En cours",
       "provider": "Footmercato — fiche individuelle",
       "sourceUrl": "https://www.footmercato.net/live/5763648600116408253-lazio-vs-rome",
-      "checkedAt": "2026-12-13T12:33:02.000Z",
+      "checkedAt": "2026-12-13T12:40:30.000Z",
       "observedLive": true,
-      "statusBasis": "But à 4 min et jeu à 15 min ; Guardian confirme égalisation et VAR, score actuel non fixé."
+      "statusBasis": "Dernier relevé 1-1 à 36 min ; score provisoire."
     },
     "recCal20261213L95863": {
       "status": "En cours",
@@ -29398,10 +29416,10 @@
     "recCal20261213L92783": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "The Guardian — suivi du jour",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
-      "statusBasis": "Début réel explicitement signalé à 12:00 UTC ; aucun score vérifié.",
-      "checkedAt": "2026-12-13T12:33:02.000Z"
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4603754",
+      "statusBasis": "Dernier relevé 0-1 à 29 min ; score provisoire.",
+      "checkedAt": "2026-12-13T12:40:30.000Z"
     },
     "recCal20261213L92780": {
       "status": "En cours",
@@ -29413,11 +29431,11 @@
     },
     "recCal20261213L95055": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi dépassé ; club et iRozhlas sans activité datée.",
-      "checkedAt": "2026-12-13T12:33:02.000Z"
+      "observedLive": true,
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4568996",
+      "statusBasis": "Début réel confirmé ; 1-2 à 39 min, score provisoire.",
+      "checkedAt": "2026-12-13T12:40:30.000Z"
     },
     "recCal20261213L95182": {
       "status": "En cours",
