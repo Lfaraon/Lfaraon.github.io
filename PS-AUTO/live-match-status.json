@@ -29759,10 +29759,52 @@
     "recCal20261213L95197": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Clôture horaire +120 min ; score non vérifié. GoalBot 4-4 à 90+3, sans confirmation finale ; All Football inaccessible.",
-      "checkedAt": "2026-12-13T15:34:56.000Z"
+      "provider": "Sportmeridian — Match Finished",
+      "sourceUrl": "https://sportmeridian.com/de/football/match/1643080/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T16:37:15.000Z",
+      "score": "4-5",
+      "regulationScore": "4-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Khor Fakkan Club",
+          "minute": 12
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 33
+        },
+        {
+          "team": "Khor Fakkan Club",
+          "minute": 56
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 59
+        },
+        {
+          "team": "Khor Fakkan Club",
+          "minute": 69
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 83
+        },
+        {
+          "team": "Khor Fakkan Club",
+          "minute": 84
+        },
+        {
+          "team": "Ajman Club",
+          "minute": "90+1"
+        },
+        {
+          "team": "Ajman Club",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sportmeridian.com/de/football/match/1643080/"
     },
     "recCal20261213L93685": {
       "status": "Terminé",
@@ -29857,10 +29899,32 @@
     "recCal20261213L96264": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Clôture horaire +120 min ; score non vérifié. GoalBot 2-2 à 80 min, coupe : éventuelle prolongation non confirmée.",
-      "checkedAt": "2026-12-13T15:34:56.000Z"
+      "provider": "Novsport — résultat après prolongations",
+      "sourceUrl": "https://www.novsport.com/bg-futbol/cska-1948-obarna-botev-vr-ot-0-2-za-1-4-final-za-kupata-na-balgariq",
+      "statusBasis": "Score final après prolongations ; score à 90 minutes confirmé",
+      "checkedAt": "2026-12-13T16:37:15.000Z",
+      "score": "4-2",
+      "regulationScore": "2-2",
+      "statusCode": "AET",
+      "regulationGoals": [
+        {
+          "team": "POFC Botev Vratsa",
+          "minute": 9
+        },
+        {
+          "team": "POFC Botev Vratsa",
+          "minute": 39
+        },
+        {
+          "team": "CSKA 1948",
+          "minute": 61
+        },
+        {
+          "team": "CSKA 1948",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.novsport.com/bg-futbol/cska-1948-obarna-botev-vr-ot-0-2-za-1-4-final-za-kupata-na-balgariq"
     },
     "recCal20261213L95198": {
       "status": "Terminé",
@@ -29969,10 +30033,15 @@
     "recCal20261213L93646": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Clôture horaire +120 min ; score non vérifié. NOS 0-0 en première période ; Rotascore 10 min ; aucun FT.",
-      "checkedAt": "2026-12-13T15:34:56.000Z"
+      "provider": "Flux de match Willem II — fin explicite",
+      "sourceUrl": "https://www.reddit.com/r/WillemII/comments/1yjrxav/wedstrijd_thread_willem_ii_vs_ado_den_haag_dutch/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T16:37:15.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/WillemII/comments/1yjrxav/wedstrijd_thread_willem_ii_vs_ado_den_haag_dutch/"
     },
     "recCal20261213L93731": {
       "status": "Terminé",
@@ -30055,19 +30124,36 @@
     },
     "recCal20261213L93720": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "provider": "Flashscore — Finished",
+      "sourceUrl": "https://www.flashscore.com/news/serie-a-inter-torino-report-2026-12-13/OtIVTZNs/",
       "checkedAt": "2026-12-13T16:37:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261213L93762": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "provider": "LOSC — compte rendu officiel",
+      "sourceUrl": "https://www.losc.fr/en/node/20825",
       "checkedAt": "2026-12-13T16:37:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lorient",
+          "minute": 84
+        },
+        {
+          "team": "Lorient",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.losc.fr/en/node/20825"
     },
     "recCal20261213L92455": {
       "status": "Terminé",
@@ -30148,27 +30234,66 @@
     },
     "recCal20261213L94830": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "provider": "Fodbold i Danmark — Slut",
+      "sourceUrl": "https://fodboldidanmark.dk/agf/kampe/",
       "checkedAt": "2026-12-13T16:37:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aarhus",
+          "minute": 42
+        },
+        {
+          "team": "Aarhus",
+          "minute": 50
+        },
+        {
+          "team": "Aarhus",
+          "minute": 68
+        },
+        {
+          "team": "Aarhus",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://fodboldidanmark.dk/agf/kampe/"
     },
     "recCal20261213L92785": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "provider": "Liverpool FC — compte rendu officiel",
+      "sourceUrl": "https://www.liverpoolfc.com/news/wsl-match-report-birmingham-city-liverpool-dec-2026",
       "checkedAt": "2026-12-13T16:37:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-4",
+      "regulationScore": "2-4",
+      "statusCode": "FT"
     },
     "recCal20261213L95078": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "provider": "Fédération croate HNS — Završeno",
+      "sourceUrl": "https://semafor.hns.family/utakmice/114147908/hnk-hajduk-hnk-rijeka-0-2/",
       "checkedAt": "2026-12-13T16:37:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rijeka",
+          "minute": 44
+        },
+        {
+          "team": "Rijeka",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://semafor.hns.family/utakmice/114147908/hnk-hajduk-hnk-rijeka-0-2/"
     },
     "recCal20261213L95046": {
       "status": "Reporté",
@@ -30188,11 +30313,29 @@
     },
     "recCal20261213L92784": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "provider": "Football Web Pages — FT",
+      "sourceUrl": "https://www.footballwebpages.co.uk/internationals/womens-super-league/fixtures-results",
       "checkedAt": "2026-12-13T16:37:15.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "West Ham F",
+          "minute": 28
+        },
+        {
+          "team": "Aston Villa F",
+          "minute": 59
+        },
+        {
+          "team": "West Ham F",
+          "minute": 71
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/internationals/womens-super-league/fixtures-results"
     },
     "recCal20261213L95053": {
       "status": "Terminé",
