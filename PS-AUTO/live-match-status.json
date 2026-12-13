@@ -31078,19 +31078,19 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Union Saint-Gilloise",
           "minute": 32
         },
         {
-          "team": "away",
+          "team": "Union Saint-Gilloise",
           "minute": 35
         },
         {
-          "team": "away",
+          "team": "Union Saint-Gilloise",
           "minute": 73
         },
         {
-          "team": "away",
+          "team": "Union Saint-Gilloise",
           "minute": 86
         }
       ],
@@ -31182,15 +31182,15 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "Midtjylland",
           "minute": 21
         },
         {
-          "team": "home",
+          "team": "Midtjylland",
           "minute": 31
         },
         {
-          "team": "home",
+          "team": "Midtjylland",
           "minute": 84
         }
       ],
@@ -31279,15 +31279,15 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Panathinaikos",
           "minute": 7
         },
         {
-          "team": "home",
+          "team": "PAOK",
           "minute": 9
         },
         {
-          "team": "away",
+          "team": "Panathinaikos",
           "minute": 56
         }
       ],
@@ -31305,11 +31305,11 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "RB Leipzig F",
           "minute": 4
         },
         {
-          "team": "home",
+          "team": "Stuttgart F",
           "minute": 30
         }
       ],
@@ -31335,15 +31335,15 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Bayer Leverkusen",
           "minute": 26
         },
         {
-          "team": "away",
+          "team": "Bayer Leverkusen",
           "minute": 51
         },
         {
-          "team": "away",
+          "team": "Bayer Leverkusen",
           "minute": 88
         }
       ],
@@ -31351,11 +31351,29 @@
     },
     "recCal20261213P72531070": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "provider": "Flux de match Liga Portugal — FT",
+      "sourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yk0kyz/match_thread_vitória_guimarães_vs_alverca_liga/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false
+      "observedLive": true,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vitoria SC Guimaraes",
+          "minute": 10
+        },
+        {
+          "team": "Vitoria SC Guimaraes",
+          "minute": 37
+        },
+        {
+          "team": "FC Alverca SAD",
+          "minute": 52
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yk0kyz/match_thread_vitória_guimarães_vs_alverca_liga/"
     },
     "recCal20261213P72680352": {
       "status": "Terminé",
@@ -31366,7 +31384,18 @@
       "observedLive": true,
       "score": "1-1",
       "regulationScore": "1-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hansa Rostock",
+          "minute": 52
+        },
+        {
+          "team": "SC Verl",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.news.de/sport/860268355/f-c-hansa-rostock-vs-sc-verl-am-13-12-2026-in-der-3-liga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
     },
     "recCal20261213L95249": {
       "status": "Terminé",
@@ -31389,9 +31418,9 @@
     },
     "recCal20261213L93651": {
       "status": "En cours",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
       "observedLive": true,
-      "provider": "Flux match Eredivisie — 38e minute",
+      "provider": "Flux match Eredivisie — 79e minute",
       "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk22nn/match_thread_ajax_amsterdam_vs_sc_cambuur_dutch/",
       "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
     },
