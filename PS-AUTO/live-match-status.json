@@ -29106,11 +29106,35 @@
     },
     "recCal20261213L95129": {
       "status": "En cours",
-      "provider": "All Football — fiche individuelle rafraîchie",
+      "provider": "All Football — fiche individuelle, activité observée",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4555336",
-      "checkedAt": "2026-12-13T04:38:08.000Z",
+      "checkedAt": "2026-12-13T05:35:35.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé : 0-0 à la 29e minute ; score provisoire non enregistré comme final."
+      "statusBasis": "Début réel confirmé : 1-0 à la 66e minute ; score provisoire non enregistré comme final."
+    },
+    "recCal20261213L95132": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle, activité observée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555312",
+      "checkedAt": "2026-12-13T05:35:35.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : 0-0 à la 11e minute ; score provisoire non enregistré comme final."
+    },
+    "recCal20261213L95125": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle, activité observée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555289",
+      "checkedAt": "2026-12-13T05:35:35.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : 0-1 à la 12e minute ; score provisoire non enregistré comme final."
+    },
+    "recCal20261213L95126": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle, activité observée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555315",
+      "checkedAt": "2026-12-13T05:35:35.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : 0-0 à la 7e minute ; score provisoire non enregistré comme final."
     }
   }
 }
