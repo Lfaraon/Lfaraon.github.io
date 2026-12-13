@@ -29108,60 +29108,116 @@
       "status": "Terminé",
       "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4555336",
-      "checkedAt": "2026-12-13T06:31:56.000Z",
+      "checkedAt": "2026-12-13T07:37:36.000Z",
       "observedLive": true,
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "1-0",
       "regulationScore": "1-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Yokohama Marinos",
+          "minute": "45+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.nikkansports.com/soccer/news/202612130000699.html"
     },
     "recCal20261213L95132": {
-      "status": "En cours",
-      "provider": "All Football — suivi collectif actualisé",
-      "sourceUrl": "https://m.dongqiudi.com/en/livescore/2026-12-13",
-      "checkedAt": "2026-12-13T06:31:56.000Z",
+      "status": "Terminé",
+      "provider": "J.League — fiche officielle rafraîchie hors cache",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121304/live-commentary/",
+      "checkedAt": "2026-12-13T07:37:36.000Z",
       "observedLive": true,
-      "statusBasis": "Dernier relevé provisoire : 0-0 à la 68e minute (suivi collectif)."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/match/j1/2026/121304/live-commentary/"
     },
     "recCal20261213L95125": {
-      "status": "En cours",
-      "provider": "All Football — suivi collectif actualisé",
-      "sourceUrl": "https://m.dongqiudi.com/en/livescore/2026-12-13",
-      "checkedAt": "2026-12-13T06:31:56.000Z",
+      "status": "Terminé",
+      "provider": "J.League — fiche officielle rafraîchie hors cache",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121303/live-commentary/",
+      "checkedAt": "2026-12-13T07:37:36.000Z",
       "observedLive": true,
-      "statusBasis": "Dernier relevé provisoire : 0-2 à la 65e minute (suivi collectif)."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Jef United Ichihara Chiba",
+          "minute": 2
+        },
+        {
+          "team": "Jef United Ichihara Chiba",
+          "minute": 30
+        },
+        {
+          "team": "Kyoto Sanga FC",
+          "minute": 74
+        },
+        {
+          "team": "Jef United Ichihara Chiba",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/match/j1/2026/121303/live-commentary/"
     },
     "recCal20261213L95126": {
-      "status": "En cours",
-      "provider": "All Football — suivi collectif actualisé",
-      "sourceUrl": "https://m.dongqiudi.com/en/livescore/2026-12-13",
-      "checkedAt": "2026-12-13T06:31:56.000Z",
+      "status": "Terminé",
+      "provider": "J.League — fiche officielle rafraîchie hors cache",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121305/live-commentary/",
+      "checkedAt": "2026-12-13T07:37:36.000Z",
       "observedLive": true,
-      "statusBasis": "Dernier relevé provisoire : 1-1 à la 65e minute (suivi collectif)."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashima Antlers",
+          "minute": 45
+        },
+        {
+          "team": "Sanfrecce Hiroshima",
+          "minute": 54
+        },
+        {
+          "team": "Sanfrecce Hiroshima",
+          "minute": 77
+        },
+        {
+          "team": "Sanfrecce Hiroshima",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/match/j1/2026/121305/live-commentary/"
     },
     "recCal20261213L95130": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Coup d’envoi prévu à 07h00 suisse dépassé ; indication 0-0 live sur All Football, sans minute ou action vérifiée.",
-      "checkedAt": "2026-12-13T06:31:56.000Z"
+      "provider": "J.League — fiche officielle rafraîchie hors cache",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121306/live-commentary/",
+      "observedLive": true,
+      "statusBasis": "Dernier relevé provisoire : 0-2 à la 75e minute",
+      "checkedAt": "2026-12-13T07:37:36.000Z"
     },
     "recCal20261213L95131": {
       "status": "En cours",
-      "provider": "All Football — aperçu du match avec suivi live",
-      "sourceUrl": "https://m.dongqiudi.com/en/preview/54479997",
+      "provider": "J.League — fiche officielle rafraîchie hors cache",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121307/live-commentary/",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé : 0-0 à la 23e minute ; fiche live indexée plus ancienne encore programmée.",
-      "checkedAt": "2026-12-13T06:31:56.000Z"
+      "statusBasis": "Dernier relevé provisoire : 1-1 à la 78e minute",
+      "checkedAt": "2026-12-13T07:37:36.000Z"
     },
     "recCal20261213L95133": {
       "status": "En cours",
-      "provider": "All Football — fiche individuelle",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555347",
+      "provider": "J.League — fiche officielle rafraîchie hors cache",
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121308/live-commentary/",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé : 0-0 à la 18e minute, provisoire.",
-      "checkedAt": "2026-12-13T06:31:56.000Z"
+      "statusBasis": "Dernier relevé provisoire : 1-2 à la 77e minute",
+      "checkedAt": "2026-12-13T07:37:36.000Z"
     }
   }
 }
