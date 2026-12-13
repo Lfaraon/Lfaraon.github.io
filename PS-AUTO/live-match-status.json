@@ -30503,7 +30503,26 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "2-2",
       "regulationScore": "2-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Moreirense FC",
+          "minute": 9
+        },
+        {
+          "team": "FC Famalicao",
+          "minute": 11
+        },
+        {
+          "team": "Moreirense FC",
+          "minute": "45+2"
+        },
+        {
+          "team": "FC Famalicao",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.correiodamanhacanada.com/moreirense-e-famalicao-empatam-a-dois-golos/"
     },
     "recCal20261213L95209": {
       "status": "Terminé",
@@ -30680,7 +30699,30 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "3-2",
       "regulationScore": "3-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sion",
+          "minute": 9
+        },
+        {
+          "team": "Bâle",
+          "minute": 32
+        },
+        {
+          "team": "Sion",
+          "minute": 41
+        },
+        {
+          "team": "Bâle",
+          "minute": 90
+        },
+        {
+          "team": "Sion",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://fcb.ch/pages/news/matchbericht-fc-sion-fcb-platzhalter"
     },
     "recCal20261213L95043": {
       "status": "Terminé",
@@ -30761,7 +30803,34 @@
       "checkedAt": "2026-12-13T18:39:00.000Z",
       "score": "4-2",
       "regulationScore": "4-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rennes",
+          "minute": 25
+        },
+        {
+          "team": "Monaco",
+          "minute": 29
+        },
+        {
+          "team": "Rennes",
+          "minute": "45+3"
+        },
+        {
+          "team": "Monaco",
+          "minute": 67
+        },
+        {
+          "team": "Rennes",
+          "minute": 73
+        },
+        {
+          "team": "Rennes",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.championat.com/football/news-6739158-renn-monako-rezultat-matcha-13-dekabrya-2026-schet-2-4-14-j-tur-ligi-1-2026-2027.html"
     },
     "recCal20261213L93738": {
       "status": "Terminé",
@@ -30772,7 +30841,34 @@
       "checkedAt": "2026-12-13T18:39:00.000Z",
       "score": "0-6",
       "regulationScore": "0-6",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aston Villa",
+          "minute": 13
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 17
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 49
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 79
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 81
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live"
     },
     "recCal20261213L93810": {
       "status": "Terminé",
@@ -30783,7 +30879,26 @@
       "checkedAt": "2026-12-13T18:39:00.000Z",
       "score": "3-1",
       "regulationScore": "3-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hoffenheim",
+          "minute": 19
+        },
+        {
+          "team": "Bayern Munich",
+          "minute": 29
+        },
+        {
+          "team": "Hoffenheim",
+          "minute": 65
+        },
+        {
+          "team": "Hoffenheim",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.de/fussball/hoffenheim-vs-fc-bayern/spielfilm/563424"
     },
     "recCal20261213P67015514": {
       "status": "Terminé",
@@ -30875,11 +30990,14 @@
     },
     "recCal20261213P73093220": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "provider": "Irpiniaoggi — compte rendu final",
+      "sourceUrl": "https://www.irpiniaoggi.it/sport/avellino-4-a-3-allempoli-con-doppietta-di-cheddira/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T18:32:44.000Z"
+      "checkedAt": "2026-12-13T18:40:00.000Z",
+      "score": "4-3",
+      "regulationScore": "4-3",
+      "statusCode": "FT"
     },
     "recCal20261213L93225": {
       "status": "Terminé",
@@ -30905,11 +31023,14 @@
     },
     "recCal20261213L94707": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "provider": "All Football — fiche finale",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-13T18:32:44.000Z"
+      "checkedAt": "2026-12-13T18:40:00.000Z",
+      "score": "5-3",
+      "regulationScore": "5-3",
+      "statusCode": "FT"
     },
     "recCal20261213L95056": {
       "status": "Terminé",
