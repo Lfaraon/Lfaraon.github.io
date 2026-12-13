@@ -29081,12 +29081,36 @@
       "regulationGoalsSourceUrl": "https://www.mlssoccer.com/playoffs/2026/news/mls-cup-awaits-new-england-revolution-cruise-past-charlotte-fc-in-eastern-confer"
     },
     "recCal20261213P76760658": {
-      "status": "En cours",
-      "provider": "AS USA — suivi individuel rafraîchi hors cache",
-      "sourceUrl": "https://en.as.com/soccer/vancouver-whitecaps-vs-st-louis-city-live-online-score-stats-goals-updates-mls-cup-playoffs-2026-f202612-n/",
-      "checkedAt": "2026-12-13T03:34:34.000Z",
+      "status": "Terminé",
+      "provider": "MLS — compte rendu officiel, résultat final confirmé",
+      "sourceUrl": "https://www.mlssoccer.com/news/mls-cup-return-vancouver-whitecaps-fc-defeat-st-louis-city",
+      "checkedAt": "2026-12-13T04:38:08.000Z",
       "observedLive": true,
-      "statusBasis": "Dernier relevé vérifié : 1-0 à la 59e minute, actions en seconde période ; minute actuelle exacte non établie ; score provisoire, pas de score final."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "previousLiveSourceUrl": "https://en.as.com/soccer/vancouver-whitecaps-vs-st-louis-city-live-online-score-stats-goals-updates-mls-cup-playoffs-2026-f202612-n/",
+      "previousLiveCheckedAt": "2026-12-13T03:34:34.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vancouver Whitecaps FC",
+          "minute": 7
+        },
+        {
+          "team": "Vancouver Whitecaps FC",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mlssoccer.com/news/mls-cup-return-vancouver-whitecaps-fc-defeat-st-louis-city"
+    },
+    "recCal20261213L95129": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle rafraîchie",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555336",
+      "checkedAt": "2026-12-13T04:38:08.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : 0-0 à la 29e minute ; score provisoire non enregistré comme final."
     }
   }
 }
