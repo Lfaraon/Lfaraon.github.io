@@ -29039,19 +29039,19 @@
     },
     "recCal20261212L95659": {
       "status": "En cours",
-      "provider": "Clarín — activité confirmée à la 69e minute",
-      "sourceUrl": "https://www.clarin.com/deportes/river-plate-vs-rosario-central-final-apertura-vivo-ver-hora-formaciones_0_d8gkMSay4N.html",
-      "checkedAt": "2026-12-12T23:38:21.000Z",
+      "provider": "La Página Millonaria — seconde période de prolongation confirmée",
+      "sourceUrl": "https://lapaginamillonaria.com/torneo-clausura/river-vs-rosario-central-a-que-hora-juegan-como-ver-y-minuto-a-minuto-por-la-final-del-torneo-clausura-2026",
+      "checkedAt": "2026-12-13T00:35:33.000Z",
       "observedLive": true,
-      "statusBasis": "Activité réelle confirmée à la 69e minute ; score provisoire non enregistré"
+      "statusBasis": "Dernier événement à 21h28 ART en seconde période de prolongation ; 0-0 à 90 minutes confirmé ; résultat final non vérifié."
     },
     "recCal20261213P76760656": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-12T23:38:21.000Z",
-      "observedLive": false,
-      "statusBasis": "Statut présumé à partir de l'horaire ; début réel non vérifié"
+      "provider": "Bleacher Report — activité réelle confirmée",
+      "sourceUrl": "https://bleacherreport.com/game/new-england-revolution-vs-charlotte-fc-2026-12-12-18-30",
+      "checkedAt": "2026-12-13T00:35:33.000Z",
+      "observedLive": true,
+      "statusBasis": "Deux buts confirmés à la 13e et 35e minute ; score provisoire non enregistré."
     }
   }
 }
