@@ -31511,44 +31511,128 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yk344t/match_thread_lyon_vs_marseille_ligue_1/"
     },
     "recCal20261213L93735": {
-      "status": "En cours",
-      "provider": "Flux Serie A — 90+3e minute",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk344f/match_thread_napoli_vs_ac_milan_serie_a/",
-      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "status": "Terminé",
+      "provider": "Sofascore — compte rendu final",
+      "sourceUrl": "https://www.sofascore.com/news/milinkovic-savic-makes-six-saves-as-napoli-and-ac-milan-draw-1-1",
+      "checkedAt": "2026-12-13T22:31:25.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AC Milan",
+          "minute": 46
+        },
+        {
+          "team": "Naples",
+          "minute": 52
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/news/milinkovic-savic-makes-six-saves-as-napoli-and-ac-milan-draw-1-1"
     },
     "recCal20261213L93705": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T22:31:25.000Z",
       "observedLive": true,
-      "provider": "Flux LaLiga — 75e minute",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk3ge4/match_thread_real_madrid_vs_osasuna_laliga/",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "provider": "AS — fiche du match Finished",
+      "sourceUrl": "https://en.as.com/soccer/real-madrid-vs-osasuna-live-online-score-stats-goals-updates-laliga-202627-f202612-n/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Madrid",
+          "minute": 22
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 50
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 68
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 76
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.as.com/soccer/real-madrid-vs-osasuna-live-online-score-stats-goals-updates-laliga-202627-f202612-n/"
     },
     "recCal20261213P72477690": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T22:31:25.000Z",
       "observedLive": true,
-      "provider": "Sofascore — mi-temps",
-      "sourceUrl": "https://www.sofascore.com/football/match/real-valladolid-cd-tenerife/xgbsGgb",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "provider": "Tu Futbolero — fiche Full time",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/valladolid-tenerife-laliga-2-2026-27-matchday-18",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Valladolid",
+          "minute": 22
+        },
+        {
+          "team": "Real Valladolid",
+          "minute": 42
+        },
+        {
+          "team": "Tenerife CD",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/valladolid-tenerife-laliga-2-2026-27-matchday-18"
     },
     "recCal20261213P72531066": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T22:31:25.000Z",
       "observedLive": true,
-      "provider": "Flux Liga Portugal — 47e minute",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk4aej/match_thread_fc_porto_vs_estrela_primeira_liga/",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "provider": "Flux détaillé de match Liga Portugal — FT (Reddit)",
+      "sourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yk42ra/match_thread_porto_vs_estrela_amadora_liga/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Estrela Amadora",
+          "minute": 30
+        },
+        {
+          "team": "FC Porto",
+          "minute": 39
+        },
+        {
+          "team": "FC Porto",
+          "minute": 48
+        },
+        {
+          "team": "Estrela Amadora",
+          "minute": 67
+        },
+        {
+          "team": "FC Porto",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yk42ra/match_thread_porto_vs_estrela_amadora_liga/"
     },
     "recCal20261213L91389": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T21:41:50.000Z",
-      "observedLive": true,
-      "provider": "Flux match amical — mi-temps",
-      "sourceUrl": "https://www.reddit.com/r/ussoccer/comments/1yk3u3g/match_thread_united_states_vs_jamaica/",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T22:31:25.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié ; dernier flux non final"
     }
   }
 }
