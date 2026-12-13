@@ -29407,11 +29407,14 @@
     },
     "recCal20261213L95802": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T13:37:41.000Z",
+      "provider": "Granada CF — compte rendu officiel",
+      "sourceUrl": "https://www.granadacf.es/noticias/derrota-del-granada-cf-femenino-frente-al-athletic-club-0-2",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
       "observedLive": false,
-      "statusBasis": "Clôture horaire +120 min ; dernier relevé Goalvio 0-1 à 83 min, titre Flashscore 0-2 sans statut final lisible ; score non vérifié."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261213L95801": {
       "status": "Terminé",
@@ -29462,11 +29465,29 @@
     },
     "recCal20261213L94705": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T13:37:41.000Z",
+      "provider": "Eurosport — fiche terminée et buteurs",
+      "sourceUrl": "https://www.eurosport.fr/football/pko-bp-ekstraklasa/2026-2027/korona-kielce-jagiellonia-bialystok_mtc21880833/live-stats.shtml",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
       "observedLive": false,
-      "statusBasis": "Clôture horaire +120 min ; Lajfy 1-1 à 60 min (13:36:54 heure suisse), flux non actualisé ; score non vérifié."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Korona Kielce",
+          "minute": 5
+        },
+        {
+          "team": "Jagiellonia",
+          "minute": 29
+        },
+        {
+          "team": "Korona Kielce",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurosport.fr/football/pko-bp-ekstraklasa/2026-2027/korona-kielce-jagiellonia-bialystok_mtc21880833/live-stats.shtml"
     },
     "recCal20261213L93748": {
       "status": "Terminé",
@@ -29496,163 +29517,185 @@
     },
     "recCal20261213L95863": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T13:37:41.000Z",
+      "provider": "Livesc0r — fiche FT",
+      "sourceUrl": "https://livesc0r.ng/football/match/sassuolo-w-lazio-w-1601301/",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
       "observedLive": false,
-      "statusBasis": "Clôture horaire +120 min ; dernier relevé collectif 0-0 à 88 min, fiche individuelle inaccessible ; score non vérifié."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://livesc0r.ng/football/match/sassuolo-w-lazio-w-1601301/"
     },
     "recCal20261213L92783": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4549230",
-      "statusBasis": "Dernier relevé 1-1 à 60 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Clôture horaire +120 min ; score non vérifié. Sky Sports 2-2 à 76 min, page live sans FT explicite ; fiche calendrier du club contradictoire.",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L92780": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4549230",
-      "statusBasis": "Dernier relevé 1-0 à 59 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "Flux de match automatisé — FT explicite (Reddit FAWSL)",
+      "sourceUrl": "https://www.reddit.com/r/FAWSL/comments/1yjt3hy/match_thread_manchester_united_w_vs_brighton_w/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester United F",
+          "minute": 35
+        },
+        {
+          "team": "Brighton F",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/FAWSL/comments/1yjt3hy/match_thread_manchester_united_w_vs_brighton_w/"
     },
     "recCal20261213L95055": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4549230",
-      "statusBasis": "Dernier relevé 1-2 à 58 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Clôture horaire +120 min ; score non vérifié. PickGround 1-2 à 91 min, sans FT explicite ; relevé non horodaté, ancien au regard du kickoff.",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L95182": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 1-0 à 52 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "Pénzcentrum — résultat daté dans les résultats récents",
+      "sourceUrl": "https://www.penzcentrum.hu/sporteredmenyek/csapat/magyarorszag/zalaegerszegi-te?s=hungary-fizz-liga%2F2026-2027",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261213L93959": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-0 à la mi-temps ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Clôture horaire +120 min ; score non vérifié. Walfoot 3-0 à 79 min, pas de fin explicite.",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213P72514046": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-1 à la mi-temps ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Clôture horaire +120 min ; score non vérifié. All Football collectif 0-2 à 77 min, fiche individuelle inaccessible.",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213P72680366": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-1 à la mi-temps ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Clôture horaire +120 min ; score non vérifié. Sportschau/DFB périmés ; All Football collectif 0-1 à 76 min, sans FT.",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213P72514048": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-0 à la mi-temps ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Clôture horaire +120 min ; score non vérifié. All Football fiche individuelle 0-0 à 76 min, sans FT.",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213P72514034": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 2-1 à la mi-temps ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Clôture horaire +120 min ; score non vérifié. All Football collectif 3-2 à 73 min, fiche individuelle inaccessible.",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L95085": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 1-0 à 43 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "2-0 à 64 min ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L95197": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 1-1 à 43 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "2-2 à 59 min ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L93685": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 1-0 à 27 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "2-2 à la pause ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L93984": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 1-0 à 27 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "1-0 à la pause ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L94029": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-0 à 29 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "1-0 à 46 min ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213P72477676": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-0 à 27 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "0-0 à la pause ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L96264": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-1 à 27 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "0-2 à la pause ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L95198": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 1-0 à 28 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "2-0 à 47 min ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L95058": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif du jour",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4552286",
-      "statusBasis": "Dernier relevé 0-0 à 27 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "All Football — flux collectif, rencontre nommée",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "statusBasis": "0-0 à 46 min ; relevé provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L93650": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "Flux de match automatisé (Reddit)",
-      "sourceUrl": "https://www.reddit.com/r/feyenoord/comments/1yjr3tk/match_thread_fc_groningen_vs_feyenoord_rotterdam/",
-      "statusBasis": "Dernier relevé 1-0 à 6 min ; score provisoire, minute actuelle non garantie.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "provider": "Sky Sports — commentaire individuel",
+      "sourceUrl": "https://www.skysports.com/football/groningen-vs-feyenoord/live/5670503053627097232",
+      "statusBasis": "3-1 à 44 min sur la fiche ; autre flux 3-2 à la pause, score provisoire",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L95851": {
       "status": "En cours",
@@ -29664,11 +29707,11 @@
     },
     "recCal20261213L93646": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi dépassé ; fiche consultée mais aucun événement live suffisamment récent vérifié.",
-      "checkedAt": "2026-12-13T13:37:41.000Z"
+      "observedLive": true,
+      "provider": "FCUpdate — programme et résultats live",
+      "sourceUrl": "https://www.fcupdate.nl/live-voetbal",
+      "statusBasis": "0-0 à 3 min ; relevé ancien, début observé",
+      "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L93731": {
       "status": "En cours",
@@ -29685,6 +29728,158 @@
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
       "statusBasis": "Coup d'envoi dépassé ; fiche consultée mais aucun événement live suffisamment récent vérifié.",
       "checkedAt": "2026-12-13T13:37:41.000Z"
+    },
+    "recCal20261213L93741": {
+      "status": "En cours",
+      "provider": "Guardian — direct individuel",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": true,
+      "statusBasis": "But observé, score provisoire 1-0"
+    },
+    "recCal20261213L93744": {
+      "status": "En cours",
+      "provider": "The Times — direct Premier League",
+      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-arsenal-bournemouth-manchester-united-crystal-palace-latest-news-03bs876lb",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": true,
+      "statusBasis": "But de Brighton observé dans le direct collectif"
+    },
+    "recCal20261213L92447": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L92459": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L93720": {
+      "status": "En cours",
+      "provider": "Flux collectif de matchs (Reddit)",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yjn520/daily_discussion_december_13_2026/",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": true,
+      "statusBasis": "1-1 à 26 min ; relevé provisoire"
+    },
+    "recCal20261213L93762": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L92455": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L93740": {
+      "status": "En cours",
+      "provider": "The Times — direct Premier League",
+      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-arsenal-bournemouth-manchester-united-crystal-palace-latest-news-03bs876lb",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": true,
+      "statusBasis": "But de Sunderland observé dans le direct collectif"
+    },
+    "recCal20261213L93812": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213P72531718": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213P72340160": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L94706": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L94830": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L92785": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L95078": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L95046": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L96232": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L92784": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
+    },
+    "recCal20261213L95053": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié."
     }
   }
 }
