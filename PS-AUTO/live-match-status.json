@@ -29325,11 +29325,75 @@
     },
     "recCal20261213L94028": {
       "status": "En cours",
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4581402",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": true,
+      "statusBasis": "Direct observé : 1-1 à 34 min (relevé non actuel à la minute)."
+    },
+    "recCal20261213P72531724": {
+      "status": "En cours",
+      "provider": "FotMob — fiche individuelle",
+      "sourceUrl": "https://www.fotmob.com/matches/farense-vs-amarante-fc/itf6dvm",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": true,
+      "statusBasis": "Activité réelle : but à 4 min et chronomètre 10:26 ; score d'en-tête divergent, aucun score retenu."
+    },
+    "recCal20261213P72531734": {
+      "status": "En cours",
+      "provider": "Bet Insider — fiche individuelle",
+      "sourceUrl": "https://betinsider.tips/scores/match/1576565-sporting-cp-b-vs-academica",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": true,
+      "statusBasis": "Direct observé : 0-0 à 5 min (relevé non actuel à la minute)."
+    },
+    "recCal20261213L95802": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-13T10:33:38.000Z",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
       "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu 10:30 UTC dépassé ; début réel non confirmé."
+      "statusBasis": "Coup d'envoi prévu 11:00 UTC dépassé ; début réel non confirmé."
+    },
+    "recCal20261213L95801": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 11:00 UTC dépassé ; début réel non confirmé."
+    },
+    "recCal20261213L93649": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 11:15 UTC dépassé ; début réel non confirmé."
+    },
+    "recCal20261213L94705": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 11:15 UTC dépassé ; début réel non confirmé."
+    },
+    "recCal20261213L93748": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 11:30 UTC dépassé ; début réel non confirmé."
+    },
+    "recCal20261213L95863": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T11:34:37.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu 11:30 UTC dépassé ; début réel non confirmé."
     }
   }
 }
