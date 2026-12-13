@@ -29105,36 +29105,63 @@
       "regulationGoalsSourceUrl": "https://www.mlssoccer.com/news/mls-cup-return-vancouver-whitecaps-fc-defeat-st-louis-city"
     },
     "recCal20261213L95129": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle, activité observée",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4555336",
-      "checkedAt": "2026-12-13T05:35:35.000Z",
+      "checkedAt": "2026-12-13T06:31:56.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé : 1-0 à la 66e minute ; score provisoire non enregistré comme final."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261213L95132": {
       "status": "En cours",
-      "provider": "All Football — fiche individuelle, activité observée",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555312",
-      "checkedAt": "2026-12-13T05:35:35.000Z",
+      "provider": "All Football — suivi collectif actualisé",
+      "sourceUrl": "https://m.dongqiudi.com/en/livescore/2026-12-13",
+      "checkedAt": "2026-12-13T06:31:56.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé : 0-0 à la 11e minute ; score provisoire non enregistré comme final."
+      "statusBasis": "Dernier relevé provisoire : 0-0 à la 68e minute (suivi collectif)."
     },
     "recCal20261213L95125": {
       "status": "En cours",
-      "provider": "All Football — fiche individuelle, activité observée",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555289",
-      "checkedAt": "2026-12-13T05:35:35.000Z",
+      "provider": "All Football — suivi collectif actualisé",
+      "sourceUrl": "https://m.dongqiudi.com/en/livescore/2026-12-13",
+      "checkedAt": "2026-12-13T06:31:56.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé : 0-1 à la 12e minute ; score provisoire non enregistré comme final."
+      "statusBasis": "Dernier relevé provisoire : 0-2 à la 65e minute (suivi collectif)."
     },
     "recCal20261213L95126": {
       "status": "En cours",
-      "provider": "All Football — fiche individuelle, activité observée",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555315",
-      "checkedAt": "2026-12-13T05:35:35.000Z",
+      "provider": "All Football — suivi collectif actualisé",
+      "sourceUrl": "https://m.dongqiudi.com/en/livescore/2026-12-13",
+      "checkedAt": "2026-12-13T06:31:56.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé : 0-0 à la 7e minute ; score provisoire non enregistré comme final."
+      "statusBasis": "Dernier relevé provisoire : 1-1 à la 65e minute (suivi collectif)."
+    },
+    "recCal20261213L95130": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi prévu à 07h00 suisse dépassé ; indication 0-0 live sur All Football, sans minute ou action vérifiée.",
+      "checkedAt": "2026-12-13T06:31:56.000Z"
+    },
+    "recCal20261213L95131": {
+      "status": "En cours",
+      "provider": "All Football — aperçu du match avec suivi live",
+      "sourceUrl": "https://m.dongqiudi.com/en/preview/54479997",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : 0-0 à la 23e minute ; fiche live indexée plus ancienne encore programmée.",
+      "checkedAt": "2026-12-13T06:31:56.000Z"
+    },
+    "recCal20261213L95133": {
+      "status": "En cours",
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4555347",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé : 0-0 à la 18e minute, provisoire.",
+      "checkedAt": "2026-12-13T06:31:56.000Z"
     }
   }
 }
