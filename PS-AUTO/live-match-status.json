@@ -31261,11 +31261,14 @@
     },
     "recCal20261213L95979": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "provider": "Liga F — résultats officiels",
+      "sourceUrl": "https://www.ligaf.es/equipo/logrono/51737/resultados/2027",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261213L93687": {
       "status": "Terminé",
@@ -31317,11 +31320,21 @@
     },
     "recCal20261213L92451": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false
+      "provider": "Modena Sportiva — compte rendu final",
+      "sourceUrl": "https://modenasportiva.it/modena/modena-catanzaro-1-0-i-gialloblu-resistono-in-dieci-uomini-decide-il-gol-di-ambrosino-79688/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Modena",
+          "minute": 25
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://modenasportiva.it/modena/modena-catanzaro-1-0-i-gialloblu-resistono-in-dieci-uomini-decide-il-gol-di-ambrosino-79688/"
     },
     "recCal20261213L93811": {
       "status": "Terminé",
@@ -31399,11 +31412,14 @@
     },
     "recCal20261213L95249": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false
+      "provider": "Soccer Scoreboard — flux FT (Reddit)",
+      "sourceUrl": "https://www.reddit.com/r/clubbrugge/comments/1yk0nha/match_thread_ksc_lokerentemse_vs_club_nxt_live/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261213L93226": {
       "status": "Terminé",
@@ -31417,68 +31433,122 @@
       "statusCode": "FT"
     },
     "recCal20261213L93651": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T21:41:50.000Z",
       "observedLive": true,
-      "provider": "Flux match Eredivisie — 79e minute",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk22nn/match_thread_ajax_amsterdam_vs_sc_cambuur_dutch/",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "provider": "All Football — Full time",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4552282",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ajax",
+          "minute": 14
+        },
+        {
+          "team": "Cambuur",
+          "minute": 47
+        },
+        {
+          "team": "Ajax",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yk22nn/match_thread_ajax_amsterdam_vs_sc_cambuur_dutch/"
     },
     "recCal20261213L93739": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T21:41:50.000Z",
       "observedLive": true,
-      "provider": "The Guardian — 61e minute",
+      "provider": "The Guardian — Full time",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Crystal Palace",
+          "minute": 35
+        },
+        {
+          "team": "Crystal Palace",
+          "minute": 59
+        },
+        {
+          "team": "Manchester United",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live"
     },
     "recCal20261213L93767": {
-      "status": "En cours",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "status": "Terminé",
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "provider": "Flux de match Ligue 1 — FT (Reddit)",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk344t/match_thread_lyon_vs_marseille_ligue_1/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Marseille",
+          "minute": 18
+        },
+        {
+          "team": "Lyon",
+          "minute": 27
+        },
+        {
+          "team": "Marseille",
+          "minute": 35
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yk344t/match_thread_lyon_vs_marseille_ligue_1/"
     },
     "recCal20261213L93735": {
       "status": "En cours",
-      "provider": "SSC Napoli — mi-temps",
-      "sourceUrl": "https://sscnapoli.it/en/stagione/calendario/serie-a%3A%3AFootball_Match%3A%3A9243d27b80794f7f96363b0b4517547a",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "provider": "Flux Serie A — 90+3e minute",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk344f/match_thread_napoli_vs_ac_milan_serie_a/",
+      "checkedAt": "2026-12-13T21:41:50.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
     },
     "recCal20261213L93705": {
       "status": "En cours",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "provider": "Flux LaLiga — 75e minute",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk3ge4/match_thread_real_madrid_vs_osasuna_laliga/",
+      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
     },
     "recCal20261213P72477690": {
       "status": "En cours",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "provider": "Sofascore — mi-temps",
+      "sourceUrl": "https://www.sofascore.com/football/match/real-valladolid-cd-tenerife/xgbsGgb",
+      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
     },
     "recCal20261213P72531066": {
       "status": "En cours",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "provider": "Flux Liga Portugal — 47e minute",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yk4aej/match_thread_fc_porto_vs_estrela_primeira_liga/",
+      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
     },
     "recCal20261213L91389": {
       "status": "En cours",
-      "checkedAt": "2026-12-13T20:38:01.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "checkedAt": "2026-12-13T21:41:50.000Z",
+      "observedLive": true,
+      "provider": "Flux match amical — mi-temps",
+      "sourceUrl": "https://www.reddit.com/r/ussoccer/comments/1yk3u3g/match_thread_united_states_vs_jamaica/",
+      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
     }
   }
 }
