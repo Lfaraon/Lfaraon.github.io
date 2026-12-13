@@ -29588,10 +29588,24 @@
     "recCal20261213P72514046": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Clôture horaire +120 min ; score non vérifié. All Football collectif 0-2 à 77 min, fiche individuelle inaccessible.",
-      "checkedAt": "2026-12-13T14:30:31.000Z"
+      "provider": "Die Welt — compte rendu de victoire",
+      "sourceUrl": "https://www.welt.de/article6b1eaaaa474072c725050e3f",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "VFL Wolfsburg",
+          "minute": 1
+        },
+        {
+          "team": "VFL Wolfsburg",
+          "minute": 65
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/article6b1eaaaa474072c725050e3f"
     },
     "recCal20261213P72680366": {
       "status": "Terminé",
@@ -29604,48 +29618,83 @@
     "recCal20261213P72514048": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Clôture horaire +120 min ; score non vérifié. All Football fiche individuelle 0-0 à 76 min, sans FT.",
-      "checkedAt": "2026-12-13T14:30:31.000Z"
+      "provider": "Flux post-match — FT explicite (Reddit, 2. Bundesliga)",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yjw73l/post_match_thread_2_bundesliga_sunday_konferenz/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yjw73l/post_match_thread_2_bundesliga_sunday_konferenz/"
     },
     "recCal20261213P72514034": {
       "status": "Terminé",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Clôture horaire +120 min ; score non vérifié. All Football collectif 3-2 à 73 min, fiche individuelle inaccessible.",
-      "checkedAt": "2026-12-13T14:30:31.000Z"
+      "provider": "Flux post-match — FT explicite (Reddit, 2. Bundesliga)",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yjw73l/post_match_thread_2_bundesliga_sunday_konferenz/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T14:30:31.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "1. FC Heidenheim",
+          "minute": 13
+        },
+        {
+          "team": "VfL Bochum",
+          "minute": 19
+        },
+        {
+          "team": "VfL Bochum",
+          "minute": 43
+        },
+        {
+          "team": "1. FC Heidenheim",
+          "minute": 70
+        },
+        {
+          "team": "VfL Bochum",
+          "minute": 72
+        },
+        {
+          "team": "VfL Bochum",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yjw73l/post_match_thread_2_bundesliga_sunday_konferenz/"
     },
     "recCal20261213L95085": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif, rencontre nommée",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
-      "statusBasis": "2-0 à 64 min ; relevé provisoire",
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656930",
+      "statusBasis": "2-0 à 66 min ; relevé provisoire",
       "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L95197": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif, rencontre nommée",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656931",
       "statusBasis": "2-2 à 59 min ; relevé provisoire",
       "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L93685": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif, rencontre nommée",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4565663",
       "statusBasis": "2-2 à la pause ; relevé provisoire",
       "checkedAt": "2026-12-13T14:30:31.000Z"
     },
     "recCal20261213L93984": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "All Football — flux collectif, rencontre nommée",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4566655",
+      "provider": "All Football — fiche individuelle",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4581401",
       "statusBasis": "1-0 à la pause ; relevé provisoire",
       "checkedAt": "2026-12-13T14:30:31.000Z"
     },
