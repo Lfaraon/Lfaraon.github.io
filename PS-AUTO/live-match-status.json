@@ -31068,11 +31068,33 @@
     },
     "recCal20261213L93960": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "provider": "Sky Sports — fin confirmée",
+      "sourceUrl": "https://www.skysports.com/football/mechelen-vs-union-saint-gilloise/559227",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 32
+        },
+        {
+          "team": "away",
+          "minute": 35
+        },
+        {
+          "team": "away",
+          "minute": 73
+        },
+        {
+          "team": "away",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/mechelen-vs-union-saint-gilloise/559227"
     },
     "recCal20261213L93702": {
       "status": "Terminé",
@@ -31150,11 +31172,29 @@
     },
     "recCal20261213L94638": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "provider": "Futbol24 — FT",
+      "sourceUrl": "https://www.futbol24.com/match/2026/12/13/national/Denmark/DBUs-Landspokal/2026-2027/Quarterfinal/Midtjylland/vs/FC-Kobenhavn",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 21
+        },
+        {
+          "team": "home",
+          "minute": 31
+        },
+        {
+          "team": "home",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2026/12/13/national/Denmark/DBUs-Landspokal/2026-2027/Quarterfinal/Midtjylland/vs/FC-Kobenhavn"
     },
     "recCal20261213L95071": {
       "status": "Terminé",
@@ -31229,67 +31269,123 @@
     },
     "recCal20261213L93687": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "provider": "Scoreline Oracle — compte rendu final",
+      "sourceUrl": "https://www.scorelineoracle.com/articles/football/football-news/paok-1-2-panathinaikos-result-2026-12-13",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 7
+        },
+        {
+          "team": "home",
+          "minute": 9
+        },
+        {
+          "team": "away",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.scorelineoracle.com/articles/football/football-news/paok-1-2-panathinaikos-result-2026-12-13"
     },
     "recCal20261213L95855": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "provider": "Die Welt — compte rendu final",
+      "sourceUrl": "https://www.welt.de/article6b1ef802bcdf3d0eccbe9109",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 4
+        },
+        {
+          "team": "home",
+          "minute": 30
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/article6b1ef802bcdf3d0eccbe9109"
     },
     "recCal20261213L92451": {
-      "status": "En cours",
-      "provider": "Sky Sport — direct, 20e minute",
-      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-17/modena-catanzaro/risultato-gol",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false
     },
     "recCal20261213L93811": {
-      "status": "En cours",
-      "provider": "Express — direct, 10e minute",
-      "sourceUrl": "https://www.express.de/sport/fussball/liveticker-werder-bremen-vs-bayer-leverkusen-1439349",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "TNT Sports — Finished",
+      "sourceUrl": "https://www.tntsports.co.uk/football/bundesliga/2026-2027/werder-bremen-bayer-04-leverkusen_mtc21893413/live.shtml",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": true,
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 26
+        },
+        {
+          "team": "away",
+          "minute": 51
+        },
+        {
+          "team": "away",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/bundesliga/2026-2027/werder-bremen-bayer-04-leverkusen_mtc21893413/live.shtml"
     },
     "recCal20261213P72531070": {
-      "status": "En cours",
-      "provider": "All Football — flux collectif (36e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false
     },
     "recCal20261213P72680352": {
-      "status": "En cours",
-      "provider": "Club officiel Hansa — direct, 16e minute",
-      "sourceUrl": "https://www.fch.de/index.php?id=154&oid=19058",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "News.de — compte rendu final",
+      "sourceUrl": "https://www.news.de/sport/860268355/f-c-hansa-rostock-vs-sc-verl-am-13-12-2026-in-der-3-liga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261213L95249": {
-      "status": "En cours",
-      "provider": "All Football — flux collectif (22e)",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4559400",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T18:41:00.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false
     },
     "recCal20261213L93226": {
-      "status": "En cours",
-      "provider": "All Football — fiche individuelle, 13e minute",
-      "sourceUrl": "https://m.dongqiudi.com/ro/live/4567901",
-      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Flux match Superliga — Full-time",
+      "sourceUrl": "https://www.reddit.com/r/fotbal/comments/1yjyx0m/match_thread_rapid_bucuresti_1923_vs_fc_uta_arad/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": true,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261213L93651": {
       "status": "En cours",
@@ -31301,11 +31397,59 @@
     },
     "recCal20261213L93739": {
       "status": "En cours",
-      "checkedAt": "2026-12-13T19:43:36.000Z",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
       "observedLive": true,
-      "provider": "The Guardian — mi-temps",
+      "provider": "The Guardian — 61e minute",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live",
       "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+    },
+    "recCal20261213L93767": {
+      "status": "En cours",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+    },
+    "recCal20261213L93735": {
+      "status": "En cours",
+      "provider": "SSC Napoli — mi-temps",
+      "sourceUrl": "https://sscnapoli.it/en/stagione/calendario/serie-a%3A%3AFootball_Match%3A%3A9243d27b80794f7f96363b0b4517547a",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par relevé de jeu ; score final non vérifié"
+    },
+    "recCal20261213L93705": {
+      "status": "En cours",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+    },
+    "recCal20261213P72477690": {
+      "status": "En cours",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+    },
+    "recCal20261213P72531066": {
+      "status": "En cours",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+    },
+    "recCal20261213L91389": {
+      "status": "En cours",
+      "checkedAt": "2026-12-13T20:38:01.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
     }
   }
 }
