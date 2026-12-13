@@ -30640,11 +30640,14 @@
     },
     "recCal20261213L95095": {
       "status": "Terminé",
-      "checkedAt": "2026-12-13T17:36:57.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-13T18:42:00.000Z",
+      "provider": "All Football — fiche finale",
+      "sourceUrl": "https://m.dongqiudi.com/uk/live/4656932",
       "observedLive": false,
-      "statusBasis": "Statut présumé selon l’horaire ; score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261213L95224": {
       "status": "Terminé",
