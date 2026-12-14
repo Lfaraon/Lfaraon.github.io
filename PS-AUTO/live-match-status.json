@@ -32227,36 +32227,78 @@
       "sets": "2-6, 3-6"
     },
     "recCal20261214P72531728": {
-      "status": "En cours",
-      "provider": "Fulltime.Zone — chronomètre",
-      "sourceUrl": "https://fulltime.zone/matches/2026-12-14/liga-portugal-2/felgueiras-1932-vs-torreense/c9a29dbd461f",
-      "statusBasis": "1-1 à 45+1 ; pas de fin confirmée",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T20:37:26.000Z"
+      "status": "Terminé",
+      "provider": "Dimalions — Full time",
+      "sourceUrl": "https://dimalions.com/matches/1576561",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T21:36:25.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SCU Torreense",
+          "minute": 5
+        },
+        {
+          "team": "FC Felgueiras 1932",
+          "minute": 16
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://dimalions.com/matches/1576561"
     },
     "recCal20261214P77507962": {
-      "status": "En cours",
-      "provider": "All Football — chronomètre",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4551934",
-      "statusBasis": "1-2 à 70e ; score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T20:37:26.000Z"
+      "status": "Terminé",
+      "provider": "RekaScore — FT",
+      "sourceUrl": "https://rekascore.com/mac/mac-detay-31794116",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T21:36:25.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261214P77507964": {
-      "status": "En cours",
-      "provider": "All Football — chronomètre",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4551935",
-      "statusBasis": "3-0 à 71e ; reprise confirmée",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T20:37:26.000Z"
+      "status": "Terminé",
+      "provider": "LVScore — FT, résultat concordant NH Nieuws",
+      "sourceUrl": "https://www.lvscore.com/football/match/fc-volendam-fc-eindhoven-2z4tfmnd/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T21:36:25.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Volendam",
+          "minute": 10
+        },
+        {
+          "team": "FC Volendam",
+          "minute": 50
+        },
+        {
+          "team": "FC Volendam",
+          "minute": 57
+        },
+        {
+          "team": "FC Volendam",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lvscore.com/football/match/fc-volendam-fc-eindhoven-2z4tfmnd/"
     },
     "recCal20261214P72477678": {
-      "status": "En cours",
-      "provider": "All Football — mi-temps",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4567411",
-      "statusBasis": "1-1 à la mi-temps",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T20:37:26.000Z"
+      "status": "Terminé",
+      "provider": "Cadena SER — compte rendu final",
+      "sourceUrl": "https://cadenaser.com/comunitat-valenciana/2026/12/14/el-eldense-paga-caro-su-falta-de-acierto-ante-el-andorra-1-2-radio-elda/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T21:36:25.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261214L93733": {
       "status": "En cours",
@@ -32297,6 +32339,14 @@
       "statusBasis": "0-0 à la 10e minute",
       "checkedAt": "2026-12-14T20:37:26.000Z",
       "observedLive": true
+    },
+    "recCal20261214P72531722": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début non confirmé par un flux",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T21:36:25.000Z"
     }
   }
 }
