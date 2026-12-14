@@ -31974,116 +31974,329 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/fotbal/comments/1ykprir/match_thread_asc_otelul_galati_vs_fc_petrolul/"
     },
     "recCal20261214P72531720": {
-      "status": "En cours",
-      "provider": "All Football — chronomètre",
+      "status": "Terminé",
+      "provider": "All Football — Full time",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4577962",
-      "statusBasis": "2-1 provisoire à la 64e minute",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SL Benfica B",
+          "minute": 10
+        },
+        {
+          "team": "FC Vizela",
+          "minute": 31
+        },
+        {
+          "team": "SL Benfica B",
+          "minute": 38
+        },
+        {
+          "team": "FC Vizela",
+          "minute": 68
+        },
+        {
+          "team": "SL Benfica B",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ogol.com.br/ao-vivo/2026-12-14-benfica-fc-vizela/12278429"
     },
     "recCal20261214L95392": {
-      "status": "En cours",
-      "provider": "All Football — chronomètre",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4557016",
-      "statusBasis": "0-3 provisoire à la 54e minute",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "status": "Terminé",
+      "provider": "Footaz — Full time",
+      "sourceUrl": "https://www.footaz.co.uk/match/hapoel-haifa-vs-hapoel-beer-sheva/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "H. Beer Sheva",
+          "minute": 5
+        },
+        {
+          "team": "H. Beer Sheva",
+          "minute": 22
+        },
+        {
+          "team": "H. Beer Sheva",
+          "minute": 49
+        },
+        {
+          "team": "Hapoel Haifa FC",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footaz.co.uk/match/hapoel-haifa-vs-hapoel-beer-sheva/"
     },
     "recCal20261214L94828": {
-      "status": "En cours",
-      "provider": "Sportfeeds — chronomètre",
-      "sourceUrl": "https://www.sportfeeds.live/en/soccer/denmark/denmark-dbu-pokalen-dk/fc-nordsjaelland-vs-lyngby/731924",
-      "statusBasis": "0-0 provisoire à la 9e minute",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "status": "Terminé",
+      "provider": "All Football — Full time (coupe, retour)",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4672910",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Nordsjaelland",
+          "minute": 14
+        },
+        {
+          "team": "Lyngby BK",
+          "minute": 28
+        },
+        {
+          "team": "Nordsjaelland",
+          "minute": 38
+        },
+        {
+          "team": "Lyngby BK",
+          "minute": 62
+        },
+        {
+          "team": "Lyngby BK",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/live/4672910"
     },
     "recCal20261214L95359": {
-      "status": "En cours",
-      "provider": "All Football — chronomètre",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4569000",
-      "statusBasis": "2-0 provisoire à la 71e minute",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "status": "Terminé",
+      "provider": "ScoresLive — FT",
+      "sourceUrl": "https://scoreslive.co.uk/football/czechia/czech-liga/teplice-vs-sparta-prague-59472514",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Teplice",
+          "minute": 28
+        },
+        {
+          "team": "Teplice",
+          "minute": 69
+        },
+        {
+          "team": "AC Sparta Prague",
+          "minute": 83
+        },
+        {
+          "team": "Teplice",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/fk-teplice-sparta-praha-1095883/"
     },
     "recCal20261214L96089": {
-      "status": "En cours",
-      "provider": "HalaScore — événements du match",
-      "sourceUrl": "https://halascore.com/en/games/al-ahly-vs-asyut-petrol-1612302/",
-      "statusBasis": "Début confirmé, 1-0 provisoire à la 16e minute ; flux retardé",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "status": "Terminé",
+      "provider": "Ahram Online — compte rendu final",
+      "sourceUrl": "https://english.ahram.org.eg/NewsContent/6/51/585906/Sports/Egyptian-Football/Ahly-thrash-Asyut-Petroleum--to-extend-winning-run.aspx",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ahly (Egy)",
+          "minute": 7
+        },
+        {
+          "team": "Al Ahly (Egy)",
+          "minute": 61
+        },
+        {
+          "team": "Al Ahly (Egy)",
+          "minute": 63
+        },
+        {
+          "team": "Asyut Petroleum",
+          "minute": 71
+        },
+        {
+          "team": "Al Ahly (Egy)",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://english.ahram.org.eg/NewsContent/6/51/585906/Sports/Egyptian-Football/Ahly-thrash-Asyut-Petroleum--to-extend-winning-run.aspx"
     },
     "recCal20261214L95238": {
-      "status": "En cours",
-      "provider": "Meczyki — chronomètre",
-      "sourceUrl": "https://www.meczyki.pl/wyniki-na-zywo/piast-gliwice-zaglebie-lubin/6082869/sklady-meczowe",
-      "statusBasis": "0-0 provisoire à la 36e minute",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "status": "Terminé",
+      "provider": "Livescore24 — Finale",
+      "sourceUrl": "https://www.livescore24.it/partita/piast-gliwice-zaglebie-lubin/2026-12-14/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "GKS Piast Gliwice",
+          "minute": 57
+        },
+        {
+          "team": "GKS Piast Gliwice",
+          "minute": 67
+        },
+        {
+          "team": "Kghm Zaglebie Lubin",
+          "minute": 75
+        },
+        {
+          "team": "GKS Piast Gliwice",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore24.it/partita/piast-gliwice-zaglebie-lubin/2026-12-14/"
     },
     "recCal20261214L95254": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:00:00.000Z ; début non vérifié",
+      "status": "Terminé",
+      "provider": "Scoreline Oracle — compte rendu final",
+      "sourceUrl": "https://www.scorelineoracle.com/articles/football/premier-league/pyramids-fc-2-0-national-bank-of-egypt-result-2026-12-14",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Pyramids",
+          "minute": 30
+        },
+        {
+          "team": "Pyramids",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.scorelineoracle.com/articles/football/premier-league/pyramids-fc-2-0-national-bank-of-egypt-result-2026-12-14"
     },
     "recCal20261214L95453": {
-      "status": "En cours",
-      "provider": "Footzaro — chronomètre",
-      "sourceUrl": "https://footzaro.com/en/match/1555570-beitar-jerusalem-hapoel-tel-aviv-2026-12-14",
-      "statusBasis": "Début confirmé par données de jeu ; flux retardé, score final non vérifié",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:39:00.000Z"
+      "status": "Terminé",
+      "provider": "All Football — Full time",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557015",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261214L95452": {
-      "status": "En cours",
-      "provider": "Nemzeti Sport — minute par minute",
-      "sourceUrl": "https://www.nemzetisport.hu/merkozes/20261214-ferencvaros-puskas-akademia-fc/elo",
-      "statusBasis": "Coup d'envoi effectivement décrit à la 1re minute ; score final non vérifié",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:39:00.000Z"
+      "status": "Terminé",
+      "provider": "All Football — Full time ; chronologie concordante Livefutbol",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4568999",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ferencvaros",
+          "minute": 25
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/live/4568999"
     },
     "recCal20261214P77794864": {
-      "status": "En cours",
-      "provider": "TennisLive.co.uk — jeux et points",
-      "sourceUrl": "https://www.tennislive.co.uk/wta/match/berfu-cengiz-VS-aneta-kladivova/open-bls-de-limoges-limoges-2026/",
-      "statusBasis": "1er set 2-4, 15-0, Kucmova au service ; score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "status": "Terminé",
+      "provider": "Steve G Tennis — résultat du 14 décembre confirmé",
+      "sourceUrl": "https://www.stevegtennis.com/head-to-head/women/Aneta_Kucmova/Berfu_Cengiz/",
+      "statusBasis": "Résultat final confirmé, sets dans l’ordre du calendrier",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "score": "0-2",
+      "sets": "2-6, 3-6"
     },
     "recCal20261214P72531728": {
       "status": "En cours",
-      "provider": "The Fishy — événement de jeu",
-      "sourceUrl": "https://www.thefishy.uk/livematch2/felgueiras-v-torreense-1576561",
-      "statusBasis": "But à la 5e minute, début confirmé",
+      "provider": "Fulltime.Zone — chronomètre",
+      "sourceUrl": "https://fulltime.zone/matches/2026-12-14/liga-portugal-2/felgueiras-1932-vs-torreense/c9a29dbd461f",
+      "statusBasis": "1-1 à 45+1 ; pas de fin confirmée",
       "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "checkedAt": "2026-12-14T20:37:26.000Z"
     },
     "recCal20261214P77507962": {
       "status": "En cours",
-      "provider": "Kooratv — chronomètre",
-      "sourceUrl": "https://kooratv.ma/en/match/bsd-656663",
-      "statusBasis": "0-0 provisoire à la 9e minute",
+      "provider": "All Football — chronomètre",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4551934",
+      "statusBasis": "1-2 à 70e ; score provisoire",
       "observedLive": true,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "checkedAt": "2026-12-14T20:37:26.000Z"
     },
     "recCal20261214P77507964": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 19:00 UTC ; début non vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "provider": "All Football — chronomètre",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4551935",
+      "statusBasis": "3-0 à 71e ; reprise confirmée",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T20:37:26.000Z"
     },
     "recCal20261214P72477678": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 19:30 UTC ; début non vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "provider": "All Football — mi-temps",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4567411",
+      "statusBasis": "1-1 à la mi-temps",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T20:37:26.000Z"
+    },
+    "recCal20261214L93733": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4549221",
+      "provider": "All Football — chronomètre",
+      "statusBasis": "Début confirmé à la 32e minute",
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261214P72037504": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4553269",
+      "provider": "All Football — mi-temps",
+      "statusBasis": "0-0 à la mi-temps",
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261214L93701": {
+      "status": "En cours",
+      "sourceUrl": "https://www.ceroacero.es/en-vivo/2026-12-14-espanyol-celta-de-vigo/12272322",
+      "provider": "Ceroacero — chronomètre",
+      "statusBasis": "Début confirmé à la 6e minute",
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261214L93752": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4558634",
+      "provider": "All Football — chronomètre",
+      "statusBasis": "2-0 à la 32e minute",
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "observedLive": true
+    },
+    "recCal20261214P72531068": {
+      "status": "En cours",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4578268",
+      "provider": "All Football — chronomètre",
+      "statusBasis": "0-0 à la 10e minute",
+      "checkedAt": "2026-12-14T20:37:26.000Z",
+      "observedLive": true
     }
   }
 }
