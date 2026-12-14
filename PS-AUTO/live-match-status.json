@@ -31879,11 +31879,25 @@
     },
     "recCal20261214L95852": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Plus de 120 min depuis le kickoff ; dernière fiche à 90+4, 1-1 provisoire, pas de fin confirmée",
+      "provider": "Compte rendu FrauenBuLi — résultat final ; Sportfeeds — chronologie",
+      "sourceUrl": "https://www.reddit.com/r/FrauenBuLi/comments/1ykvefy/loonen_rettet_der_werkself_einen_punkt_köln/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-14T19:35:52.000Z"
+      "checkedAt": "2026-12-14T19:35:52.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Cologne F",
+          "minute": 11
+        },
+        {
+          "team": "Bayer Leverkusen F",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportfeeds.live/en/soccer/germany/germany-women-bundesliga-de/bayer-leverkusen-women-vs-koln-women/578931"
     },
     "recCal20261214L95298": {
       "status": "Terminé",
