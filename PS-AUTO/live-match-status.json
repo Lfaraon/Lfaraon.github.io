@@ -31776,27 +31776,63 @@
     },
     "recCal20261214P77794862": {
       "status": "En cours",
-      "provider": "Tennis.com — statistiques de jeu actualisées",
-      "statusBasis": "Progression de 5 à 15 jeux de service cumulés ; pas de résultat final confirmé",
-      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/l-pigato-vs-a-laboutkova-2026-12-14",
+      "provider": "LiveVýsledky — suivi point par point",
+      "statusBasis": "Troisième set, 5-3 ; deux premiers sets 4-6, 6-3 ; score provisoire",
+      "sourceUrl": "https://www.livevysledky.sk/tenis/zapas/lisa-pigato-aneta-laboutkova-0c2b6mpn/",
       "observedLive": true,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
+      "checkedAt": "2026-12-14T18:37:38.000Z"
     },
     "recCal20261214L96527": {
-      "status": "En cours",
-      "provider": "All Football — score et minute de jeu",
-      "statusBasis": "2-0 provisoire à la 50e minute dans la fiche consultée",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4677004",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
+      "status": "Terminé",
+      "provider": "Scoreline Oracle — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.scorelineoracle.com/articles/football/football-news/al-sadd-2-0-al-rayyan-sc-result-2026-12-14",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T18:37:38.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Sadd SC",
+          "minute": "21"
+        },
+        {
+          "team": "Al-Sadd SC",
+          "minute": "45+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.scorelineoracle.com/articles/football/football-news/al-sadd-2-0-al-rayyan-sc-result-2026-12-14"
     },
     "recCal20261214L96266": {
-      "status": "En cours",
-      "provider": "GoalBot — fiche du match, coup d'envoi observé",
-      "statusBasis": "Début confirmé ; All Football indique également une seconde période ; score final non vérifié",
-      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-14-slavia-sofia-bulgaria-cska-sofia-bulgaria-cup-bulgaria",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
+      "status": "Terminé",
+      "provider": "Football24.bg — fin en temps réglementaire",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://football24.bg/novina/slaviya-sofiya-tsska-sofiya-0-4-1000003006/",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T18:37:38.000Z",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CSKA Sofia",
+          "minute": "30"
+        },
+        {
+          "team": "CSKA Sofia",
+          "minute": "59"
+        },
+        {
+          "team": "CSKA Sofia",
+          "minute": "75"
+        },
+        {
+          "team": "CSKA Sofia",
+          "minute": "80"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://football24.bg/novina/slaviya-sofiya-tsska-sofiya-0-4-1000003006/"
     },
     "recCal20261214L93980": {
       "status": "En cours",
@@ -31832,11 +31868,11 @@
     },
     "recCal20261214L93734": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 17:30 UTC ; aucun direct vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
+      "provider": "Fil de match — événements",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ykseeu/match_thread_atalanta_vs_genoa_serie_a/",
+      "statusBasis": "1-0 provisoire à la 46e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
     },
     "recCal20261214L93233": {
       "status": "En cours",
@@ -31845,6 +31881,78 @@
       "statusBasis": "Coup d'envoi prévu à 17:30 UTC ; aucun direct vérifié",
       "observedLive": false,
       "checkedAt": "2026-12-14T17:39:39.000Z"
+    },
+    "recCal20261214P72531720": {
+      "status": "En cours",
+      "provider": "Flashscore — score et chronomètre",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/benfica-Spbrn1Te/vizela-baN9J93D/?mid=Svo4t9WH",
+      "statusBasis": "1-0 provisoire à 11:20",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L95392": {
+      "status": "En cours",
+      "provider": "All Football — direct",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4557016",
+      "statusBasis": "0-1 provisoire, 13e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L94828": {
+      "status": "En cours",
+      "provider": "Sportfeeds — chronomètre",
+      "sourceUrl": "https://www.sportfeeds.live/en/soccer/denmark/denmark-dbu-pokalen-dk/fc-nordsjaelland-vs-lyngby/731924",
+      "statusBasis": "0-0 provisoire à la 9e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L95359": {
+      "status": "En cours",
+      "provider": "All Football — chronomètre",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4569000",
+      "statusBasis": "0-0 provisoire à la 13e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L96089": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:00:00.000Z ; début non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L95238": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:00:00.000Z ; début non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L95254": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:00:00.000Z ; début non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L95453": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:30:00.000Z ; début non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214L95452": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:30:00.000Z ; début non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T18:37:38.000Z"
     }
   }
 }
