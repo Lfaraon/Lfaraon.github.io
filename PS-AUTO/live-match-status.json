@@ -31691,12 +31691,22 @@
       "sets": "6-7, 2-6"
     },
     "recCal20261214P77760478": {
+      "status": "Terminé",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "checkedAt": "2026-12-14T12:33:24.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/e-lene-vs-m-timofeeva-2026-12-14",
+      "statusBasis": "Résultat définitif confirmé",
+      "score": "0-2",
+      "sets": "4-6, 1-6"
+    },
+    "recCal20261214P77760490": {
       "status": "En cours",
-      "provider": "TennisLive.net — début réel confirmé, 2e set, points et service",
-      "checkedAt": "2026-12-14T11:38:32.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.tennislive.net/wta/match/emma-lene-VS-maria-timofeeva/open-bls-de-limoges-limoges-2026/",
-      "statusBasis": "Début réel confirmé par les points et le service"
+      "provider": "TennisLive.net — début réel confirmé, jeux, points et service",
+      "statusBasis": "Début réel confirmé par les jeux, points et service",
+      "sourceUrl": "https://www.tennislive.net/wta/match/jenny-lim-VS-lucrezia-stefanini/open-bls-de-limoges-limoges-2026/",
+      "checkedAt": "2026-12-14T12:33:24.000Z",
+      "observedLive": true
     }
   }
 }
