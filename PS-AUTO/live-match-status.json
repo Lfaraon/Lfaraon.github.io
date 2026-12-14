@@ -31712,19 +31712,35 @@
     },
     "recCal20261214P77760488": {
       "status": "En cours",
-      "provider": "TennisLive.net — début réel confirmé, jeux et points du premier set",
-      "statusBasis": "Début confirmé par 5 jeux disputés et historique point par point",
+      "provider": "TennisLive.net — direct confirmé au deuxième set",
+      "statusBasis": "Jeux et points du deuxième set : 6-1, 3-1, A-40 (provisoire)",
       "sourceUrl": "https://www.tennislive.net/wta/match/joanna-garland-VS-lucie-nguyen-tan/open-bls-de-limoges-limoges-2026/",
       "observedLive": true,
-      "checkedAt": "2026-12-14T14:38:00.000Z"
+      "checkedAt": "2026-12-14T15:30:05.000Z"
     },
     "recCal20261214L95871": {
       "status": "En cours",
-      "provider": "YSscores — direct confirmé en première mi-temps",
-      "statusBasis": "Première mi-temps confirmée avec événements et chronomètre",
+      "provider": "YSscores — direct confirmé en deuxième mi-temps",
+      "statusBasis": "Chronomètre 55:31 et événements du match",
       "sourceUrl": "https://www.ysscores.com/en/match/5989907/ES-Ben-Aknoun-vs-MC-Algiers",
       "observedLive": true,
-      "checkedAt": "2026-12-14T14:38:00.000Z"
+      "checkedAt": "2026-12-14T15:30:05.000Z"
+    },
+    "recCal20261214L95388": {
+      "status": "En cours",
+      "provider": "YSscores — direct confirmé en première mi-temps",
+      "statusBasis": "Chronomètre 17:12 et statistiques de jeu ; ancienne fiche de détail non actualisée",
+      "sourceUrl": "https://www.ysscores.com/en/match/5996782/Smouha-SC-vs-Zamalek-SC-statics",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T15:30:05.000Z"
+    },
+    "recCal20261214L95252": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé en première mi-temps",
+      "statusBasis": "Chronomètre 26e minute et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614758",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T15:30:05.000Z"
     }
   }
 }
