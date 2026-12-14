@@ -32031,19 +32031,19 @@
     },
     "recCal20261214L95453": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:30:00.000Z ; début non vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "provider": "Footzaro — chronomètre",
+      "sourceUrl": "https://footzaro.com/en/match/1555570-beitar-jerusalem-hapoel-tel-aviv-2026-12-14",
+      "statusBasis": "Début confirmé par données de jeu ; flux retardé, score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T19:39:00.000Z"
     },
     "recCal20261214L95452": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:30:00.000Z ; début non vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "provider": "Nemzeti Sport — minute par minute",
+      "sourceUrl": "https://www.nemzetisport.hu/merkozes/20261214-ferencvaros-puskas-akademia-fc/elo",
+      "statusBasis": "Coup d'envoi effectivement décrit à la 1re minute ; score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T19:39:00.000Z"
     },
     "recCal20261214P77794864": {
       "status": "En cours",
