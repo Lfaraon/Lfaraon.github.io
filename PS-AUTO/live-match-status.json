@@ -31657,12 +31657,12 @@
       "regulationGoalsSourceUrl": "https://bleacherreport.com/game/united-states-vs-jamaica-2026-12-13-20-30"
     },
     "recCal20261214L95356": {
-      "status": "En cours",
-      "provider": "El Financiero — prolongations, 1-1 à la 103e minute",
-      "checkedAt": "2026-12-14T04:32:53.000Z",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "El Financiero — résultat final confirmé après tirs au but",
+      "checkedAt": "2026-12-14T05:32:43.000Z",
+      "observedLive": false,
       "sourceUrl": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
-      "statusBasis": "Direct confirmé à 22h31 CST ; fin du temps réglementaire 1-0 confirmée par Bolavip",
+      "statusBasis": "1-0 à 90 min, 2-1 après prolongations ; Cruz Azul champion 5-4 aux tirs au but (score cumulé aller-retour 3-3).",
       "regulationScore": "1-0",
       "regulationGoals": [
         {
@@ -31670,7 +31670,15 @@
           "minute": 50
         }
       ],
-      "regulationGoalsSourceUrl": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/"
+      "regulationGoalsSourceUrl": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
+      "previousLiveEvidence": {
+        "checkedAt": "2026-12-14T04:32:53.000Z",
+        "sourceUrl": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
+        "statusBasis": "Direct confirmé à 22h31 CST ; fin du temps réglementaire 1-0 confirmée par Bolavip"
+      },
+      "score": "2-1",
+      "statusCode": "PEN",
+      "penalties": "4-5"
     }
   }
 }
