@@ -27041,11 +27041,11 @@
     },
     "recCal20261212L96283": {
       "status": "Reporté",
-      "provider": "ScoreBob — report confirmé",
-      "sourceUrl": "https://scorebob.com/en/match/1650493/caernarfon-town-vs-cambrian-clydach",
+      "provider": "Communiqué Caernarfon Town relayé par Grassroots North Wales ; FAW concordante",
+      "sourceUrl": "https://nwsport.co.uk/2026/12/14/caernarfon-town-statement/",
       "observedLive": false,
-      "checkedAt": "2026-12-12T14:47:00.000Z",
-      "statusBasis": "Report confirmé ; nouveau créneau non établi"
+      "checkedAt": "2026-12-14T22:34:26.000Z",
+      "statusBasis": "Terrain impraticable après fortes pluies ; report confirmé, nouveau créneau non établi"
     },
     "recCal20261212L96284": {
       "status": "Terminé",
@@ -32415,11 +32415,11 @@
     },
     "recCal20261214P72531722": {
       "status": "Suspendu",
-      "provider": "Interruption signalée par utilisateur",
-      "statusBasis": "Interruption signalée par utilisateur ; score et reprise non vérifiés ; URL du calendrier uniquement",
-      "sourceUrl": "https://www.ligaportugal.pt/match/20262027/ligaportugalmeusuper/14/3",
+      "provider": "A Bola — suspension confirmée",
+      "statusBasis": "Suspension à la 15e minute (brouillard) ; reprise proposée le 15 décembre à 16h30 heure suisse (15h30 Portugal), sous réserve de validation Liga Portugal et Sport TV ; aucun score final",
+      "sourceUrl": "https://www.abola.pt/noticias/chaves-fc-porto-b-interrompido-devido-ao-nevoeiro-e-adiado-para-terca-feira-2026121421492433034",
       "observedLive": false,
-      "checkedAt": "2026-12-14T22:14:00.000Z"
+      "checkedAt": "2026-12-14T22:34:26.000Z"
     }
   }
 }
