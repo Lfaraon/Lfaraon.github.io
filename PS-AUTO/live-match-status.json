@@ -31775,12 +31775,14 @@
       "checkedAt": "2026-12-14T16:37:33.000Z"
     },
     "recCal20261214P77794862": {
-      "status": "En cours",
-      "provider": "LiveVýsledky — suivi point par point",
-      "statusBasis": "Troisième set, 5-3 ; deux premiers sets 4-6, 6-3 ; score provisoire",
-      "sourceUrl": "https://www.livevysledky.sk/tenis/zapas/lisa-pigato-aneta-laboutkova-0c2b6mpn/",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "status": "Terminé",
+      "provider": "TennisTemple — résultat et tableau confirmés",
+      "statusBasis": "Pigato gagne en trois manches",
+      "sourceUrl": "https://en.tennistemple.com/match/pigato-laboutkova-limoges-2026/9573178/",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z",
+      "score": "2-1",
+      "sets": "4-6, 6-3, 6-4"
     },
     "recCal20261214L96527": {
       "status": "Terminé",
@@ -31835,68 +31837,143 @@
       "regulationGoalsSourceUrl": "https://football24.bg/novina/slaviya-sofiya-tsska-sofiya-0-4-1000003006/"
     },
     "recCal20261214L93980": {
-      "status": "En cours",
-      "provider": "All Football — direct",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4581400",
-      "statusBasis": "Début confirmé ; score final non vérifié",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
+      "status": "Terminé",
+      "provider": "Dailysports — Finished",
+      "sourceUrl": "https://dailysports.net/predictions/gaziantep-besiktas-prediction-and-preview-for-the-turkish-super-lig-round-15-match/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Besiktas",
+          "minute": 74
+        },
+        {
+          "team": "Besiktas",
+          "minute": 78
+        },
+        {
+          "team": "Gaziantep",
+          "minute": 87
+        },
+        {
+          "team": "Besiktas",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.canligaste.com/canli-gol-gaziantep-fk-1-3-besiktas-dusan-vlahovic-90-dakikanin-3-uzatma-dakikasinda/971971/"
     },
     "recCal20261214L93696": {
-      "status": "En cours",
-      "provider": "All Football — direct",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4590656",
-      "statusBasis": "Début confirmé ; score final non vérifié",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
+      "status": "Terminé",
+      "provider": "Agones — compte rendu final",
+      "sourceUrl": "https://agones.gr/m/news/145280/kifisia_ofi_2_2_apithano_comeback_ton_kritikon_alla_i_eykairia_xathike_video",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261214L95852": {
-      "status": "En cours",
-      "provider": "Soccer Scoreboard — fil de match et événements",
-      "sourceUrl": "https://www.reddit.com/r/FrauenBuLi/comments/1ykp0ip/match_thread_bayer_leverkusen_vs_1_fc_cologne/",
-      "statusBasis": "Actions jusqu'à la 31e minute ; but de Cologne à la 11e ; score final non vérifié",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
-    },
-    "recCal20261214L95298": {
-      "status": "En cours",
-      "provider": "All Football — direct",
-      "sourceUrl": "https://m.dongqiudi.com/de/live/4552992",
-      "statusBasis": "Début confirmé ; score final non vérifié",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
-    },
-    "recCal20261214L93734": {
-      "status": "En cours",
-      "provider": "Fil de match — événements",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ykseeu/match_thread_atalanta_vs_genoa_serie_a/",
-      "statusBasis": "1-0 provisoire à la 46e minute",
-      "observedLive": true,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
-    },
-    "recCal20261214L93233": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 17:30 UTC ; aucun direct vérifié",
+      "statusBasis": "Plus de 120 min depuis le kickoff ; dernière fiche à 90+4, 1-1 provisoire, pas de fin confirmée",
       "observedLive": false,
-      "checkedAt": "2026-12-14T17:39:39.000Z"
+      "checkedAt": "2026-12-14T19:35:52.000Z"
+    },
+    "recCal20261214L95298": {
+      "status": "Terminé",
+      "provider": "Index.hr — résultat final",
+      "sourceUrl": "https://www.index.hr/sport/clanak/od-1800-dinamo-gostuje-na-maksimiru-za-5-u-odnosu-na-hajduk/2868332.aspx?commentId=12719593&index_ref=homepage_comment_box_d",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Din. Zagreb",
+          "minute": 19
+        },
+        {
+          "team": "Din. Zagreb",
+          "minute": 68
+        },
+        {
+          "team": "Din. Zagreb",
+          "minute": 79
+        },
+        {
+          "team": "Din. Zagreb",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.index.hr/sport/clanak/od-1800-dinamo-gostuje-na-maksimiru-za-5-u-odnosu-na-hajduk/2868332.aspx?commentId=12719593&index_ref=homepage_comment_box_d"
+    },
+    "recCal20261214L93734": {
+      "status": "Terminé",
+      "provider": "Football Italia — compte rendu final",
+      "sourceUrl": "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Atalanta",
+          "minute": 28
+        },
+        {
+          "team": "Atalanta",
+          "minute": 56
+        },
+        {
+          "team": "Atalanta",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop/"
+    },
+    "recCal20261214L93233": {
+      "status": "Terminé",
+      "provider": "Fil de match — Full-time confirmé",
+      "sourceUrl": "https://www.reddit.com/r/fotbal/comments/1ykprir/match_thread_asc_otelul_galati_vs_fc_petrolul/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "ASC Otelul Galati",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/fotbal/comments/1ykprir/match_thread_asc_otelul_galati_vs_fc_petrolul/"
     },
     "recCal20261214P72531720": {
       "status": "En cours",
-      "provider": "Flashscore — score et chronomètre",
-      "sourceUrl": "https://www.flashscore.co.uk/match/football/benfica-Spbrn1Te/vizela-baN9J93D/?mid=Svo4t9WH",
-      "statusBasis": "1-0 provisoire à 11:20",
+      "provider": "All Football — chronomètre",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4577962",
+      "statusBasis": "2-1 provisoire à la 64e minute",
       "observedLive": true,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "checkedAt": "2026-12-14T19:35:52.000Z"
     },
     "recCal20261214L95392": {
       "status": "En cours",
-      "provider": "All Football — direct",
+      "provider": "All Football — chronomètre",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4557016",
-      "statusBasis": "0-1 provisoire, 13e minute",
+      "statusBasis": "0-3 provisoire à la 54e minute",
       "observedLive": true,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "checkedAt": "2026-12-14T19:35:52.000Z"
     },
     "recCal20261214L94828": {
       "status": "En cours",
@@ -31910,25 +31987,25 @@
       "status": "En cours",
       "provider": "All Football — chronomètre",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4569000",
-      "statusBasis": "0-0 provisoire à la 13e minute",
+      "statusBasis": "2-0 provisoire à la 71e minute",
       "observedLive": true,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "checkedAt": "2026-12-14T19:35:52.000Z"
     },
     "recCal20261214L96089": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:00:00.000Z ; début non vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "provider": "HalaScore — événements du match",
+      "sourceUrl": "https://halascore.com/en/games/al-ahly-vs-asyut-petrol-1612302/",
+      "statusBasis": "Début confirmé, 1-0 provisoire à la 16e minute ; flux retardé",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T19:35:52.000Z"
     },
     "recCal20261214L95238": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:00:00.000Z ; début non vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T18:37:38.000Z"
+      "provider": "Meczyki — chronomètre",
+      "sourceUrl": "https://www.meczyki.pl/wyniki-na-zywo/piast-gliwice-zaglebie-lubin/6082869/sklady-meczowe",
+      "statusBasis": "0-0 provisoire à la 36e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T19:35:52.000Z"
     },
     "recCal20261214L95254": {
       "status": "En cours",
@@ -31953,6 +32030,46 @@
       "statusBasis": "Coup d’envoi prévu à 2026-12-14T18:30:00.000Z ; début non vérifié",
       "observedLive": false,
       "checkedAt": "2026-12-14T18:37:38.000Z"
+    },
+    "recCal20261214P77794864": {
+      "status": "En cours",
+      "provider": "TennisLive.co.uk — jeux et points",
+      "sourceUrl": "https://www.tennislive.co.uk/wta/match/berfu-cengiz-VS-aneta-kladivova/open-bls-de-limoges-limoges-2026/",
+      "statusBasis": "1er set 2-4, 15-0, Kucmova au service ; score provisoire",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T19:35:52.000Z"
+    },
+    "recCal20261214P72531728": {
+      "status": "En cours",
+      "provider": "The Fishy — événement de jeu",
+      "sourceUrl": "https://www.thefishy.uk/livematch2/felgueiras-v-torreense-1576561",
+      "statusBasis": "But à la 5e minute, début confirmé",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T19:35:52.000Z"
+    },
+    "recCal20261214P77507962": {
+      "status": "En cours",
+      "provider": "Kooratv — chronomètre",
+      "sourceUrl": "https://kooratv.ma/en/match/bsd-656663",
+      "statusBasis": "0-0 provisoire à la 9e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T19:35:52.000Z"
+    },
+    "recCal20261214P77507964": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 19:00 UTC ; début non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z"
+    },
+    "recCal20261214P72477678": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 19:30 UTC ; début non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T19:35:52.000Z"
     }
   }
 }
