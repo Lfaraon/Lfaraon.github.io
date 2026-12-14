@@ -31734,20 +31734,33 @@
       "regulationGoalsSourceUrl": "https://sofascorem.com/match/es-ben-aknoun-vs-mc-alger-1029268670"
     },
     "recCal20261214L95388": {
-      "status": "En cours",
-      "provider": "HalaScore — direct actualisé",
-      "statusBasis": "77e minute, 1-0 provisoire, but à la 74e minute",
-      "sourceUrl": "https://halascore.com/en/games/smouha-sc-vs-zamalek-sc-1612299/",
+      "status": "Terminé",
+      "provider": "Yalla Match — compte rendu final et but à la 74e",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://yalla-match.live/en/video/28331-smouha-vs-el-zamalek-goals/",
       "observedLive": true,
-      "checkedAt": "2026-12-14T16:37:33.000Z"
+      "checkedAt": "2026-12-14T17:39:39.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://yalla-match.live/en/video/28331-smouha-vs-el-zamalek-goals/"
     },
     "recCal20261214L95252": {
-      "status": "En cours",
-      "provider": "All Football — direct en seconde période",
-      "statusBasis": "60e minute, 2-1 provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614758",
+      "status": "Terminé",
+      "provider": "YSscores — fiche de résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ysscores.com/en/match/5996784/Zed-FC-vs-Suez-Petrojet-FC",
       "observedLive": true,
-      "checkedAt": "2026-12-14T16:37:33.000Z"
+      "checkedAt": "2026-12-14T17:39:39.000Z",
+      "score": "5-2",
+      "regulationScore": "5-2",
+      "statusCode": "FT"
     },
     "recCal20261214P77794860": {
       "status": "Terminé",
@@ -31764,26 +31777,74 @@
     "recCal20261214P77794862": {
       "status": "En cours",
       "provider": "Tennis.com — statistiques de jeu actualisées",
-      "statusBasis": "Progression vérifiée de 3 à 5 jeux de service cumulés ; aucun score final",
+      "statusBasis": "Progression de 5 à 15 jeux de service cumulés ; pas de résultat final confirmé",
       "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/l-pigato-vs-a-laboutkova-2026-12-14",
       "observedLive": true,
-      "checkedAt": "2026-12-14T16:37:33.000Z"
+      "checkedAt": "2026-12-14T17:39:39.000Z"
     },
     "recCal20261214L96527": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu à 16:00 UTC ; aucun direct vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T16:37:33.000Z"
+      "provider": "All Football — score et minute de jeu",
+      "statusBasis": "2-0 provisoire à la 50e minute dans la fiche consultée",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4677004",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T17:39:39.000Z"
     },
     "recCal20261214L96266": {
       "status": "En cours",
+      "provider": "GoalBot — fiche du match, coup d'envoi observé",
+      "statusBasis": "Début confirmé ; All Football indique également une seconde période ; score final non vérifié",
+      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-14-slavia-sofia-bulgaria-cska-sofia-bulgaria-cup-bulgaria",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T17:39:39.000Z"
+    },
+    "recCal20261214L93980": {
+      "status": "En cours",
+      "provider": "All Football — direct",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4581400",
+      "statusBasis": "Début confirmé ; score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T17:39:39.000Z"
+    },
+    "recCal20261214L93696": {
+      "status": "En cours",
+      "provider": "All Football — direct",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4590656",
+      "statusBasis": "Début confirmé ; score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T17:39:39.000Z"
+    },
+    "recCal20261214L95852": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — fil de match et événements",
+      "sourceUrl": "https://www.reddit.com/r/FrauenBuLi/comments/1ykp0ip/match_thread_bayer_leverkusen_vs_1_fc_cologne/",
+      "statusBasis": "Actions jusqu'à la 31e minute ; but de Cologne à la 11e ; score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T17:39:39.000Z"
+    },
+    "recCal20261214L95298": {
+      "status": "En cours",
+      "provider": "All Football — direct",
+      "sourceUrl": "https://m.dongqiudi.com/de/live/4552992",
+      "statusBasis": "Début confirmé ; score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T17:39:39.000Z"
+    },
+    "recCal20261214L93734": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu à 16:00 UTC ; aucun direct vérifié",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 17:30 UTC ; aucun direct vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-14T16:37:33.000Z"
+      "checkedAt": "2026-12-14T17:39:39.000Z"
+    },
+    "recCal20261214L93233": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 17:30 UTC ; aucun direct vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-14T17:39:39.000Z"
     }
   }
 }
