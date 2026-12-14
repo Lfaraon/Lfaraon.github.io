@@ -31681,12 +31681,14 @@
       "penalties": "4-5"
     },
     "recCal20261214P77792562": {
-      "status": "En cours",
-      "provider": "Tennis.com — fiche actualisée (points et jeux de service/retour) ; Argbet — points et service en direct",
-      "checkedAt": "2026-12-14T09:37:11.000Z",
+      "status": "Terminé",
+      "provider": "Tennislive.net — fiche rafraîchie, résultat final et sets confirmés",
+      "checkedAt": "2026-12-14T10:35:14.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/avdeeva-j-iatcenko-p-vs-falkowska-w-haverlag-i-2026-12-14",
-      "statusBasis": "Début réel confirmé par statistiques de jeu et points en cours"
+      "sourceUrl": "https://www.tennislive.net/wta/match/julia-avdeeva-polina-iatcenko-VS-weronika-falkowska-isabelle-haverlag/open-bls-de-limoges-limoges-2026/",
+      "statusBasis": "Fin confirmée ; Falkowska/Haverlag gagnent 2-0 ; tie-break 5-7 dans l’ordre du calendrier.",
+      "score": "0-2",
+      "sets": "6-7, 2-6"
     }
   }
 }
