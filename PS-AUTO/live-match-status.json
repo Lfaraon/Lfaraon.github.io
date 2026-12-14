@@ -31701,12 +31701,30 @@
       "sets": "4-6, 1-6"
     },
     "recCal20261214P77760490": {
-      "status": "En cours",
-      "provider": "TennisLive.net — direct actualisé, deuxième set, jeux et points confirmés",
-      "statusBasis": "Direct confirmé au deuxième set par les jeux, points et service",
+      "status": "Terminé",
+      "provider": "TennisLive.net — résultat final confirmé, 2-0 (6-4, 6-4)",
+      "statusBasis": "Résultat final confirmé avec les deux sets",
       "sourceUrl": "https://www.tennislive.net/wta/match/jenny-lim-VS-lucrezia-stefanini/open-bls-de-limoges-limoges-2026/",
-      "checkedAt": "2026-12-14T13:33:49.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-14T14:38:00.000Z",
+      "observedLive": true,
+      "score": "2-0",
+      "sets": "6-4, 6-4"
+    },
+    "recCal20261214P77760488": {
+      "status": "En cours",
+      "provider": "TennisLive.net — début réel confirmé, jeux et points du premier set",
+      "statusBasis": "Début confirmé par 5 jeux disputés et historique point par point",
+      "sourceUrl": "https://www.tennislive.net/wta/match/joanna-garland-VS-lucie-nguyen-tan/open-bls-de-limoges-limoges-2026/",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T14:38:00.000Z"
+    },
+    "recCal20261214L95871": {
+      "status": "En cours",
+      "provider": "YSscores — direct confirmé en première mi-temps",
+      "statusBasis": "Première mi-temps confirmée avec événements et chronomètre",
+      "sourceUrl": "https://www.ysscores.com/en/match/5989907/ES-Ben-Aknoun-vs-MC-Algiers",
+      "observedLive": true,
+      "checkedAt": "2026-12-14T14:38:00.000Z"
     }
   }
 }
