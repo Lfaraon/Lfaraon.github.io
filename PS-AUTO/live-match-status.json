@@ -32328,12 +32328,16 @@
     },
     "recCal20261214P72037504": {
       "status": "Terminé",
-      "sourceUrl": "https://www.flashscore.co.uk/match/football/montpellier-Eyf00syR/sochaux-jPojkLXK/?mid=2BGN8a4N",
-      "provider": "Score final signalé par utilisateur ; Flashscore concordant sur le score provisoire",
-      "statusBasis": "Score final 0-0 signalé par utilisateur ; fin non vérifiée indépendamment",
-      "checkedAt": "2026-12-14T22:17:56.000Z",
+      "sourceUrl": "https://www.sofascore.com/football/match/sochaux-montpellier/RHshI",
+      "provider": "Sofascore — FT et chronologie confirmés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-15T17:43:00.000Z",
       "observedLive": false,
-      "score": "0-0"
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/sochaux-montpellier/RHshI"
     },
     "recCal20261214L93701": {
       "status": "Terminé",
