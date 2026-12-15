@@ -32609,84 +32609,179 @@
       "sets": "6-3, 6-3"
     },
     "recCal20261215L95526": {
-      "status": "En cours",
-      "provider": "Diretta — direct observé",
-      "statusBasis": "87e minute, 2-2 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.diretta.it/partita/calcio/al-ahli-0MHmoCY0/al-ettifaq-ncrXAWGn/",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "status": "Terminé",
+      "provider": "HalaScore — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://halascore.com/en/games/al-ahli-jeddah-vs-al-ettifaq-1603107/",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T19:45:00.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ahli SC",
+          "minute": "19"
+        },
+        {
+          "team": "Al Ahli SC",
+          "minute": "41"
+        },
+        {
+          "team": "Al Ettifaq",
+          "minute": "45+1"
+        },
+        {
+          "team": "Al Ahli SC",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://halascore.com/en/games/al-ahli-jeddah-vs-al-ettifaq-1603107/"
     },
     "recCal20261215L95513": {
-      "status": "En cours",
-      "provider": "Sofascore — direct observé",
-      "statusBasis": "55e minute, 0-1 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.sofascore.com/football/match/chippa-united-amazulu-fc/fddsWtD",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "status": "Terminé",
+      "provider": "ScoreMondo — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://scoremondo.com/de/spiel/chippa-united-amazulu-fc-31828364",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T19:45:00.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Amazulu",
+          "minute": "48"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoremondo.com/de/spiel/chippa-united-amazulu-fc-31828364"
     },
     "recCal20261215L95539": {
-      "status": "En cours",
-      "provider": "Sofascore — direct observé",
-      "statusBasis": "61e minute, 0-1 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.sofascore.com/football/match/durban-city-fc-marumo-gallants-fc/ClfcsjIGg",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "status": "Terminé",
+      "provider": "ScoreMondo — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://scoremondo.com/de/spiel/durban-city-fc-marumo-gallants-fc-31828363",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T19:45:00.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Marumo Gallants FC",
+          "minute": "45"
+        },
+        {
+          "team": "Marumo Gallants FC",
+          "minute": "76"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoremondo.com/de/spiel/durban-city-fc-marumo-gallants-fc-31828363"
     },
     "recCal20261215L95516": {
-      "status": "En cours",
-      "provider": "Sofascore — direct observé",
-      "statusBasis": "61e minute, 1-1 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.sofascore.com/football/match/ts-galaxy-kaizer-chiefs/nddsiitc",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "status": "Terminé",
+      "provider": "worldfootball.net — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1157/premier-soccer-league/ma12350599/kaizer-chiefs_ts-galaxy/live-commentary/",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T19:45:00.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kaizer Chiefs",
+          "minute": "50"
+        },
+        {
+          "team": "TS Galaxy FC",
+          "minute": "58"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1157/premier-soccer-league/ma12350599/kaizer-chiefs_ts-galaxy/live-commentary/"
     },
     "recCal20261215L95538": {
-      "status": "En cours",
-      "provider": "ScoreMondo — direct observé",
-      "statusBasis": "61e minute, 1-0 provisoire ; score non publié comme résultat final",
+      "status": "Terminé",
+      "provider": "ScoreMondo — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://scoremondo.com/de/spiel/kruger-united-fc-siwelele-fc-31828361",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-15T19:45:00.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kruger United",
+          "minute": "27"
+        },
+        {
+          "team": "Siwelele FC",
+          "minute": "69"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoremondo.com/de/spiel/kruger-united-fc-siwelele-fc-31828361"
     },
     "recCal20261215L95540": {
-      "status": "En cours",
-      "provider": "SportyTV — direct observé",
-      "statusBasis": "Première mi-temps, 12e minute, 0-0 provisoire",
-      "sourceUrl": "https://sporty.com/football/premiership/match/stellenbosch-fc-vs-milford-fc/sr%3Amatch%3A73258926",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T17:44:00.000Z"
+      "status": "Terminé",
+      "provider": "worldfootball.net — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1157/premier-soccer-league/ma12350608/stellenbosch-fc_milford-fc/live-commentary/",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T19:45:00.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1157/premier-soccer-league/ma12350608/stellenbosch-fc_milford-fc/live-commentary/"
     },
     "recCal20261215L95860": {
       "status": "En cours",
-      "provider": "Soccerway — direct observé",
-      "statusBasis": "45+3e minute, 0-1 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.soccerway.com/match/al-ittihad-alexandria-WpApD7JG/al-qanah-nL7hY2js/",
+      "provider": "ENOSIntel — direct observé",
+      "statusBasis": "Seconde mi-temps, 0-1 provisoire, flux vérifié à 19:42 UTC",
+      "sourceUrl": "https://enosintel.com/en/sports/thesportsdb%3A2561176",
       "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "checkedAt": "2026-12-15T19:45:00.000Z"
     },
     "recCal20261215L95485": {
       "status": "En cours",
-      "provider": "Sofascore — direct observé",
-      "statusBasis": "Mi-temps, 0-0 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.sofascore.com/football/match/cleopatra-fc-wadi-degla/twrsxHYc",
+      "provider": "HalaScore — direct observé",
+      "statusBasis": "81e minute, 1-1 provisoire",
+      "sourceUrl": "https://halascore.com/en/games/wadi-degla-vs-ceramica-cleopatra-1612305/",
       "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "checkedAt": "2026-12-15T19:45:00.000Z"
     },
     "recCal20261215P77140696": {
       "status": "En cours",
-      "provider": "Sofascore — direct observé",
-      "statusBasis": "Mi-temps, 0-0 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.sofascore.com/football/match/ce-europa-malaga-cf/Fgbsxneb",
+      "provider": "worldfootball.net — direct observé",
+      "statusBasis": "85e minute, 1-0 provisoire",
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co23/spain-copa-del-rey/ma12707011/ce-europa_malaga-cf/live-commentary/",
       "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "checkedAt": "2026-12-15T19:45:00.000Z"
     },
     "recCal20261215P77140698": {
       "status": "En cours",
-      "provider": "Sofascore — direct observé",
-      "statusBasis": "Mi-temps, 0-1 provisoire ; score non publié comme résultat final",
-      "sourceUrl": "https://www.sofascore.com/football/match/zamora-cf-real-betis/qgbsEMj",
+      "provider": "Sky Sports — direct observé",
+      "statusBasis": "Deux buts du Betis, 0-2 provisoire ; fin non confirmée",
+      "sourceUrl": "https://www.skysports.com/football/zamora-vs-real-betis/live/6457871654870000232",
       "observedLive": true,
-      "checkedAt": "2026-12-15T18:47:24.000Z"
+      "checkedAt": "2026-12-15T19:45:00.000Z"
+    },
+    "recCal20261215P77760482": {
+      "status": "En cours",
+      "provider": "Tennis.com — direct observé",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/a-friedsam-vs-t-korpatsch-2026-12-15",
+      "statusBasis": "Statistiques du match actuel : 10 jeux de service disputés, 29 et 32 points de service ; début réel confirmé, score final non établi",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T19:45:00.000Z"
+    },
+    "recCal20261215L95870": {
+      "status": "En cours",
+      "provider": "LiveSoccerTV — direct observé",
+      "sourceUrl": "https://www.livesoccertv.com/teams/algeria/usm-alger/",
+      "statusBasis": "45e minute, 1-0 provisoire ; score final non établi",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T19:45:00.000Z"
     }
   }
 }
