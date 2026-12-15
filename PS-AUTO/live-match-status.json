@@ -32578,19 +32578,35 @@
     },
     "recCal20261215L96268": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée, score non vérifié",
+      "provider": "Flashscore — fin après prolongations confirmée",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/levski-E5OOzgs4/ludogorets-GrLjfV3M/?mid=IqfKPBRi",
+      "statusBasis": "Score final 2-1 après prolongations ; 1-1 dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-15T18:35:00.000Z"
+      "checkedAt": "2026-12-15T18:47:24.000Z",
+      "score": "2-1",
+      "regulationScore": "1-1",
+      "statusCode": "AET",
+      "regulationGoals": [
+        {
+          "team": "PFC Ludogorets Razgrad",
+          "minute": 10
+        },
+        {
+          "team": "Levski Sofia",
+          "minute": 21
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.co.uk/match/football/levski-E5OOzgs4/ludogorets-GrLjfV3M/?mid=IqfKPBRi"
     },
     "recCal20261215P77760500": {
-      "status": "En cours",
-      "provider": "Sofascore — direct observé",
-      "statusBasis": "Premier set 3-2, points 30-40, point par point ; début décalé à 17:10 UTC",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée FT",
+      "statusBasis": "Résultat définitif confirmé",
       "sourceUrl": "https://www.sofascore.com/tennis/match/weronika-falkowska-ekaterina-alexandrova/jfCskTLb",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T17:42:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-15T18:47:24.000Z",
+      "score": "2-0",
+      "sets": "6-3, 6-3"
     },
     "recCal20261215L95526": {
       "status": "En cours",
