@@ -32736,36 +32736,57 @@
       "regulationGoalsSourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co1157/premier-soccer-league/ma12350608/stellenbosch-fc_milford-fc/live-commentary/"
     },
     "recCal20261215L95860": {
-      "status": "En cours",
-      "provider": "ENOSIntel — direct observé",
-      "statusBasis": "Seconde mi-temps, 0-1 provisoire, flux vérifié à 19:42 UTC",
-      "sourceUrl": "https://enosintel.com/en/sports/thesportsdb%3A2561176",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T19:45:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée, score non vérifié ; flux disponibles antérieurs à la fin théorique",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
     },
     "recCal20261215L95485": {
-      "status": "En cours",
-      "provider": "HalaScore — direct observé",
-      "statusBasis": "81e minute, 1-1 provisoire",
-      "sourceUrl": "https://halascore.com/en/games/wadi-degla-vs-ceramica-cleopatra-1612305/",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T19:45:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée, score non vérifié ; flux disponibles antérieurs à la fin théorique",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
     },
     "recCal20261215P77140696": {
-      "status": "En cours",
-      "provider": "worldfootball.net — direct observé",
-      "statusBasis": "85e minute, 1-0 provisoire",
-      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co23/spain-copa-del-rey/ma12707011/ce-europa_malaga-cf/live-commentary/",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T19:45:00.000Z"
+      "status": "Terminé",
+      "provider": "Cadena SER — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/15/europa-malaga-y-zamora-real-betis-en-directo-los-dieciseisavos-de-final-de-la-copa-del-rey-en-vivo-cadena-ser/",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261215P77140698": {
-      "status": "En cours",
-      "provider": "Sky Sports — direct observé",
-      "statusBasis": "Deux buts du Betis, 0-2 provisoire ; fin non confirmée",
-      "sourceUrl": "https://www.skysports.com/football/zamora-vs-real-betis/live/6457871654870000232",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T19:45:00.000Z"
+      "status": "Terminé",
+      "provider": "Estadio Deportivo — Finalizado",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.estadiodeportivo.com/futbol/betis/puntos-uno-por-uno-del-betis-frente-al-zamora-hasta-iker-losada-se-estreno-entre-el-frio-y-la-niebla-zamorana-20261215-552452.html",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Betis Seville",
+          "minute": 33
+        },
+        {
+          "team": "Real Betis Seville",
+          "minute": 69
+        },
+        {
+          "team": "Real Betis Seville",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.estadiodeportivo.com/futbol/betis/puntos-uno-por-uno-del-betis-frente-al-zamora-hasta-iker-losada-se-estreno-entre-el-frio-y-la-niebla-zamorana-20261215-552452.html"
     },
     "recCal20261215P77760482": {
       "status": "En cours",
@@ -32782,6 +32803,94 @@
       "statusBasis": "45e minute, 1-0 provisoire ; score final non établi",
       "observedLive": true,
       "checkedAt": "2026-12-15T19:45:00.000Z"
+    },
+    "recCal20261215P76166926": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P75465106": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P74821030": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P76234264": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215L86872": {
+      "status": "En cours",
+      "provider": "The Guardian — direct",
+      "statusBasis": "Deux buts de City dont Lewis à la 33e minute ; score provisoire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P74741752": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215L95482": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P77140694": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P77140692": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P76196794": {
+      "status": "Reporté",
+      "provider": "Barrow AFC — communiqué officiel",
+      "statusBasis": "Terrain impraticable ; nouvelle date non annoncée",
+      "sourceUrl": "https://www.barrowafc.com/post/match-postponed-forest-green-rovers-h",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
+    },
+    "recCal20261215P77760480": {
+      "status": "Résultat à confirmer",
+      "provider": "Règle tennis +4h — début non vérifié",
+      "statusBasis": "Horaire initial dépassé de 4h37 ; Tennis.com et Sofascore sans jeux, Foretennis et Scorewave indiquent des créneaux décalés non confirmés officiellement",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T20:47:14.000Z"
     }
   }
 }
