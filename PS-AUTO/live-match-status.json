@@ -32577,12 +32577,12 @@
       "regulationScore": "1-1"
     },
     "recCal20261215L96268": {
-      "status": "En cours",
-      "provider": "FotMob — direct observé",
-      "sourceUrl": "https://www.fotmob.com/matches/levski-sofia-vs-ludogorets-razgrad/azw0ykv",
-      "statusBasis": "Direct observé à la 67e minute ; score provisoire, non publié comme résultat",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T17:29:06.001Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée, score non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T18:35:00.000Z"
     },
     "recCal20261215P77760500": {
       "status": "En cours",
@@ -32639,6 +32639,38 @@
       "sourceUrl": "https://sporty.com/football/premiership/match/stellenbosch-fc-vs-milford-fc/sr%3Amatch%3A73258926",
       "observedLive": true,
       "checkedAt": "2026-12-15T17:44:00.000Z"
+    },
+    "recCal20261215L95860": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T18:35:00.000Z"
+    },
+    "recCal20261215L95485": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T18:35:00.000Z"
+    },
+    "recCal20261215P77140696": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T18:35:00.000Z"
+    },
+    "recCal20261215P77140698": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T18:35:00.000Z"
     }
   }
 }
