@@ -32414,20 +32414,161 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/benfica/comments/1yktz22/match_thread_benfica_vs_sc_braga_primeira_liga/"
     },
     "recCal20261214P72531722": {
-      "status": "Suspendu",
-      "provider": "Lusa — reprise confirmée par la Liga Portugal",
-      "statusBasis": "Suspension à la 15e minute (brouillard) ; reprise confirmée le 15 décembre à 16h30 heure suisse (15h30 Portugal) selon le communiqué de la Liga rapporté par Lusa ; aucun score final",
-      "sourceUrl": "https://www.diariodetrasosmontes.com/noticia/ii-liga-jogo-entre-chaves-e-fc-porto-b-adiado-para-terca-feira-devido-ao-nevoeiro",
-      "observedLive": false,
-      "checkedAt": "2026-12-14T23:47:28.000Z"
+      "status": "En cours",
+      "provider": "Flashscore — reprise confirmée après suspension",
+      "statusBasis": "Reprise le 15 décembre confirmée : direct observé à la 28e minute ; aucun score final confirmé",
+      "sourceUrl": "https://www.flashscore.se/match/fotboll/chaves-vsToxqA5/fc-porto-vNt65kUG/",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T17:29:06.001Z"
     },
     "recCal20261215P77758878": {
+      "status": "Terminé",
+      "provider": "Sofascore — FT et chronologie confirmés",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.sofascore.com/es-la/football/match/everton-de-vina-del-mar-universidad-catolica/bnbsHac",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-3",
+      "statusCode": "FT",
+      "regulationScore": "1-3",
+      "regulationGoals": [
+        {
+          "team": "CD Everton Vina del Mar",
+          "minute": 33
+        },
+        {
+          "team": "CD Universidad Catolica",
+          "minute": 78
+        },
+        {
+          "team": "CD Everton Vina del Mar",
+          "minute": 81
+        },
+        {
+          "team": "CD Everton Vina del Mar",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/es-la/football/match/everton-de-vina-del-mar-universidad-catolica/bnbsHac"
+    },
+    "recCal20261215L93827": {
+      "status": "Terminé",
+      "score": "0-1",
+      "sourceUrl": "https://aleagues.com.au/news/news-aleague-men-adelaide-united-brisbane-roar-report/",
+      "provider": "A-Leagues — compte rendu officiel",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "statusCode": "FT",
+      "regulationScore": "0-1",
+      "regulationGoals": [
+        {
+          "team": "Brisbane Roar FC",
+          "minute": 12
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://pitchlabstats.com/match/2026-12-15-adelaide-united-brisbane-roar"
+    },
+    "recCal20261215P77760486": {
+      "status": "Terminé",
+      "score": "1-2",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/s-de-stefano-vs-e-gorgodze-2026-12-15",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "statusBasis": "Résultat définitif confirmé",
+      "sets": "6-2, 4-6, 4-6"
+    },
+    "recCal20261215P77760498": {
+      "status": "Terminé",
+      "score": "2-0",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/m-ristic-vs-p-iatcenko-2026-12-15",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "statusBasis": "Résultat définitif confirmé",
+      "sets": "6-2, 7-5"
+    },
+    "recCal20261215P77760496": {
+      "status": "Terminé",
+      "score": "2-1",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/a-tubello-vs-j-teichmann-2026-12-15",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "statusBasis": "Résultat définitif confirmé",
+      "sets": "6-7, 6-4, 6-1"
+    },
+    "recCal20261215P77792568": {
+      "status": "Terminé",
+      "score": "2-1",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/ciric-bagaric-l-moratelli-a-vs-jacquemot-e-ponchet-j-2026-12-15",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "statusBasis": "Résultat définitif confirmé",
+      "sets": "3-6, 6-3, 10-4"
+    },
+    "recCal20261215L95525": {
+      "status": "Terminé",
+      "score": "1-6",
+      "sourceUrl": "https://www.sofascore.com/football/match/al-hazem-al-qadsiah/CvxsLlrb",
+      "provider": "Sofascore — FT et chronologie confirmés",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "statusCode": "FT",
+      "regulationScore": "1-6",
+      "regulationGoals": [
+        {
+          "team": "Al Qadsiah",
+          "minute": 4
+        },
+        {
+          "team": "Al Qadsiah",
+          "minute": 6
+        },
+        {
+          "team": "Al Hazem",
+          "minute": 30
+        },
+        {
+          "team": "Al Qadsiah",
+          "minute": 38
+        },
+        {
+          "team": "Al Qadsiah",
+          "minute": 64
+        },
+        {
+          "team": "Al Qadsiah",
+          "minute": 73
+        },
+        {
+          "team": "Al Qadsiah",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/al-hazem-al-qadsiah/CvxsLlrb"
+    },
+    "recCal20261215L95865": {
+      "status": "Terminé",
+      "score": "1-1",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614760",
+      "provider": "All Football — Full time",
+      "checkedAt": "2026-12-15T17:29:06.001Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "statusCode": "FT",
+      "regulationScore": "1-1"
+    },
+    "recCal20261215L96268": {
       "status": "En cours",
-      "provider": "All Football — début réel confirmé (40e minute)",
-      "checkedAt": "2026-12-14T23:47:28.000Z",
+      "provider": "FotMob — direct observé",
+      "sourceUrl": "https://www.fotmob.com/matches/levski-sofia-vs-ludogorets-razgrad/azw0ykv",
+      "statusBasis": "Direct observé à la 67e minute ; score provisoire, non publié comme résultat",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/es/live/4678943",
-      "statusBasis": "Début réel confirmé par la fiche du match"
+      "checkedAt": "2026-12-15T17:29:06.001Z"
     }
   }
 }
