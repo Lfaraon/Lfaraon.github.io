@@ -32634,11 +32634,11 @@
     },
     "recCal20261215L95540": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-15T17:42:00.000Z"
+      "provider": "SportyTV — direct observé",
+      "statusBasis": "Première mi-temps, 12e minute, 0-0 provisoire",
+      "sourceUrl": "https://sporty.com/football/premiership/match/stellenbosch-fc-vs-milford-fc/sr%3Amatch%3A73258926",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T17:44:00.000Z"
     }
   }
 }
