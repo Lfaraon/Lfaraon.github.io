@@ -32414,12 +32414,22 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/benfica/comments/1yktz22/match_thread_benfica_vs_sc_braga_primeira_liga/"
     },
     "recCal20261214P72531722": {
-      "status": "En cours",
-      "provider": "Flashscore — reprise confirmée après suspension",
-      "statusBasis": "Reprise le 15 décembre confirmée : direct observé à la 28e minute ; aucun score final confirmé",
-      "sourceUrl": "https://www.flashscore.se/match/fotboll/chaves-vsToxqA5/fc-porto-vNt65kUG/",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T17:29:06.001Z"
+      "status": "Terminé",
+      "provider": "Sofascore — FT et chronologie confirmés après reprise",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/fc-porto-chaves/AkbsuOE",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T17:34:19.362Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Porto B",
+          "minute": 94
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/fc-porto-chaves/AkbsuOE"
     },
     "recCal20261215P77758878": {
       "status": "Terminé",
