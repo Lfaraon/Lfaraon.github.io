@@ -32579,6 +32579,62 @@
       "statusBasis": "Direct observé à la 67e minute ; score provisoire, non publié comme résultat",
       "observedLive": true,
       "checkedAt": "2026-12-15T17:29:06.001Z"
+    },
+    "recCal20261215P77760500": {
+      "status": "En cours",
+      "provider": "Sofascore — direct observé",
+      "statusBasis": "Premier set 3-2, points 30-40, point par point ; début décalé à 17:10 UTC",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/weronika-falkowska-ekaterina-alexandrova/jfCskTLb",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T17:42:00.000Z"
+    },
+    "recCal20261215L95526": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T17:42:00.000Z"
+    },
+    "recCal20261215L95513": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T17:42:00.000Z"
+    },
+    "recCal20261215L95539": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T17:42:00.000Z"
+    },
+    "recCal20261215L95516": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T17:42:00.000Z"
+    },
+    "recCal20261215L95538": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T17:42:00.000Z"
+    },
+    "recCal20261215L95540": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T17:42:00.000Z"
     }
   }
 }
