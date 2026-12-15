@@ -32957,44 +32957,88 @@
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/notts-county-peterborough-united/ebsgb"
     },
     "recCal20261215L86872": {
-      "status": "En cours",
-      "provider": "The Guardian — direct actualisé",
-      "statusBasis": "Deuxième mi-temps, 5-0 provisoire, dernière actualisation 21:47 UTC",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live",
+      "status": "Terminé",
+      "provider": "Flux sportif actualisé (Sportradar) — fin confirmée ; chronologie The Guardian",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ylsgmt/post_match_thread_manchester_city_50_bradford/",
       "observedLive": true,
-      "checkedAt": "2026-12-15T21:47:10.000Z"
+      "checkedAt": "2026-12-15T21:58:59.590Z",
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester City",
+          "minute": 3
+        },
+        {
+          "team": "Manchester City",
+          "minute": 33
+        },
+        {
+          "team": "Manchester City",
+          "minute": 47
+        },
+        {
+          "team": "Manchester City",
+          "minute": 51
+        },
+        {
+          "team": "Manchester City",
+          "minute": 53
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live"
     },
     "recCal20261215P74741752": {
       "status": "En cours",
-      "provider": "Sky Sport Italia — direct actualisé",
-      "statusBasis": "Deuxième mi-temps, 1-1 provisoire",
+      "provider": "Flux sportif actualisé (Sportradar) — direct confirmé",
+      "statusBasis": "1-1 après le temps réglementaire ; séance de tirs au but en cours (score provisoire 1-0 aux tirs au but)",
       "sourceUrl": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/bologna-palermo/risultato-gol",
       "observedLive": true,
-      "checkedAt": "2026-12-15T21:47:10.000Z"
+      "checkedAt": "2026-12-15T21:58:59.590Z"
     },
     "recCal20261215L95482": {
-      "status": "En cours",
-      "provider": "El País — direct actualisé",
-      "statusBasis": "87e minute, 0-3 provisoire ; but annulé et expulsion signalés ; score final non confirmé",
-      "sourceUrl": "https://elpais.com/deportes/2026-12-15/zaragoza-barcelona-en-directo-el-partido-de-tercera-ronda-de-la-copa-del-rey-en-vivo.html",
+      "status": "Terminé",
+      "provider": "Cadena SER — compte rendu final ; chronologie flux sportif et El País",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://cadenaser.com/nacional/2026/12/15/real-zaragoza-0-3-fc-barcelona-resumen-resultado-y-goles-del-partido-de-dieciseisavos-de-final-de-la-copa-del-rey-cadena-ser/",
       "observedLive": true,
-      "checkedAt": "2026-12-15T21:47:10.000Z"
+      "checkedAt": "2026-12-15T21:58:59.590Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Barcelone",
+          "minute": 7
+        },
+        {
+          "team": "FC Barcelone",
+          "minute": 12
+        },
+        {
+          "team": "FC Barcelone",
+          "minute": 43
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://elpais.com/deportes/2026-12-15/zaragoza-barcelona-en-directo-el-partido-de-tercera-ronda-de-la-copa-del-rey-en-vivo.html"
     },
     "recCal20261215P77140694": {
       "status": "En cours",
-      "provider": "Sky Sports — direct actualisé",
-      "statusBasis": "90+1e minute, 1-1 provisoire ; prolongations possibles",
+      "provider": "Flux sportif actualisé (Sportradar) — direct confirmé",
+      "statusBasis": "1-1 à l'issue du temps réglementaire ; première prolongation en cours",
       "sourceUrl": "https://www.skysports.com/football/antequera-vs-villarreal/live/7891295139850172232",
       "observedLive": true,
-      "checkedAt": "2026-12-15T21:47:10.000Z"
+      "checkedAt": "2026-12-15T21:58:59.590Z"
     },
     "recCal20261215P77140692": {
       "status": "En cours",
-      "provider": "Scorwave — direct actualisé",
-      "statusBasis": "80e minute, 0-1 provisoire",
+      "provider": "Flux sportif actualisé (Sportradar) — direct confirmé",
+      "statusBasis": "1-1 à l'issue du temps réglementaire ; prolongations à venir",
       "sourceUrl": "https://scorwave.com/football/match/cartagena-vs-sevilla-2026-12-15/",
       "observedLive": true,
-      "checkedAt": "2026-12-15T21:47:10.000Z"
+      "checkedAt": "2026-12-15T21:58:59.590Z"
     },
     "recCal20261215P76196794": {
       "status": "Reporté",
