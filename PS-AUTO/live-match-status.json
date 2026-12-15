@@ -32991,12 +32991,27 @@
       "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live"
     },
     "recCal20261215P74741752": {
-      "status": "En cours",
-      "provider": "Flux sportif actualisé (Sportradar) — direct confirmé",
-      "statusBasis": "1-1 après le temps réglementaire ; séance de tirs au but en cours (score provisoire 1-0 aux tirs au but)",
+      "status": "Terminé",
+      "provider": "Sky Sport Italia — fiche actualisée, fin confirmée",
+      "statusBasis": "1-1 à 90 minutes ; Bologna qualifié 2-1 aux tirs au but",
       "sourceUrl": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/bologna-palermo/risultato-gol",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T21:58:59.590Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-15T22:44:30.000Z",
+      "penalties": "2-1",
+      "regulationGoals": [
+        {
+          "team": "Bologna FC",
+          "minute": 35
+        },
+        {
+          "team": "Palermo FC",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/bologna-palermo/risultato-gol",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN"
     },
     "recCal20261215L95482": {
       "status": "Terminé",
@@ -33025,20 +33040,50 @@
       "regulationGoalsSourceUrl": "https://elpais.com/deportes/2026-12-15/zaragoza-barcelona-en-directo-el-partido-de-tercera-ronda-de-la-copa-del-rey-en-vivo.html"
     },
     "recCal20261215P77140694": {
-      "status": "En cours",
-      "provider": "Flux sportif actualisé (Sportradar) — direct confirmé",
-      "statusBasis": "1-1 à l'issue du temps réglementaire ; première prolongation en cours",
-      "sourceUrl": "https://www.skysports.com/football/antequera-vs-villarreal/live/7891295139850172232",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T21:58:59.590Z"
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée, fin confirmée",
+      "statusBasis": "1-1 à 90 minutes et après prolongations ; Antequera qualifié 4-2 aux tirs au but",
+      "sourceUrl": "https://www.sofascore.com/es/football/match/antequera-villarreal/ugbsyLj",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T22:44:30.000Z",
+      "penalties": "4-2",
+      "regulationGoals": [
+        {
+          "team": "Villarreal CF",
+          "minute": 20
+        },
+        {
+          "team": "Antequera CF",
+          "minute": 61
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/es/football/match/antequera-villarreal/ugbsyLj",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN"
     },
     "recCal20261215P77140692": {
-      "status": "En cours",
-      "provider": "Flux sportif actualisé (Sportradar) — direct confirmé",
-      "statusBasis": "1-1 à l'issue du temps réglementaire ; prolongations à venir",
-      "sourceUrl": "https://scorwave.com/football/match/cartagena-vs-sevilla-2026-12-15/",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T21:58:59.590Z"
+      "status": "Terminé",
+      "provider": "FC Cartagena officiel — fiche actualisée, fin confirmée ; LaLiga pour les minutes",
+      "statusBasis": "1-1 à 90 minutes et après prolongations ; Sevilla qualifié 2-0 aux tirs au but",
+      "sourceUrl": "https://www.fccartagena.es/partidos/temporada-2026-2027-copa-del-rey-5-fc-cartagena-vs-sevilla-fc-5257",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T22:44:30.000Z",
+      "penalties": "0-2",
+      "regulationGoals": [
+        {
+          "team": "Sevilla FC",
+          "minute": 42
+        },
+        {
+          "team": "FC Cartagena",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.laliga.com/partido/temporada-2026-2027-copa-del-rey-fc-cartagena-sevilla-fc-5",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN"
     },
     "recCal20261215P76196794": {
       "status": "Reporté",
