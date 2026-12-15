@@ -32737,19 +32737,47 @@
     },
     "recCal20261215L95860": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée, score non vérifié ; flux disponibles antérieurs à la fin théorique",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Bath Mubasher — Finished ; Sportradar FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://bath-mubasher.com/en/matches/details/1761282",
       "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ittihad",
+          "minute": 10
+        },
+        {
+          "team": "Al Ittihad",
+          "minute": "90+5"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://bath-mubasher.com/en/matches/details/1761282"
     },
     "recCal20261215L95485": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée, score non vérifié ; flux disponibles antérieurs à la fin théorique",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "FutHead — fiche match FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.futheadpredictions.com/football-matches-today/live-score-wadi-degla-vs-ceramica-cleopatra-result-jujbsZP/",
       "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wadi Degla",
+          "minute": 56
+        },
+        {
+          "team": "Ceramica Cleopatra",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.futheadpredictions.com/football-matches-today/live-score-wadi-degla-vs-ceramica-cleopatra-result-jujbsZP/"
     },
     "recCal20261215P77140696": {
       "status": "Terminé",
@@ -32789,92 +32817,184 @@
       "regulationGoalsSourceUrl": "https://www.estadiodeportivo.com/futbol/betis/puntos-uno-por-uno-del-betis-frente-al-zamora-hasta-iker-losada-se-estreno-entre-el-frio-y-la-niebla-zamorana-20261215-552452.html"
     },
     "recCal20261215P77760482": {
-      "status": "En cours",
-      "provider": "Tennis.com — direct observé",
-      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/a-friedsam-vs-t-korpatsch-2026-12-15",
-      "statusBasis": "Statistiques du match actuel : 10 jeux de service disputés, 29 et 32 points de service ; début réel confirmé, score final non établi",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T19:45:00.000Z"
+      "status": "Terminé",
+      "provider": "Tennislive — fiche actualisée Finished",
+      "sourceUrl": "https://www.tennislive.co.uk/wta/match/anna-lena-friedsam-VS-tamara-korpatsch/open-bls-de-limoges-limoges-2026/",
+      "statusBasis": "Résultat définitif confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "2-0",
+      "sets": "6-3, 6-1"
     },
     "recCal20261215L95870": {
-      "status": "En cours",
-      "provider": "LiveSoccerTV — direct observé",
-      "sourceUrl": "https://www.livesoccertv.com/teams/algeria/usm-alger/",
-      "statusBasis": "45e minute, 1-0 provisoire ; score final non établi",
-      "observedLive": true,
-      "checkedAt": "2026-12-15T19:45:00.000Z"
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée FT",
+      "sourceUrl": "https://www.sofascore.com/fr/football/match/usm-alger-aso-chlef/bUqsgUq",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "USM Alger",
+          "minute": 20
+        },
+        {
+          "team": "Aso Chlef",
+          "minute": 59
+        },
+        {
+          "team": "Aso Chlef",
+          "minute": 78
+        },
+        {
+          "team": "USM Alger",
+          "minute": "90+10"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/fr/football/match/usm-alger-aso-chlef/bUqsgUq"
     },
     "recCal20261215P76166926": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/barnsley-milton-keynes-dons/esy",
       "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Barnsley FC",
+          "minute": 43
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": "45+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/barnsley-milton-keynes-dons/esy"
     },
     "recCal20261215P75465106": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Escore — fiche actualisée ended",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://escore.com/en/en/game/colchester-united-port-vale/565530/summary",
       "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Colchester United",
+          "minute": 12
+        },
+        {
+          "team": "Colchester United",
+          "minute": 14
+        },
+        {
+          "team": "Port Vale",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://escore.com/en/en/game/colchester-united-port-vale/565530/summary"
     },
     "recCal20261215P74821030": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/oxford-united-doncaster-rovers/JbsVb",
       "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Doncaster Rovers",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/oxford-united-doncaster-rovers/JbsVb"
     },
     "recCal20261215P76234264": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/notts-county-peterborough-united/ebsgb",
       "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Notts County",
+          "minute": 26
+        },
+        {
+          "team": "Notts County",
+          "minute": 37
+        },
+        {
+          "team": "Peterborough United",
+          "minute": 61
+        },
+        {
+          "team": "Notts County",
+          "minute": 67
+        },
+        {
+          "team": "Notts County",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/notts-county-peterborough-united/ebsgb"
     },
     "recCal20261215L86872": {
       "status": "En cours",
-      "provider": "The Guardian — direct",
-      "statusBasis": "Deux buts de City dont Lewis à la 33e minute ; score provisoire",
+      "provider": "The Guardian — direct actualisé",
+      "statusBasis": "Deuxième mi-temps, 5-0 provisoire, dernière actualisation 21:47 UTC",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live",
       "observedLive": true,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z"
     },
     "recCal20261215P74741752": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "provider": "Sky Sport Italia — direct actualisé",
+      "statusBasis": "Deuxième mi-temps, 1-1 provisoire",
+      "sourceUrl": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/bologna-palermo/risultato-gol",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T21:47:10.000Z"
     },
     "recCal20261215L95482": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "provider": "El País — direct actualisé",
+      "statusBasis": "87e minute, 0-3 provisoire ; but annulé et expulsion signalés ; score final non confirmé",
+      "sourceUrl": "https://elpais.com/deportes/2026-12-15/zaragoza-barcelona-en-directo-el-partido-de-tercera-ronda-de-la-copa-del-rey-en-vivo.html",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T21:47:10.000Z"
     },
     "recCal20261215P77140694": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "provider": "Sky Sports — direct actualisé",
+      "statusBasis": "90+1e minute, 1-1 provisoire ; prolongations possibles",
+      "sourceUrl": "https://www.skysports.com/football/antequera-vs-villarreal/live/7891295139850172232",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T21:47:10.000Z"
     },
     "recCal20261215P77140692": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "provider": "Scorwave — direct actualisé",
+      "statusBasis": "80e minute, 0-1 provisoire",
+      "sourceUrl": "https://scorwave.com/football/match/cartagena-vs-sevilla-2026-12-15/",
+      "observedLive": true,
+      "checkedAt": "2026-12-15T21:47:10.000Z"
     },
     "recCal20261215P76196794": {
       "status": "Reporté",
@@ -32885,12 +33005,14 @@
       "checkedAt": "2026-12-15T20:47:14.000Z"
     },
     "recCal20261215P77760480": {
-      "status": "Résultat à confirmer",
-      "provider": "Règle tennis +4h — début non vérifié",
-      "statusBasis": "Horaire initial dépassé de 4h37 ; Tennis.com et Sofascore sans jeux, Foretennis et Scorewave indiquent des créneaux décalés non confirmés officiellement",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée FT",
+      "statusBasis": "Résultat définitif confirmé",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/gina-feistel-greet-minnen/dqUsGeid",
       "observedLive": false,
-      "checkedAt": "2026-12-15T20:47:14.000Z"
+      "checkedAt": "2026-12-15T21:47:10.000Z",
+      "score": "2-0",
+      "sets": "6-1, 6-4"
     }
   }
 }
