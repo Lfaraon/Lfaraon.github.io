@@ -33102,6 +33102,28 @@
       "checkedAt": "2026-12-15T21:47:10.000Z",
       "score": "2-0",
       "sets": "6-1, 6-4"
+    },
+    "recCal20261216P77652208": {
+      "status": "À venir",
+      "provider": "Tennisendirect — fiche programmée et ordre de jeu concordant",
+      "statusBasis": "Reprogrammé au 17 décembre, 10h00 CET selon Tennisendirect et Tennis-France ; horaire indicatif, à revérifier.",
+      "sourceUrl": "https://www.tennisendirect.net/wta/match/joanna-garland-VS-ekaterine-gorgodze/open-bls-de-limoges-limoges-2026/",
+      "checkedAt": "2026-12-16T02:40:09.000Z",
+      "observedLive": false,
+      "scheduledKickoff": "2026-12-16T10:00:00.000Z",
+      "rescheduledKickoff": "2026-12-17T09:00:00.000Z",
+      "kickoff": "2026-12-17T09:00:00.000Z"
+    },
+    "recCal20261216P77652212": {
+      "status": "À venir",
+      "provider": "Tennisendirect — fiche programmée et ordre de jeu concordant",
+      "statusBasis": "Nouveau créneau annoncé à 17h30 CET selon Tennisendirect et ordre de jeu TennisTemple ; horaire indicatif.",
+      "sourceUrl": "https://www.tennisendirect.net/wta/match/lisa-pigato-VS-liv-boulard/open-bls-de-limoges-limoges-2026/",
+      "checkedAt": "2026-12-16T02:40:09.000Z",
+      "observedLive": false,
+      "scheduledKickoff": "2026-12-16T15:30:00.000Z",
+      "rescheduledKickoff": "2026-12-16T16:30:00.000Z",
+      "kickoff": "2026-12-16T16:30:00.000Z"
     }
   }
 }
