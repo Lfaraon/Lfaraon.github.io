@@ -33116,10 +33116,10 @@
     },
     "recCal20261216P77652212": {
       "status": "En cours",
-      "provider": "Tennis.com — fiche actualisée, statistiques de service",
-      "statusBasis": "Début réel confirmé : cinq jeux de service, points et doubles fautes observés",
-      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/l-pigato-vs-l-boulard-2026-12-16",
-      "checkedAt": "2026-12-16T18:42:40.000Z",
+      "provider": "TennisLive — fiche point par point",
+      "statusBasis": "Premier set, jeux et points récents, service Boulard ; flux présentant des décalages",
+      "sourceUrl": "https://www.tennislive.in/wta/match/lisa-pigato-VS-liv-boulard/open-bls-de-limoges-limoges-2026/",
+      "checkedAt": "2026-12-16T19:43:42.000Z",
       "observedLive": true,
       "scheduledKickoff": "2026-12-16T15:30:00.000Z",
       "rescheduledKickoff": "2026-12-16T16:30:00.000Z",
@@ -33394,12 +33394,15 @@
       "sets": "6-2, 6-3"
     },
     "recCal20261216L95226": {
-      "status": "En cours",
-      "provider": "Newsit — direct actualisé",
-      "statusBasis": "78e minute et 0-3 provisoire observés",
-      "sourceUrl": "https://www.newsit.gr/athlitika/atromitos-aek-live-to-eks-anavolis-paixnidi-tis-super-league/4849304/",
+      "status": "Terminé",
+      "provider": "SDNA — compte rendu final et buteurs",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sdna.gr/podosfairo/1497380_atromitos-aek-0-3",
       "observedLive": true,
-      "checkedAt": "2026-12-16T18:42:40.000Z"
+      "checkedAt": "2026-12-16T19:43:42.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261216L95712": {
       "status": "En cours",
@@ -33427,35 +33430,75 @@
     },
     "recCal20261216P77140708": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; aucun direct confirmé",
-      "observedLive": false,
-      "checkedAt": "2026-12-16T18:42:40.000Z"
+      "sourceUrl": "https://as.com/futbol/copa_del_rey/castellon-albacete-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/?omnil=mod_resul",
+      "provider": "AS — compte rendu minute par minute",
+      "statusBasis": "Début réel confirmé par but à la 5e minute ; pas de fin confirmée",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
     },
     "recCal20261216P77140702": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; aucun direct confirmé",
-      "observedLive": false,
-      "checkedAt": "2026-12-16T18:42:40.000Z"
+      "sourceUrl": "https://as.com/futbol/copa_del_rey/girona-alaves-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/?omnil=mod_resul",
+      "provider": "AS — compte rendu minute par minute",
+      "statusBasis": "Début réel confirmé par événements du match ; pas de fin confirmée",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
     },
     "recCal20261216P77140680": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; aucun direct confirmé",
-      "observedLive": false,
-      "checkedAt": "2026-12-16T18:42:40.000Z"
+      "sourceUrl": "https://as.com/futbol/copa_del_rey/reus-fc-reddis-real-sociedad-en-directo-dieciseisavos-de-la-copa-del-rey-hoy-en-vivo-f202612-d/?outputType=amp",
+      "provider": "AS — compte rendu minute par minute",
+      "statusBasis": "Début réel confirmé par événements du match ; pas de fin confirmée",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
     },
     "recCal20261216L95977": {
       "status": "En cours",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "sourceUrl": "https://checklive.com/event-al-masry-ghazl-el-mahalla",
+      "provider": "CheckLive — fiche de match",
+      "statusBasis": "40e minute, but et statistiques observés ; pas de fin confirmée",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
+    },
+    "recCal20261216L86870": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "statusBasis": "Kickoff publié passé de moins de 120 minutes ; aucun direct confirmé",
       "observedLive": false,
-      "checkedAt": "2026-12-16T18:42:40.000Z"
+      "checkedAt": "2026-12-16T19:43:42.000Z"
+    },
+    "recCal20261216L96838": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; aucun direct confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
+    },
+    "recCal20261216L95731": {
+      "status": "En cours",
+      "provider": "Fil de match r/soccer — minute de jeu",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ymi8se/match_thread_hsv_hoek_vs_az_alkmaar_dutch_knvb/",
+      "statusBasis": "41e minute indiquée ; résultat provisoire non enregistré",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
+    },
+    "recCal20261216L95896": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; aucun direct confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
+    },
+    "recCal20261216L95685": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; aucun direct confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T19:43:42.000Z"
     }
   }
 }
