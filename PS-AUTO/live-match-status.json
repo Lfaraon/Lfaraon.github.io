@@ -33953,15 +33953,16 @@
       "statusCode": "FT"
     },
     "recCal20261216L97115": {
-      "status": "À venir",
-      "provider": "El Diario — horaire officiel FBF rapporté",
-      "sourceUrl": "https://www.eldiario.net/portal/2026/12/16/mineros-y-abb-juegan-el-primer-duelo-del-indirecto/",
-      "statusBasis": "Nouveau coup d’envoi 19h00 en Bolivie (23h00 UTC), confirmé par plusieurs médias locaux",
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi reprogrammé à 19h00 en Bolivie (23h00 UTC), passé depuis 41 minutes ; début réel non confirmé.",
       "scheduledKickoff": "2026-12-16T21:00:00.000Z",
       "rescheduledKickoff": "2026-12-16T23:00:00.000Z",
       "kickoff": "2026-12-16T23:00:00.000Z",
       "observedLive": false,
-      "checkedAt": "2026-12-16T21:44:18.000Z"
+      "checkedAt": "2026-12-16T23:41:51.000Z",
+      "rescheduleSourceUrl": "https://www.eldiario.net/portal/2026/12/16/mineros-y-abb-juegan-el-primer-duelo-del-indirecto/"
     }
   }
 }
