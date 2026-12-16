@@ -33184,10 +33184,10 @@
     "recCal20261215P77760494": {
       "status": "En cours",
       "provider": "Tennis.com — statistiques live",
-      "statusBasis": "Jeux de service disputés : 3 puis 5 lors de la relecture dynamique",
+      "statusBasis": "Progression confirmée : 14 puis 17 jeux de service disputés",
       "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/s-sorribes-tormo-vs-e-jacquemot-2026-12-16",
       "observedLive": true,
-      "checkedAt": "2026-12-16T13:42:20.000Z"
+      "checkedAt": "2026-12-16T14:46:46.000Z"
     },
     "recCal20261216L95710": {
       "status": "En cours",
@@ -33196,6 +33196,30 @@
       "sourceUrl": "https://www.sofascore.com/football/match/richards-bay-fc-orlando-pirates/tddsElfc",
       "observedLive": true,
       "checkedAt": "2026-12-16T13:42:20.000Z"
+    },
+    "recCal20261216P77062420": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu dépassé, sans direct confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T14:46:46.000Z"
+    },
+    "recCal20261216L95733": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "Chronomètre affichant la 6e minute",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599676",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T14:46:46.000Z"
+    },
+    "recCal20261216L95868": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu dépassé, sans direct confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T14:46:46.000Z"
     }
   }
 }
