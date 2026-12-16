@@ -33182,12 +33182,14 @@
       "sets": "6-1, 6-3"
     },
     "recCal20261215P77760494": {
-      "status": "En cours",
-      "provider": "Tennis.com — statistiques live",
-      "statusBasis": "Progression confirmée : 14 puis 17 jeux de service disputés",
-      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/s-sorribes-tormo-vs-e-jacquemot-2026-12-16",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T14:46:46.000Z"
+      "status": "Terminé",
+      "provider": "NinetyMins (ESPN) — résultat final affiché dans le tableau WTA",
+      "statusBasis": "Ligne datée du 16 décembre : Final et trois sets complets ; les autres versions des pages sont en retard",
+      "sourceUrl": "https://ninetymins.com/league/wta",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T16:43:59.000Z",
+      "score": "2-1",
+      "sets": "3-6, 6-1, 6-4"
     },
     "recCal20261216L95710": {
       "status": "Terminé",
