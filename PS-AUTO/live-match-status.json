@@ -33124,6 +33124,14 @@
       "scheduledKickoff": "2026-12-16T15:30:00.000Z",
       "rescheduledKickoff": "2026-12-16T16:30:00.000Z",
       "kickoff": "2026-12-16T16:30:00.000Z"
+    },
+    "recCal20261215P77794866": {
+      "status": "En cours",
+      "provider": "Tennis.com — statistiques de service et retour observées (4 jeux disputés)",
+      "statusBasis": "Début réel confirmé par statistiques de jeu",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T09:41:35.000Z",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/t-smith-vs-v-valdmannova-2026-12-16"
     }
   }
 }
