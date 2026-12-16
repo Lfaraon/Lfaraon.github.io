@@ -33191,43 +33191,73 @@
     },
     "recCal20261216L95710": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Flashscore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.flashscore.in/match/football/orlando-pirates-p4SF9EMI/richards-bay-noDZhkBM/",
       "observedLive": false,
-      "checkedAt": "2026-12-16T15:44:03.000Z"
+      "checkedAt": "2026-12-16T16:43:59.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT"
     },
     "recCal20261216P77062420": {
       "status": "En cours",
-      "provider": "ScoreMondo — direct confirmé",
-      "statusBasis": "Chronomètre et événements affichés, 34e minute",
-      "sourceUrl": "https://scoremondo.com/fr/match/vianense-cd-mafra-31763794",
+      "provider": "SportsAnd — direct ; All Football — prolongation signalée",
+      "statusBasis": "Fiche précise à 90+2 ; All Football signale ensuite la 120e minute, fin non établie",
+      "sourceUrl": "https://en.sportsand.me/football/portugal-taca-de-portugal/vianense-mafra-194437",
       "observedLive": true,
-      "checkedAt": "2026-12-16T15:44:03.000Z"
+      "checkedAt": "2026-12-16T16:43:59.000Z"
     },
     "recCal20261216L95733": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "Chronomètre affichant la 6e minute",
+      "status": "Terminé",
+      "provider": "All Football — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://m.dongqiudi.com/en/live/4599676",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T14:46:46.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-16T16:43:59.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261216L95868": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu dépassé, sans direct confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-16T14:46:46.000Z"
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "Fiche du match avec chronomètre et score provisoire ; flux décalés",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599682",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T16:43:59.000Z"
     },
     "recCal20261216L95681": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu dépassé, sans direct confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-16T15:44:03.000Z"
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "Fiche du match avec chronomètre et score provisoire",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4614763",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T16:43:59.000Z"
+    },
+    "recCal20261216L96571": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4669725",
+      "statusBasis": "Direct confirmé par le chronomètre sur le flux All Football",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T16:43:59.000Z"
+    },
+    "recCal20261216L95721": {
+      "status": "En cours",
+      "provider": "LiveScore — direct confirmé",
+      "sourceUrl": "https://www.livescores.com/football/live/?tz=2",
+      "statusBasis": "Chronomètre et score provisoire sur le tableau LiveScore",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T16:43:59.000Z"
+    },
+    "recCal20261216L95734": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4599677",
+      "statusBasis": "Direct confirmé par le chronomètre sur le flux All Football",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T16:43:59.000Z"
     }
   }
 }
