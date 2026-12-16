@@ -33172,12 +33172,30 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/121601/"
     },
     "recCal20261215P77760492": {
-      "status": "En cours",
-      "provider": "Sofascore — direct et points ; Tennis.com — statistiques de jeux",
-      "statusBasis": "Points 15-0 sur la fiche live ; cinq jeux de service disputés selon Tennis.com",
-      "sourceUrl": "https://www.sofascore.com/tennis/match/julia-avdeeva-shuai-zhang/hRhsyKIc",
+      "status": "Terminé",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "statusBasis": "Résultat définitif confirmé, 6-1, 6-3",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/s-zhang-vs-j-avdeeva-2026-12-16",
       "observedLive": true,
-      "checkedAt": "2026-12-16T12:40:36.000Z"
+      "checkedAt": "2026-12-16T13:42:20.000Z",
+      "score": "2-0",
+      "sets": "6-1, 6-3"
+    },
+    "recCal20261215P77760494": {
+      "status": "En cours",
+      "provider": "Tennis.com — statistiques live",
+      "statusBasis": "Jeux de service disputés : 3 puis 5 lors de la relecture dynamique",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/s-sorribes-tormo-vs-e-jacquemot-2026-12-16",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T13:42:20.000Z"
+    },
+    "recCal20261216L95710": {
+      "status": "En cours",
+      "provider": "Sofascore — direct confirmé",
+      "statusBasis": "Chronomètre et première mi-temps affichés sur la fiche précise",
+      "sourceUrl": "https://www.sofascore.com/football/match/richards-bay-fc-orlando-pirates/tddsElfc",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T13:42:20.000Z"
     }
   }
 }
