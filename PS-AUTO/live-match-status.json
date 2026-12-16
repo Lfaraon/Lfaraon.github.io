@@ -33534,14 +33534,33 @@
     },
     "recCal20261216L95977": {
       "status": "Terminé",
-      "sourceUrl": "https://africa.dailynewsegypt.com/egyptian-premier-league-round-11/",
-      "provider": "DNE Africa — compte rendu final",
+      "sourceUrl": "https://www.filgoal.com/articles/544282/",
+      "provider": "FilGoal — compte rendu final et chronologie complète des buts",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-16T21:44:18.000Z",
       "score": "2-2",
       "regulationScore": "2-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ghazl El Mahallah",
+          "minute": 23
+        },
+        {
+          "team": "Ghazl El Mahallah",
+          "minute": "45+4"
+        },
+        {
+          "team": "Al-Masry",
+          "minute": 58
+        },
+        {
+          "team": "Al-Masry",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.filgoal.com/articles/544282/"
     },
     "recCal20261216L86870": {
       "status": "Terminé",
