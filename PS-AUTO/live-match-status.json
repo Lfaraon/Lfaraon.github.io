@@ -33402,7 +33402,22 @@
       "checkedAt": "2026-12-16T19:43:42.000Z",
       "score": "0-3",
       "regulationScore": "0-3",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AEK Athènes",
+          "minute": 57
+        },
+        {
+          "team": "AEK Athènes",
+          "minute": 62
+        },
+        {
+          "team": "AEK Athènes",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sdna.gr/podosfairo/1497380_atromitos-aek-0-3"
     },
     "recCal20261216L95712": {
       "status": "En cours",
