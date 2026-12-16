@@ -33653,11 +33653,21 @@
     },
     "recCal20261216L95685": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 minutes ; dernière fiche ScoreMondo à 57 minutes, aucun score final vérifié",
+      "provider": "EFE — compte rendu final",
+      "sourceUrl": "https://www.infobae.com/espana/agencias/2026/12/16/1-0-el-tenerife-vuelve-a-ganar-un-mes-despues-y-el-alaves-no-se-aleja-del-descenso/?outputType=amp-type",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T21:44:18.000Z"
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tenerife F",
+          "minute": 50
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.infobae.com/espana/agencias/2026/12/16/1-0-el-tenerife-vuelve-a-ganar-un-mes-despues-y-el-alaves-no-se-aleja-del-descenso/?outputType=amp-type"
     },
     "recCal20261216L86871": {
       "status": "Terminé",
@@ -33698,85 +33708,157 @@
       "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live"
     },
     "recCal20261216P77140678": {
-      "status": "En cours",
-      "provider": "All Football — fiche live",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4675820",
-      "statusBasis": "81e minute et score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T21:44:18.000Z"
+      "status": "Terminé",
+      "provider": "LaLiga — fiche finale officielle",
+      "sourceUrl": "https://www.laliga.com/es-NL/partido/temporada-2026-2027-copa-del-rey-arosa-atletico-de-madrid-5",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "0-5",
+      "regulationScore": "0-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Atletico Madrid",
+          "minute": 11
+        },
+        {
+          "team": "Atletico Madrid",
+          "minute": 56
+        },
+        {
+          "team": "Atletico Madrid",
+          "minute": 60
+        },
+        {
+          "team": "Atletico Madrid",
+          "minute": 74
+        },
+        {
+          "team": "Atletico Madrid",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.laliga.com/es-NL/partido/temporada-2026-2027-copa-del-rey-arosa-atletico-de-madrid-5"
     },
     "recCal20261216P77140688": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; statut présumé",
+      "status": "Terminé",
+      "provider": "Tu Futbolero — fiche finale",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/mirandes-deportivo-la-coruna-copa-del-rey-2026-27-round-3",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T20:44:54.000Z"
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CD Mirandes",
+          "minute": 67
+        },
+        {
+          "team": "RC Deportivo de A Coruna",
+          "minute": 73
+        },
+        {
+          "team": "RC Deportivo de A Coruna",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/mirandes-deportivo-la-coruna-copa-del-rey-2026-27-round-3"
     },
     "recCal20261216P77140690": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; statut présumé",
+      "status": "Terminé",
+      "provider": "Madplay — fiche finale",
+      "sourceUrl": "https://api.madplay.app/scores/_ys/es/match/6844010/CF-Rayo-Majadahonda-vs-CA-Osasuna",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T20:44:54.000Z"
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CF Rayo Majadahonda",
+          "minute": 52
+        },
+        {
+          "team": "CF Rayo Majadahonda",
+          "minute": 58
+        },
+        {
+          "team": "CA Osasuna",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://api.madplay.app/scores/_ys/es/match/6844010/CF-Rayo-Majadahonda-vs-CA-Osasuna"
     },
     "recCal20261216P74748306": {
-      "status": "En cours",
-      "provider": "Global Scoreboard — fil de match",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ymiprp/match_thread_napoli_vs_fiorentina_coppa_italia/",
-      "statusBasis": "79e minute et score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T21:44:18.000Z"
+      "status": "Terminé",
+      "provider": "ANSA — compte rendu final",
+      "sourceUrl": "https://www.ansa.it/toscana/notizie/2026/12/16/coppa-italia-la-fiorentina-batte-il-napoli-ai-rigori-e-va-ai-quarti_8685c099-46b9-4457-b354-9e13d1a41a32.html",
+      "statusBasis": "1-1 à 90 minutes ; Fiorentina qualifiée 5-4 aux tirs au but, sans prolongations",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN",
+      "penalties": "4-5"
     },
     "recCal20261216P77140686": {
-      "status": "En cours",
-      "provider": "All Football — fiche live",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/valencia-vs-sant-andreu/50001754-50003723",
-      "statusBasis": "68e minute et score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T21:44:18.000Z"
+      "status": "Terminé",
+      "provider": "Diario AS — compte rendu final",
+      "sourceUrl": "https://as.com/futbol/copa_del_rey/el-santo-fue-hugo-duro-f202612-n/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20261216L96426": {
       "status": "Terminé",
-      "provider": "The Guardian — compte rendu des résultats",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+      "provider": "UEFA — correction selon résultats officiels définitifs",
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-2184a4a3a3d8-3d2bf80e5c0e-1000--women-s-champions-league-2026-27-league-phase-fixtures-and-/",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T21:44:18.000Z",
-      "score": "0-5",
-      "regulationScore": "0-5",
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "1-6",
+      "regulationScore": "1-6",
       "statusCode": "FT"
     },
     "recCal20261216L96425": {
       "status": "Terminé",
-      "provider": "The Guardian — compte rendu des résultats",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+      "provider": "UEFA — correction selon résultats officiels définitifs",
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-2184a4a3a3d8-3d2bf80e5c0e-1000--women-s-champions-league-2026-27-league-phase-fixtures-and-/",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T21:44:18.000Z",
-      "score": "4-1",
-      "regulationScore": "4-1",
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
       "statusCode": "FT"
     },
     "recCal20261216L96423": {
       "status": "Terminé",
-      "provider": "The Guardian — compte rendu des résultats",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+      "provider": "UEFA — correction selon résultats officiels définitifs",
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-2184a4a3a3d8-3d2bf80e5c0e-1000--women-s-champions-league-2026-27-league-phase-fixtures-and-/",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T21:44:18.000Z",
-      "score": "1-5",
-      "regulationScore": "1-5",
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "1-6",
+      "regulationScore": "1-6",
       "statusCode": "FT"
     },
     "recCal20261216L96430": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; statut présumé",
+      "status": "Terminé",
+      "provider": "UEFA — résultats officiels définitifs",
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-2184a4a3a3d8-3d2bf80e5c0e-1000--women-s-champions-league-2026-27-league-phase-fixtures-and-/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T20:44:54.000Z"
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261216L96424": {
       "status": "Terminé",
@@ -33790,22 +33872,25 @@
       "statusCode": "FT"
     },
     "recCal20261216L96427": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; statut présumé",
+      "status": "Terminé",
+      "provider": "UEFA — résultats officiels définitifs",
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-2184a4a3a3d8-3d2bf80e5c0e-1000--women-s-champions-league-2026-27-league-phase-fixtures-and-/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T20:44:54.000Z"
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261216L96431": {
       "status": "Terminé",
-      "provider": "The Guardian — compte rendu des résultats",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+      "provider": "UEFA — correction selon résultats officiels définitifs",
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-2184a4a3a3d8-3d2bf80e5c0e-1000--women-s-champions-league-2026-27-league-phase-fixtures-and-/",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T21:44:18.000Z",
-      "score": "2-0",
-      "regulationScore": "2-0",
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
       "statusCode": "FT"
     },
     "recCal20261216L96429": {
@@ -33820,28 +33905,52 @@
       "statusCode": "FT"
     },
     "recCal20261216L95705": {
-      "status": "En cours",
-      "provider": "Global Scoreboard — fil de match",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1ymiwtw/match_thread_psv_eindhoven_vs_vitesse_dutch_knvb/",
-      "statusBasis": "84e minute et score provisoire",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T21:44:18.000Z"
+      "status": "Terminé",
+      "provider": "FootballCritic — fiche finale",
+      "sourceUrl": "https://www.footballcritic.com/knvb-beker-psv-sbv-vitesse/match-report/4579479",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "PSV",
+          "minute": 56
+        },
+        {
+          "team": "PSV",
+          "minute": 60
+        },
+        {
+          "team": "PSV",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballcritic.com/knvb-beker-psv-sbv-vitesse/match-report/4579479"
     },
     "recCal20261216L96428": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Kickoff publié passé de moins de 120 minutes ; statut présumé",
+      "status": "Terminé",
+      "provider": "UEFA — résultats officiels définitifs",
+      "sourceUrl": "https://www.uefa.com/womenschampionsleague/news/02a9-2184a4a3a3d8-3d2bf80e5c0e-1000--women-s-champions-league-2026-27-league-phase-fixtures-and-/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-16T20:44:54.000Z"
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261216L96026": {
-      "status": "En cours",
-      "provider": "Bet Insider — jeu et but affichés",
-      "sourceUrl": "https://betinsider.tips/scores/match/1651286-sporting-cp-vs-atletico-cp",
-      "statusBasis": "Début réel confirmé par score et minute",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T21:44:18.000Z"
+      "status": "Terminé",
+      "provider": "UOL — compte rendu final",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/sporting-atletico-taca-de-portugal.ghtm",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T22:47:32.000Z",
+      "score": "7-1",
+      "regulationScore": "7-1",
+      "statusCode": "FT"
     },
     "recCal20261216L97115": {
       "status": "À venir",
