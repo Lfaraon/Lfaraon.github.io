@@ -33127,26 +33127,26 @@
     },
     "recCal20261215P77794866": {
       "status": "En cours",
-      "provider": "Tennislive.in — point par point au 2e set",
-      "statusBasis": "Direct confirmé : 2e set, 2-1 et 30-30",
+      "provider": "Tennis.com — statistiques de match actualisées",
+      "statusBasis": "Progression observée : 22 jeux de service disputés, aucun résultat final confirmé",
       "observedLive": true,
-      "checkedAt": "2026-12-16T10:48:49.000Z",
-      "sourceUrl": "https://www.tennislive.in/wta/match/tina-nadine-smith-VS-vendula-valdmannova/open-bls-de-limoges-limoges-2026/"
+      "checkedAt": "2026-12-16T11:41:47.000Z",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/t-smith-vs-v-valdmannova-2026-12-16"
     },
     "recCal20261216L96656": {
       "status": "En cours",
-      "provider": "All Football — direct confirmé (27e minute)",
-      "statusBasis": "Jeu en cours confirmé",
+      "provider": "J.League officielle — direct confirmé",
+      "statusBasis": "73e minute, jeu en cours confirmé",
       "observedLive": true,
-      "checkedAt": "2026-12-16T10:48:49.000Z",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4555352"
+      "checkedAt": "2026-12-16T11:41:47.000Z",
+      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/121602/"
     },
     "recCal20261216L96655": {
       "status": "En cours",
       "provider": "J.League officielle — direct confirmé",
-      "statusBasis": "Première mi-temps confirmée",
+      "statusBasis": "83e minute, score provisoire 1-0",
       "observedLive": true,
-      "checkedAt": "2026-12-16T10:48:49.000Z",
+      "checkedAt": "2026-12-16T11:41:47.000Z",
       "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/121601/"
     }
   }
