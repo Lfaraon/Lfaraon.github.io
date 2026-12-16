@@ -33203,12 +33203,18 @@
       "statusCode": "FT"
     },
     "recCal20261216P77062420": {
-      "status": "En cours",
-      "provider": "SportsAnd — direct ; All Football — prolongation signalée",
-      "statusBasis": "Fiche précise à 90+2 ; All Football signale ensuite la 120e minute, fin non établie",
-      "sourceUrl": "https://en.sportsand.me/football/portugal-taca-de-portugal/vianense-mafra-194437",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T16:43:59.000Z"
+      "status": "Terminé",
+      "provider": "Rádio Alto Minho — compte rendu final du 16 décembre",
+      "statusBasis": "0-0 à 90 minutes et après prolongations ; Mafra qualifié 5-3 aux tirs au but",
+      "sourceUrl": "https://radioaltominho.pt/noticias/sc-vianense-sad-cai-nos-penaltis-e-esta-fora-da-taca-de-portugal/",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T17:40:44.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "PEN",
+      "penalties": "3-5",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://radioaltominho.pt/noticias/sc-vianense-sad-cai-nos-penaltis-e-esta-fora-da-taca-de-portugal/"
     },
     "recCal20261216L95733": {
       "status": "Terminé",
@@ -33222,20 +33228,50 @@
       "statusCode": "FT"
     },
     "recCal20261216L95868": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "Fiche du match avec chronomètre et score provisoire ; flux décalés",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4599682",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T16:43:59.000Z"
+      "status": "Terminé",
+      "provider": "Flashscore — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.flashscore.pt/noticias/futebol-saudi-pro-league-arabia-saudita-al-shabab-da-a-volta-e-podence-leva-a-melhor-sobre-maximiano-4-2/fHK5lZvA/",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T17:40:44.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Neom SC",
+          "minute": 43
+        },
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 57
+        },
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 66
+        },
+        {
+          "team": "Neom SC",
+          "minute": 73
+        },
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 83
+        },
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.pt/noticias/futebol-saudi-pro-league-arabia-saudita-al-shabab-da-a-volta-e-podence-leva-a-melhor-sobre-maximiano-4-2/fHK5lZvA/"
     },
     "recCal20261216L95681": {
-      "status": "En cours",
-      "provider": "All Football — direct confirmé",
-      "statusBasis": "Fiche du match avec chronomètre et score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4614763",
-      "observedLive": true,
-      "checkedAt": "2026-12-16T16:43:59.000Z"
+      "status": "Terminé",
+      "provider": "Yallakora — statut de fin affiché, score non confirmé",
+      "statusBasis": "Fin indiquée sur la fiche ; flux divergents, aucun score final suffisamment établi",
+      "sourceUrl": "https://www.yallakora.com/egyptian-league/3031/news/578186/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D9%88%D9%86-0-0-%D9%85%D9%88%D8%AF%D8%B1%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T17:40:44.000Z"
     },
     "recCal20261216L96571": {
       "status": "En cours",
@@ -33260,6 +33296,30 @@
       "statusBasis": "Direct confirmé par le chronomètre sur le flux All Football",
       "observedLive": true,
       "checkedAt": "2026-12-16T16:43:59.000Z"
+    },
+    "recCal20261215P77760484": {
+      "status": "En cours",
+      "provider": "Sofascore — jeux et points du deuxième set ; TennisLive point par point",
+      "statusBasis": "Début réel confirmé ; premier set 4-6 et points au deuxième set, pas de résultat final",
+      "sourceUrl": "https://www.sofascore.com/fr/tennis/match/amandine-monnot-jessika-ponchet/voAsVoxc",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T17:40:44.000Z"
+    },
+    "recCal20261216P77792566": {
+      "status": "En cours",
+      "provider": "TennisLive — fiche double, jeu et service",
+      "statusBasis": "Début réel confirmé par break à 0-1 et jeu suivant au service de Korpatsch/Webley-Smith",
+      "sourceUrl": "https://www.tennislive.co.uk/wta/match/aneta-kladivova-aneta-laboutkova-VS-tamara-korpatsch-emily-webley-smith/open-bls-de-limoges-limoges-2026/",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T17:40:44.000Z"
+    },
+    "recCal20261216L95226": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Kickoff publié passé de 40 minutes ; aucun direct confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-16T17:40:44.000Z"
     }
   }
 }
