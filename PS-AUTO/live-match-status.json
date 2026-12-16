@@ -33126,28 +33126,58 @@
       "kickoff": "2026-12-16T16:30:00.000Z"
     },
     "recCal20261215P77794866": {
-      "status": "En cours",
-      "provider": "Tennis.com — statistiques de match actualisées",
-      "statusBasis": "Progression observée : 22 jeux de service disputés, aucun résultat final confirmé",
+      "status": "Terminé",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "statusBasis": "Résultat définitif confirmé ; tie-break du premier set 4-7",
       "observedLive": true,
-      "checkedAt": "2026-12-16T11:41:47.000Z",
-      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/t-smith-vs-v-valdmannova-2026-12-16"
+      "checkedAt": "2026-12-16T12:40:36.000Z",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/t-smith-vs-v-valdmannova-2026-12-16",
+      "score": "0-2",
+      "sets": "6-7, 5-7"
     },
     "recCal20261216L96656": {
-      "status": "En cours",
-      "provider": "J.League officielle — direct confirmé",
-      "statusBasis": "73e minute, jeu en cours confirmé",
+      "status": "Terminé",
+      "provider": "J.League officielle — Full Time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-16T11:41:47.000Z",
-      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/121602/"
+      "checkedAt": "2026-12-16T12:40:36.000Z",
+      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/121602/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gamba Osaka",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/121602/"
     },
     "recCal20261216L96655": {
-      "status": "En cours",
-      "provider": "J.League officielle — direct confirmé",
-      "statusBasis": "83e minute, score provisoire 1-0",
+      "status": "Terminé",
+      "provider": "J.League officielle — Full Time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-16T11:41:47.000Z",
-      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/121601/"
+      "checkedAt": "2026-12-16T12:40:36.000Z",
+      "sourceUrl": "https://www.jleague.jp/en/match/j1/2026/121601/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashima Antlers",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/j1/2026/121601/"
+    },
+    "recCal20261215P77760492": {
+      "status": "En cours",
+      "provider": "Sofascore — direct et points ; Tennis.com — statistiques de jeux",
+      "statusBasis": "Points 15-0 sur la fiche live ; cinq jeux de service disputés selon Tennis.com",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/julia-avdeeva-shuai-zhang/hRhsyKIc",
+      "observedLive": true,
+      "checkedAt": "2026-12-16T12:40:36.000Z"
     }
   }
 }
