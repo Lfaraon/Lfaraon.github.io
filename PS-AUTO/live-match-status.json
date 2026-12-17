@@ -33954,14 +33954,14 @@
     },
     "recCal20261216L97115": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi reprogrammé à 19h00 en Bolivie (23h00 UTC), passé depuis 41 minutes ; début réel non confirmé.",
+      "provider": "ScoreMondo — direct confirmé",
+      "sourceUrl": "https://scoremondo.com/fr/match/club-mineros-potosi-club-abb-31912506",
+      "statusBasis": "Début réel confirmé ; 1–1 à la mi-temps (buts 10e et 11e), score provisoire non enregistré comme final.",
       "scheduledKickoff": "2026-12-16T21:00:00.000Z",
       "rescheduledKickoff": "2026-12-16T23:00:00.000Z",
       "kickoff": "2026-12-16T23:00:00.000Z",
-      "observedLive": false,
-      "checkedAt": "2026-12-16T23:41:51.000Z",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T00:47:20.000Z",
       "rescheduleSourceUrl": "https://www.eldiario.net/portal/2026/12/16/mineros-y-abb-juegan-el-primer-duelo-del-indirecto/"
     }
   }
