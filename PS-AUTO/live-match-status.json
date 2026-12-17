@@ -34087,44 +34087,67 @@
       "sets": "6-3, 6-1"
     },
     "recCal20261217P77795020": {
-      "status": "En cours",
-      "provider": "RubiScore — fiche avec événements et statistiques",
-      "statusBasis": "Début réel confirmé : 0-1 provisoire, but à la 6e minute",
-      "sourceUrl": "https://rubiscore.com/football/match/hamkam-vs-kongsvinger-IF8gtpkpDTX",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T18:44:10.000Z"
+      "status": "Terminé",
+      "provider": "Flashscore — Finalizado",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.flashscore.es/partido/futbol/ham-kam-pp5f19Wp/kongsvinger-EcKec6pj/resumen/estadisticas/",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T19:48:56.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261217L96883": {
       "status": "En cours",
-      "provider": "Sofascore — fiche du match",
-      "statusBasis": "Début réel confirmé : minute de jeu et suivi de première mi-temps, score provisoire",
-      "sourceUrl": "https://www.sofascore.com/football/match/excelsior-31-nec-nijmegen/mjbsDEc",
+      "provider": "N.E.C. — matchcenter officiel",
+      "statusBasis": "3-4 provisoire à la 93e minute ; fin non attestée",
+      "sourceUrl": "https://www.nec-nijmegen.nl/wedstrijden/wedstrijd/matchcenter-excelsior-31-n.e.c.-17-12-2026.htm",
       "observedLive": true,
-      "checkedAt": "2026-12-17T18:44:10.000Z"
+      "checkedAt": "2026-12-17T19:48:56.000Z"
     },
     "recCal20261216P77792564": {
-      "status": "En cours",
-      "provider": "Tennis.com — récupération dynamique",
+      "status": "Terminé",
+      "provider": "Tennis.com — Completed / Retired",
       "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/lim-j-monnot-a-vs-brooks-m-salden-l-2026-12-17",
-      "statusBasis": "Début réel confirmé : points 15–30 et jeux 0–1 affichés ; page indexée encore Upcoming",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T18:44:10.000Z"
+      "statusBasis": "Abandon confirmé, 2-6 puis 1-2 au moment de l’arrêt ; pas de résultat normal en deux sets",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T19:48:56.000Z",
+      "score": "0-1 (ab.)",
+      "sets": "2-6, 1-2 (ab.)",
+      "statusCode": "retired",
+      "outcome": "retired"
     },
     "recCal20261217P77140704": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu à 18:00 UTC ; début présumé, aucun score vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-17T18:44:10.000Z"
+      "provider": "Sports Mole — fiche live",
+      "sourceUrl": "https://www.sportsmole.co.uk/football/copa-del-rey/cadiz-vs-sporting-gijon_game_271400.html",
+      "statusBasis": "Événements de jeu jusqu’à la 84e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T19:48:56.000Z"
     },
     "recCal20261217P77140706": {
       "status": "En cours",
-      "provider": "All Football — fiche live",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/tenerife-vs-fc-andorra/50001787-50078142",
-      "statusBasis": "Début réel confirmé : 1-0 provisoire à la 41e minute",
+      "provider": "FC Andorra — matchcenter officiel",
+      "sourceUrl": "https://www.fcandorra.com/es/partidos/temporada-2026-2027-copa-del-rey-5-fc-andorra-vs-cd-tenerife-5253",
+      "statusBasis": "1-1 provisoire et commentaire à la 85e minute",
       "observedLive": true,
-      "checkedAt": "2026-12-17T18:44:10.000Z"
+      "checkedAt": "2026-12-17T19:48:56.000Z"
+    },
+    "recCal20261217L95930": {
+      "status": "En cours",
+      "provider": "FotMob — fiche dynamique",
+      "statusBasis": "Événement réel : carton à la 17e minute",
+      "sourceUrl": "https://www.fotmob.com/matches/uniao-de-leiria-vs-fc-porto/35pv95",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T19:48:56.000Z"
+    },
+    "recCal20261217L96229": {
+      "status": "En cours",
+      "provider": "Lech Poznan — matchcenter officiel",
+      "statusBasis": "0-1 provisoire à la 45e minute",
+      "sourceUrl": "https://www.lechpoznan.pl/nazywo/id%2C282/",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T19:48:56.000Z"
     }
   }
 }
