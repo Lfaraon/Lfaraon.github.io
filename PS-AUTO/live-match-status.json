@@ -34017,14 +34017,25 @@
     },
     "recCal20261217L95943": {
       "status": "Terminé",
-      "provider": "Tips.GG — fiche du 17 décembre, Finished",
+      "provider": "Bongda24h — résultat et chronologie confirmés",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "sourceUrl": "https://tips.gg/matches/football/03-12-2026/al-riyadh-vs-al-ittihad/05-00/",
-      "checkedAt": "2026-12-17T17:47:06.000Z",
+      "sourceUrl": "https://www.bongda24h.vn/truc-tiep-ket-qua/al-riyadh-vs-al-ittihad-332553.html",
+      "checkedAt": "2026-12-17T18:44:10.000Z",
       "observedLive": false,
       "score": "0-2",
       "regulationScore": "0-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Ittihad",
+          "minute": 11
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 23
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.bongda24h.vn/truc-tiep-ket-qua/al-riyadh-vs-al-ittihad-332553.html"
     },
     "recCal20261217P77652214": {
       "status": "Terminé",
@@ -34037,44 +34048,83 @@
       "sets": "7-5, 6-2"
     },
     "recCal20261217L95944": {
-      "status": "En cours",
-      "provider": "All Football — suivi de match",
-      "statusBasis": "Activité confirmée : 0-0 à la 70e minute ; score provisoire",
-      "sourceUrl": "https://m.dongqiudi.com/en/preview/54533709",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T17:47:06.000Z"
+      "status": "Terminé",
+      "provider": "All Football — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.dongqiudi.com/en/match/54533709",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T18:44:10.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Hilal",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/match/54533709"
     },
     "recCal20261217L97454": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche de match",
-      "statusBasis": "Début réel confirmé : fiche avec score et minute 38:30 ; autres flux divergents, pas de score final",
-      "sourceUrl": "https://www.sofascore.com/it/football/match/shabab-al-ahli-dubai-al-shamal-sc/qhtbslHfc",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T17:47:06.000Z"
+      "status": "Terminé",
+      "provider": "UOL — compte rendu de la finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/17/al-shamal-shabab-al-ahli.ghtm",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T18:44:10.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT"
     },
     "recCal20261217P77652216": {
-      "status": "En cours",
-      "provider": "Tennis.com — statistiques de jeu actuelles",
-      "statusBasis": "Début réel confirmé : 2 jeux de service Tubello, 1 Sorribes Tormo ; points et break observés avant l'horaire du snapshot",
+      "status": "Terminé",
+      "provider": "Tennis.com — Completed",
+      "statusBasis": "Résultat définitif et sets confirmés",
       "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/a-tubello-vs-s-sorribes-tormo-2026-12-17",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T17:47:06.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-17T18:44:10.000Z",
+      "score": "2-0",
+      "sets": "6-3, 6-1"
     },
     "recCal20261217P77795020": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 17:00 UTC ; début présumé, aucun score vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-17T17:47:06.000Z"
+      "provider": "RubiScore — fiche avec événements et statistiques",
+      "statusBasis": "Début réel confirmé : 0-1 provisoire, but à la 6e minute",
+      "sourceUrl": "https://rubiscore.com/football/match/hamkam-vs-kongsvinger-IF8gtpkpDTX",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T18:44:10.000Z"
     },
     "recCal20261217L96883": {
       "status": "En cours",
+      "provider": "Sofascore — fiche du match",
+      "statusBasis": "Début réel confirmé : minute de jeu et suivi de première mi-temps, score provisoire",
+      "sourceUrl": "https://www.sofascore.com/football/match/excelsior-31-nec-nijmegen/mjbsDEc",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T18:44:10.000Z"
+    },
+    "recCal20261216P77792564": {
+      "status": "En cours",
+      "provider": "Tennis.com — récupération dynamique",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/lim-j-monnot-a-vs-brooks-m-salden-l-2026-12-17",
+      "statusBasis": "Début réel confirmé : points 15–30 et jeux 0–1 affichés ; page indexée encore Upcoming",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T18:44:10.000Z"
+    },
+    "recCal20261217P77140704": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 17:45 UTC ; début présumé, aucun score vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu à 18:00 UTC ; début présumé, aucun score vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-17T17:47:06.000Z"
+      "checkedAt": "2026-12-17T18:44:10.000Z"
+    },
+    "recCal20261217P77140706": {
+      "status": "En cours",
+      "provider": "All Football — fiche live",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/tenerife-vs-fc-andorra/50001787-50078142",
+      "statusBasis": "Début réel confirmé : 1-0 provisoire à la 41e minute",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T18:44:10.000Z"
     }
   }
 }
