@@ -33104,15 +33104,17 @@
       "sets": "6-1, 6-4"
     },
     "recCal20261216P77652208": {
-      "status": "En cours",
-      "provider": "Tennis.com — statistiques de service et de retour actualisées",
-      "statusBasis": "Direct observé : 10 jeux de service Garland et 9 Gorgodze contre 7 et 6 au contrôle précédent ; statistiques de points et breaks actualisées. Score final non vérifié.",
+      "status": "Terminé",
+      "provider": "Tennis.com — résultat final confirmé",
+      "statusBasis": "Fiche Completed : score et sets finaux confirmés dans l'ordre du calendrier.",
       "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/j-garland-vs-e-gorgodze-2026-12-17",
-      "checkedAt": "2026-12-17T10:43:37.000Z",
-      "observedLive": true,
+      "checkedAt": "2026-12-17T11:46:00.000Z",
+      "observedLive": false,
       "scheduledKickoff": "2026-12-16T10:00:00.000Z",
       "rescheduledKickoff": "2026-12-17T09:00:00.000Z",
-      "kickoff": "2026-12-17T09:00:00.000Z"
+      "kickoff": "2026-12-17T09:00:00.000Z",
+      "score": "2-0",
+      "sets": "6-3, 7-5"
     },
     "recCal20261216P77652212": {
       "status": "Terminé",
