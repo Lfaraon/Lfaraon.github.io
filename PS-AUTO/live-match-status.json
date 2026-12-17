@@ -34004,6 +34004,22 @@
       "kickoff": "2026-12-17T11:30:00.000Z",
       "score": "0-2",
       "sets": "1-6, 1-6"
+    },
+    "recCal20261217P77652210": {
+      "status": "En cours",
+      "provider": "Tennis.com — statistiques de jeu actuelles",
+      "statusBasis": "Début réel confirmé : 5 jeux de service disputés par chaque joueuse",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/j-ponchet-vs-a-friedsam-2026-12-17",
+      "checkedAt": "2026-12-17T14:48:25.000Z",
+      "observedLive": true
+    },
+    "recCal20261217L95943": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 15h45 CET ; début non observé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-17T14:48:25.000Z",
+      "observedLive": false
     }
   }
 }
