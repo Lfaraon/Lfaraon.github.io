@@ -34240,188 +34240,624 @@
       "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/news/wisla-plock-hold-lech-poznan-1-1-at-the-end-of-the-autumn-dc415a"
     },
     "recCal20261217L86994": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-3 à 66e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/england/efl-cup-quarter-finals/fleetwood-town-vs-everton/1912940/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Everton",
+          "minute": 26
+        },
+        {
+          "team": "Everton",
+          "minute": 49
+        },
+        {
+          "team": "Everton",
+          "minute": 55
+        },
+        {
+          "team": "Everton",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/england/efl-cup-quarter-finals/fleetwood-town-vs-everton/1912940/?tz=1"
     },
     "recCal20261217P74173384": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 1-0 à 60e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/ajax-vs-getafe/1883614/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ajax Amsterdam",
+          "minute": 21
+        },
+        {
+          "team": "Getafe CF",
+          "minute": 83
+        },
+        {
+          "team": "Getafe CF",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/ajax-vs-getafe/1883614/?tz=1"
     },
     "recCal20261217P74173386": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 5-0 à 64e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/as-monaco-vs-lincoln-red-imps-fc/1883619/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "6-0",
+      "regulationScore": "6-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AS Monaco",
+          "minute": 10
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 27
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 35
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 41
+        },
+        {
+          "team": "AS Monaco",
+          "minute": "45+2"
+        },
+        {
+          "team": "AS Monaco",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/as-monaco-vs-lincoln-red-imps-fc/1883619/?tz=1"
     },
     "recCal20261217P74173388": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 3-0 à 62e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/atalanta-vs-mjaellby/1883609/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Atalanta BC",
+          "minute": 7
+        },
+        {
+          "team": "Atalanta BC",
+          "minute": 24
+        },
+        {
+          "team": "Atalanta BC",
+          "minute": 43
+        },
+        {
+          "team": "Atalanta BC",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/atalanta-vs-mjaellby/1883609/?tz=1"
     },
     "recCal20261217P72342482": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-1 à 62e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/england/league-2/crewe-alexandra-vs-salford-city/1803668/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Salford City",
+          "minute": 38
+        },
+        {
+          "team": "Crewe Alexandra",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/england/league-2/crewe-alexandra-vs-salford-city/1803668/?tz=1"
     },
     "recCal20261217P74173418": {
-      "status": "En cours",
-      "provider": "The Guardian — direct multiplex",
-      "statusBasis": "Dernière observation disponible : 0-3 à 71e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/cs-universitatea-craiova-vs-fc-copenhagen/1883676/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Copenhagen",
+          "minute": 26
+        },
+        {
+          "team": "FC Copenhagen",
+          "minute": 50
+        },
+        {
+          "team": "FC Copenhagen",
+          "minute": 71
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/cs-universitatea-craiova-vs-fc-copenhagen/1883676/?tz=1"
     },
     "recCal20261217P74173390": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 2-0 à 62e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/lugano-vs-sttruiden/1883646/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Lugano",
+          "minute": 23
+        },
+        {
+          "team": "FC Lugano",
+          "minute": 28
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/lugano-vs-sttruiden/1883646/?tz=1"
     },
     "recCal20261217P74173392": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-0 à 62e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fc-midtjylland-vs-hajduk-split/1883628/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fc-midtjylland-vs-hajduk-split/1883628/?tz=1"
     },
     "recCal20261217P74173394": {
-      "status": "En cours",
-      "provider": "The Guardian — direct multiplex",
-      "statusBasis": "Dernière observation disponible : 5-0 à 76e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fc-nordsjaelland-vs-kups/1883691/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Nordsjaelland",
+          "minute": 37
+        },
+        {
+          "team": "FC Nordsjaelland",
+          "minute": 44
+        },
+        {
+          "team": "FC Nordsjaelland",
+          "minute": 55
+        },
+        {
+          "team": "FC Nordsjaelland",
+          "minute": 72
+        },
+        {
+          "team": "FC Nordsjaelland",
+          "minute": 76
+        },
+        {
+          "team": "Kuopion Palloseura",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fc-nordsjaelland-vs-kups/1883691/?tz=1"
     },
     "recCal20261217P74173396": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 1-0 à 63e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fc-twente-vs-kairat-almaty/1883651/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Twente Enschede",
+          "minute": 12
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fc-twente-vs-kairat-almaty/1883651/?tz=1"
     },
     "recCal20261217P74173398": {
-      "status": "En cours",
-      "provider": "The Guardian — direct multiplex",
-      "statusBasis": "Dernière observation disponible : 0-5 à 72e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/borac-banja-luka-vs-riga-fc/1883662/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Riga FC",
+          "minute": 5
+        },
+        {
+          "team": "Riga FC",
+          "minute": 49
+        },
+        {
+          "team": "Riga FC",
+          "minute": 53
+        },
+        {
+          "team": "Riga FC",
+          "minute": 60
+        },
+        {
+          "team": "Riga FC",
+          "minute": 71
+        },
+        {
+          "team": "Riga FC",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/borac-banja-luka-vs-riga-fc/1883662/?tz=1"
     },
     "recCal20261217P74173400": {
-      "status": "En cours",
-      "provider": "The Guardian — direct multiplex",
-      "statusBasis": "Dernière observation disponible : 1-1 à 66e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fk-crvena-zvezda-vs-trabzonspor/1883630/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Trabzonspor",
+          "minute": 43
+        },
+        {
+          "team": "FK Crvena Zvezda Belgrade",
+          "minute": 64
+        },
+        {
+          "team": "FK Crvena Zvezda Belgrade",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fk-crvena-zvezda-vs-trabzonspor/1883630/?tz=1"
     },
     "recCal20261217P74173404": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-2 à 57e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fk-kauno-zalgiris-vs-freiburg/1883700/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Freiburg",
+          "minute": 43
+        },
+        {
+          "team": "SC Freiburg",
+          "minute": "45+5"
+        },
+        {
+          "team": "SC Freiburg",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/fk-kauno-zalgiris-vs-freiburg/1883700/?tz=1"
     },
     "recCal20261217P74173406": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-0 à 62e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/inter-club-descaldes-vs-agf/1883697/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/inter-club-descaldes-vs-agf/1883697/?tz=1"
     },
     "recCal20261217P74173408": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 2-0 à 59e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/gent-vs-brann/1883629/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "KAA Gent",
+          "minute": 13
+        },
+        {
+          "team": "KAA Gent",
+          "minute": 48
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/gent-vs-brann/1883629/?tz=1"
     },
     "recCal20261217P74173414": {
-      "status": "En cours",
-      "provider": "The Guardian — direct multiplex",
-      "statusBasis": "Dernière observation disponible : 3-1 à 76e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/pfc-cska-sofia-vs-thun/1883705/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "PFC CSKA Sofia",
+          "minute": 29
+        },
+        {
+          "team": "PFC CSKA Sofia",
+          "minute": 54
+        },
+        {
+          "team": "PFC CSKA Sofia",
+          "minute": 62
+        },
+        {
+          "team": "FC Thun",
+          "minute": 76
+        },
+        {
+          "team": "PFC CSKA Sofia",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/pfc-cska-sofia-vs-thun/1883705/?tz=1"
     },
     "recCal20261217P74173416": {
-      "status": "En cours",
-      "provider": "The Guardian — direct multiplex",
-      "statusBasis": "Dernière observation disponible : 4-2 à 68e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/sc-braga-vs-kf-egnatia/1883610/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Braga",
+          "minute": 9
+        },
+        {
+          "team": "SC Braga",
+          "minute": 32
+        },
+        {
+          "team": "KF Egnatia Rrogozhine",
+          "minute": 35
+        },
+        {
+          "team": "KF Egnatia Rrogozhine",
+          "minute": 41
+        },
+        {
+          "team": "SC Braga",
+          "minute": 54
+        },
+        {
+          "team": "SC Braga",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/sc-braga-vs-kf-egnatia/1883610/?tz=1"
     },
     "recCal20261217L95910": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-0 à 61e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/jablonec-vs-fc-iberia-1999/1883688/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Jablonec",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/jablonec-vs-fc-iberia-1999/1883688/?tz=1"
     },
     "recCal20261217L96124": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-1 à 63e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/pafos-fc-vs-hearts/1883638/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hearts",
+          "minute": 7
+        },
+        {
+          "team": "Hearts",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/pafos-fc-vs-hearts/1883638/?tz=1"
     },
     "recCal20261217L95916": {
-      "status": "En cours",
-      "provider": "The Guardian — direct multiplex",
-      "statusBasis": "Dernière observation disponible : 1-1 à 71e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/conference-league/league-stage/panathinaikos-vs-brighton/1883632/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Brighton",
+          "minute": 32
+        },
+        {
+          "team": "Panathinaikos",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/conference-league/league-stage/panathinaikos-vs-brighton/1883632/?tz=1"
     },
     "recCal20261217L96027": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-1 à 37e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "SL Benfica — fiche officielle finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-tondela-17-dezembro-2026",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tondela",
+          "minute": 10
+        },
+        {
+          "team": "Benfica",
+          "minute": 52
+        },
+        {
+          "team": "Benfica",
+          "minute": 71
+        },
+        {
+          "team": "Benfica",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-tondela-17-dezembro-2026"
     },
     "recCal20261217P77140700": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-5 à 60e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/spain/copa-del-rey-round-of-32-2024-2025/granada-vs-athletic-club/1925236/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Athletic Bilbao",
+          "minute": 8
+        },
+        {
+          "team": "Athletic Bilbao",
+          "minute": 28
+        },
+        {
+          "team": "Athletic Bilbao",
+          "minute": 33
+        },
+        {
+          "team": "Athletic Bilbao",
+          "minute": 50
+        },
+        {
+          "team": "Athletic Bilbao",
+          "minute": 57
+        },
+        {
+          "team": "Athletic Bilbao",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/spain/copa-del-rey-round-of-32-2024-2025/granada-vs-athletic-club/1925236/?tz=1"
     },
     "recCal20261217P77140682": {
-      "status": "En cours",
-      "provider": "LiveScore — tableau des directs",
-      "statusBasis": "Dernière observation disponible : 0-2 à 65e minute (score provisoire, fin non confirmée)",
-      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T21:44:07.000Z"
+      "status": "Terminé",
+      "provider": "LiveScore — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescores.com/football/spain/copa-del-rey-round-of-32-2024-2025/real-avila-vs-real-madrid/1925231/?tz=1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T22:42:15.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Madrid",
+          "minute": 5
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 63
+        },
+        {
+          "team": "Real Madrid",
+          "minute": 74
+        },
+        {
+          "team": "Real Avila CF",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescores.com/football/spain/copa-del-rey-round-of-32-2024-2025/real-avila-vs-real-madrid/1925231/?tz=1"
     }
   }
 }
