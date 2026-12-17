@@ -34174,28 +34174,70 @@
       "regulationGoalsSourceUrl": "https://www.sportsmole.co.uk/football/copa-del-rey/cadiz-vs-sporting-gijon_game_271400.html"
     },
     "recCal20261217P77140706": {
-      "status": "En cours",
-      "provider": "FC Andorra — matchcenter officiel",
-      "sourceUrl": "https://www.fcandorra.com/es/partidos/temporada-2026-2027-copa-del-rey-5-fc-andorra-vs-cd-tenerife-5253",
-      "statusBasis": "1-1 après prolongations ; séance de tirs au but en cours (fin non confirmée)",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T20:45:21.000Z"
+      "status": "Terminé",
+      "provider": "AS — compte rendu final",
+      "sourceUrl": "https://as.com/futbol/copa_del_rey/de-vuyst-catapulta-al-tenerife-hacia-los-octavos-de-final-f202612-n/",
+      "statusBasis": "1-1 à 90 minutes et après prolongations ; Tenerife remporte la séance 3-1",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T21:44:07.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN",
+      "regulationGoals": [
+        {
+          "team": "FC Andorra",
+          "minute": 9
+        },
+        {
+          "team": "Tenerife CD",
+          "minute": 50
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fcandorra.com/es/partidos/temporada-2026-2027-copa-del-rey-5-fc-andorra-vs-cd-tenerife-5253"
     },
     "recCal20261217L95930": {
-      "status": "En cours",
-      "provider": "FotMob — fiche dynamique",
-      "statusBasis": "0-2 provisoire à 78:15",
+      "status": "Terminé",
+      "provider": "FotMob — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/uniao-de-leiria-vs-fc-porto/35pv95",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T20:45:21.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-17T21:44:07.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Porto",
+          "minute": 69
+        },
+        {
+          "team": "FC Porto",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/uniao-de-leiria-vs-fc-porto/35pv95"
     },
     "recCal20261217L96229": {
-      "status": "En cours",
-      "provider": "Lech Poznan — matchcenter officiel",
-      "statusBasis": "0-1 provisoire à la 80e minute",
-      "sourceUrl": "https://www.lechpoznan.pl/nazywo/id%2C282/",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T20:45:21.000Z"
+      "status": "Terminé",
+      "provider": "TuFutbolero — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.tufutbolero.com/en/news/wisla-plock-hold-lech-poznan-1-1-at-the-end-of-the-autumn-dc415a",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T21:44:07.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lech Poznan",
+          "minute": 29
+        },
+        {
+          "team": "Wisla Plock",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/news/wisla-plock-hold-lech-poznan-1-1-at-the-end-of-the-autumn-dc415a"
     },
     "recCal20261217L86994": {
       "status": "En cours",
@@ -34231,11 +34273,11 @@
     },
     "recCal20261217P72342482": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-17T20:45:21.000Z"
+      "provider": "LiveScore — suivi du match",
+      "statusBasis": "0-0 provisoire à la 35e minute, début réel confirmé",
+      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T21:44:07.000Z"
     },
     "recCal20261217P74173418": {
       "status": "En cours",
@@ -34375,11 +34417,11 @@
     },
     "recCal20261217P77140682": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-17T20:45:21.000Z"
+      "provider": "LiveScore — suivi du match",
+      "statusBasis": "0-1 provisoire à la 34e minute, début réel confirmé",
+      "sourceUrl": "https://www.livescore.mobi/football/2026-12-17/?tz=1",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T21:44:07.000Z"
     }
   }
 }
