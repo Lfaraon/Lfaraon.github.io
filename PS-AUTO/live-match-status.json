@@ -33953,16 +33953,42 @@
       "statusCode": "FT"
     },
     "recCal20261216L97115": {
-      "status": "En cours",
-      "provider": "ScoreMondo — direct confirmé",
-      "sourceUrl": "https://scoremondo.com/fr/match/club-mineros-potosi-club-abb-31912506",
-      "statusBasis": "Début réel confirmé ; 1–1 à la mi-temps (buts 10e et 11e), score provisoire non enregistré comme final.",
+      "status": "Terminé",
+      "provider": "DIEZ — compte rendu final, recoupé par Brújula Digital",
+      "sourceUrl": "https://diez.bo/futbol/abb-golea-a-mineros-en-potosi-y-da-un-gran-paso-hacia-la-permanencia_1797469355/?amp=",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "scheduledKickoff": "2026-12-16T21:00:00.000Z",
       "rescheduledKickoff": "2026-12-16T23:00:00.000Z",
       "kickoff": "2026-12-16T23:00:00.000Z",
       "observedLive": true,
-      "checkedAt": "2026-12-17T00:47:20.000Z",
-      "rescheduleSourceUrl": "https://www.eldiario.net/portal/2026/12/16/mineros-y-abb-juegan-el-primer-duelo-del-indirecto/"
+      "checkedAt": "2026-12-17T01:42:05.000Z",
+      "rescheduleSourceUrl": "https://www.eldiario.net/portal/2026/12/16/mineros-y-abb-juegan-el-primer-duelo-del-indirecto/",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CD Mineros Potosi",
+          "minute": 10
+        },
+        {
+          "team": "Academia del Balompie Boliviano",
+          "minute": 11
+        },
+        {
+          "team": "Academia del Balompie Boliviano",
+          "minute": 51
+        },
+        {
+          "team": "Academia del Balompie Boliviano",
+          "minute": 55
+        },
+        {
+          "team": "Academia del Balompie Boliviano",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://diez.bo/futbol/abb-golea-a-mineros-en-potosi-y-da-un-gran-paso-hacia-la-permanencia_1797469355/?amp="
     }
   }
 }
