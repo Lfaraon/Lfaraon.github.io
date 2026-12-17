@@ -33104,12 +33104,12 @@
       "sets": "6-1, 6-4"
     },
     "recCal20261216P77652208": {
-      "status": "À venir",
-      "provider": "Tennisendirect — fiche programmée et ordre de jeu concordant",
-      "statusBasis": "Reprogrammé au 17 décembre, 10h00 CET selon Tennisendirect et Tennis-France ; horaire indicatif, à revérifier.",
-      "sourceUrl": "https://www.tennisendirect.net/wta/match/joanna-garland-VS-ekaterine-gorgodze/open-bls-de-limoges-limoges-2026/",
-      "checkedAt": "2026-12-16T02:40:09.000Z",
-      "observedLive": false,
+      "status": "En cours",
+      "provider": "Tennis.com — statistiques de service et de retour du match",
+      "statusBasis": "Début réel observé : 3 jeux de service par joueuse, points et breaks enregistrés sur la fiche du 17 décembre ; score final non vérifié.",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/j-garland-vs-e-gorgodze-2026-12-17",
+      "checkedAt": "2026-12-17T09:44:26.000Z",
+      "observedLive": true,
       "scheduledKickoff": "2026-12-16T10:00:00.000Z",
       "rescheduledKickoff": "2026-12-17T09:00:00.000Z",
       "kickoff": "2026-12-17T09:00:00.000Z"
