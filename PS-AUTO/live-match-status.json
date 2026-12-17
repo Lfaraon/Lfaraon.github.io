@@ -34016,36 +34016,65 @@
       "sets": "6-3, 6-4"
     },
     "recCal20261217L95943": {
-      "status": "En cours",
-      "provider": "All Football — suivi de match",
-      "statusBasis": "Activité confirmée : 0-2 à la 89e minute ; score final non établi",
-      "sourceUrl": "https://m.dongqiudi.com/en/preview/54533711",
-      "checkedAt": "2026-12-17T16:42:36.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Tips.GG — fiche du 17 décembre, Finished",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://tips.gg/matches/football/03-12-2026/al-riyadh-vs-al-ittihad/05-00/",
+      "checkedAt": "2026-12-17T17:47:06.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20261217P77652214": {
-      "status": "En cours",
-      "provider": "Tennis.com — statistiques de jeu actuelles",
-      "statusBasis": "Début réel confirmé : 5 jeux de service Alexandrova, 6 Ristic ; points de service et breaks observés",
+      "status": "Terminé",
+      "provider": "Tennis.com — Completed",
+      "statusBasis": "Résultat définitif confirmé",
       "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/e-alexandrova-vs-m-ristic-2026-12-17",
-      "observedLive": true,
-      "checkedAt": "2026-12-17T16:42:36.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-17T17:47:06.000Z",
+      "score": "2-0",
+      "sets": "7-5, 6-2"
     },
     "recCal20261217L95944": {
       "status": "En cours",
       "provider": "All Football — suivi de match",
-      "statusBasis": "Début réel confirmé : score provisoire 0-0 à la 31e minute",
+      "statusBasis": "Activité confirmée : 0-0 à la 70e minute ; score provisoire",
       "sourceUrl": "https://m.dongqiudi.com/en/preview/54533709",
       "observedLive": true,
-      "checkedAt": "2026-12-17T16:42:36.000Z"
+      "checkedAt": "2026-12-17T17:47:06.000Z"
     },
     "recCal20261217L97454": {
       "status": "En cours",
+      "provider": "Sofascore — fiche de match",
+      "statusBasis": "Début réel confirmé : fiche avec score et minute 38:30 ; autres flux divergents, pas de score final",
+      "sourceUrl": "https://www.sofascore.com/it/football/match/shabab-al-ahli-dubai-al-shamal-sc/qhtbslHfc",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T17:47:06.000Z"
+    },
+    "recCal20261217P77652216": {
+      "status": "En cours",
+      "provider": "Tennis.com — statistiques de jeu actuelles",
+      "statusBasis": "Début réel confirmé : 2 jeux de service Tubello, 1 Sorribes Tormo ; points et break observés avant l'horaire du snapshot",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/a-tubello-vs-s-sorribes-tormo-2026-12-17",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T17:47:06.000Z"
+    },
+    "recCal20261217P77795020": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 16:00 UTC ; début présumé, aucun score vérifié",
+      "statusBasis": "Coup d’envoi prévu à 17:00 UTC ; début présumé, aucun score vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-17T16:42:36.000Z"
+      "checkedAt": "2026-12-17T17:47:06.000Z"
+    },
+    "recCal20261217L96883": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 17:45 UTC ; début présumé, aucun score vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T17:47:06.000Z"
     }
   }
 }
