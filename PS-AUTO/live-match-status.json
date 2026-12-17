@@ -34006,20 +34006,46 @@
       "sets": "1-6, 1-6"
     },
     "recCal20261217P77652210": {
-      "status": "En cours",
-      "provider": "Tennis.com — statistiques de jeu actuelles",
-      "statusBasis": "Activité réelle confirmée : 8 jeux de service disputés par chaque joueuse, contre 5 au précédent contrôle",
+      "status": "Terminé",
+      "provider": "Tennis.com — résultat définitif confirmé (Completed)",
+      "statusBasis": "Résultat final et sets confirmés",
       "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/j-ponchet-vs-a-friedsam-2026-12-17",
-      "checkedAt": "2026-12-17T15:43:38.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-17T16:42:36.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "sets": "6-3, 6-4"
     },
     "recCal20261217L95943": {
       "status": "En cours",
-      "provider": "FOX Sports — événements de match confirmés",
-      "statusBasis": "Début réel confirmé : buts et événements de jeu observés, score final non établi",
-      "sourceUrl": "https://www.foxsports.com/soccer/saudi-pro-league-al-riyadh-vs-al-ittihad-club-dec-17-2026-game-boxscore-1101135",
-      "checkedAt": "2026-12-17T15:43:38.000Z",
+      "provider": "All Football — suivi de match",
+      "statusBasis": "Activité confirmée : 0-2 à la 89e minute ; score final non établi",
+      "sourceUrl": "https://m.dongqiudi.com/en/preview/54533711",
+      "checkedAt": "2026-12-17T16:42:36.000Z",
       "observedLive": true
+    },
+    "recCal20261217P77652214": {
+      "status": "En cours",
+      "provider": "Tennis.com — statistiques de jeu actuelles",
+      "statusBasis": "Début réel confirmé : 5 jeux de service Alexandrova, 6 Ristic ; points de service et breaks observés",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/e-alexandrova-vs-m-ristic-2026-12-17",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T16:42:36.000Z"
+    },
+    "recCal20261217L95944": {
+      "status": "En cours",
+      "provider": "All Football — suivi de match",
+      "statusBasis": "Début réel confirmé : score provisoire 0-0 à la 31e minute",
+      "sourceUrl": "https://m.dongqiudi.com/en/preview/54533709",
+      "observedLive": true,
+      "checkedAt": "2026-12-17T16:42:36.000Z"
+    },
+    "recCal20261217L97454": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 16:00 UTC ; début présumé, aucun score vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-17T16:42:36.000Z"
     }
   }
 }
