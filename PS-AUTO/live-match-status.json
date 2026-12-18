@@ -34906,20 +34906,54 @@
       "sets": "6-4, 6-2"
     },
     "recCal20261218L96128": {
-      "status": "En cours",
-      "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct observé 88:14, 0-1 provisoire, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T13:45:19.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/hapoel-petah-tikva-vs-hapoel-jerusalem-fc/1elkcf4e"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T14:48:10.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/hapoel-petah-tikva-vs-hapoel-jerusalem-fc/1elkcf4e",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hapoel Petah Tikva FC",
+          "minute": 23
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/hapoel-petah-tikva-vs-hapoel-jerusalem-fc/1elkcf4e"
     },
     "recCal20261218L96155": {
       "status": "En cours",
       "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct observé vers 45+2, 0-3 provisoire, aucun score final",
+      "statusBasis": "Direct observé 1-5 provisoire, activité jusqu'à la 87e, aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T13:45:19.000Z",
+      "checkedAt": "2026-12-18T14:48:10.000Z",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/al-khaleej-vs-al-diriyah/yv7yellw"
+    },
+    "recCal20261218P77652232": {
+      "status": "En cours",
+      "provider": "TennisTemple — ordre de jeu actualisé et Tennis.com — fiche de direct",
+      "statusBasis": "Deuxième set, 6-2, 0-1, 40-40, aucun score final",
+      "observedLive": true,
+      "checkedAt": "2026-12-18T14:48:10.000Z",
+      "sourceUrl": "https://en.tennistemple.com/match/zhang-lim-limoges-2026/9573543/comments"
+    },
+    "recCal20261218L97500": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "Direct 1-0 provisoire à 40:15 ; horaire de la fiche 14:00 UTC",
+      "observedLive": true,
+      "checkedAt": "2026-12-18T14:48:10.000Z",
+      "sourceUrl": "https://www.fotmob.com/fr/matches/es-setif-vs-olympique-akbou/ikt4mmjh"
+    },
+    "recCal20261218L96313": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "Direct 0-0 provisoire à 2:47, aucun score final",
+      "observedLive": true,
+      "checkedAt": "2026-12-18T14:48:10.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/al-taawoun-vs-al-faisaly/12vd5rc2"
     }
   }
 }
