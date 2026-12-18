@@ -35414,172 +35414,501 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/eintracht-frankfurt-vs-freiburg/6291o0da"
     },
     "recCal20261218P77652240": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "3e set, super tie-break 5-3 ; jeux et points actualisés ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.sofascore.com/tennis/match/brooks-salden-falkowska-haverlag/liFksmiFk"
+      "status": "Terminé",
+      "provider": "Tennis.com — fiche individuelle finale rafraîchie",
+      "statusBasis": "Résultat final et sets confirmés (super tie-break)",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/brooks-m-salden-l-vs-falkowska-w-haverlag-i-2026-12-18",
+      "score": "2-1",
+      "sets": "2-6, 6-1, 10-5"
     },
     "recCal20261218P72680378": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-0, 85e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/waldhof-mannheim-vs-viktoria-koln-1904/isfenge"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/waldhof-mannheim-vs-viktoria-koln-1904/isfenge",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Viktoria Cologne",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/waldhof-mannheim-vs-viktoria-koln-1904/isfenge"
     },
     "recCal20261218L95190": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-1, 73e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/cfr-cluj-vs-corvinul-hunedoara/eu2ldpck"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/cfr-cluj-vs-corvinul-hunedoara/eu2ldpck",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC CFR 1907 Cluj",
+          "minute": 21
+        },
+        {
+          "team": "CS Hunedoara",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/cfr-cluj-vs-corvinul-hunedoara/eu2ldpck"
     },
     "recCal20261218L96114": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "2-1, 52e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.sofascore.com/de/football/match/fc-rapperswil-jona-etoile-carouge-fc/XZsPXo"
+      "status": "Terminé",
+      "provider": "Sofascore — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.sofascore.com/de/football/match/fc-rapperswil-jona-etoile-carouge-fc/XZsPXo",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rapperswil-Jona",
+          "minute": 9
+        },
+        {
+          "team": "Etoile Carouge",
+          "minute": 20
+        },
+        {
+          "team": "Rapperswil-Jona",
+          "minute": 53
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/de/football/match/fc-rapperswil-jona-etoile-carouge-fc/XZsPXo"
     },
     "recCal20261218L96118": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "2-4, 54e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.fotmob.com/cs/matches/stade-nyonnais-vs-yverdon/nj0bo"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.fotmob.com/cs/matches/stade-nyonnais-vs-yverdon/nj0bo",
+      "score": "2-6",
+      "regulationScore": "2-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Yverdon",
+          "minute": 6
+        },
+        {
+          "team": "Stade Nyonnais",
+          "minute": 13
+        },
+        {
+          "team": "Stade Nyonnais",
+          "minute": 24
+        },
+        {
+          "team": "Yverdon",
+          "minute": 30
+        },
+        {
+          "team": "Yverdon",
+          "minute": 36
+        },
+        {
+          "team": "Yverdon",
+          "minute": 42
+        },
+        {
+          "team": "Yverdon",
+          "minute": 66
+        },
+        {
+          "team": "Yverdon",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/cs/matches/stade-nyonnais-vs-yverdon/nj0bo"
     },
     "recCal20261218L96112": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-1, 53e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.fotmob.com/de/matches/wil-vs-fc-stade-lausanne-ouchy/klsh0ml"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.fotmob.com/de/matches/wil-vs-fc-stade-lausanne-ouchy/klsh0ml",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lausanne-Ouchy",
+          "minute": 9
+        },
+        {
+          "team": "Wil",
+          "minute": 12
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/de/matches/wil-vs-fc-stade-lausanne-ouchy/klsh0ml"
     },
     "recCal20261218P72044912": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "0-1, 41e ; aucun score final",
+      "statusBasis": "0-3, 86e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/de-graafschap-vs-heracles/2rw062"
     },
     "recCal20261218P72044914": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "0-1, 43e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.sofascore.com/football/match/fc-dordrecht-fc-den-bosch/njbsyjb"
+      "status": "Terminé",
+      "provider": "Sofascore — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.sofascore.com/football/match/fc-dordrecht-fc-den-bosch/njbsyjb",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Den Bosch",
+          "minute": 30
+        },
+        {
+          "team": "FC Den Bosch",
+          "minute": 45
+        },
+        {
+          "team": "FC Dordrecht",
+          "minute": 58
+        },
+        {
+          "team": "FC Dordrecht",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/fc-dordrecht-fc-den-bosch/njbsyjb"
     },
     "recCal20261218P72044916": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-0, 41e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/fc-volendam-vs-fc-emmen/1gcv7j"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/fc-volendam-vs-fc-emmen/1gcv7j",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261218P72044918": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-0, 35e ; aucun score final",
+      "statusBasis": "1-0, 90+1e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98"
     },
     "recCal20261218P72044928": {
       "status": "En cours",
       "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "0-1, 42e ; aucun score final",
+      "statusBasis": "1-2, 90+2e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.sofascore.com/football/match/jong-psv-eindhoven-fc-eindhoven/Ujbstyt"
     },
     "recCal20261218P72044920": {
       "status": "En cours",
       "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "1-2, 40e ; aucun score final",
+      "statusBasis": "1-5, 90+1e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.sofascore.com/football/match/top-oss-mvv-maastricht/BjbsDjb"
     },
     "recCal20261218P72044922": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-0, 43e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/nac-breda-vs-roda-jc-kerkrade/35y91l"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/nac-breda-vs-roda-jc-kerkrade/35y91l",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "NAC Breda",
+          "minute": 19
+        },
+        {
+          "team": "NAC Breda",
+          "minute": 50
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/nac-breda-vs-roda-jc-kerkrade/35y91l"
     },
     "recCal20261218P72044924": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "3-0, 43e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-ajax/6x5o7m4"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale rafraîchie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-ajax/6x5o7m4",
+      "score": "6-1",
+      "regulationScore": "6-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RKC Waalwijk",
+          "minute": 5
+        },
+        {
+          "team": "RKC Waalwijk",
+          "minute": 13
+        },
+        {
+          "team": "RKC Waalwijk",
+          "minute": 19
+        },
+        {
+          "team": "RKC Waalwijk",
+          "minute": 63
+        },
+        {
+          "team": "RKC Waalwijk",
+          "minute": 73
+        },
+        {
+          "team": "Jong Ajax Amsterdam",
+          "minute": 81
+        },
+        {
+          "team": "RKC Waalwijk",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-ajax/6x5o7m4"
     },
     "recCal20261218P72041336": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "2-0, 41e ; aucun score final",
+      "statusBasis": "2-0, 90e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/telstar-vs-willem-ii/1ug1bb"
     },
     "recCal20261218L97160": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "2-0, 42e ; aucun score final",
+      "statusBasis": "3-3, 80e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/esperance-vs-petro-atletico/2rqc5zw"
     },
     "recCal20261218L96567": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-1, 42e ; aucun score final",
+      "statusBasis": "1-1, 88e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/virton-vs-patro-eisden/id4mhml"
     },
     "recCal20261218L96497": {
       "status": "En cours",
       "provider": "Pro League — fiche individuelle rafraîchie",
-      "statusBasis": "2-0, première mi-temps ; aucun score final",
+      "statusBasis": "3-1, événements jusqu'à la 84e ; fin non attestée ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.proleague.be/fr/matchs/saison-2026-2027-challenger-pro-league-15-rsca-futures-vs-rfc-seraing-1000"
     },
     "recCal20261218L96111": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "0-0, 28e ; aucun score final",
+      "statusBasis": "0-2, 78e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/winterthur-vs-aarau/2ml21m"
     },
     "recCal20261218L92448": {
       "status": "En cours",
       "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "0-1, 11e ; aucun score final",
+      "statusBasis": "1-1, 61e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.sofascore.com/es/football/match/cremonese-hellas-verona/bebslfb"
     },
     "recCal20261218P72513382": {
       "status": "En cours",
       "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "1-0, 12e ; aucun score final",
+      "statusBasis": "1-0, 61e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T19:41:11.000Z",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
       "sourceUrl": "https://www.sofascore.com/football/match/fc-bayern-munchen-sv-werder-bremen/Jabsxdb"
+    },
+    "recCal20261218P72740934": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P76735554": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P72341486": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P76735550": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P76735558": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P76735560": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P71945496": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P76735588": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P76735540": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P72340196": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218P72531736": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L96117": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L97428": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L96841": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L96846": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L96840": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L96844": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L96842": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L97111": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
+    },
+    "recCal20261218L96843": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-18T20:50:05.000Z",
+      "observedLive": false
     }
   }
 }
