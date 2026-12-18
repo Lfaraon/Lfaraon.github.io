@@ -35558,12 +35558,30 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/de/matches/wil-vs-fc-stade-lausanne-ouchy/klsh0ml"
     },
     "recCal20261218P72044912": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "0-3, 86e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/de-graafschap-vs-heracles/2rw062"
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/de-graafschap-vs-heracles/2rw062",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Heracles Almelo",
+          "minute": 2
+        },
+        {
+          "team": "Heracles Almelo",
+          "minute": 68
+        },
+        {
+          "team": "Heracles Almelo",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/de-graafschap-vs-heracles/2rw062"
     },
     "recCal20261218P72044914": {
       "status": "Terminé",
@@ -35607,28 +35625,90 @@
       "statusCode": "FT"
     },
     "recCal20261218P72044918": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-0, 90+1e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98"
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Helmond Sport",
+          "minute": 34
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98"
     },
     "recCal20261218P72044928": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "1-2, 90+2e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.sofascore.com/football/match/jong-psv-eindhoven-fc-eindhoven/Ujbstyt"
+      "status": "Terminé",
+      "provider": "Sofascore",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.sofascore.com/football/match/jong-psv-eindhoven-fc-eindhoven/Ujbstyt",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Eindhoven",
+          "minute": 39
+        },
+        {
+          "team": "Jong PSV Eindhoven",
+          "minute": 47
+        },
+        {
+          "team": "FC Eindhoven",
+          "minute": 53
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/jong-psv-eindhoven-fc-eindhoven/Ujbstyt"
     },
     "recCal20261218P72044920": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "1-5, 90+1e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.sofascore.com/football/match/top-oss-mvv-maastricht/BjbsDjb"
+      "status": "Terminé",
+      "provider": "Sofascore",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.sofascore.com/football/match/top-oss-mvv-maastricht/BjbsDjb",
+      "score": "1-6",
+      "regulationScore": "1-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "MVV Maastricht",
+          "minute": 2
+        },
+        {
+          "team": "TOP Oss",
+          "minute": 21
+        },
+        {
+          "team": "TOP Oss",
+          "minute": 27
+        },
+        {
+          "team": "TOP Oss",
+          "minute": 53
+        },
+        {
+          "team": "TOP Oss",
+          "minute": 59
+        },
+        {
+          "team": "TOP Oss",
+          "minute": 68
+        },
+        {
+          "team": "TOP Oss",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/top-oss-mvv-maastricht/BjbsDjb"
     },
     "recCal20261218P72044922": {
       "status": "Terminé",
@@ -35695,220 +35775,691 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-ajax/6x5o7m4"
     },
     "recCal20261218P72041336": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "2-0, 90e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/telstar-vs-willem-ii/1ug1bb"
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/telstar-vs-willem-ii/1ug1bb",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Telstar",
+          "minute": 20
+        },
+        {
+          "team": "SC Telstar",
+          "minute": 23
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/telstar-vs-willem-ii/1ug1bb"
     },
     "recCal20261218L97160": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "3-3, 80e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/esperance-vs-petro-atletico/2rqc5zw"
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/esperance-vs-petro-atletico/2rqc5zw",
+      "score": "4-3",
+      "regulationScore": "4-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Esperance Sportive De Tunis",
+          "minute": 5
+        },
+        {
+          "team": "Esperance Sportive De Tunis",
+          "minute": 20
+        },
+        {
+          "team": "Esperance Sportive De Tunis",
+          "minute": 45
+        },
+        {
+          "team": "Atletico Petroleos De Luanda",
+          "minute": "45+3"
+        },
+        {
+          "team": "Atletico Petroleos De Luanda",
+          "minute": 47
+        },
+        {
+          "team": "Atletico Petroleos De Luanda",
+          "minute": 50
+        },
+        {
+          "team": "Esperance Sportive De Tunis",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/esperance-vs-petro-atletico/2rqc5zw"
     },
     "recCal20261218L96567": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "1-1, 88e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/virton-vs-patro-eisden/id4mhml"
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/virton-vs-patro-eisden/id4mhml",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Patro Eisden",
+          "minute": 39
+        },
+        {
+          "team": "Royal Excelsior Virton",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/virton-vs-patro-eisden/id4mhml"
     },
     "recCal20261218L96497": {
-      "status": "En cours",
-      "provider": "Pro League — fiche individuelle rafraîchie",
-      "statusBasis": "3-1, événements jusqu'à la 84e ; fin non attestée ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.proleague.be/fr/matchs/saison-2026-2027-challenger-pro-league-15-rsca-futures-vs-rfc-seraing-1000"
+      "status": "Terminé",
+      "provider": "Pro League",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.proleague.be/fr/matchs/saison-2026-2027-challenger-pro-league-15-rsca-futures-vs-rfc-seraing-1000",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RSCA Futures",
+          "minute": 12
+        },
+        {
+          "team": "RSCA Futures",
+          "minute": 33
+        },
+        {
+          "team": "RSCA Futures",
+          "minute": 42
+        },
+        {
+          "team": "RFC Seraing United",
+          "minute": 45
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.proleague.be/fr/matchs/saison-2026-2027-challenger-pro-league-15-rsca-futures-vs-rfc-seraing-1000"
     },
     "recCal20261218L96111": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle rafraîchie",
-      "statusBasis": "0-2, 78e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/winterthur-vs-aarau/2ml21m"
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/winterthur-vs-aarau/2ml21m",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Winterthur",
+          "minute": 36
+        },
+        {
+          "team": "Winterthur",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/winterthur-vs-aarau/2ml21m"
     },
     "recCal20261218L92448": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "1-1, 61e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.sofascore.com/es/football/match/cremonese-hellas-verona/bebslfb"
+      "status": "Terminé",
+      "provider": "Sofascore",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.sofascore.com/es/football/match/cremonese-hellas-verona/bebslfb",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cremonese",
+          "minute": 1
+        },
+        {
+          "team": "Hellas Vérone",
+          "minute": 51
+        },
+        {
+          "team": "Hellas Vérone",
+          "minute": 68
+        },
+        {
+          "team": "Cremonese",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/es/football/match/cremonese-hellas-verona/bebslfb"
     },
     "recCal20261218P72513382": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle rafraîchie",
-      "statusBasis": "1-0, 61e ; aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "sourceUrl": "https://www.sofascore.com/football/match/fc-bayern-munchen-sv-werder-bremen/Jabsxdb"
+      "status": "Terminé",
+      "provider": "Sofascore",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "sourceUrl": "https://www.sofascore.com/football/match/fc-bayern-munchen-sv-werder-bremen/Jabsxdb",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bayern Munich",
+          "minute": 13
+        },
+        {
+          "team": "Bayern Munich",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/fc-bayern-munchen-sv-werder-bremen/Jabsxdb"
     },
     "recCal20261218P72740934": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/southend-united-vs-afc-fylde/jggukio",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Southend United",
+          "minute": 27
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 55
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 57
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/southend-united-vs-afc-fylde/jggukio"
     },
     "recCal20261218P76735554": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/aviron-bayonnais-fc-vs-angers/18dzzo",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aviron Bayonnais FC",
+          "minute": 50
+        },
+        {
+          "team": "Aviron Bayonnais FC",
+          "minute": 78
+        },
+        {
+          "team": "Aviron Bayonnais FC",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/aviron-bayonnais-fc-vs-angers/18dzzo"
     },
     "recCal20261218P72341486": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/cambridge-united-vs-stevenage/3c4hu6",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cambridge United",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/cambridge-united-vs-stevenage/3c4hu6"
     },
     "recCal20261218P76735550": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/it/matches/red-star-vs-clermont-foot/1scfhe",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "6-1",
+      "regulationScore": "6-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Clermont Foot 63",
+          "minute": 2
+        },
+        {
+          "team": "Clermont Foot 63",
+          "minute": "45+1"
+        },
+        {
+          "team": "Clermont Foot 63",
+          "minute": 48
+        },
+        {
+          "team": "Clermont Foot 63",
+          "minute": 55
+        },
+        {
+          "team": "Red Star FC",
+          "minute": 70
+        },
+        {
+          "team": "Clermont Foot 63",
+          "minute": 89
+        },
+        {
+          "team": "Clermont Foot 63",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/it/matches/red-star-vs-clermont-foot/1scfhe"
     },
     "recCal20261218P76735558": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/nantes-vs-versailles/99vv1jl",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Versailles 78",
+          "minute": 11
+        },
+        {
+          "team": "FC Versailles 78",
+          "minute": 41
+        },
+        {
+          "team": "FC Versailles 78",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/nantes-vs-versailles/99vv1jl"
     },
     "recCal20261218P76735560": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/lorient-vs-stade-bordelais/e2wjdcm",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "1-5",
+      "regulationScore": "1-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Lorient",
+          "minute": 22
+        },
+        {
+          "team": "FC Lorient",
+          "minute": 30
+        },
+        {
+          "team": "FC Lorient",
+          "minute": 42
+        },
+        {
+          "team": "FC Lorient",
+          "minute": 62
+        },
+        {
+          "team": "FC Lorient",
+          "minute": 68
+        },
+        {
+          "team": "Stade Bordelais",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/lorient-vs-stade-bordelais/e2wjdcm"
     },
     "recCal20261218P71945496": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/inter-vs-lecce/2u5qhi",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "1-5",
+      "regulationScore": "1-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Inter Milano",
+          "minute": 15
+        },
+        {
+          "team": "Inter Milano",
+          "minute": 17
+        },
+        {
+          "team": "Inter Milano",
+          "minute": 43
+        },
+        {
+          "team": "US Lecce",
+          "minute": 56
+        },
+        {
+          "team": "Inter Milano",
+          "minute": 64
+        },
+        {
+          "team": "Inter Milano",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/inter-vs-lecce/2u5qhi"
     },
     "recCal20261218P76735588": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/strasbourg-vs-us-oberlauterbacheberbach/473mon3h",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "0-8",
+      "regulationScore": "0-8",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 19
+        },
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 23
+        },
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 29
+        },
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 36
+        },
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 55
+        },
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 60
+        },
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 67
+        },
+        {
+          "team": "Strasbourg Alsace",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/strasbourg-vs-us-oberlauterbacheberbach/473mon3h"
     },
     "recCal20261218P76735540": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "provider": "FotMob",
+      "statusBasis": "Direct observé : 1-2 à 87:52",
+      "sourceUrl": "https://www.fotmob.com/fr/matches/saint-etienne-vs-ca-pontarlier/kxenzsq",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": true
     },
     "recCal20261218P72340196": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "provider": "FotMob",
+      "statusBasis": "Direct observé : 2-0 à 80:49",
+      "sourceUrl": "https://www.fotmob.com/matches/sheffield-united-vs-west-bromwich-albion/2h9pv1",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": true
     },
     "recCal20261218P72531736": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "provider": "FotMob",
+      "statusBasis": "Direct observé : 0-0 à 71:32",
+      "sourceUrl": "https://www.fotmob.com/matches/avs-futebol-sad-vs-academica/17m8th",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": true
     },
     "recCal20261218L96117": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-royal-antwerp/156ovh",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Antwerp",
+          "minute": 39
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-royal-antwerp/156ovh"
     },
     "recCal20261218L97428": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "provider": "FotMob",
+      "statusBasis": "Direct observé : 0-0 à 88:30",
+      "sourceUrl": "https://www.fotmob.com/matches/montpellier-fc-vs-marseille/9osk5f5c",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": true
     },
     "recCal20261218L96841": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Football Web Pages",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/cymru-premier/airbus-uk-broughton/llandudno/576682",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261218L96846": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Sofascore",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/ammanford-barry-town/LdosrZo",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Barry Town United FC",
+          "minute": 42
+        },
+        {
+          "team": "Barry Town United FC",
+          "minute": "45+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/ammanford-barry-town/LdosrZo"
     },
     "recCal20261218L96840": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/caernarfon-vs-briton-ferry-llansawel/20uhdf90",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Briton Ferry Llansawel",
+          "minute": 12
+        },
+        {
+          "team": "Caernarfon Town FC",
+          "minute": 84
+        },
+        {
+          "team": "Briton Ferry Llansawel",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/caernarfon-vs-briton-ferry-llansawel/20uhdf90"
     },
     "recCal20261218L96844": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Sofascore",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/cardiff-met-fc-connahs-quay-nomads/mYbsgRqb",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cardiff Metropolitan University FC",
+          "minute": 50
+        },
+        {
+          "team": "Cardiff Metropolitan University FC",
+          "minute": 77
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 82
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 83
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/cardiff-met-fc-connahs-quay-nomads/mYbsgRqb"
     },
     "recCal20261218L96842": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Football Web Pages",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/cymru-premier/colwyn-bay/the-new-saints/576687",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "The New Saints FC",
+          "minute": 11
+        },
+        {
+          "team": "The New Saints FC",
+          "minute": 53
+        },
+        {
+          "team": "The New Saints FC",
+          "minute": 70
+        },
+        {
+          "team": "The New Saints FC",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/cymru-premier/colwyn-bay/the-new-saints/576687"
     },
     "recCal20261218L97111": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/flint-town-united-vs-trefelin-bgc/fyk6x6t2",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Flint Town United FC",
+          "minute": 20
+        },
+        {
+          "team": "Flint Town United FC",
+          "minute": 49
+        },
+        {
+          "team": "Flint Town United FC",
+          "minute": 55
+        },
+        {
+          "team": "Trefelin FC",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/flint-town-united-vs-trefelin-bgc/fyk6x6t2"
     },
     "recCal20261218L96843": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-18T20:50:05.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "FotMob",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/penybont-vs-holywell-town/6dp0q2bp",
+      "checkedAt": "2026-12-18T21:44:29.000Z",
+      "observedLive": false,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Penybont",
+          "minute": 2
+        },
+        {
+          "team": "Penybont",
+          "minute": 17
+        },
+        {
+          "team": "Holywell Town",
+          "minute": "45+3"
+        },
+        {
+          "team": "Penybont",
+          "minute": 49
+        },
+        {
+          "team": "Holywell Town",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/penybont-vs-holywell-town/6dp0q2bp"
     }
   }
 }
