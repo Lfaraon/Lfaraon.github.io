@@ -35020,12 +35020,34 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/al-taawoun-vs-al-faisaly/12vd5rc2"
     },
     "recCal20261218L95193": {
-      "status": "En cours",
-      "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "3-1 provisoire, dernier événement à la 88e ; aucun score final",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/fc-arges-pitesti-vs-fcv-farul-constanta/b3qbgk0",
-      "checkedAt": "2026-12-18T16:49:15.000Z"
+      "checkedAt": "2026-12-18T17:44:30.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Farul Constanta",
+          "minute": 7
+        },
+        {
+          "team": "Farul Constanta",
+          "minute": 50
+        },
+        {
+          "team": "ACS Champions FC Arges",
+          "minute": 53
+        },
+        {
+          "team": "Farul Constanta",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/fc-arges-pitesti-vs-fcv-farul-constanta/b3qbgk0"
     },
     "recCal20261218P77652230": {
       "status": "Terminé",
@@ -35039,35 +35061,115 @@
     },
     "recCal20261218L97455": {
       "status": "En cours",
-      "provider": "UAEFA — fiche officielle de direct",
-      "statusBasis": "1-1 provisoire, fin de première période ; aucun score final",
+      "provider": "UAEFA — fiche de direct rafraîchie",
+      "statusBasis": "1-1 provisoire, événement à la 75e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "checkedAt": "2026-12-18T17:44:30.000Z",
       "sourceUrl": "https://www.uaefa.ae/en/match/91400"
     },
     "recCal20261218L96873": {
       "status": "En cours",
-      "provider": "FotMob — fiche de direct rafraîchie (CAF)",
-      "statusBasis": "1-1 provisoire, mi-temps ; aucun score final",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "1-1 provisoire, 85e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "checkedAt": "2026-12-18T17:44:30.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/al-hilal-omdurman-vs-pyramids-fc/2ghg9xpm"
     },
     "recCal20261218L96137": {
       "status": "En cours",
       "provider": "Foot Mercato — fiche de direct rafraîchie",
-      "statusBasis": "1-0 provisoire, 43e ; aucun score final",
+      "statusBasis": "1-0 provisoire, 73e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "checkedAt": "2026-12-18T17:44:30.000Z",
       "sourceUrl": "https://www.footmercato.net/live/4761453916504126009-cs-constantine-vs-mc-oran"
     },
     "recCal20261218L97159": {
       "status": "En cours",
       "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "2-0 provisoire, mi-temps ; aucun score final",
+      "statusBasis": "4-1 provisoire, 85e ; aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "checkedAt": "2026-12-18T17:44:30.000Z",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/js-saoura-vs-cr-temouchent/2ksnpq8n"
+    },
+    "recCal20261218P77652236": {
+      "status": "En cours",
+      "provider": "Tennis.com — fiche individuelle rafraîchie, jeux et points",
+      "statusBasis": "3-6, 1-1 ; points 30-15, deuxième set ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/ciric-bagaric-l-moratelli-a-vs-kucmov-a-laboutkova-a-2026-12-18",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218L93983": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "0-0 provisoire, événement à la 42e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/kasmpasa-vs-fenerbahce/1havxd",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218P76735544": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "1-0 provisoire, 39e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/nimes-vs-cannes/1o7c0w",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218P76735536": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "0-0 provisoire, événement à la 43e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/nice-vs-toulouse/38dxtn",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218P76735578": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "0-1 provisoire, 44e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/rouen-vs-reims/2t05vf",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218L96140": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "0-1 provisoire, 43e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/cs/matches/nk-istra-1961-vs-osijek/2632f0",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218P72514060": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "0-0 provisoire, 13e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/1-fc-nurnberg-vs-vfl-osnabruck/2ntiip",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218P72514066": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "0-0 provisoire, 14e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/holstein-kiel-vs-energie-cottbus/29izl4",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218P71945492": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "0-0 provisoire, événement à la 11e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/lazio-vs-frosinone/2t636u",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
+    },
+    "recCal20261218L97161": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "1-0 provisoire, 13e ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/eintracht-frankfurt-vs-freiburg/6291o0da",
+      "checkedAt": "2026-12-18T17:44:30.000Z"
     }
   }
 }
