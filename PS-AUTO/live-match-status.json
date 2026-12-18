@@ -34924,36 +34924,84 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/hapoel-petah-tikva-vs-hapoel-jerusalem-fc/1elkcf4e"
     },
     "recCal20261218L96155": {
-      "status": "En cours",
-      "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct observé 1-5 provisoire, activité jusqu'à la 87e, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T14:48:10.000Z",
-      "sourceUrl": "https://www.fotmob.com/en-GB/matches/al-khaleej-vs-al-diriyah/yv7yellw"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T15:47:00.000Z",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/al-khaleej-vs-al-diriyah/yv7yellw",
+      "score": "1-5",
+      "regulationScore": "1-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Draih",
+          "minute": 2
+        },
+        {
+          "team": "Al Draih",
+          "minute": 37
+        },
+        {
+          "team": "Al Draih",
+          "minute": 39
+        },
+        {
+          "team": "Al Khaleej",
+          "minute": 53
+        },
+        {
+          "team": "Al Draih",
+          "minute": 59
+        },
+        {
+          "team": "Al Draih",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/al-khaleej-vs-al-diriyah/yv7yellw"
     },
     "recCal20261218P77652232": {
-      "status": "En cours",
-      "provider": "TennisTemple — ordre de jeu actualisé et Tennis.com — fiche de direct",
-      "statusBasis": "Deuxième set, 6-2, 0-1, 40-40, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T14:48:10.000Z",
-      "sourceUrl": "https://en.tennistemple.com/match/zhang-lim-limoges-2026/9573543/comments"
+      "status": "Terminé",
+      "provider": "Tennis.com — Completed, sets confirmés par TennisTemple",
+      "statusBasis": "Résultat final et sets confirmés",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T15:47:00.000Z",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/s-zhang-vs-j-lim-2026-12-18",
+      "score": "2-0",
+      "sets": "6-2, 6-4"
     },
     "recCal20261218L97500": {
       "status": "En cours",
       "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct 1-0 provisoire à 40:15 ; horaire de la fiche 14:00 UTC",
+      "statusBasis": "Direct 1-1 provisoire à la 87e ; horaire de la fiche 14:00 UTC",
       "observedLive": true,
-      "checkedAt": "2026-12-18T14:48:10.000Z",
+      "checkedAt": "2026-12-18T15:47:00.000Z",
       "sourceUrl": "https://www.fotmob.com/fr/matches/es-setif-vs-olympique-akbou/ikt4mmjh"
     },
     "recCal20261218L96313": {
       "status": "En cours",
       "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct 0-0 provisoire à 2:47, aucun score final",
+      "statusBasis": "Direct 1-0 provisoire à la mi-temps, aucun score final",
       "observedLive": true,
-      "checkedAt": "2026-12-18T14:48:10.000Z",
+      "checkedAt": "2026-12-18T15:47:00.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/al-taawoun-vs-al-faisaly/12vd5rc2"
+    },
+    "recCal20261218L95193": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "Direct 1-0 provisoire à 45e+, aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/fc-arges-pitesti-vs-fcv-farul-constanta/b3qbgk0",
+      "checkedAt": "2026-12-18T15:47:00.000Z"
+    },
+    "recCal20261218P77652230": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi point par point, confirmé par TennisTemple",
+      "statusBasis": "Premier set, 2-1, 30-30 ; aucun score final",
+      "observedLive": true,
+      "sourceUrl": "https://www.sofascore.com/tennis/match/alice-tubello-ekaterina-alexandrova/jfCsedIb",
+      "checkedAt": "2026-12-18T15:47:00.000Z"
     }
   }
 }
