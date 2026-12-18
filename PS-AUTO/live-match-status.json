@@ -36225,28 +36225,65 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/strasbourg-vs-us-oberlauterbacheberbach/473mon3h"
     },
     "recCal20261218P76735540": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "FotMob",
-      "statusBasis": "Direct observé : 1-2 à 87:52",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/fr/matches/saint-etienne-vs-ca-pontarlier/kxenzsq",
-      "checkedAt": "2026-12-18T21:44:29.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-18T22:44:57.000Z",
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AS Saint-Etienne",
+          "minute": 45
+        },
+        {
+          "team": "CA Pontarlier",
+          "minute": 84
+        },
+        {
+          "team": "AS Saint-Etienne",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/fr/matches/saint-etienne-vs-ca-pontarlier/kxenzsq"
     },
     "recCal20261218P72340196": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "FotMob",
-      "statusBasis": "Direct observé : 2-0 à 80:49",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/sheffield-united-vs-west-bromwich-albion/2h9pv1",
-      "checkedAt": "2026-12-18T21:44:29.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-18T22:44:57.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "West Bromwich Albion",
+          "minute": 6
+        },
+        {
+          "team": "West Bromwich Albion",
+          "minute": 52
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/sheffield-united-vs-west-bromwich-albion/2h9pv1"
     },
     "recCal20261218P72531736": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "FotMob",
-      "statusBasis": "Direct observé : 0-0 à 71:32",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/avs-futebol-sad-vs-academica/17m8th",
-      "checkedAt": "2026-12-18T21:44:29.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-18T22:44:57.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/avs-futebol-sad-vs-academica/17m8th"
     },
     "recCal20261218L96117": {
       "status": "Terminé",
@@ -36267,12 +36304,26 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-royal-antwerp/156ovh"
     },
     "recCal20261218L97428": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "FotMob",
-      "statusBasis": "Direct observé : 0-0 à 88:30",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/matches/montpellier-fc-vs-marseille/9osk5f5c",
-      "checkedAt": "2026-12-18T21:44:29.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-18T22:44:57.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Montpellier F",
+          "minute": 90
+        },
+        {
+          "team": "Marseille F",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/montpellier-fc-vs-marseille/9osk5f5c"
     },
     "recCal20261218L96841": {
       "status": "Terminé",
