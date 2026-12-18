@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-18T03:29:12.625Z",
+  "snapshotAt": "2026-12-18T23:33:03.662Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -21107,7 +21107,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "League Two (D4)"
+      "competition": "England - League Two"
     },
     {
       "id": "recCal20261219P72221498",
@@ -21131,7 +21131,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "England - Championship"
+      "competition": "Championship (D2)"
     },
     {
       "id": "recCal20261219P72342484",
@@ -21163,7 +21163,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Championship (D2)"
+      "competition": "England - Championship"
     },
     {
       "id": "recCal20261219P72342488",
@@ -21171,7 +21171,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "England - League Two"
+      "competition": "League Two (D4)"
     },
     {
       "id": "recCal20261219P72340188",
@@ -21187,7 +21187,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "England - League One"
+      "competition": "League One (D3)"
     },
     {
       "id": "recCal20261219P72342492",
@@ -21203,7 +21203,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "England - League One"
+      "competition": "League One (D3)"
     },
     {
       "id": "recCal20261219P72342494",
@@ -21211,7 +21211,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "League Two (D4)"
+      "competition": "England - League Two"
     },
     {
       "id": "recCal20261219P72340190",
@@ -21219,7 +21219,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "England - Championship"
+      "competition": "Championship (D2)"
     },
     {
       "id": "recCal20261219P72341496",
@@ -21243,7 +21243,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "League One (D3)"
+      "competition": "England - League One"
     },
     {
       "id": "recCal20261219P72340198",
@@ -21259,7 +21259,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "League One (D3)"
+      "competition": "England - League One"
     },
     {
       "id": "recCal20261219P72342500",
@@ -21267,7 +21267,7 @@
       "sport": "Football",
       "kickoff": "2026-12-19T15:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "England - League Two"
+      "competition": "League Two (D4)"
     },
     {
       "id": "recCal20261219P72477704",
@@ -23108,6 +23108,174 @@
       "kickoff": "2026-12-18T19:45:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Cymru Premier"
+    },
+    {
+      "id": "recCal20261219P76735548",
+      "name": "Lannion FC – Le Mans FC",
+      "sport": "Football",
+      "kickoff": "2026-12-19T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "France - Coupe de France"
+    },
+    {
+      "id": "recCal20261221P72531084",
+      "name": "Rio Ave FC – SL Benfica",
+      "sport": "Football",
+      "kickoff": "2026-12-21T18:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal"
+    },
+    {
+      "id": "recCal20261221P72477702",
+      "name": "RC Celta Fortuna – Club Deportivo Eldense",
+      "sport": "Football",
+      "kickoff": "2026-12-21T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - LaLiga 2"
+    },
+    {
+      "id": "recCal20261221P72478788",
+      "name": "Athletic Bilbao – Real Betis Seville",
+      "sport": "Football",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Spain - LaLiga"
+    },
+    {
+      "id": "recCal20261221P72221504",
+      "name": "Chelsea FC – Aston Villa",
+      "sport": "Football",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261221P72531080",
+      "name": "FC Famalicao – FC Porto",
+      "sport": "Football",
+      "kickoff": "2026-12-21T20:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal"
+    },
+    {
+      "id": "recCal20261219P77652222",
+      "name": "Alexandrova, Ekaterina – Zhang, Shuai",
+      "sport": "Tennis",
+      "kickoff": "2026-12-19T15:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Limoges, France"
+    },
+    {
+      "id": "recCal20261219P77652224",
+      "name": "Garland, Joanna – Minnen, Greet",
+      "sport": "Tennis",
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Limoges, France"
+    },
+    {
+      "id": "recCal20261220P77652238",
+      "name": "Kucmov A / Laboutkova A – Brooks M / Salden L",
+      "sport": "Tennis",
+      "kickoff": "2026-12-20T14:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Limoges, France, Doubles"
+    },
+    {
+      "id": "recCal20261219L96970",
+      "name": "Cambrian United FC – Haverfordwest County",
+      "sport": "Football",
+      "kickoff": "2026-12-19T12:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Cymru Premier Pays de Galles"
+    },
+    {
+      "id": "recCal20261219L94541",
+      "name": "Zamalek – Young Africans SC",
+      "sport": "Football",
+      "kickoff": "2026-12-19T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "CAF Champions League"
+    },
+    {
+      "id": "recCal20261219L97464",
+      "name": "Le Havre F – Toulouse F",
+      "sport": "Football",
+      "kickoff": "2026-12-19T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Division 1 F - France"
+    },
+    {
+      "id": "recCal20261219L97591",
+      "name": "Lyon F – Fleury 91 F",
+      "sport": "Football",
+      "kickoff": "2026-12-19T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Division 1 F - France"
+    },
+    {
+      "id": "recCal20261220L97434",
+      "name": "RB Leipzig F – Hoffenheim F",
+      "sport": "Football",
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Bundesliga F - Allemagne"
+    },
+    {
+      "id": "recCal20261221L96709",
+      "name": "Macarthur FC – Central Coast Mariners FC",
+      "sport": "Football",
+      "kickoff": "2026-12-21T08:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "A-League Australie"
+    },
+    {
+      "id": "recCal20261221L96866",
+      "name": "Al Riyadh – Al Hilal",
+      "sport": "Football",
+      "kickoff": "2026-12-21T14:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Saudi Pro League"
+    },
+    {
+      "id": "recCal20261221L96865",
+      "name": "Al-Ittihad – Al Shabab (KSA)",
+      "sport": "Football",
+      "kickoff": "2026-12-21T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Saudi Pro League"
+    },
+    {
+      "id": "recCal20261221L96856",
+      "name": "Trabzonspor – Kocaelispor",
+      "sport": "Football",
+      "kickoff": "2026-12-21T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Super Lig"
+    },
+    {
+      "id": "recCal20261221L97472",
+      "name": "Wolfsburg F – Union Berlin F",
+      "sport": "Football",
+      "kickoff": "2026-12-21T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Bundesliga F - Allemagne"
+    },
+    {
+      "id": "recCal20261221L95188",
+      "name": "CS U Craiova – ASC Otelul Galati",
+      "sport": "Football",
+      "kickoff": "2026-12-21T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga 1 Roumanie"
+    },
+    {
+      "id": "recCal20261221L96882",
+      "name": "Maccabi Haifa FC – Maccabi Tel Aviv",
+      "sport": "Football",
+      "kickoff": "2026-12-21T18:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
     }
   ]
 }
