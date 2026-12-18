@@ -34972,36 +34972,102 @@
       "sets": "6-2, 6-4"
     },
     "recCal20261218L97500": {
-      "status": "En cours",
-      "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct 1-1 provisoire à la 87e ; horaire de la fiche 14:00 UTC",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T15:47:00.000Z",
-      "sourceUrl": "https://www.fotmob.com/fr/matches/es-setif-vs-olympique-akbou/ikt4mmjh"
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "sourceUrl": "https://www.fotmob.com/fr/matches/es-setif-vs-olympique-akbou/ikt4mmjh",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Olympique Akbou",
+          "minute": 7
+        },
+        {
+          "team": "ES Setif",
+          "minute": 64
+        },
+        {
+          "team": "Olympique Akbou",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/fr/matches/es-setif-vs-olympique-akbou/ikt4mmjh"
     },
     "recCal20261218L96313": {
-      "status": "En cours",
-      "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct 1-0 provisoire à la mi-temps, aucun score final",
-      "observedLive": true,
-      "checkedAt": "2026-12-18T15:47:00.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/al-taawoun-vs-al-faisaly/12vd5rc2"
+      "status": "Terminé",
+      "provider": "FotMob — fin du match confirmée par commentaire 90+7",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/al-taawoun-vs-al-faisaly/12vd5rc2",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Taawoun",
+          "minute": 45
+        },
+        {
+          "team": "Al Taawoun",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/al-taawoun-vs-al-faisaly/12vd5rc2"
     },
     "recCal20261218L95193": {
       "status": "En cours",
       "provider": "FotMob — fiche de direct rafraîchie",
-      "statusBasis": "Direct 1-0 provisoire à 45e+, aucun score final",
+      "statusBasis": "3-1 provisoire, dernier événement à la 88e ; aucun score final",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/fc-arges-pitesti-vs-fcv-farul-constanta/b3qbgk0",
-      "checkedAt": "2026-12-18T15:47:00.000Z"
+      "checkedAt": "2026-12-18T16:49:15.000Z"
     },
     "recCal20261218P77652230": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi point par point, confirmé par TennisTemple",
-      "statusBasis": "Premier set, 2-1, 30-30 ; aucun score final",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "Sofascore — FT et sets confirmés par TennisTemple",
+      "statusBasis": "Résultat final et sets confirmés",
+      "observedLive": false,
       "sourceUrl": "https://www.sofascore.com/tennis/match/alice-tubello-ekaterina-alexandrova/jfCsedIb",
-      "checkedAt": "2026-12-18T15:47:00.000Z"
+      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "score": "2-0",
+      "sets": "6-4, 6-2"
+    },
+    "recCal20261218L97455": {
+      "status": "En cours",
+      "provider": "UAEFA — fiche officielle de direct",
+      "statusBasis": "1-1 provisoire, fin de première période ; aucun score final",
+      "observedLive": true,
+      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "sourceUrl": "https://www.uaefa.ae/en/match/91400"
+    },
+    "recCal20261218L96873": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie (CAF)",
+      "statusBasis": "1-1 provisoire, mi-temps ; aucun score final",
+      "observedLive": true,
+      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/al-hilal-omdurman-vs-pyramids-fc/2ghg9xpm"
+    },
+    "recCal20261218L96137": {
+      "status": "En cours",
+      "provider": "Foot Mercato — fiche de direct rafraîchie",
+      "statusBasis": "1-0 provisoire, 43e ; aucun score final",
+      "observedLive": true,
+      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "sourceUrl": "https://www.footmercato.net/live/4761453916504126009-cs-constantine-vs-mc-oran"
+    },
+    "recCal20261218L97159": {
+      "status": "En cours",
+      "provider": "FotMob — fiche de direct rafraîchie",
+      "statusBasis": "2-0 provisoire, mi-temps ; aucun score final",
+      "observedLive": true,
+      "checkedAt": "2026-12-18T16:49:15.000Z",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/js-saoura-vs-cr-temouchent/2ksnpq8n"
     }
   }
 }
