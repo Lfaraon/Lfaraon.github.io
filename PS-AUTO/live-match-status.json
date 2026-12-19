@@ -38339,11 +38339,25 @@
     },
     "recCal20261219P72513384": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "WELT / dpa — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.welt.de/regionales/nrw/article6b26d9f9b95cbfb855acc779/zwei-platzverweise-bvb-verpasst-weihnachtsmeisterschaft.html",
       "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RB Leipzig",
+          "minute": 10
+        },
+        {
+          "team": "RB Leipzig",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/regionales/nrw/article6b26d9f9b95cbfb855acc779/zwei-platzverweise-bvb-verpasst-weihnachtsmeisterschaft.html"
     },
     "recCal20261219P72477706": {
       "status": "Terminé",
