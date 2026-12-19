@@ -38461,11 +38461,14 @@
     },
     "recCal20261219P72478798": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "AS — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/aprobados-y-suspensos-de-osasuna-amargo-fin-de-ano-f202612-n/",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
+      "observedLive": false,
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261219P72740946": {
       "status": "Terminé",
@@ -38685,51 +38688,54 @@
       "statusBasis": "Statut présumé selon le calendrier, score non vérifié"
     },
     "recCal20261219P72044910": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-19T19:41:47.000Z",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P72514062": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "status": "Terminé",
+      "provider": "Welt — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-19T21:40:21.000Z",
+      "sourceUrl": "https://www.welt.de/article6b26f8ae8046f03a1d38de4a",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT"
     },
     "recCal20261219L97110": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-19T19:41:47.000Z",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L96597": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-19T19:41:47.000Z",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L97463": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-19T19:41:47.000Z",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L97234": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé à l'heure du calendrier, non observé",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-19T19:41:47.000Z",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P71945500": {
