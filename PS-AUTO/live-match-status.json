@@ -36944,11 +36944,21 @@
     },
     "recCal20261219P76735584": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "provider": "beIN Sports — résumé du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-19T14:45:00.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "sourceUrl": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles-video/coupe-de-france-les-ulis-r1-cr%C3%A9ent-la-surprise-contre-saint-ouen-l-aum%C3%B4ne-n2-2026-12-19",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CO Les Ulis",
+          "minute": 2
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.beinsports.com/fr-fr/football/coupe-de-france/articles-video/coupe-de-france-les-ulis-r1-cr%C3%A9ent-la-surprise-contre-saint-ouen-l-aum%C3%B4ne-n2-2026-12-19"
     },
     "recCal20261219P72514052": {
       "status": "Terminé",
@@ -37753,19 +37763,19 @@
     },
     "recCal20261219P72478804": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
-      "observedLive": false
+      "provider": "FotMob — fiche individuelle, direct observé",
+      "statusBasis": "Direct confirmé : 0-2 à 63:38",
+      "sourceUrl": "https://www.fotmob.com/matches/espanyol-vs-valencia/2xi6sb",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": true
     },
     "recCal20261219P72041320": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
-      "observedLive": false
+      "provider": "FotMob — fiche individuelle, direct observé",
+      "statusBasis": "Direct confirmé : 1-1 à 57:51",
+      "sourceUrl": "https://www.fotmob.com/matches/excelsior-vs-az-alkmaar/3ggw05",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": true
     },
     "recCal20261219P72680384": {
       "status": "En cours",
@@ -37849,11 +37859,11 @@
     },
     "recCal20261219L95007": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
-      "observedLive": false
+      "provider": "FotMob — fiche individuelle, direct observé",
+      "statusBasis": "Direct confirmé : 0-0 à 67:20",
+      "sourceUrl": "https://www.fotmob.com/matches/leeds-united-vs-fulham/2s5tto",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": true
     },
     "recCal20261219L95011": {
       "status": "En cours",
@@ -37958,6 +37968,14 @@
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false
+    },
+    "recCal20261219P77652222": {
+      "status": "En cours",
+      "provider": "TennisTemple — fiche individuelle, jeux et points observés",
+      "statusBasis": "Début réel confirmé : 5-4, 0-0 points au premier set",
+      "sourceUrl": "https://en.tennistemple.com/match/alexandrova-zhang-limoges-2026/9573581/",
+      "observedLive": true,
+      "checkedAt": "2026-12-19T16:47:58.000Z"
     }
   }
 }
