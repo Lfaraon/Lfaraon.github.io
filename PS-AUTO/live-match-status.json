@@ -37189,11 +37189,25 @@
     },
     "recCal20261219L96469": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "provider": "NB1.hu — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-19T14:45:00.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "sourceUrl": "https://nb1.hu/hir/nyiregyhaza-spartacus-vasas-fc-0-2-nb1-18-fordulo-2026-2027/",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vasas FC",
+          "minute": 90
+        },
+        {
+          "team": "Vasas FC",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://nb1.hu/hir/nyiregyhaza-spartacus-vasas-fc-0-2-nb1-18-fordulo-2026-2027/"
     },
     "recCal20261219L96472": {
       "status": "Terminé",
@@ -37396,11 +37410,14 @@
     },
     "recCal20261219L97003": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "Worldfootball.net — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/match-report/co70/ligat-haal/ma12163288/hapoel-tel-aviv_hapoel-haifa/live-commentary/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219L97236": {
       "status": "Terminé",
@@ -37794,11 +37811,25 @@
     },
     "recCal20261219L96383": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Tâmega.TV — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://tamega.tv/2026/12/19/amarante-fc-complica-contas-da-permanencia/",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Chaves",
+          "minute": 49
+        },
+        {
+          "team": "Chaves",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://tamega.tv/2026/12/19/amarante-fc-complica-contas-da-permanencia/"
     },
     "recCal20261219L95192": {
       "status": "Terminé",
@@ -37866,11 +37897,33 @@
     },
     "recCal20261219P72342478": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/234832/accrington-stanley-vs-chesterfield",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Accrington Stanley",
+          "minute": 15
+        },
+        {
+          "team": "Accrington Stanley",
+          "minute": 44
+        },
+        {
+          "team": "Chesterfield FC",
+          "minute": 65
+        },
+        {
+          "team": "Accrington Stanley",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/234832/accrington-stanley-vs-chesterfield"
     },
     "recCal20261219P72221498": {
       "status": "Terminé",
@@ -38099,19 +38152,51 @@
     },
     "recCal20261219P72341496": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/235049/stockport-county-vs-mk-dons",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stockport County FC",
+          "minute": 83
+        },
+        {
+          "team": "Stockport County FC",
+          "minute": 97
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/235049/stockport-county-vs-mk-dons"
     },
     "recCal20261219P72342498": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/234888/walsall-vs-shrewsbury-town",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Walsall FC",
+          "minute": 56
+        },
+        {
+          "team": "Shrewsbury Town",
+          "minute": 86
+        },
+        {
+          "team": "Shrewsbury Town",
+          "minute": 97
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/234888/walsall-vs-shrewsbury-town"
     },
     "recCal20261219P72341498": {
       "status": "Terminé",
@@ -38242,27 +38327,66 @@
     },
     "recCal20261219L96353": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — tableau FT — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/2026-12-19?scrollTo=italian-serie-b",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219L96505": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sky Sports — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/bromley-vs-bradford-city/report/7811576979951541232",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bradford City FC",
+          "minute": 22
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/bromley-vs-bradford-city/report/7811576979951541232"
     },
     "recCal20261219L96811": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Nemzeti Sport — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/debreceni-gollal-nyert-a-paks-debrecenben-ot-gol-tiz-sarga-lap-ket-piros",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paksi FC",
+          "minute": 16
+        },
+        {
+          "team": "Debreceni Vsc",
+          "minute": 24
+        },
+        {
+          "team": "Debreceni Vsc",
+          "minute": 40
+        },
+        {
+          "team": "Paksi FC",
+          "minute": 41
+        },
+        {
+          "team": "Paksi FC",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/debreceni-gollal-nyert-a-paks-debrecenben-ot-gol-tiz-sarga-lap-ket-piros"
     },
     "recCal20261219L96553": {
       "status": "Terminé",
@@ -38277,11 +38401,21 @@
     },
     "recCal20261219L94992": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/231893/dundee-united-vs-kilmarnock",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Dundee Utd",
+          "minute": 53
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/231893/dundee-united-vs-kilmarnock"
     },
     "recCal20261219L96996": {
       "status": "Terminé",
@@ -38293,11 +38427,33 @@
     },
     "recCal20261219L94994": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/232045/hibernian-vs-st-johnstone",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hibernian",
+          "minute": 34
+        },
+        {
+          "team": "Hibernian",
+          "minute": 37
+        },
+        {
+          "team": "St. Johnstone",
+          "minute": 80
+        },
+        {
+          "team": "St. Johnstone",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/232045/hibernian-vs-st-johnstone"
     },
     "recCal20261219L96523": {
       "status": "Terminé",
@@ -38361,19 +38517,55 @@
     },
     "recCal20261219L94997": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/232037/motherwell-vs-dundee",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Motherwell",
+          "minute": 37
+        },
+        {
+          "team": "Motherwell",
+          "minute": 51
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/232037/motherwell-vs-dundee"
     },
     "recCal20261219L94993": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/232048/st-mirren-vs-falkirk",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "St. Mirren",
+          "minute": 13
+        },
+        {
+          "team": "St. Mirren",
+          "minute": 26
+        },
+        {
+          "team": "Falkirk",
+          "minute": 56
+        },
+        {
+          "team": "Falkirk",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/232048/st-mirren-vs-falkirk"
     },
     "recCal20261219L96515": {
       "status": "Terminé",
@@ -38414,11 +38606,25 @@
     },
     "recCal20261219L93988": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T18:44:05.000Z",
-      "observedLive": false
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/238131/galatasaray-vs-alanyaspor",
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Galatasaray",
+          "minute": 10
+        },
+        {
+          "team": "Alanyaspor",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/238131/galatasaray-vs-alanyaspor"
     },
     "recCal20261219P73093248": {
       "status": "Terminé",
@@ -38956,19 +39162,27 @@
     },
     "recCal20261219P72041322": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sporting Life / Opta — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sportinglife.com/football/live/230433/utrecht-vs-heerenveen",
       "observedLive": false,
-      "checkedAt": "2026-12-19T22:45:01.000Z"
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.sportinglife.com/football/live/230433/utrecht-vs-heerenveen"
     },
     "recCal20261219P76735564": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "AS — compte rendu final — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/internacional/dro-por-fin-dro-f202612-n/",
       "observedLive": false,
-      "checkedAt": "2026-12-19T22:45:01.000Z"
+      "checkedAt": "2026-12-19T23:46:02.000Z",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT"
     },
     "recCal20261219P72477694": {
       "status": "Terminé",
