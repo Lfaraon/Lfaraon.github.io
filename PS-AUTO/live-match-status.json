@@ -36844,10 +36844,34 @@
     },
     "recCal20261219L93985": {
       "status": "En cours",
+      "provider": "FotMob — direct avec actions de jeu",
+      "statusBasis": "Début réel confirmé ; 1-0 à la mi-temps (relevé provisoire)",
+      "observedLive": true,
+      "checkedAt": "2026-12-19T11:41:20.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/eyupspor-vs-konyaspor/1gov6a"
+    },
+    "recCal20261219L97235": {
+      "status": "En cours",
+      "provider": "Sportschau — direct avec actions de jeu",
+      "statusBasis": "Début réel confirmé ; 0-0 à la 22e (relevé provisoire)",
+      "observedLive": true,
+      "checkedAt": "2026-12-19T11:41:20.000Z",
+      "sourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/liveticker"
+    },
+    "recCal20261219L96378": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le kickoff ; aucune action de jeu confirmée",
+      "statusBasis": "Début présumé selon le kickoff ; Sofascore et HNL sans actions de jeu confirmées",
       "observedLive": false,
-      "checkedAt": "2026-12-19T10:47:08.000Z",
+      "checkedAt": "2026-12-19T11:41:20.000Z",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L95196": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; LPF confirme l'horaire, FotMob sans actions de jeu confirmées",
+      "observedLive": false,
+      "checkedAt": "2026-12-19T11:41:20.000Z",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
