@@ -38453,11 +38453,33 @@
     },
     "recCal20261219P72477698": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Cadena SER — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://cadenaser.com/castillayleon/2026/12/19/el-burgos-vuelve-a-remontar-para-ganar-al-girona-3-1-radio-castilla/",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Girona FC",
+          "minute": 36
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 61
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 66
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://cadenaser.com/castillayleon/2026/12/19/el-burgos-vuelve-a-remontar-para-ganar-al-girona-3-1-radio-castilla/"
     },
     "recCal20261219P72478798": {
       "status": "Terminé",
@@ -38468,7 +38490,26 @@
       "observedLive": false,
       "score": "1-3",
       "regulationScore": "1-3",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CA Osasuna",
+          "minute": 4
+        },
+        {
+          "team": "Villarreal CF",
+          "minute": 7
+        },
+        {
+          "team": "Villarreal CF",
+          "minute": 30
+        },
+        {
+          "team": "Villarreal CF",
+          "minute": 34
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/mikautadze-se-apunta-a-europa-f202612-n/"
     },
     "recCal20261219P72740946": {
       "status": "Terminé",
@@ -38513,11 +38554,14 @@
     },
     "recCal20261219P72477706": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "AS — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/la-real-b-rescata-un-punto-en-la-peor-noche-de-fraga-f202612-n/",
+      "checkedAt": "2026-12-19T21:40:21.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261219P72740948": {
       "status": "Terminé",
@@ -38704,7 +38748,30 @@
       "sourceUrl": "https://www.welt.de/article6b26f8ae8046f03a1d38de4a",
       "score": "2-3",
       "regulationScore": "2-3",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "1. FC Magdeburg",
+          "minute": 46
+        },
+        {
+          "team": "VfL Bochum",
+          "minute": 58
+        },
+        {
+          "team": "1. FC Magdeburg",
+          "minute": 65
+        },
+        {
+          "team": "VfL Bochum",
+          "minute": 68
+        },
+        {
+          "team": "1. FC Magdeburg",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/article6b26f8ae8046f03a1d38de4a"
     },
     "recCal20261219L97110": {
       "status": "Terminé",
