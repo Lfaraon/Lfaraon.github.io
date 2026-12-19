@@ -36843,35 +36843,59 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/melbourne-victory-vs-melbourne-city-fc/a3ztlz3"
     },
     "recCal20261219L93985": {
-      "status": "En cours",
-      "provider": "FotMob — direct avec actions de jeu",
-      "statusBasis": "Début réel confirmé ; 1-0 à la 84e (dernier relevé provisoire ; flux possiblement retardé)",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-19T12:44:26.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/eyupspor-vs-konyaspor/1gov6a"
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/eyupspor-vs-konyaspor/1gov6a",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 41
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/eyupspor-vs-konyaspor/1gov6a"
     },
     "recCal20261219L97235": {
-      "status": "En cours",
-      "provider": "Sportschau — direct avec actions de jeu",
-      "statusBasis": "Début réel confirmé ; 0-0 à la 22e (relevé provisoire)",
+      "status": "Terminé",
+      "provider": "Sportschau — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-19T11:41:20.000Z",
-      "sourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/liveticker"
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "sourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/liveticker",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 32
+        },
+        {
+          "team": "home",
+          "minute": 35
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306376/1-fc-koeln_vfb-stuttgart/liveticker"
     },
     "recCal20261219L96378": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le kickoff ; Sofascore et HNL sans actions de jeu confirmées",
+      "statusBasis": "Fin présumée selon le kickoff ; score non vérifié",
       "observedLive": false,
-      "checkedAt": "2026-12-19T11:41:20.000Z",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L95196": {
       "status": "En cours",
       "provider": "FotMob — direct avec actions de jeu",
-      "statusBasis": "Début réel confirmé ; 1-0 à la mi-temps (relevé provisoire)",
+      "statusBasis": "Direct confirmé ; 3-1 à la 74e (relevé provisoire, flux possiblement retardé)",
       "observedLive": true,
-      "checkedAt": "2026-12-19T12:44:26.000Z",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/csikszereda-miercurea-ciuc-vs-sepsi-osk/8p18nnhw"
     },
     "recCal20261219P76735584": {
@@ -36885,25 +36909,25 @@
     "recCal20261219P72514052": {
       "status": "En cours",
       "provider": "FotMob — direct avec actions de jeu",
-      "statusBasis": "Début réel confirmé ; 0-1 à la 31e (relevé provisoire)",
+      "statusBasis": "Direct confirmé ; 1-3 à la 82e (relevé provisoire, flux possiblement retardé)",
       "observedLive": true,
-      "checkedAt": "2026-12-19T12:44:26.000Z",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/st-pauli-vs-hertha-bsc/27dtj2"
     },
     "recCal20261219P72514064": {
       "status": "En cours",
       "provider": "FotMob — direct avec actions de jeu",
-      "statusBasis": "Début réel confirmé ; 0-1 à la 17e (relevé provisoire)",
+      "statusBasis": "Direct confirmé ; 2-3 à la 74e (relevé provisoire, flux possiblement retardé)",
       "observedLive": true,
-      "checkedAt": "2026-12-19T12:44:26.000Z",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/karlsruher-sc-vs-dynamo-dresden/2bs22k"
     },
     "recCal20261219P72514050": {
       "status": "En cours",
       "provider": "FotMob — direct avec actions de jeu",
-      "statusBasis": "Début réel confirmé ; 0-0 à la 15e (relevé provisoire)",
+      "statusBasis": "Direct confirmé ; 1-1 à la 58e (relevé provisoire, flux possiblement retardé)",
       "observedLive": true,
-      "checkedAt": "2026-12-19T12:44:26.000Z",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/wolfsburg-vs-arminia-bielefeld/2vd539"
     },
     "recCal20261219P72340176": {
@@ -37016,6 +37040,142 @@
       "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
       "observedLive": false,
       "checkedAt": "2026-12-19T12:44:26.000Z",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L93981": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219P72477708": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219P72680386": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219P72680374": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219P72680380": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219P72680372": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219P72478802": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219P72680368": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L92946": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L96771": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L97003": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L97236": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L96366": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L96367": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L97426": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L97232": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261219L96970": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; début réel non confirmé",
+      "checkedAt": "2026-12-19T13:47:52.000Z",
+      "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
