@@ -37644,11 +37644,29 @@
     },
     "recCal20261219P76735568": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Foot Mercato — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.footmercato.net/a1427971802614641908-coupe-de-france-deux-clubs-pros-elimines-par-des-amateurs-montpellier-se-qualifie-dans-la-douleur-contre-une-r1",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Quevilly-Rouen Metropole",
+          "minute": 2
+        },
+        {
+          "team": "ES Thaon Football",
+          "minute": 53
+        },
+        {
+          "team": "ES Thaon Football",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-thaon-fait-tomber-quevilly-rouen-montpellier-bouscule-par-la-tamponnaise-les-resultats-du-multiplex-de-15h30-20589"
     },
     "recCal20261219P72513390": {
       "status": "Terminé",
@@ -37663,19 +37681,44 @@
     },
     "recCal20261219P76735574": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Foot Mercato — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.footmercato.net/a1427971802614641908-coupe-de-france-deux-clubs-pros-elimines-par-des-amateurs-montpellier-se-qualifie-dans-la-douleur-contre-une-r1",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Chambly Oise",
+          "minute": 45
+        },
+        {
+          "team": "FC Chambly Oise",
+          "minute": 47
+        },
+        {
+          "team": "FC Chambly Oise",
+          "minute": 61
+        },
+        {
+          "team": "FC Chambly Oise",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-thaon-fait-tomber-quevilly-rouen-montpellier-bouscule-par-la-tamponnaise-les-resultats-du-multiplex-de-15h30-20589"
     },
     "recCal20261219P76735522": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Foot Mercato — compte rendu final",
+      "statusBasis": "Score à 90 minutes confirmé ; issue aux tirs au but",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.footmercato.net/a1427971802614641908-coupe-de-france-deux-clubs-pros-elimines-par-des-amateurs-montpellier-se-qualifie-dans-la-douleur-contre-une-r1",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN"
     },
     "recCal20261219P72513392": {
       "status": "Terminé",
@@ -37690,19 +37733,53 @@
     },
     "recCal20261219P76735528": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Foot Mercato — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.footmercato.net/a1427971802614641908-coupe-de-france-deux-clubs-pros-elimines-par-des-amateurs-montpellier-se-qualifie-dans-la-douleur-contre-une-r1",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tamponnaise",
+          "minute": 5
+        },
+        {
+          "team": "Montpellier HSC",
+          "minute": 17
+        },
+        {
+          "team": "Montpellier HSC",
+          "minute": 68
+        },
+        {
+          "team": "Montpellier HSC",
+          "minute": 71
+        },
+        {
+          "team": "Tamponnaise",
+          "minute": 75
+        },
+        {
+          "team": "Montpellier HSC",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-thaon-fait-tomber-quevilly-rouen-montpellier-bouscule-par-la-tamponnaise-les-resultats-du-multiplex-de-15h30-20589"
     },
     "recCal20261219P76735532": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Foot Mercato — compte rendu final",
+      "statusBasis": "Score à 90 minutes confirmé ; issue aux tirs au but 3-1",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.footmercato.net/a1427971802614641908-coupe-de-france-deux-clubs-pros-elimines-par-des-amateurs-montpellier-se-qualifie-dans-la-douleur-contre-une-r1",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "PEN",
+      "penaltyScore": "3-1"
     },
     "recCal20261219P72513398": {
       "status": "Terminé",
@@ -37875,27 +37952,36 @@
     },
     "recCal20261219P72342484": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261219P72342486": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72341488": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72340184": {
       "status": "Terminé",
@@ -37917,11 +38003,14 @@
     },
     "recCal20261219P72342488": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT"
     },
     "recCal20261219P72340188": {
       "status": "Terminé",
@@ -37955,43 +38044,58 @@
     },
     "recCal20261219P72341490": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261219P72342492": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72341492": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72342494": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261219P72340190": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261219P72341496": {
       "status": "Terminé",
@@ -38011,19 +38115,25 @@
     },
     "recCal20261219P72341498": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72340198": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72341500": {
       "status": "Terminé",
@@ -38045,11 +38155,14 @@
     },
     "recCal20261219P72342500": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72477704": {
       "status": "Terminé",
@@ -38153,11 +38266,14 @@
     },
     "recCal20261219L96553": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219L94992": {
       "status": "Terminé",
@@ -38261,11 +38377,14 @@
     },
     "recCal20261219L96515": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "FootballInfo — résultats FT datés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.footballinfo.net/Fixtures",
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219L95397": {
       "status": "Terminé",
@@ -38806,76 +38925,85 @@
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P71945500": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Reuters — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/milan-frustrated-draw-with-como-title-challenge-loses-momentum-2026-12-19/",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261219P72740950": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z"
     },
     "recCal20261219P72478794": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "Reuters — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/raphinha-double-helps-10-man-barca-beat-sociedad-go-11-points-clear-2026-12-19/",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261219P72041322": {
-      "status": "En cours",
-      "provider": "Sofascore — fiche individuelle, début réel confirmé",
-      "statusBasis": "Première mi-temps, 0-0 observé ; minute du flux non actualisée",
-      "sourceUrl": "https://www.sofascore.com/football/match/sc-heerenveen-fc-utrecht/Yibsojb",
-      "observedLive": true,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-19T22:45:01.000Z"
     },
     "recCal20261219P76735564": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z"
     },
     "recCal20261219P72477694": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "AS — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/arnu-schwarzenegger-hace-anidos-al-almeria-f202612-n/",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261219P72531076": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z"
     },
     "recCal20261219L96346": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z"
     },
     "recCal20261219L96343": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z"
     },
     "recCal20261219P77652224": {
       "score": "2-0",
@@ -38888,12 +39016,12 @@
       "statusBasis": "Résultat final et sets confirmés"
     },
     "recCal20261219L97591": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-19T20:46:19.000Z"
+      "checkedAt": "2026-12-19T22:45:01.000Z"
     }
   }
 }
