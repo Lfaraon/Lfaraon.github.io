@@ -37238,27 +37238,62 @@
     },
     "recCal20261219P72680386": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "BR24 — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.br.de/nachrichten/sport/fussball-3-liga-18-spieltag-wuerzburger-kickers-gegen-sg-sonnenhof-grossasp%2CVeEn5Tb",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Wurzburger Kickers",
+          "minute": 13
+        },
+        {
+          "team": "SG Sonnenhof Grossaspach",
+          "minute": 29
+        },
+        {
+          "team": "SG Sonnenhof Grossaspach",
+          "minute": 50
+        },
+        {
+          "team": "SG Sonnenhof Grossaspach",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.br.de/nachrichten/sport/fussball-3-liga-18-spieltag-wuerzburger-kickers-gegen-sg-sonnenhof-grossasp%2CVeEn5Tb"
     },
     "recCal20261219P72680374": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "Die Welt — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.welt.de/article6b26a0528046f03a1d38d96a",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Preussen 06 Munster",
+          "minute": 15
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/article6b26a0528046f03a1d38d96a"
     },
     "recCal20261219P72680380": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "BR24 — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.br.de/nachrichten/sport/pfiffe-unterm-weihnachtsbaum-regensburg-verliert-kellerduell%2CVeEmn0e",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261219P72680372": {
       "status": "Terminé",
@@ -37385,146 +37420,158 @@
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L92747": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L92745": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L92748": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L92746": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P73093252": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P71945502": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P72513386": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "status": "Terminé",
+      "provider": "Die Welt — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.welt.de/article6b26b1e68046f03a1d38da7e",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT"
     },
     "recCal20261219P76735568": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P72513390": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "status": "Terminé",
+      "provider": "Die Welt — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.welt.de/article6b26b1e68046f03a1d38da7e",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261219P76735574": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P76735522": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P72513392": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "status": "Terminé",
+      "provider": "Die Welt — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.welt.de/article6b26b1e68046f03a1d38da7e",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT"
     },
     "recCal20261219P76735528": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P76735532": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219P72513398": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "status": "Terminé",
+      "provider": "Die Welt — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.welt.de/article6b26b1e68046f03a1d38da7e",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219L96383": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L95192": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L96368": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false,
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
@@ -37854,6 +37901,62 @@
       "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-19T15:44:28.000Z",
+      "observedLive": false
+    },
+    "recCal20261219L93988": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": false
+    },
+    "recCal20261219P73093248": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": false
+    },
+    "recCal20261219L96370": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": false
+    },
+    "recCal20261219L96524": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": false
+    },
+    "recCal20261219L96525": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": false
+    },
+    "recCal20261219L96874": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "observedLive": false
+    },
+    "recCal20261219L94541": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T16:47:58.000Z",
       "observedLive": false
     }
   }
