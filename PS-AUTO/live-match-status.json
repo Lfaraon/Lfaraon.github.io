@@ -38147,11 +38147,25 @@
     },
     "recCal20261219P73093248": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "provider": "Corriere dello Sport — fiche individuelle Terminata",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.corrieredellosport.it/live/partita/empoli-sampdoria-2670843",
       "checkedAt": "2026-12-19T18:44:05.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Empoli FC",
+          "minute": 21
+        },
+        {
+          "team": "Empoli FC",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.corrieredellosport.it/live/partita/empoli-sampdoria-2670843"
     },
     "recCal20261219L96370": {
       "status": "Terminé",
