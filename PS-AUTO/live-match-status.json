@@ -37607,14 +37607,25 @@
     },
     "recCal20261219P72221498": {
       "status": "Terminé",
-      "provider": "Reuters — résultat final du 19/12 (résumé indexé)",
+      "provider": "The Guardian — compte rendu final",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "sourceUrl": "https://www.reuters.com/sports/soccer/barnes-inspires-newcastle-4-1-win-brentford-after-kelleher-sees-red-2026-12-19/",
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
       "checkedAt": "2026-12-19T17:42:50.000Z",
       "observedLive": false,
       "score": "1-1",
       "regulationScore": "1-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AFC Bournemouth",
+          "minute": 47
+        },
+        {
+          "team": "Coventry City",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
     },
     "recCal20261219P72341482": {
       "status": "Terminé",
@@ -37658,11 +37669,21 @@
     },
     "recCal20261219P72340184": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "The Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
       "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Middlesbrough FC",
+          "minute": 55
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
     },
     "recCal20261219P72342488": {
       "status": "Terminé",
@@ -37674,11 +37695,33 @@
     },
     "recCal20261219P72340188": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "The Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
       "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wolverhampton Wanderers",
+          "minute": 3
+        },
+        {
+          "team": "Norwich City",
+          "minute": 39
+        },
+        {
+          "team": "Norwich City",
+          "minute": 52
+        },
+        {
+          "team": "Norwich City",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
     },
     "recCal20261219P72341490": {
       "status": "Terminé",
@@ -37800,11 +37843,33 @@
     },
     "recCal20261219P72041320": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/excelsior-az-alkmaar/ajbsrjb",
       "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "observedLive": false,
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Excelsior Rotterdam",
+          "minute": 3
+        },
+        {
+          "team": "AZ Alkmaar",
+          "minute": 33
+        },
+        {
+          "team": "AZ Alkmaar",
+          "minute": 69
+        },
+        {
+          "team": "AZ Alkmaar",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/excelsior-az-alkmaar/ajbsrjb"
     },
     "recCal20261219P72680384": {
       "status": "Terminé",
@@ -37888,25 +37953,55 @@
     },
     "recCal20261219L95007": {
       "status": "Terminé",
-      "provider": "Reuters — résultat final du 19/12 (résumé indexé)",
+      "provider": "The Guardian — compte rendu final",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "sourceUrl": "https://www.reuters.com/sports/soccer/barnes-inspires-newcastle-4-1-win-brentford-after-kelleher-sees-red-2026-12-19/",
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
       "checkedAt": "2026-12-19T17:42:50.000Z",
       "observedLive": false,
       "score": "3-0",
       "regulationScore": "3-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leeds",
+          "minute": 78
+        },
+        {
+          "team": "Leeds",
+          "minute": 86
+        },
+        {
+          "team": "Leeds",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates"
     },
     "recCal20261219L95011": {
       "status": "Terminé",
-      "provider": "Reuters — résultat final du 19/12 (résumé indexé)",
+      "provider": "The Guardian — compte rendu final",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "sourceUrl": "https://www.reuters.com/sports/soccer/barnes-inspires-newcastle-4-1-win-brentford-after-kelleher-sees-red-2026-12-19/",
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
       "checkedAt": "2026-12-19T17:42:50.000Z",
       "observedLive": false,
       "score": "2-1",
       "regulationScore": "2-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester City",
+          "minute": 42
+        },
+        {
+          "team": "Manchester City",
+          "minute": 77
+        },
+        {
+          "team": "Hull",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report"
     },
     "recCal20261219L94997": {
       "status": "Terminé",
