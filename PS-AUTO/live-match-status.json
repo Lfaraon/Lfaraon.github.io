@@ -37404,27 +37404,49 @@
     },
     "recCal20261219L97236": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "LiveScore — tableau daté, FT confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/2026-12-19/?tz=1",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261219L96366": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "Sofascore — fiche individuelle, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/marumo-gallants-fc-kaizer-chiefs/nddsClfc",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/marumo-gallants-fc-kaizer-chiefs/nddsClfc"
     },
     "recCal20261219L96367": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "Sofascore — fiche individuelle, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/sekhukhune-united-lamontville-golden-arrows/oddsQBYc",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lamontville Golden Arrows",
+          "minute": 39
+        },
+        {
+          "team": "Lamontville Golden Arrows",
+          "minute": 93
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/sekhukhune-united-lamontville-golden-arrows/oddsQBYc"
     },
     "recCal20261219L97426": {
       "status": "Reporté",
@@ -37703,19 +37725,67 @@
     },
     "recCal20261219L95192": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "FotMob — fiche individuelle, Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.fotmob.com/matches/petrolul-ploiesti-vs-fc-voluntari/28wx3onw",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Voluntari",
+          "minute": 17
+        },
+        {
+          "team": "FC Petrolul Ploiesti",
+          "minute": 25
+        },
+        {
+          "team": "FC Petrolul Ploiesti",
+          "minute": 56
+        },
+        {
+          "team": "FC Petrolul Ploiesti",
+          "minute": 77
+        },
+        {
+          "team": "FC Petrolul Ploiesti",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/petrolul-ploiesti-vs-fc-voluntari/28wx3onw"
     },
     "recCal20261219L96368": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Sofascore — fiche individuelle, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/nk-varazdin-nk-lokomotiva-zagreb/WzosFCRb",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Varazdin",
+          "minute": 49
+        },
+        {
+          "team": "Lok. Zagreb",
+          "minute": 55
+        },
+        {
+          "team": "Varazdin",
+          "minute": 81
+        },
+        {
+          "team": "Lok. Zagreb",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/nk-varazdin-nk-lokomotiva-zagreb/WzosFCRb"
     },
     "recCal20261219P72342478": {
       "status": "Terminé",
@@ -37749,19 +37819,59 @@
     },
     "recCal20261219P72341482": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sofascore — fiche individuelle, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/burton-albion-blackpool/rbsJc",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Burton Albion",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/burton-albion-blackpool/rbsJc"
     },
     "recCal20261219P72340180": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sofascore — fiche individuelle, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/stoke-city-burnley/gsE",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
+      "observedLive": false,
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stoke City",
+          "minute": 23
+        },
+        {
+          "team": "Stoke City",
+          "minute": 32
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 50
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 58
+        },
+        {
+          "team": "Stoke City",
+          "minute": 65
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/stoke-city-burnley/gsE"
     },
     "recCal20261219P72342484": {
       "status": "Terminé",
@@ -37917,11 +38027,21 @@
     },
     "recCal20261219P72341500": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sofascore — fiche individuelle, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/doncaster-rovers-wycombe-wanderers/mbsJb",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Doncaster Rovers",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/doncaster-rovers-wycombe-wanderers/mbsJb"
     },
     "recCal20261219P72342500": {
       "status": "Terminé",
@@ -38157,11 +38277,21 @@
     },
     "recCal20261219L96494": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Sofascore — fiche individuelle, FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/afc-wimbledon-oxford-united/VbshEj",
+      "checkedAt": "2026-12-19T20:46:19.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Oxford United",
+          "minute": 35
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/afc-wimbledon-oxford-united/VbshEj"
     },
     "recCal20261219L93988": {
       "status": "Terminé",
@@ -38628,10 +38758,10 @@
     },
     "recCal20261219P72041322": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
+      "provider": "Sofascore — fiche individuelle, début réel confirmé",
+      "statusBasis": "Première mi-temps, 0-0 observé ; minute du flux non actualisée",
+      "sourceUrl": "https://www.sofascore.com/football/match/sc-heerenveen-fc-utrecht/Yibsojb",
+      "observedLive": true,
       "checkedAt": "2026-12-19T20:46:19.000Z"
     },
     "recCal20261219P76735564": {
