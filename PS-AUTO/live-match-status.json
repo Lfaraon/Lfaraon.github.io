@@ -36617,60 +36617,131 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/wellington-phoenix-vs-auckland-fc/iw7jru08"
     },
     "recCal20261219L96668": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-0 à 55:08 ; score non enregistré comme final",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
       "sourceUrl": "https://www.fotmob.com/matches/fc-tokyo-vs-mito-hollyhock/6dhxfyq",
-      "checkedAt": "2026-12-19T06:41:30.000Z"
+      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/fc-tokyo-vs-mito-hollyhock/6dhxfyq"
     },
     "recCal20261219L96666": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Première période : 0-3 à 36:07, buts aux 13e, 24e, 29e ; score provisoire non enregistré comme final",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
       "sourceUrl": "https://www.fotmob.com/matches/sanfrecce-hiroshima-vs-nagoya-grampus/1oadxf",
-      "checkedAt": "2026-12-19T05:43:18.000Z"
+      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sanfrecce Hiroshima",
+          "minute": 13
+        },
+        {
+          "team": "Sanfrecce Hiroshima",
+          "minute": 24
+        },
+        {
+          "team": "Sanfrecce Hiroshima",
+          "minute": 29
+        },
+        {
+          "team": "Sanfrecce Hiroshima",
+          "minute": "45+5"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/sanfrecce-hiroshima-vs-nagoya-grampus/1oadxf"
     },
     "recCal20261219L96667": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-0 à la mi-temps, 13 tirs cumulés ; score non enregistré comme final",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
       "sourceUrl": "https://www.fotmob.com/matches/shimizu-s-pulse-vs-avispa-fukuoka/1bzq62",
-      "checkedAt": "2026-12-19T06:41:30.000Z"
+      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Avispa Fukuoka",
+          "minute": 73
+        },
+        {
+          "team": "Shimizu S-Pulse",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/shimizu-s-pulse-vs-avispa-fukuoka/1bzq62"
     },
     "recCal20261219L96669": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-1 à 45:13, but à la 45e ; score non enregistré comme final",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
       "sourceUrl": "https://www.fotmob.com/matches/urawa-red-diamonds-vs-v-varen-nagasaki/97miydq",
-      "checkedAt": "2026-12-19T06:41:30.000Z"
+      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Urawa Red Diamonds",
+          "minute": 45
+        },
+        {
+          "team": "V-Varen Nagasaki",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/urawa-red-diamonds-vs-v-varen-nagasaki/97miydq"
     },
     "recCal20261219L96417": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-0 à 29:39 ; score non enregistré comme final",
+      "statusBasis": "Dernier score provisoire observé : 0-3 à 77:43 ; score non enregistré comme final",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6",
-      "checkedAt": "2026-12-19T06:41:30.000Z"
+      "checkedAt": "2026-12-19T07:42:13.000Z"
     },
     "recCal20261219L96875": {
       "status": "En cours",
-      "provider": "J.League — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 1-0 à la 21e, but à la 20e ; score non enregistré comme final",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Dernier score provisoire observé : 2-1 à 69:54 ; score non enregistré comme final",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121901/",
-      "checkedAt": "2026-12-19T06:41:30.000Z"
+      "sourceUrl": "https://www.fotmob.com/matches/kashima-antlers-vs-tokyo-verdy/xkxed",
+      "checkedAt": "2026-12-19T07:42:13.000Z"
     },
     "recCal20261219L96658": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-1 à 8:22, but à la 5e ; score non enregistré comme final",
+      "statusBasis": "Dernier score provisoire observé : 2-1 à 69:55 ; score non enregistré comme final",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/vissel-kobe-vs-yokohama-fmarinos/11t6mc",
-      "checkedAt": "2026-12-19T06:41:30.000Z"
+      "checkedAt": "2026-12-19T07:42:13.000Z"
+    },
+    "recCal20261219L96881": {
+      "status": "En cours",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Dernier score provisoire observé : 0-0 à 37:11 ; score non enregistré comme final",
+      "observedLive": true,
+      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/gamba-osaka-vs-machida-zelvia/98q9h8v"
+    },
+    "recCal20261219L96880": {
+      "status": "En cours",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Dernier score provisoire observé : 0-0 à 12:15 ; score non enregistré comme final",
+      "observedLive": true,
+      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/kawasaki-frontale-vs-kashiwa-reysol/1v0ks5"
     }
   }
 }
