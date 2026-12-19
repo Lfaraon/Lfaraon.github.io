@@ -37227,11 +37227,14 @@
     },
     "recCal20261219P72477708": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "provider": "AS — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "checkedAt": "2026-12-19T15:44:28.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://as.com/futbol/segunda/obolskii-funde-a-las-palmas-y-le-da-candela-a-un-apasionante-sabadelll-f202612-n/",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72680386": {
       "status": "Terminé",
@@ -37267,11 +37270,33 @@
     },
     "recCal20261219P72478802": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "checkedAt": "2026-12-19T15:44:28.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.fotmob.com/matches/sevilla-vs-racing-santander/2e0ry5",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sevilla FC",
+          "minute": 14
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 34
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 83
+        },
+        {
+          "team": "Sevilla FC",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/sevilla-vs-racing-santander/2e0ry5"
     },
     "recCal20261219P72680368": {
       "status": "Terminé",
@@ -37336,12 +37361,12 @@
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261219L97426": {
-      "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "status": "Reporté",
+      "provider": "FlashSport — report annoncé le 13 décembre",
+      "statusBasis": "Report confirmé par la fiche du match ; nouveau créneau non publié",
       "checkedAt": "2026-12-19T15:44:28.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://flashsportapp.com/en/football/match/js-el-biar-us-biskra-2026-12-19-1611478/"
     },
     "recCal20261219L97232": {
       "status": "Terminé",
