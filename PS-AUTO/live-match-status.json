@@ -36924,11 +36924,11 @@
     },
     "recCal20261219P72340178": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "observedLive": false,
+      "provider": "FotMob — direct avec actions de jeu",
+      "statusBasis": "Début réel confirmé ; 0-0 à la 6e (relevé provisoire)",
+      "observedLive": true,
       "checkedAt": "2026-12-19T12:44:26.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.fotmob.com/matches/cardiff-city-vs-bristol-city/2bqm9d"
     },
     "recCal20261219P72740938": {
       "status": "En cours",
@@ -36972,11 +36972,11 @@
     },
     "recCal20261219P72340194": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "observedLive": false,
+      "provider": "FotMob — direct avec actions de jeu",
+      "statusBasis": "Début réel confirmé ; 0-0 à la 2e (relevé provisoire)",
+      "observedLive": true,
       "checkedAt": "2026-12-19T12:44:26.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.fotmob.com/matches/bolton-wanderers-vs-watford/2sj7fh"
     },
     "recCal20261219L96529": {
       "status": "En cours",
