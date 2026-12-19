@@ -36830,12 +36830,25 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/kawasaki-frontale-vs-kashiwa-reysol/1v0ks5"
     },
     "recCal20261219L93825": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Début réel confirmé ; 0-0 à 34:05 (relevé décalé), aucun score final",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-19T09:47:20.000Z",
-      "sourceUrl": "https://www.fotmob.com/matches/melbourne-victory-vs-melbourne-city-fc/a3ztlz3"
+      "checkedAt": "2026-12-19T10:47:08.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/melbourne-victory-vs-melbourne-city-fc/a3ztlz3",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/melbourne-victory-vs-melbourne-city-fc/a3ztlz3"
+    },
+    "recCal20261219L93985": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff ; aucune action de jeu confirmée",
+      "observedLive": false,
+      "checkedAt": "2026-12-19T10:47:08.000Z",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
