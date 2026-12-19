@@ -36704,44 +36704,106 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/urawa-red-diamonds-vs-v-varen-nagasaki/97miydq"
     },
     "recCal20261219L96417": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-3 à 77:43 ; score non enregistré comme final",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6",
-      "checkedAt": "2026-12-19T07:42:13.000Z"
+      "checkedAt": "2026-12-19T08:49:21.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Western Sydney Wanderers FC",
+          "minute": 60
+        },
+        {
+          "team": "Western Sydney Wanderers FC",
+          "minute": 64
+        },
+        {
+          "team": "Western Sydney Wanderers FC",
+          "minute": 69
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/brisbane-roar-fc-vs-western-sydney-wanderers-fc/pb6vma6"
     },
     "recCal20261219L96875": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 2-1 à 69:54 ; score non enregistré comme final",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/kashima-antlers-vs-tokyo-verdy/xkxed",
-      "checkedAt": "2026-12-19T07:42:13.000Z"
+      "checkedAt": "2026-12-19T08:49:21.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashima Antlers",
+          "minute": 20
+        },
+        {
+          "team": "Kashima Antlers",
+          "minute": 38
+        },
+        {
+          "team": "Tokyo Verdy",
+          "minute": 65
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/kashima-antlers-vs-tokyo-verdy/xkxed"
     },
     "recCal20261219L96658": {
-      "status": "En cours",
-      "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 2-1 à 69:55 ; score non enregistré comme final",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/vissel-kobe-vs-yokohama-fmarinos/11t6mc",
-      "checkedAt": "2026-12-19T07:42:13.000Z"
+      "checkedAt": "2026-12-19T08:49:21.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Yokohama Marinos",
+          "minute": 5
+        },
+        {
+          "team": "Vissel Kobe",
+          "minute": 29
+        },
+        {
+          "team": "Vissel Kobe",
+          "minute": 51
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/vissel-kobe-vs-yokohama-fmarinos/11t6mc"
     },
     "recCal20261219L96881": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-0 à 37:11 ; score non enregistré comme final",
+      "statusBasis": "Dernier score provisoire observé : 0-0 à 69:28 ; score non enregistré comme final",
       "observedLive": true,
-      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "checkedAt": "2026-12-19T08:49:21.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/gamba-osaka-vs-machida-zelvia/98q9h8v"
     },
     "recCal20261219L96880": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Dernier score provisoire observé : 0-0 à 12:15 ; score non enregistré comme final",
+      "statusBasis": "Dernier score provisoire observé : 3-0 à 64:12 ; score non enregistré comme final",
       "observedLive": true,
-      "checkedAt": "2026-12-19T07:42:13.000Z",
+      "checkedAt": "2026-12-19T08:49:21.000Z",
       "sourceUrl": "https://www.fotmob.com/matches/kawasaki-frontale-vs-kashiwa-reysol/1v0ks5"
+    },
+    "recCal20261219L93825": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu dépassé ; début réel non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-19T08:49:21.000Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
