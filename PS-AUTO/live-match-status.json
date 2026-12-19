@@ -36533,26 +36533,58 @@
     "recCal20261219L96661": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Première période confirmée : 0-0 à 22:09 ; cartons aux 15e et 17e minutes ; score provisoire non enregistré comme final",
+      "statusBasis": "Seconde période : 1-0 à 66:44, remplacement à la 66e ; score provisoire non enregistré comme final",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/cerezo-osaka-vs-jef-united-chiba/1q5fbo",
-      "checkedAt": "2026-12-19T04:40:26.000Z"
+      "checkedAt": "2026-12-19T05:43:18.000Z"
     },
     "recCal20261219L96660": {
       "status": "En cours",
-      "provider": "J.League — fiche officielle en direct",
-      "statusBasis": "Première période confirmée : 0-0 à la 29e minute ; score provisoire non enregistré comme final",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Seconde période : 4-1 vers la 78e minute, but à la 78e ; score provisoire non enregistré comme final",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121913/",
-      "checkedAt": "2026-12-19T04:40:26.000Z"
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/kyoto-sanga-fc-vs-fagiano-okayama-fc/6wai01b",
+      "checkedAt": "2026-12-19T05:43:18.000Z"
     },
     "recCal20261219L93823": {
       "status": "En cours",
       "provider": "FotMob — fiche individuelle en direct",
-      "statusBasis": "Début réel confirmé par le chronomètre de jeu ; sources à des minutes différentes, aucun score provisoire enregistré comme final",
+      "statusBasis": "Seconde période : 1-2 à 56:11, carton à la 56e ; score provisoire non enregistré comme final",
       "observedLive": true,
       "sourceUrl": "https://www.fotmob.com/matches/wellington-phoenix-vs-auckland-fc/iw7jru08",
-      "checkedAt": "2026-12-19T04:40:26.000Z"
+      "checkedAt": "2026-12-19T05:43:18.000Z"
+    },
+    "recCal20261219L96668": {
+      "status": "En cours",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Première période : 0-0 à 19:34 ; score provisoire non enregistré comme final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/fc-tokyo-vs-mito-hollyhock/6dhxfyq",
+      "checkedAt": "2026-12-19T05:43:18.000Z"
+    },
+    "recCal20261219L96666": {
+      "status": "En cours",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Première période : 0-3 à 36:07, buts aux 13e, 24e, 29e ; score provisoire non enregistré comme final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/sanfrecce-hiroshima-vs-nagoya-grampus/1oadxf",
+      "checkedAt": "2026-12-19T05:43:18.000Z"
+    },
+    "recCal20261219L96667": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 05:30 UTC dépassé de 13 minutes ; fiches J.League et FotMob encore pré-match, aucun report confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T05:43:18.000Z"
+    },
+    "recCal20261219L96669": {
+      "status": "En cours",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Première période : 0-0 à 8:11, tirs et statistiques en cours ; score provisoire non enregistré comme final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/urawa-red-diamonds-vs-v-varen-nagasaki/97miydq",
+      "checkedAt": "2026-12-19T05:43:18.000Z"
     }
   }
 }
