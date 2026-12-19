@@ -36513,12 +36513,46 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/penybont-vs-holywell-town/6dp0q2bp"
     },
     "recCal20261219P76760660": {
+      "status": "Terminé",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-19T04:40:26.000Z",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/new-england-revolution-vs-vancouver-whitecaps/mopjdus",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vancouver Whitecaps FC",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/new-england-revolution-vs-vancouver-whitecaps/mopjdus"
+    },
+    "recCal20261219L96661": {
       "status": "En cours",
-      "provider": "Bleacher Report — direct confirmé",
-      "statusBasis": "Actions de jeu en seconde période confirmées (57e minute, 0-0 provisoire)",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Première période confirmée : 0-0 à 22:09 ; cartons aux 15e et 17e minutes ; score provisoire non enregistré comme final",
       "observedLive": true,
-      "checkedAt": "2026-12-19T03:47:41.000Z",
-      "sourceUrl": "https://bleacherreport.com/game/vancouver-whitecaps-vs-new-england-revolution-2026-12-18-14-00"
+      "sourceUrl": "https://www.fotmob.com/matches/cerezo-osaka-vs-jef-united-chiba/1q5fbo",
+      "checkedAt": "2026-12-19T04:40:26.000Z"
+    },
+    "recCal20261219L96660": {
+      "status": "En cours",
+      "provider": "J.League — fiche officielle en direct",
+      "statusBasis": "Première période confirmée : 0-0 à la 29e minute ; score provisoire non enregistré comme final",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/match/j1/2026/121913/",
+      "checkedAt": "2026-12-19T04:40:26.000Z"
+    },
+    "recCal20261219L93823": {
+      "status": "En cours",
+      "provider": "FotMob — fiche individuelle en direct",
+      "statusBasis": "Début réel confirmé par le chronomètre de jeu ; sources à des minutes différentes, aucun score provisoire enregistré comme final",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/matches/wellington-phoenix-vs-auckland-fc/iw7jru08",
+      "checkedAt": "2026-12-19T04:40:26.000Z"
     }
   }
 }
