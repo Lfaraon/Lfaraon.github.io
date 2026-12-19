@@ -37102,11 +37102,33 @@
     },
     "recCal20261219P72342490": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-19T14:45:00.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-19T14:46:00.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/northampton-town-vs-exeter-city/2tpvbf",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Northampton Town",
+          "minute": 3
+        },
+        {
+          "team": "Exeter City",
+          "minute": 17
+        },
+        {
+          "team": "Exeter City",
+          "minute": 34
+        },
+        {
+          "team": "Northampton Town",
+          "minute": 55
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/northampton-town-vs-exeter-city/2tpvbf"
     },
     "recCal20261219P72740940": {
       "status": "Terminé",
@@ -37156,11 +37178,25 @@
     },
     "recCal20261219L96472": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-19T14:45:00.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-19T14:46:00.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/luton-town-vs-sheffield-wednesday/2tzqz9",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Luton",
+          "minute": 39
+        },
+        {
+          "team": "Sheffield Wednesday",
+          "minute": 43
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/luton-town-vs-sheffield-wednesday/2tzqz9"
     },
     "recCal20261219P72740936": {
       "status": "Terminé",
