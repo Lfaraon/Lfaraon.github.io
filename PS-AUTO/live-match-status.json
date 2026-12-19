@@ -37241,11 +37241,14 @@
     },
     "recCal20261219L93981": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "UniqueScores — tableau FT du 19 décembre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://uniquescores.com/football/scores/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219P72477708": {
       "status": "Terminé",
@@ -37319,11 +37322,14 @@
     },
     "recCal20261219P72680372": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "UniqueScores — tableau FT du 19 décembre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://uniquescores.com/football/scores/",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261219P72478802": {
       "status": "Terminé",
@@ -37357,11 +37363,14 @@
     },
     "recCal20261219P72680368": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T15:44:28.000Z",
+      "provider": "UniqueScores — tableau FT du 19 décembre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://uniquescores.com/football/scores/",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261219L92946": {
       "status": "Terminé",
@@ -37435,51 +37444,136 @@
     },
     "recCal20261219L96970": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T14:45:00.000Z",
+      "provider": "UniqueScores — tableau FT du 19 décembre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://uniquescores.com/football/scores/",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
     },
     "recCal20261219L92747": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Corriere dello Sport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Benevento",
+          "minute": 21
+        },
+        {
+          "team": "Benevento",
+          "minute": 40
+        },
+        {
+          "team": "Pisa",
+          "minute": 45
+        },
+        {
+          "team": "Benevento",
+          "minute": 57
+        },
+        {
+          "team": "Benevento",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino"
     },
     "recCal20261219L92745": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Corriere dello Sport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Carrarese",
+          "minute": 9
+        },
+        {
+          "team": "Avellino",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino"
     },
     "recCal20261219L92748": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Corriere dello Sport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sudtirol",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino"
     },
     "recCal20261219L92746": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Corriere dello Sport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Padova",
+          "minute": 7
+        },
+        {
+          "team": "Padova",
+          "minute": 14
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino"
     },
     "recCal20261219P73093252": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "provider": "Corriere dello Sport",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Juve Stabia",
+          "minute": 9
+        },
+        {
+          "team": "Mantova 1911",
+          "minute": 51
+        },
+        {
+          "team": "Mantova 1911",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/19-153402947/serie_b_poker_del_benevento_contro_il_pisa_juve_stabia_ko_all_ultimo_respiro_pari_tra_carrarese_e_avellino"
     },
     "recCal20261219P71945502": {
       "status": "Terminé",
@@ -38044,60 +38138,92 @@
       "observedLive": false
     },
     "recCal20261219L93988": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false
     },
     "recCal20261219P73093248": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false
     },
     "recCal20261219L96370": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false
     },
     "recCal20261219L96524": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false
     },
     "recCal20261219L96525": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
       "observedLive": false
     },
     "recCal20261219L96874": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Tableau CAF groupe B et fil de match FT concordants",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_CAF_Champions_League_group_stage",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "MC Alger",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_CAF_Champions_League_group_stage"
     },
     "recCal20261219L94541": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff ; début réel non confirmé",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T16:47:58.000Z",
-      "observedLive": false
+      "status": "Terminé",
+      "provider": "Tableau CAF groupe B et fil de match FT concordants",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_CAF_Champions_League_group_stage",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Zamalek",
+          "minute": 6
+        },
+        {
+          "team": "Zamalek",
+          "minute": 31
+        },
+        {
+          "team": "Young Africans SC",
+          "minute": 38
+        },
+        {
+          "team": "Zamalek",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_CAF_Champions_League_group_stage"
     },
     "recCal20261219P77652222": {
       "status": "En cours",
@@ -38322,6 +38448,38 @@
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
       "checkedAt": "2026-12-19T17:42:50.000Z",
       "observedLive": false
+    },
+    "recCal20261219L92749": {
+      "status": "En cours",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé à l'heure prévue"
+    },
+    "recCal20261219P72041326": {
+      "status": "En cours",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé à l'heure prévue"
+    },
+    "recCal20261219P72531072": {
+      "status": "En cours",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé à l'heure prévue"
+    },
+    "recCal20261219L95230": {
+      "status": "En cours",
+      "checkedAt": "2026-12-19T18:44:05.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Début présumé à l'heure prévue"
     }
   }
 }
