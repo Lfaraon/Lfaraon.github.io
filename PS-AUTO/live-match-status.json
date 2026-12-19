@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T04:42:15.461Z",
+  "checkedAt": "2026-12-19T05:45:34.248Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2026-12-19T04:42:15.461Z"
+      "checkedAt": "2026-12-19T05:45:34.248Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "12 directs, 58 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2026-12-19T04:42:15.461Z"
+      "detail": "12 directs, 56 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2026-12-19T05:45:34.248Z"
     }
   },
   "matches": {
