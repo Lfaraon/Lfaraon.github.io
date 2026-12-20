@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-18T23:33:03.662Z",
+  "snapshotAt": "2026-12-20T01:12:36.461Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -22411,7 +22411,7 @@
       "sport": "Football",
       "kickoff": "2026-12-20T14:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Italy - Serie B"
+      "competition": "Serie B"
     },
     {
       "id": "recCal20261220P71945506",
@@ -22971,7 +22971,7 @@
       "sport": "Football",
       "kickoff": "2026-12-20T18:00:00.000Z",
       "snapshotStatus": "À venir",
-      "competition": "Liga Portugal 2"
+      "competition": "Portugal - Liga Portugal 2"
     },
     {
       "id": "recCal20261220L97000",
@@ -23177,7 +23177,7 @@
       "id": "recCal20261220P77652238",
       "name": "Kucmov A / Laboutkova A – Brooks M / Salden L",
       "sport": "Tennis",
-      "kickoff": "2026-12-20T14:30:00.000Z",
+      "kickoff": "2026-12-20T13:00:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "WTA 125K - Limoges, France, Doubles"
     },
@@ -23276,6 +23276,174 @@
       "kickoff": "2026-12-21T18:30:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261221P77795022",
+      "name": "HamKam – Kongsvinger IL Toppfotball",
+      "sport": "Football",
+      "kickoff": "2026-12-21T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Norway - Eliteserien, Relegation/Promotion"
+    },
+    {
+      "id": "recCal20261222P72531744",
+      "name": "FC Porto B – Sporting CP B",
+      "sport": "Football",
+      "kickoff": "2026-12-22T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261222P72531740",
+      "name": "UD Leiria – FC Felgueiras 1932",
+      "sport": "Football",
+      "kickoff": "2026-12-22T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261222P72531078",
+      "name": "SC Braga – Academico de Viseu FC",
+      "sport": "Football",
+      "kickoff": "2026-12-22T18:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal"
+    },
+    {
+      "id": "recCal20261222P77192576",
+      "name": "Barnet FC – Leicester City",
+      "sport": "Football",
+      "kickoff": "2026-12-22T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261222P77192588",
+      "name": "Luton Town – Crystal Palace FC",
+      "sport": "Football",
+      "kickoff": "2026-12-22T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261222P77192592",
+      "name": "Notts County – Blackpool FC",
+      "sport": "Football",
+      "kickoff": "2026-12-22T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261222P77192604",
+      "name": "Wycombe Wanderers – Arsenal FC",
+      "sport": "Football",
+      "kickoff": "2026-12-22T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - EFL Trophy, Knockout stage"
+    },
+    {
+      "id": "recCal20261222P77653766",
+      "name": "Mansfield Town – Leyton Orient London",
+      "sport": "Football",
+      "kickoff": "2026-12-22T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - League One"
+    },
+    {
+      "id": "recCal20261222P72531088",
+      "name": "Sporting CP – Estoril Praia",
+      "sport": "Football",
+      "kickoff": "2026-12-22T20:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal"
+    },
+    {
+      "id": "recCal20261220P77652226",
+      "name": "Alexandrova, Ekaterina – Garland, Joanna",
+      "sport": "Tennis",
+      "kickoff": "2026-12-20T14:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Limoges, France"
+    },
+    {
+      "id": "recCal20261220L96770",
+      "name": "FK Velez Mostar – Borac Banja Luka",
+      "sport": "Football",
+      "kickoff": "2026-12-20T12:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premijer Liga Bosnie"
+    },
+    {
+      "id": "recCal20261220L97456",
+      "name": "Al Jazira (UAE) – Al-Gharafa SC",
+      "sport": "Football",
+      "kickoff": "2026-12-20T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Supercoupe Qatar-UAE"
+    },
+    {
+      "id": "recCal20261220L97437",
+      "name": "Colombe FC – Orlando Pirates FC",
+      "sport": "Football",
+      "kickoff": "2026-12-20T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "CAF Champions League"
+    },
+    {
+      "id": "recCal20261220L97266",
+      "name": "Wiliete SC – FC Nouadhibou",
+      "sport": "Football",
+      "kickoff": "2026-12-20T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "CAF Champions League"
+    },
+    {
+      "id": "recCal20261220L97506",
+      "name": "Academia del Balompie Boliviano – CD Mineros Potosi",
+      "sport": "Football",
+      "kickoff": "2026-12-20T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Div. Profesional Bolivie"
+    },
+    {
+      "id": "recCal20261222L97143",
+      "name": "Abo Qair Semads – Wadi Degla",
+      "sport": "Football",
+      "kickoff": "2026-12-22T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261222L97015",
+      "name": "Asyut Petroleum – Enppi",
+      "sport": "Football",
+      "kickoff": "2026-12-22T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261222L97351",
+      "name": "Ghazl El Mahallah – Al Mokawloon",
+      "sport": "Football",
+      "kickoff": "2026-12-22T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261222L97014",
+      "name": "National Bank Egypt – Alqana",
+      "sport": "Football",
+      "kickoff": "2026-12-22T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261222L96936",
+      "name": "Inter Milan – Lazio Rome",
+      "sport": "Football",
+      "kickoff": "2026-12-22T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Supercoupe d'Italie"
     }
   ]
 }
