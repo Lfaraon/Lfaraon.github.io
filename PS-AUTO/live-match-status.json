@@ -39499,11 +39499,14 @@
     },
     "recCal20261219P72531076": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "FotMob — fiche individuelle finale (FT)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/arouca-vs-casa-pia-ac/vllfbf8",
       "observedLive": false,
-      "checkedAt": "2026-12-19T22:45:01.000Z"
+      "checkedAt": "2026-12-20T00:49:34.103Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261219L96346": {
       "status": "Terminé",
