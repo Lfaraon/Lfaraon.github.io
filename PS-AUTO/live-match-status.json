@@ -40102,76 +40102,184 @@
       "checkedAt": "2026-12-20T13:47:45.000Z"
     },
     "recCal20261220L93979": {
-      "status": "En cours",
-      "provider": "Sofascore",
-      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 1-0 à 51:26 (provisoire, potentiellement décalé)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/gaziantep-fk-samsunspor/dlbsNcc",
-      "observedLive": true,
-      "checkedAt": "2026-12-20T14:49:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Samsunspor",
+          "minute": 29
+        },
+        {
+          "team": "Gaziantep",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/gaziantep-fk-samsunspor/dlbsNcc"
     },
     "recCal20261220P72477692": {
-      "status": "En cours",
-      "provider": "Sofascore",
-      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-1 à 45:08 (provisoire, potentiellement décalé)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/albacete-balompie-mallorca/BgbsYgb",
-      "observedLive": true,
-      "checkedAt": "2026-12-20T14:49:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Mallorca",
+          "minute": 24
+        },
+        {
+          "team": "Albacete",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/albacete-balompie-mallorca/BgbsYgb"
     },
     "recCal20261220P72342480": {
-      "status": "En cours",
-      "provider": "Sofascore",
-      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à la mi-temps (provisoire, potentiellement décalé)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/fleetwood-town-colchester-united/qbsjEj",
-      "observedLive": true,
-      "checkedAt": "2026-12-20T14:49:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Fleetwood Town",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/fleetwood-town-colchester-united/qbsjEj"
     },
     "recCal20261220P72478800": {
-      "status": "En cours",
-      "provider": "Sofascore",
-      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 1-1 à 45:07 (provisoire, potentiellement décalé)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/malaga-cf-rayo-vallecano/tgbsFgb",
-      "observedLive": true,
-      "checkedAt": "2026-12-20T14:49:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Malaga CF",
+          "minute": 3
+        },
+        {
+          "team": "Rayo Vallecano",
+          "minute": 23
+        },
+        {
+          "team": "Rayo Vallecano",
+          "minute": 50
+        },
+        {
+          "team": "Rayo Vallecano",
+          "minute": 52
+        },
+        {
+          "team": "Malaga CF",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/malaga-cf-rayo-vallecano/tgbsFgb"
     },
     "recCal20261220P72041324": {
-      "status": "En cours",
-      "provider": "Sofascore",
-      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 1-0 à 48:10 (provisoire, potentiellement décalé)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/feyenoord-fc-twente/fjbsjjb",
-      "observedLive": true,
-      "checkedAt": "2026-12-20T14:49:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Feyenoord Rotterdam",
+          "minute": 9
+        },
+        {
+          "team": "FC Twente Enschede",
+          "minute": 55
+        },
+        {
+          "team": "FC Twente Enschede",
+          "minute": 65
+        },
+        {
+          "team": "FC Twente Enschede",
+          "minute": 71
+        },
+        {
+          "team": "FC Twente Enschede",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/feyenoord-fc-twente/fjbsjjb"
     },
     "recCal20261220P72041334": {
-      "status": "En cours",
-      "provider": "Sofascore",
-      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 00:08 (provisoire, potentiellement décalé)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/sc-cambuur-fc-groningen/bjbsvjb",
-      "observedLive": true,
-      "checkedAt": "2026-12-20T14:49:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Cambuur",
+          "minute": 51
+        },
+        {
+          "team": "FC Groningen",
+          "minute": 59
+        },
+        {
+          "team": "FC Groningen",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/sc-cambuur-fc-groningen/bjbsvjb"
     },
     "recCal20261220P76735534": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "checkedAt": "2026-12-20T15:45:50.000Z"
     },
     "recCal20261220P76735580": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "checkedAt": "2026-12-20T15:45:50.000Z"
     },
     "recCal20261220P76735590": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "checkedAt": "2026-12-20T15:45:50.000Z"
     },
     "recCal20261220P76735556": {
       "status": "En cours",
@@ -40190,20 +40298,42 @@
       "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220L96819": {
-      "status": "En cours",
-      "provider": "Sofascore",
-      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 24:27 (provisoire, potentiellement décalé)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/fc-vaduz-fc-lugano/TYsnZ",
-      "observedLive": true,
-      "checkedAt": "2026-12-20T14:49:00.000Z"
+      "observedLive": false,
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Vaduz",
+          "minute": 25
+        },
+        {
+          "team": "Vaduz",
+          "minute": 67
+        },
+        {
+          "team": "Lugano",
+          "minute": 82
+        },
+        {
+          "team": "Lugano",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/fc-vaduz-fc-lugano/TYsnZ"
     },
     "recCal20261220L96618": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "checkedAt": "2026-12-20T15:45:50.000Z"
     },
     "recCal20261220L97435": {
       "status": "Reporté",
@@ -40222,12 +40352,12 @@
       "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220L97434": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "statusBasis": "Fin présumée à +120 min, score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "checkedAt": "2026-12-20T15:45:50.000Z"
     },
     "recCal20261220P72221502": {
       "status": "En cours",
@@ -40348,6 +40478,110 @@
       "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false
+    },
+    "recCal20261220P72478790": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220P72477712": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220P72531082": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220P72680376": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220P72041328": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L95187": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L97257": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L95231": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L96589": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L96836": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L95232": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L96822": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220L96821": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
