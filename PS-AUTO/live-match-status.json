@@ -40464,11 +40464,11 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "Richards Bay FC",
           "minute": 41
         },
         {
-          "team": "home",
+          "team": "Richards Bay FC",
           "minute": 55
         }
       ],
@@ -40541,7 +40541,7 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "Leixoes SC",
           "minute": 90
         }
       ],
@@ -40846,19 +40846,19 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "Olympiakos",
           "minute": 25
         },
         {
-          "team": "home",
+          "team": "Olympiakos",
           "minute": 59
         },
         {
-          "team": "home",
+          "team": "Olympiakos",
           "minute": 61
         },
         {
-          "team": "home",
+          "team": "Olympiakos",
           "minute": 89
         }
       ],
@@ -41157,7 +41157,7 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "OFI Crete",
           "minute": 81
         }
       ],
@@ -41283,11 +41283,11 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Maritimo Madeira",
           "minute": 29
         },
         {
-          "team": "home",
+          "team": "Estrela Amadora",
           "minute": 47
         }
       ],
@@ -41378,59 +41378,66 @@
     },
     "recCal20261220P72041332": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
-      "observedLive": false
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 80e : 1-0",
+      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "sourceUrl": "https://www.livescore.mobi/football/holland/eredivisie/psv-eindhoven-vs-pec-zwolle/1790301/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "observedLive": true,
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L97506": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
-      "observedLive": false
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 82e : 1-0",
+      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "sourceUrl": "https://www.livescore.mobi/football/bolivia/primera-division-qualification-play-offs/abb-vs-cd-mineros-potosi/1928249/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "observedLive": true,
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P71945488": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T20:47:36.000Z"
+      "observedLive": true,
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : mi-temps : 1-2",
+      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "sourceUrl": "https://www.livescore.mobi/football/italy/serie-a/atalanta-vs-napoli/1785461/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72477700": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T20:47:36.000Z"
+      "observedLive": true,
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 39e : 0-0",
+      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "sourceUrl": "https://www.livescore.mobi/football/spain/laliga-2/castellon-vs-granada/1811222/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P77930346": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T20:47:36.000Z"
+      "observedLive": true,
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 38e : 2-0",
+      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/lens-vs-us-reipertswiller/1924286/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72478792": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T20:47:36.000Z"
+      "observedLive": true,
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 40e : 0-1",
+      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "sourceUrl": "https://www.livescore.mobi/football/spain/laliga/deportivo-a-coruna-vs-real-madrid/1810799/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72531086": {
       "status": "En cours",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T20:47:36.000Z"
+      "observedLive": true,
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 10e : 0-0",
+      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "sourceUrl": "https://www.livescore.mobi/football/portugal/primeira-liga/santa-clara-vs-vitoria-de-guimaraes/1816510/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     }
   }
 }
