@@ -38752,15 +38752,25 @@
     },
     "recCal20261219L96370": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min depuis nouveau coup d’envoi 20/12 09:00 UTC ; Dailysports 47e non rafraîchi ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T11:41:27.000Z",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/amazulu-fc-vs-kruger-united/kty3i901",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
       "observedLive": false,
       "scheduledKickoff": "2026-12-19T16:00:00.000Z",
       "rescheduledKickoff": "2026-12-20T09:00:00.000Z",
       "kickoff": "2026-12-20T09:00:00.000Z",
-      "rescheduleSourceUrl": "https://www.psl.co.za/matchcentre?type=log"
+      "rescheduleSourceUrl": "https://www.psl.co.za/matchcentre?type=log",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Amazulu",
+          "minute": 23
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/amazulu-fc-vs-kruger-united/kty3i901"
     },
     "recCal20261219L96524": {
       "status": "Terminé",
@@ -39783,36 +39793,142 @@
       "statusCode": "FT"
     },
     "recCal20261220L93986": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu à 10:30 UTC ; suivi réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/genclerbirligi-vs-corum-fk/um3k3z7",
       "observedLive": false,
-      "checkedAt": "2026-12-20T10:45:47.000Z"
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Genclerbirligi",
+          "minute": 19
+        },
+        {
+          "team": "Corum",
+          "minute": 22
+        },
+        {
+          "team": "Genclerbirligi",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/genclerbirligi-vs-corum-fk/um3k3z7"
     },
     "recCal20261220P72531752": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T11:41:27.000Z",
-      "observedLive": false
+      "provider": "FotMob — suivi réel observé",
+      "statusBasis": "Direct observé : 2-1 à 60:15 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.fotmob.com/matches/vizela-vs-penafiel/10jft4",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
     },
     "recCal20261220P72041330": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T11:41:27.000Z",
-      "observedLive": false
+      "provider": "FotMob — suivi réel observé",
+      "statusBasis": "Direct observé : 1-0 à 63:16 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.fotmob.com/matches/nec-nijmegen-vs-ado-den-haag/2vwazp",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
     },
     "recCal20261220P71945490": {
       "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 1-1 à 53:43 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/fiorentina-bologna/KdbsTdb",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220P72740952": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé",
+      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé ; FotMob sans score ; TNT Sports géobloqué",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T11:41:27.000Z",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
       "observedLive": false
+    },
+    "recCal20261220L94995": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 0-2 à la mi-temps (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/aberdeen-celtic/cXsfX",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220L96769": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 0-1 à la mi-temps (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/eto-fc-gyor-budapest-honved-fc/qNsyN",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220L96777": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 0-0 à 00:08 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/charlton-athletic-wfc-arsenal/TzksdJTb",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220L94491": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 1-0 à 22:48 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/manchester-city-everton/eJosidhb",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220L96770": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé ; Sofascore sans score ; calendrier fédération non rafraîchi",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": false
+    },
+    "recCal20261220P72514054": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 0-0 à 09:34 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/1-fc-heidenheim-eintracht-braunschweig/hbbsKrc",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220P72514056": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé ; Sofascore sans score ; calendrier DFB sans suivi",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": false
+    },
+    "recCal20261220P72514058": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 0-0 à 00:07 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/darmstadt-98-spvgg-greuther-furth/bbbsBbb",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220P72680382": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 0-1 à 16:21 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/1-fc-saarbrucken-vfb-stuttgart-ii-u21/xabsebb",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
+    },
+    "recCal20261220L96587": {
+      "status": "En cours",
+      "provider": "Sofascore — suivi réel observé",
+      "statusBasis": "Direct observé : 0-0 à 00:05 (score provisoire, non définitif)",
+      "sourceUrl": "https://www.sofascore.com/football/match/standard-liege-rsc-anderlecht/aibsbib",
+      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "observedLive": true
     }
   }
 }
