@@ -40911,11 +40911,25 @@
     },
     "recCal20261220P71945494": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T19:44:00.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "FotMob — compte rendu post-match, chronologie complète et joueur du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/udinese-vs-genoa/2xlf1t",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Udinese Calcio",
+          "minute": 68
+        },
+        {
+          "team": "Udinese Calcio",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/udinese-vs-genoa/2xlf1t"
     },
     "recCal20261220P72478786": {
       "status": "Terminé",
@@ -41048,20 +41062,20 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261220P77652226": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "Sofascore — fiche live, deux sets affichés",
-      "statusBasis": "Début réel confirmé, score final non établi",
-      "sourceUrl": "https://www.sofascore.com/tennis/match/joanna-garland-ekaterina-alexandrova/jfCsJhRb",
-      "checkedAt": "2026-12-20T18:40:49.000Z"
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "Tennis.com — fiche dynamique Completed",
+      "statusBasis": "Fin confirmée sur fiche dynamique ; score et sets finaux non vérifiés",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/e-alexandrova-vs-j-garland-2026-12-20",
+      "checkedAt": "2026-12-20T19:44:00.000Z"
     },
     "recCal20261220P72531074": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T18:40:49.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "FotMob — suivi dynamique, 1-1 à la 79e",
+      "statusBasis": "Direct observé : événements de jeu, score provisoire uniquement",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T19:44:00.000Z",
+      "sourceUrl": "https://www.fotmob.com/matches/maritimo-vs-estrela-da-amadora/7i67e61e"
     },
     "recCal20261220P72680370": {
       "status": "En cours",
