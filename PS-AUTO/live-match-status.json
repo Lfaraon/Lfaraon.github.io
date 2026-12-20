@@ -38751,12 +38751,12 @@
       "regulationGoalsSourceUrl": "https://www.corrieredellosport.it/live/partita/empoli-sampdoria-2670843"
     },
     "recCal20261219L96370": {
-      "status": "En cours",
-      "provider": "Dailysports — suivi en direct",
-      "statusBasis": "Nouveau coup d’envoi le 20/12 à 09:00 UTC ; suivi à la 47e minute, score provisoire 1-0",
-      "sourceUrl": "https://dailysports.net/news/south-african-betway-premiership-match-between-amazulu-and-kruger-united-postponed-what-happened/",
-      "checkedAt": "2026-12-20T10:45:47.000Z",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min depuis nouveau coup d’envoi 20/12 09:00 UTC ; Dailysports 47e non rafraîchi ; score non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T11:41:27.000Z",
+      "observedLive": false,
       "scheduledKickoff": "2026-12-19T16:00:00.000Z",
       "rescheduledKickoff": "2026-12-20T09:00:00.000Z",
       "kickoff": "2026-12-20T09:00:00.000Z",
@@ -39773,11 +39773,14 @@
     },
     "recCal20261220L93824": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T10:45:47.000Z",
+      "checkedAt": "2026-12-20T11:41:27.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; extrait Reddit FT 1-1 non vérifiable sur la fiche ouverte ; score non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Flashscore — fiche dynamique (1-1), suivi MatchBread FT concordant",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.flashscore.com/match/football/adelaide-utd-4AZ2ueHm/newcastle-jets-EaZ5xZo0/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261220L93986": {
       "status": "En cours",
@@ -39786,6 +39789,30 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
       "checkedAt": "2026-12-20T10:45:47.000Z"
+    },
+    "recCal20261220P72531752": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T11:41:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261220P72041330": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T11:41:27.000Z",
+      "observedLive": false
+    },
+    "recCal20261220P71945490": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T11:41:27.000Z",
+      "observedLive": false
     }
   }
 }
