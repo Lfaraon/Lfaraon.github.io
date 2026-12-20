@@ -40082,27 +40082,57 @@
     },
     "recCal20261220P72680382": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore : dernier événement à 75e ; Sky sans score final",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "observedLive": false
+      "provider": "Sofascore — fiche précise FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/1-fc-saarbrucken-vfb-stuttgart-ii-u21/xabsebb",
+      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "1. FC Saarbrucken",
+          "minute": 10
+        },
+        {
+          "team": "1. FC Saarbrucken",
+          "minute": 46
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/1-fc-saarbrucken-vfb-stuttgart-ii-u21/xabsebb"
     },
     "recCal20261220L96587": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore : dernier événement à 76e ; Pro League sans score final",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "observedLive": false
+      "provider": "Sofascore — fiche précise FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/standard-liege-rsc-anderlecht/aibsbib",
+      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Anderlecht",
+          "minute": 31
+        },
+        {
+          "team": "Anderlecht",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/standard-liege-rsc-anderlecht/aibsbib"
     },
     "recCal20261220P77652238": {
-      "status": "En cours",
-      "provider": "PushScore — fiche dynamique, point par point",
-      "statusBasis": "Début réel confirmé : premier set 6-4, deuxième set 0-0 (score provisoire)",
-      "sourceUrl": "https://pushscore.com/tennis/match/kucmov-a-laboutkova-a-brooks-m-salden-l/bpNpWwMC",
+      "status": "Terminé",
+      "provider": "Tennis.com — fiche individuelle Completed",
+      "statusBasis": "Résultat final et sets confirmés",
+      "sourceUrl": "https://www.tennis.com/tournaments/open-bls-de-limoges/matches/kucmov-a-laboutkova-a-vs-brooks-m-salden-l-2026-12-20",
       "observedLive": true,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "score": "2-1",
+      "sets": "6-4, 2-6, 10-8"
     },
     "recCal20261220L93979": {
       "status": "Terminé",
@@ -40286,19 +40316,71 @@
     },
     "recCal20261220P76735556": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sofascore — fiche précise FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/sable-sur-sarthe-stade-rennais/iIsmWy",
       "observedLive": false,
-      "checkedAt": "2026-12-20T17:49:42.000Z"
+      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stade Rennais FC",
+          "minute": 23
+        },
+        {
+          "team": "Stade Rennais FC",
+          "minute": 28
+        },
+        {
+          "team": "Stade Rennais FC",
+          "minute": 32
+        },
+        {
+          "team": "Stade Rennais FC",
+          "minute": 47
+        },
+        {
+          "team": "Stade Rennais FC",
+          "minute": 61
+        },
+        {
+          "team": "Stade Rennais FC",
+          "minute": 72
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/sable-sur-sarthe-stade-rennais/iIsmWy"
     },
     "recCal20261220P76735586": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sofascore — fiche précise FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/valenciennes-losc-lille/THslbc",
       "observedLive": false,
-      "checkedAt": "2026-12-20T17:49:42.000Z"
+      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lille OSC",
+          "minute": 6
+        },
+        {
+          "team": "Lille OSC",
+          "minute": 52
+        },
+        {
+          "team": "Valenciennes FC",
+          "minute": 62
+        },
+        {
+          "team": "Lille OSC",
+          "minute": 96
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/valenciennes-losc-lille/THslbc"
     },
     "recCal20261220L96819": {
       "status": "Terminé",
@@ -40348,11 +40430,21 @@
     },
     "recCal20261220L96636": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sofascore — fiche précise FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/ts-galaxy-milford-fc/ZhLbsiitc",
       "observedLive": false,
-      "checkedAt": "2026-12-20T17:49:42.000Z"
+      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Milford FC",
+          "minute": 27
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/ts-galaxy-milford-fc/ZhLbsiitc"
     },
     "recCal20261220L97434": {
       "status": "Terminé",
@@ -40416,10 +40508,20 @@
     "recCal20261220P71945504": {
       "status": "Terminé",
       "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "provider": "Sofascore — fiche précise FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/cagliari-torino/Wdbsueb",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Torino FC",
+          "minute": 31
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/cagliari-torino/Wdbsueb"
     },
     "recCal20261220P73093246": {
       "status": "Terminé",
@@ -40432,10 +40534,28 @@
     "recCal20261220P71945506": {
       "status": "Terminé",
       "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "provider": "Sofascore — fiche précise FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/monza-venezia/NdbsEeb",
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Venezia FC",
+          "minute": 21
+        },
+        {
+          "team": "AC Monza",
+          "minute": 28
+        },
+        {
+          "team": "AC Monza",
+          "minute": 63
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/monza-venezia/NdbsEeb"
     },
     "recCal20261220P72740954": {
       "status": "Terminé",
@@ -40448,10 +40568,13 @@
     "recCal20261220P72513388": {
       "status": "Terminé",
       "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "provider": "Reuters — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/freiburg-stun-stuttgart-with-last-gasp-winner-finish-year-second-spot-2026-12-20/",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261220L96623": {
       "status": "Terminé",
@@ -40473,11 +40596,11 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
+          "team": "Liverpool F",
           "minute": 10
         },
         {
-          "team": "away",
+          "team": "Crystal Palace F",
           "minute": 55
         }
       ],
@@ -40495,15 +40618,15 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Birmingham F",
           "minute": 45
         },
         {
-          "team": "away",
+          "team": "Birmingham F",
           "minute": 78
         },
         {
-          "team": "home",
+          "team": "West Ham F",
           "minute": 87
         }
       ],
@@ -40537,7 +40660,7 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "Tottenham F",
           "minute": 18
         }
       ],
@@ -40838,6 +40961,14 @@
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261220P77652226": {
+      "status": "En cours",
+      "observedLive": true,
+      "provider": "Sofascore — fiche individuelle live, set et jeux visibles",
+      "statusBasis": "Début réel confirmé ; suivi affiche un set 7-6, aucun résultat final établi",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/joanna-garland-ekaterina-alexandrova/jfCsJhRb",
+      "checkedAt": "2026-12-20T17:49:42.000Z"
     }
   }
 }
