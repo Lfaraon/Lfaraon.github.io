@@ -38251,11 +38251,25 @@
     },
     "recCal20261219P72477704": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "AS — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://as.com/futbol/segunda/ceuta-eibar-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SD Eibar",
+          "minute": 22
+        },
+        {
+          "team": "SD Eibar",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/segunda/ceuta-eibar-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/"
     },
     "recCal20261219P72478804": {
       "status": "Terminé",
@@ -38311,19 +38325,59 @@
     },
     "recCal20261219P72680384": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "NDR — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ndr.de/sport/fussball/abwaertstrend-haelt-an-sv-meppen-verliert-auch-gegen-ingolstadt,meppen-414.html",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Ingolstadt 04",
+          "minute": 31
+        },
+        {
+          "team": "FC Ingolstadt 04",
+          "minute": 48
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ndr.de/sport/fussball/abwaertstrend-haelt-an-sv-meppen-verliert-auch-gegen-ingolstadt,meppen-414.html"
     },
     "recCal20261219P72044926": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "VVV-Venlo — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-verliest-laatste-thuiswedstrijd-van-2026-tegen-jong-fc-utrecht",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "VVV Venlo",
+          "minute": 2
+        },
+        {
+          "team": "Jong FC Utrecht",
+          "minute": 46
+        },
+        {
+          "team": "Jong FC Utrecht",
+          "minute": 49
+        },
+        {
+          "team": "VVV Venlo",
+          "minute": 60
+        },
+        {
+          "team": "Jong FC Utrecht",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.vvv-venlo.nl/nieuws/vvv-venlo-verliest-laatste-thuiswedstrijd-van-2026-tegen-jong-fc-utrecht"
     },
     "recCal20261219L96353": {
       "status": "Terminé",
@@ -38419,11 +38473,14 @@
     },
     "recCal20261219L96996": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "VoetbalNieuws — tableau des résultats daté",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.voetbalnieuws.be/competities/challenger-pro-league",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261219L94994": {
       "status": "Terminé",
@@ -38457,11 +38514,14 @@
     },
     "recCal20261219L96523": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "VoetbalNieuws — tableau des résultats daté",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.voetbalnieuws.be/competities/challenger-pro-league",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261219L95007": {
       "status": "Terminé",
@@ -38754,19 +38814,63 @@
     },
     "recCal20261219P76735530": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Footeo — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-7",
+      "regulationScore": "0-7",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "ESTAC Troyes",
+          "minute": 12
+        },
+        {
+          "team": "ESTAC Troyes",
+          "minute": 13
+        },
+        {
+          "team": "ESTAC Troyes",
+          "minute": 41
+        },
+        {
+          "team": "ESTAC Troyes",
+          "minute": 47
+        },
+        {
+          "team": "ESTAC Troyes",
+          "minute": 52
+        },
+        {
+          "team": "ESTAC Troyes",
+          "minute": 61
+        },
+        {
+          "team": "ESTAC Troyes",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598"
     },
     "recCal20261219P76735546": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Footeo — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stade Brest 29",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598"
     },
     "recCal20261219P72740944": {
       "status": "Terminé",
@@ -38898,11 +39002,16 @@
     },
     "recCal20261219L94531": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Footeo — fin aux tirs au but (4-5)",
+      "statusBasis": "Score à 90 minutes confirmé, tirs au but 4-5",
+      "sourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "PEN",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598"
     },
     "recCal20261219L95189": {
       "status": "Terminé",
@@ -38914,27 +39023,78 @@
     },
     "recCal20261219L96598": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "SRF — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.srf.ch/sport/fussball/super-league/3-2-heimsieg-gegen-luzern-gc-verteidiger-pllana-zuerst-brummschaedel-dann-matchwinner",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Grasshopper",
+          "minute": 18
+        },
+        {
+          "team": "Lucerne",
+          "minute": 36
+        },
+        {
+          "team": "Lucerne",
+          "minute": 37
+        },
+        {
+          "team": "Grasshopper",
+          "minute": 78
+        },
+        {
+          "team": "Grasshopper",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.srf.ch/sport/fussball/super-league/3-2-heimsieg-gegen-luzern-gc-verteidiger-pllana-zuerst-brummschaedel-dann-matchwinner"
     },
     "recCal20261219L96351": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Nau — tableau final daté",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.nau.ch/sport/matchcenter/t6",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261219L96569": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "SRF — fiche finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.srf.ch/sport/resultcenter/live/football/1844992",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "St. Gall",
+          "minute": 31
+        },
+        {
+          "team": "Lausanne-Sport",
+          "minute": 44
+        },
+        {
+          "team": "Lausanne-Sport",
+          "minute": 57
+        },
+        {
+          "team": "St. Gall",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.srf.ch/sport/resultcenter/live/football/1844992"
     },
     "recCal20261219L97427": {
       "status": "Terminé",
@@ -38954,11 +39114,29 @@
     },
     "recCal20261219L94527": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Footeo — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Le Havre",
+          "minute": 60
+        },
+        {
+          "team": "Racing CF",
+          "minute": 61
+        },
+        {
+          "team": "Le Havre",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598"
     },
     "recCal20261219L96405": {
       "status": "Terminé",
@@ -39010,11 +39188,25 @@
     },
     "recCal20261219P76735548": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Footeo — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Le Mans FC",
+          "minute": 52
+        },
+        {
+          "team": "Le Mans FC",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://news.footeo.com/2026/12/19/coupe-de-france-auxerre-tremble-face-a-cosne-brest-arrache-sa-qualification-au-bout-du-temps-additionnel-20598"
     },
     "recCal20261219L97464": {
       "status": "Terminé",
@@ -39026,19 +39218,51 @@
     },
     "recCal20261219L92749": {
       "status": "Terminé",
-      "checkedAt": "2026-12-19T20:46:19.000Z",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié"
+      "provider": "La Repubblica — fiche finale",
+      "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-b-2026/diretta-ascoli-modena-g2670839/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Modena",
+          "minute": 10
+        },
+        {
+          "team": "Modena",
+          "minute": 24
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-b-2026/diretta-ascoli-modena-g2670839/"
     },
     "recCal20261219P72041326": {
       "status": "Terminé",
-      "checkedAt": "2026-12-19T20:46:19.000Z",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le calendrier, score non vérifié"
+      "provider": "La Repubblica — fiche finale",
+      "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/eredivisie-2026/diretta-fortuna-sittard-sparta-rotterdam-g2639030/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Fortuna Sittard",
+          "minute": 36
+        },
+        {
+          "team": "Sparta Rotterdam",
+          "minute": 64
+        },
+        {
+          "team": "Sparta Rotterdam",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.repubblica.it/sport/dirette/calcio/eredivisie-2026/diretta-fortuna-sittard-sparta-rotterdam-g2639030/"
     },
     "recCal20261219P72531072": {
       "status": "Terminé",
@@ -39100,11 +39324,14 @@
     },
     "recCal20261219L97110": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
+      "provider": "VoetbalNieuws — tableau des résultats daté",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-19T21:40:21.000Z",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "sourceUrl": "https://www.voetbalnieuws.be/competities/challenger-pro-league",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT"
     },
     "recCal20261219L96597": {
       "status": "Terminé",
