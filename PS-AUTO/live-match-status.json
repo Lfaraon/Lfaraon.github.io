@@ -40049,11 +40049,14 @@
     },
     "recCal20261220P72514056": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; WELT confirme un but en première période ; DFB et Sky sans résultat final fiable",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "observedLive": false
+      "provider": "WELT/dpa — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b27f5ce0cf392f75acba9a5/wie-bei-der-deutschen-bahn-lauterns-chaostag-in-hannover.html",
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "observedLive": false,
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261220P72514058": {
       "status": "Terminé",
@@ -40353,11 +40356,21 @@
     },
     "recCal20261220L97434": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "WELT/dpa — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.welt.de/article6b27ecaa0cf392f75acba8bb",
       "observedLive": false,
-      "checkedAt": "2026-12-20T15:45:50.000Z"
+      "checkedAt": "2026-12-20T15:45:50.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RB Leipzig F",
+          "minute": 11
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/article6b27ecaa0cf392f75acba8bb"
     },
     "recCal20261220P72221502": {
       "status": "En cours",
