@@ -39992,11 +39992,41 @@
     },
     "recCal20261220L94491": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore : dernier 3-1 à 67:09 inchangé depuis le contrôle précédent ; club et WSL sans score final",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "checkedAt": "2026-12-20T14:49:00.000Z",
+      "observedLive": false,
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester City F",
+          "minute": 7
+        },
+        {
+          "team": "Everton F",
+          "minute": 44
+        },
+        {
+          "team": "Manchester City F",
+          "minute": 56
+        },
+        {
+          "team": "Manchester City F",
+          "minute": 65
+        },
+        {
+          "team": "Manchester City F",
+          "minute": 84
+        },
+        {
+          "team": "Manchester City F",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live"
     },
     "recCal20261220L96770": {
       "status": "Terminé",
@@ -40073,51 +40103,51 @@
     },
     "recCal20261220L93979": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 1-0 à 51:26 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/gaziantep-fk-samsunspor/dlbsNcc",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220P72477692": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-1 à 45:08 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/albacete-balompie-mallorca/BgbsYgb",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220P72342480": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à la mi-temps (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/fleetwood-town-colchester-united/qbsjEj",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220P72478800": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 1-1 à 45:07 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/malaga-cf-rayo-vallecano/tgbsFgb",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220P72041324": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 1-0 à 48:10 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/feyenoord-fc-twente/fjbsjjb",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220P72041334": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 00:08 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/sc-cambuur-fc-groningen/bjbsvjb",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220P76735534": {
       "status": "En cours",
@@ -40145,27 +40175,27 @@
     },
     "recCal20261220P76735556": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 00:23 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/sable-sur-sarthe-stade-rennais/iIsmWy",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220P76735586": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 00:14 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/valenciennes-losc-lille/THslbc",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220L96819": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 24:27 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/fc-vaduz-fc-lugano/TYsnZ",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220L96618": {
       "status": "En cours",
@@ -40176,20 +40206,20 @@
       "checkedAt": "2026-12-20T13:47:45.000Z"
     },
     "recCal20261220L97435": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Reporté",
+      "provider": "Sofascore",
+      "statusBasis": "Fiche du match : Postponed Today",
+      "sourceUrl": "https://www.sofascore.com/football/match/stellenbosch-mamelodi-sundowns/pddsfwr",
       "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220L96636": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-20T13:47:45.000Z"
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 00:27 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/ts-galaxy-milford-fc/ZhLbsiitc",
+      "observedLive": true,
+      "checkedAt": "2026-12-20T14:49:00.000Z"
     },
     "recCal20261220L97434": {
       "status": "En cours",
@@ -40201,11 +40231,11 @@
     },
     "recCal20261220P72221502": {
       "status": "En cours",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T14:49:00.000Z",
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 06:35 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/ipswich-town-brighton-and-hove-albion/FsH",
+      "observedLive": true
     },
     "recCal20261220P72531742": {
       "status": "En cours",
@@ -40217,11 +40247,11 @@
     },
     "recCal20261220P72221512": {
       "status": "En cours",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T14:49:00.000Z",
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 37:10 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/everton-nottingham-forest/osY",
+      "observedLive": true
     },
     "recCal20261220P72221514": {
       "status": "En cours",
@@ -40233,11 +40263,11 @@
     },
     "recCal20261220P71945504": {
       "status": "En cours",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T14:49:00.000Z",
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 0-0 à 30:27 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/cagliari-torino/Wdbsueb",
+      "observedLive": true
     },
     "recCal20261220P73093246": {
       "status": "En cours",
@@ -40249,11 +40279,11 @@
     },
     "recCal20261220P71945506": {
       "status": "En cours",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T14:49:00.000Z",
+      "provider": "Sofascore",
+      "statusBasis": "Début confirmé par fiche de match ; dernier affichage 1-1 à 41:10 (provisoire, potentiellement décalé)",
+      "sourceUrl": "https://www.sofascore.com/football/match/monza-venezia/NdbsEeb",
+      "observedLive": true
     },
     "recCal20261220P72740954": {
       "status": "En cours",
@@ -40281,19 +40311,19 @@
     },
     "recCal20261220L96807": {
       "status": "En cours",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T14:49:00.000Z",
+      "provider": "The Guardian",
+      "statusBasis": "Direct du 20 décembre ; dernier score provisoire 1-0",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "observedLive": true
     },
     "recCal20261220L96808": {
       "status": "En cours",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T14:49:00.000Z",
+      "provider": "The Guardian",
+      "statusBasis": "Direct du 20 décembre ; dernier score provisoire 0-0",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "observedLive": true
     },
     "recCal20261220L96780": {
       "status": "En cours",
