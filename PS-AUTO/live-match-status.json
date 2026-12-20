@@ -39053,11 +39053,21 @@
     },
     "recCal20261219P72740948": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Press Association — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.shropshirestar.com/uk-sports/sam-clucas-grabs-only-goal-as-worthing-eventually-see-off-gateshead-9517403",
+      "checkedAt": "2026-12-20T03:44:38.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Worthing FC",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.shropshirestar.com/uk-sports/sam-clucas-grabs-only-goal-as-worthing-eventually-see-off-gateshead-9517403"
     },
     "recCal20261219L94531": {
       "status": "Terminé",
@@ -39608,11 +39618,25 @@
     },
     "recCal20261219P72740950": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sky Sports — FT, commentaire complet",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.skysports.com/football/tamworth-vs-hartlepool-united/live/6513683176477958232",
       "observedLive": false,
-      "checkedAt": "2026-12-19T22:45:01.000Z"
+      "checkedAt": "2026-12-20T03:44:38.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hartlepool United",
+          "minute": 3
+        },
+        {
+          "team": "Tamworth FC",
+          "minute": 9
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/tamworth-vs-hartlepool-united/live/6513683176477958232"
     },
     "recCal20261219P72478794": {
       "status": "Terminé",
@@ -39705,11 +39729,37 @@
     },
     "recCal20261219L97591": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Eurosport — fiche du match, terminé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.eurosport.fr/football/arkema-premiere-ligue/2026-2027/ol-lyonnes-fc-fleury-91_mtc21897961/live-stats.shtml",
       "observedLive": false,
-      "checkedAt": "2026-12-19T22:45:01.000Z"
+      "checkedAt": "2026-12-20T03:44:38.000Z",
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lyon F",
+          "minute": 13
+        },
+        {
+          "team": "Lyon F",
+          "minute": 26
+        },
+        {
+          "team": "Lyon F",
+          "minute": 36
+        },
+        {
+          "team": "Lyon F",
+          "minute": 44
+        },
+        {
+          "team": "Lyon F",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurosport.fr/football/arkema-premiere-ligue/2026-2027/ol-lyonnes-fc-fleury-91_mtc21897961/live-stats.shtml"
     }
   }
 }
