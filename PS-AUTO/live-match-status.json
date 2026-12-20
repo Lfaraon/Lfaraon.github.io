@@ -41377,66 +41377,101 @@
       "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72041332": {
-      "status": "En cours",
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 80e : 1-0",
-      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "status": "Terminé",
+      "provider": "LiveScore — FT confirmé sur la fiche du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescore.mobi/football/holland/eredivisie/psv-eindhoven-vs-pec-zwolle/1790301/?tz=1",
-      "checkedAt": "2026-12-20T20:47:36.000Z",
-      "observedLive": true,
-      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
+      "checkedAt": "2026-12-20T21:44:02.000Z",
+      "observedLive": false,
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/holland/eredivisie/psv-eindhoven-vs-pec-zwolle/1790301/?tz=1",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "PSV Eindhoven",
+          "minute": 52
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/holland/eredivisie/psv-eindhoven-vs-pec-zwolle/1790301/?tz=1"
     },
     "recCal20261220L97506": {
-      "status": "En cours",
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 82e : 1-0",
-      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "status": "Terminé",
+      "provider": "LiveScore — FT confirmé sur le tableau du 20/12 (fiche individuelle inaccessible)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescore.mobi/football/bolivia/primera-division-qualification-play-offs/abb-vs-cd-mineros-potosi/1928249/?tz=1",
-      "checkedAt": "2026-12-20T20:47:36.000Z",
-      "observedLive": true,
-      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
+      "checkedAt": "2026-12-20T21:44:02.000Z",
+      "observedLive": false,
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261220P71945488": {
-      "status": "En cours",
-      "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : mi-temps : 1-2",
-      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "status": "Terminé",
+      "observedLive": false,
+      "provider": "LiveScore — FT confirmé sur la fiche du match",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescore.mobi/football/italy/serie-a/atalanta-vs-napoli/1785461/?tz=1",
-      "checkedAt": "2026-12-20T20:47:36.000Z",
-      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
+      "checkedAt": "2026-12-20T21:44:02.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/italy/serie-a/atalanta-vs-napoli/1785461/?tz=1",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SSC Napoli",
+          "minute": 15
+        },
+        {
+          "team": "Atalanta BC",
+          "minute": 40
+        },
+        {
+          "team": "SSC Napoli",
+          "minute": 46
+        },
+        {
+          "team": "Atalanta BC",
+          "minute": 65
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/italy/serie-a/atalanta-vs-napoli/1785461/?tz=1"
     },
     "recCal20261220P72477700": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 39e : 0-0",
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 86e : 1-0",
       "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
       "sourceUrl": "https://www.livescore.mobi/football/spain/laliga-2/castellon-vs-granada/1811222/?tz=1",
-      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "checkedAt": "2026-12-20T21:44:02.000Z",
       "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P77930346": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 38e : 2-0",
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 88e : 2-0",
       "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
       "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/lens-vs-us-reipertswiller/1924286/?tz=1",
-      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "checkedAt": "2026-12-20T21:44:02.000Z",
       "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72478792": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 40e : 0-1",
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 85e : 0-3",
       "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
       "sourceUrl": "https://www.livescore.mobi/football/spain/laliga/deportivo-a-coruna-vs-real-madrid/1810799/?tz=1",
-      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "checkedAt": "2026-12-20T21:44:02.000Z",
       "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72531086": {
       "status": "En cours",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 10e : 0-0",
+      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 57e : 0-0",
       "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
       "sourceUrl": "https://www.livescore.mobi/football/portugal/primeira-liga/santa-clara-vs-vitoria-de-guimaraes/1816510/?tz=1",
-      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "checkedAt": "2026-12-20T21:44:02.000Z",
       "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     }
   }
