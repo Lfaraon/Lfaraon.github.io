@@ -37474,7 +37474,14 @@
       "sourceUrl": "https://www.365scores.com/en-uk/football/match/ligue-1-560/js-el-biar-us-biskra-28701-72728-560",
       "score": "0-1",
       "regulationScore": "0-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "US Biskra",
+          "minute": 58
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.365scores.com/en-uk/football/match/ligue-1-560/js-el-biar-us-biskra-28701-72728-560"
     },
     "recCal20261219L97232": {
       "status": "Terminé",
