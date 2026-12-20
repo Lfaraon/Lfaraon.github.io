@@ -41439,40 +41439,74 @@
       "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/italy/serie-a/atalanta-vs-napoli/1785461/?tz=1"
     },
     "recCal20261220P72477700": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 86e : 1-0",
-      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "provider": "LiveScore — FT confirmé sur fiche individuelle",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescore.mobi/football/spain/laliga-2/castellon-vs-granada/1811222/?tz=1",
-      "checkedAt": "2026-12-20T21:44:02.000Z",
-      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
+      "checkedAt": "2026-12-20T22:47:21.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/spain/laliga-2/castellon-vs-granada/1811222/?tz=1",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/spain/laliga-2/castellon-vs-granada/1811222/?tz=1"
     },
     "recCal20261220P77930346": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 88e : 2-0",
-      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "provider": "LiveScore — FT confirmé sur tableau du 20/12 ; fiche individuelle non actualisée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/lens-vs-us-reipertswiller/1924286/?tz=1",
-      "checkedAt": "2026-12-20T21:44:02.000Z",
-      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
+      "checkedAt": "2026-12-20T22:47:21.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261220P72478792": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 85e : 0-3",
-      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "provider": "LiveScore — FT confirmé sur fiche individuelle",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescore.mobi/football/spain/laliga/deportivo-a-coruna-vs-real-madrid/1810799/?tz=1",
-      "checkedAt": "2026-12-20T21:44:02.000Z",
-      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
+      "checkedAt": "2026-12-20T22:47:21.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/spain/laliga/deportivo-a-coruna-vs-real-madrid/1810799/?tz=1",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 20
+        },
+        {
+          "team": "away",
+          "minute": 65
+        },
+        {
+          "team": "away",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/spain/laliga/deportivo-a-coruna-vs-real-madrid/1810799/?tz=1"
     },
     "recCal20261220P72531086": {
-      "status": "En cours",
+      "status": "Terminé",
       "observedLive": true,
-      "provider": "LiveScore — direct observé sur le tableau du 20/12 : 57e : 0-0",
-      "statusBasis": "Direct sportif observé ; score provisoire non enregistré",
+      "provider": "LiveScore — FT confirmé sur tableau du 20/12 ; fiche individuelle non actualisée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.livescore.mobi/football/portugal/primeira-liga/santa-clara-vs-vitoria-de-guimaraes/1816510/?tz=1",
-      "checkedAt": "2026-12-20T21:44:02.000Z",
-      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
+      "checkedAt": "2026-12-20T22:47:21.000Z",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     }
   }
 }
