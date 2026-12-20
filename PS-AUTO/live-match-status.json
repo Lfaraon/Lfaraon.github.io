@@ -39910,11 +39910,15 @@
     },
     "recCal20261220P72740952": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; FotMob et Soccerbase : fiche sans résultat actualisé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "observedLive": false
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/england/national-league/fc-halifax-town-vs-solihull-moors/1823688/?tz=1",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L94995": {
       "status": "Terminé",
@@ -40030,11 +40034,14 @@
     },
     "recCal20261220L96770": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore et fédération bosnienne : calendrier sans résultat",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T14:45:10.000Z",
-      "observedLive": false
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/fk-velez-mostar-fk-borac-banja-luka/Kecsbyc",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "observedLive": false,
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261220P72514054": {
       "status": "Terminé",
@@ -40292,19 +40299,26 @@
     },
     "recCal20261220P76735534": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/us-castaneenne-vs-marseille/1924274/?tz=1",
       "observedLive": false,
-      "checkedAt": "2026-12-20T15:45:50.000Z"
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "score": "0-5",
+      "regulationScore": "0-5",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P76735580": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Radio SCOOP — compte rendu du match, qualification aux tirs au but",
+      "statusBasis": "Score réglementaire confirmé ; décision aux tirs au but",
+      "sourceUrl": "https://www.radioscoop.com/sport/ol-nancy-2-1-4-1-t-a-b-qualification-difficile-en-16e-de-finale-de-la-coupe-de-france_370168",
       "observedLive": false,
-      "checkedAt": "2026-12-20T15:45:50.000Z"
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "PEN"
     },
     "recCal20261220P76735590": {
       "status": "Terminé",
@@ -40440,11 +40454,25 @@
     },
     "recCal20261220L96618": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/siwelele-fc-richards-bay-fc/ElfcsimVi",
       "observedLive": false,
-      "checkedAt": "2026-12-20T15:45:50.000Z"
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 41
+        },
+        {
+          "team": "home",
+          "minute": 55
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/siwelele-fc-richards-bay-fc/ElfcsimVi"
     },
     "recCal20261220L97435": {
       "status": "Reporté",
@@ -40503,11 +40531,21 @@
     },
     "recCal20261220P72531742": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/leixoes-sc-sc-farense/Yjbstkb",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/leixoes-sc-sc-farense/Yjbstkb"
     },
     "recCal20261220P72221512": {
       "status": "Terminé",
@@ -40551,11 +40589,15 @@
     },
     "recCal20261220P73093246": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/italy/serie-b/catanzaro-vs-ss-arezzo/1845187/?tz=1",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P71945506": {
       "status": "Terminé",
@@ -40585,11 +40627,15 @@
     },
     "recCal20261220P72740954": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/england/national-league/wealdstone-vs-barrow/1823680/?tz=1",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72513388": {
       "status": "Terminé",
@@ -40604,11 +40650,14 @@
     },
     "recCal20261220L96623": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/hnk-hajduk-split-gnk-dinamo-zagreb/HPsLP",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261220L96807": {
       "status": "Terminé",
@@ -40660,11 +40709,15 @@
     },
     "recCal20261220L96780": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T20:47:36.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/hungary/nb-i/kisvarda-fc-vs-mtk-budapest/1809614/?tz=1",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L94996": {
       "status": "Terminé",
@@ -40697,11 +40750,15 @@
     },
     "recCal20261220P72478790": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/spain/laliga/celta-vigo-vs-atletico-madrid/1810803/?tz=1",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72477712": {
       "status": "Terminé",
@@ -40718,107 +40775,176 @@
     },
     "recCal20261220P72531082": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/portugal/primeira-liga/nacional-vs-moreirense/1816490/?tz=1",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72680376": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/germany/3-liga/sc-verl-vs-tsv-havelse/1822637/?tz=1",
+      "score": "4-3",
+      "regulationScore": "4-3",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72041328": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/holland/eredivisie/go-ahead-eagles-vs-ajax/1790296/?tz=1",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/holland/eredivisie/go-ahead-eagles-vs-ajax/1790296/?tz=1"
     },
     "recCal20261220L95187": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/uta-arad-fc-universitatea-cluj/JedshTGb",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT"
     },
     "recCal20261220L97257": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/germany/bundesliga-women/hamburger-sv-vs-bayern-munich-w/1834812/?tz=1",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L95231": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/gfs-panetolikos-olympiacos-fc/VobsePc",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 25
+        },
+        {
+          "team": "home",
+          "minute": 59
+        },
+        {
+          "team": "home",
+          "minute": 61
+        },
+        {
+          "team": "home",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/gfs-panetolikos-olympiacos-fc/VobsePc"
     },
     "recCal20261220L96589": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/kv-kortrijk-sint-truidense-vv/VhbsiXb",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT"
     },
     "recCal20261220L96836": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/belgium/challenger-pro-league/sporting-hasselt-vs-ksc-lokeren/1810479/?tz=1",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L95232": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/pot-iraklis-panathinaikos-fc/YobsbKH",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20261220L96822": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/switzerland/super-league/servette-vs-young-boys/1795681/?tz=1",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L96821": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/switzerland/super-league/thun-vs-sion/1795679/?tz=1",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72740956": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/england/national-league/carlisle-united-vs-aldershot-town/1823678/?tz=1",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P73093258": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/italy/serie-b/palermo-vs-virtus-entella/1845194/?tz=1",
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72221496": {
       "status": "Terminé",
@@ -40833,35 +40959,51 @@
     },
     "recCal20261220P76735524": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/us-marseille-endoume-catalans-vs-bourg-en-bresse-peronnas-01/1924267/?tz=1",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P76735552": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/bressuire-vs-genets-anglet/1924273/?tz=1",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P76735562": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/fc-fleury-91-vs-concarneau/1924285/?tz=1",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P76735526": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/riviera-vs-as-monaco/1924269/?tz=1",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72513394": {
       "status": "Terminé",
@@ -40903,11 +41045,15 @@
     },
     "recCal20261220P76735576": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/france/coupe-de-france/st-omer-vs-racing-besancon/1924287/?tz=1",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P71945494": {
       "status": "Terminé",
@@ -40933,43 +41079,63 @@
     },
     "recCal20261220P72478786": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/spain/laliga/deportivo-alaves-vs-elche/1810798/?tz=1",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72477696": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/spain/laliga-2/fc-andorra-vs-cadiz/1811218/?tz=1",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72478796": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/spain/laliga/getafe-vs-levante/1810801/?tz=1",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72477710": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/spain/laliga-2/sporting-gijon-vs-leganes/1811225/?tz=1",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L96584": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/turkey/super-lig/beikta-vs-rizespor/1821099/?tz=1",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L96825": {
       "status": "Reporté",
@@ -40981,43 +41147,69 @@
     },
     "recCal20261220L95233": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/ps-kalamata-ofi-crete/QobsgQod",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/ps-kalamata-ofi-crete/QobsgQod"
     },
     "recCal20261220L96826": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/hungary/nb-i/puskas-fc-academy-vs-zalaegerszeg/1809615/?tz=1",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L95234": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/aris-thessaloniki-aek-athens/apbscpb",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/aris-thessaloniki-aek-athens/apbscpb"
     },
     "recCal20261220L97258": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.sofascore.com/football/match/1-fsv-mainz-05-bayer-leverkusen/yHosmPTd",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261220L96582": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T19:43:31.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/union-stgilloise-vs-club-brugge/1798188/?tz=1",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L97456": {
       "status": "Terminé",
@@ -41047,19 +41239,27 @@
     },
     "recCal20261220L97437": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/africa/champions-league-group-c/colombe-vs-orlando-pirates/1912753/?tz=1",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L97266": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "checkedAt": "2026-12-20T20:47:36.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.livescore.mobi/football/africa/champions-league-group-a/wiliete-benguela-vs-fc-nouadhibou/1912728/?tz=1",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P77652226": {
       "status": "Terminé",
@@ -41095,59 +41295,86 @@
     },
     "recCal20261220P72680370": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-20T20:47:36.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/germany/3-liga/fortuna-dusseldorf-vs-rw-essen/1822633/?tz=1",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72513396": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-20T20:47:36.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/germany/bundesliga/schalke-04-vs-borussia-mgladbach/1812788/?tz=1",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L95191": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-20T20:47:36.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/romania/liga-1/dinamo-bucuresti-vs-fc-rapid-1923/1807352/?tz=1",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L97006": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
+      "provider": "Sofascore — fiche individuelle FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-20T20:47:36.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.sofascore.com/football/match/torreense-feirense/bPbsMpk",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261220L97000": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-20T20:47:36.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/israel/premier-league/hapoel-beer-sheva-vs-hapoel-ramat-gan/1800694/?tz=1",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L96837": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-20T20:47:36.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/belgium/challenger-pro-league/k-lierse-sk-vs-jong-genk/1810483/?tz=1",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220L96592": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
+      "provider": "LiveScore — tableau du 20/12/2026, résultat FT, lien de la rencontre",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
       "checkedAt": "2026-12-20T20:47:36.000Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/westerlo-vs-gent/1798195/?tz=1",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.livescore.mobi/football/2026-12-20/?tz=1"
     },
     "recCal20261220P72041332": {
       "status": "En cours",
