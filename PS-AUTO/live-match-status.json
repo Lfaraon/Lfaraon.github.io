@@ -38640,11 +38640,33 @@
     },
     "recCal20261219L95397": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T17:42:50.000Z",
-      "observedLive": false
+      "provider": "Novasports — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15298597/volos-elabet-levadeiakos-2-2-tessera-gkol-anatropi-skinikou-kai-moirasia/",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "APO Levadeiakos FC",
+          "minute": 7
+        },
+        {
+          "team": "APO Levadeiakos FC",
+          "minute": 31
+        },
+        {
+          "team": "Volos NPS",
+          "minute": 34
+        },
+        {
+          "team": "Volos NPS",
+          "minute": 43
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15298597/volos-elabet-levadeiakos-2-2-tessera-gkol-anatropi-skinikou-kai-moirasia/"
     },
     "recCal20261219L96494": {
       "status": "Terminé",
@@ -39015,11 +39037,16 @@
     },
     "recCal20261219L95189": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Superliga — fiche officielle finale",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.superliga.ro/meci/superliga-26-27-regular-fcb-fcsb?sectiune=cronica",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.superliga.ro/meci/superliga-26-27-regular-fcb-fcsb?sectiune=cronica"
     },
     "recCal20261219L96598": {
       "status": "Terminé",
@@ -39098,11 +39125,14 @@
     },
     "recCal20261219L97427": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "Lensois — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.lensois.com/arkema-pl-j12-battues-par-le-paris-fc-les-lensoises-referment-lannee-sans-victoire-en-championnat/",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "3-5",
+      "regulationScore": "3-5",
+      "statusCode": "FT"
     },
     "recCal20261219L97429": {
       "status": "Terminé",
@@ -39140,19 +39170,47 @@
     },
     "recCal20261219L96405": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "HRT — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://radio.hrt.hr/radio-rijeka/sport/rijeka-rutinski-do-tri-boda-protiv-slaven-belupa-13069768",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Rijeka",
+          "minute": 14
+        },
+        {
+          "team": "Rijeka",
+          "minute": 30
+        },
+        {
+          "team": "Slaven Belupo",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://radio.hrt.hr/radio-rijeka/sport/rijeka-rutinski-do-tri-boda-protiv-slaven-belupa-13069768"
     },
     "recCal20261219L97430": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "PSG — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.psg.fr/content/les-parisiennes-terminent-lannee-par-une-victoire-a-strasbourg-compte-rendu-rc-strasbourg-alsace-paris-saint-germain-feminine-premiere-ligue-arkema-2026-2027",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paris SG F",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.psg.fr/content/les-parisiennes-terminent-lannee-par-une-victoire-a-strasbourg-compte-rendu-rc-strasbourg-alsace-paris-saint-germain-feminine-premiere-ligue-arkema-2026-2027"
     },
     "recCal20261219L96352": {
       "status": "Terminé",
@@ -39180,11 +39238,25 @@
     },
     "recCal20261219L96560": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-19T19:41:47.000Z",
-      "observedLive": false
+      "provider": "M4 Sport — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m4sport.hu/magyar-foci/cikk/2026/12/19/szappanos-tizenegyest-vedett-majd-utolso-masodperces-golt-fejelt-a-fradinak-a-dontetlennel-zarult-derbin",
+      "checkedAt": "2026-12-20T00:45:53.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ferencvaros",
+          "minute": 35
+        },
+        {
+          "team": "Ujpest FC",
+          "minute": 97
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m4sport.hu/magyar-foci/cikk/2026/12/19/szappanos-tizenegyest-vedett-majd-utolso-masodperces-golt-fejelt-a-fradinak-a-dontetlennel-zarult-derbin"
     },
     "recCal20261219P76735548": {
       "status": "Terminé",
