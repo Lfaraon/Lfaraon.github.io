@@ -39909,92 +39909,159 @@
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/fiorentina-bologna/KdbsTdb"
     },
     "recCal20261220P72740952": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé ; FotMob sans score ; TNT Sports géobloqué",
+      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; FotMob et Soccerbase : fiche sans résultat actualisé",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
       "observedLive": false
     },
     "recCal20261220L94995": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 0-2 à 45:05 (score provisoire, non définitif)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/aberdeen-celtic/cXsfX",
-      "checkedAt": "2026-12-20T13:47:45.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false,
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Celtic Glasgow",
+          "minute": 29
+        },
+        {
+          "team": "Celtic Glasgow",
+          "minute": 35
+        },
+        {
+          "team": "Celtic Glasgow",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/aberdeen-celtic/cXsfX"
     },
     "recCal20261220L96769": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 0-1 à la mi-temps (score provisoire, non définitif)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/eto-fc-gyor-budapest-honved-fc/qNsyN",
-      "checkedAt": "2026-12-20T12:49:07.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Eto FC Gyor",
+          "minute": 32
+        },
+        {
+          "team": "Eto FC Gyor",
+          "minute": 97
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/eto-fc-gyor-budapest-honved-fc/qNsyN"
     },
     "recCal20261220L96777": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 0-0 à 00:08 (score provisoire, non définitif)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/charlton-athletic-wfc-arsenal/TzksdJTb",
-      "checkedAt": "2026-12-20T12:49:07.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false,
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Arsenal F",
+          "minute": 45
+        },
+        {
+          "team": "Arsenal F",
+          "minute": 47
+        },
+        {
+          "team": "Arsenal F",
+          "minute": 65
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/charlton-athletic-wfc-arsenal/TzksdJTb"
     },
     "recCal20261220L94491": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 3-1 à 67:09 (score provisoire, non définitif)",
-      "sourceUrl": "https://www.sofascore.com/football/match/manchester-city-everton/eJosidhb",
-      "checkedAt": "2026-12-20T13:47:45.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore : dernier 3-1 à 67:09 inchangé depuis le contrôle précédent ; club et WSL sans score final",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false
     },
     "recCal20261220L96770": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé ; Sofascore sans score ; calendrier fédération non rafraîchi",
+      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore et fédération bosnienne : calendrier sans résultat",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
       "observedLive": false
     },
     "recCal20261220P72514054": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 1-1 à 45:10 (score provisoire, non définitif)",
-      "sourceUrl": "https://www.sofascore.com/football/match/1-fc-heidenheim-eintracht-braunschweig/hbbsKrc",
-      "checkedAt": "2026-12-20T13:47:45.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "WELT — compte rendu de fin de match — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.welt.de/article6b27e7fab95cbfb855acd767",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false,
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261220P72514056": {
-      "status": "En cours",
+      "status": "Terminé",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi réel non confirmé ; Sofascore sans score ; calendrier DFB sans suivi",
+      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; WELT confirme un but en première période ; DFB et Sky sans résultat final fiable",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-20T12:49:07.000Z",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
       "observedLive": false
     },
     "recCal20261220P72514058": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 0-0 à 00:07 (score provisoire, non définitif)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.sofascore.com/football/match/darmstadt-98-spvgg-greuther-furth/bbbsBbb",
-      "checkedAt": "2026-12-20T12:49:07.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SV Darmstadt 98",
+          "minute": 8
+        },
+        {
+          "team": "SV Darmstadt 98",
+          "minute": 14
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/darmstadt-98-spvgg-greuther-furth/bbbsBbb"
     },
     "recCal20261220P72680382": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 0-2 à 45:23 (score provisoire, non définitif)",
-      "sourceUrl": "https://www.sofascore.com/football/match/1-fc-saarbrucken-vfb-stuttgart-ii-u21/xabsebb",
-      "checkedAt": "2026-12-20T13:47:45.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore : dernier événement à 75e ; Sky sans score final",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false
     },
     "recCal20261220L96587": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi réel observé",
-      "statusBasis": "Direct observé : 0-1 à 45:07 (score provisoire, non définitif)",
-      "sourceUrl": "https://www.sofascore.com/football/match/standard-liege-rsc-anderlecht/aibsbib",
-      "checkedAt": "2026-12-20T13:47:45.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Seuil +120 min ; fin présumée, score non vérifié ; Sofascore : dernier événement à 76e ; Pro League sans score final",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "observedLive": false
     },
     "recCal20261220P77652238": {
       "status": "En cours",
@@ -40131,6 +40198,126 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
       "checkedAt": "2026-12-20T13:47:45.000Z"
+    },
+    "recCal20261220P72221502": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P72531742": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P72221512": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P72221514": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P71945504": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P73093246": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P71945506": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P72740954": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220P72513388": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220L96623": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220L96807": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220L96808": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220L96780": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220L94996": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
+    },
+    "recCal20261220L94489": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T14:45:10.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false
     }
   }
 }
