@@ -40308,11 +40308,37 @@
     },
     "recCal20261220P76735590": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Le Monde — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.lemonde.fr/sport/article/2026/12/20/battu-par-sochaux-pensionnaire-de-ligue-2-l-ambitieux-paris-fc-tombe-de-haut-en-coupe-de-france_6823778_3242.html",
       "observedLive": false,
-      "checkedAt": "2026-12-20T15:45:50.000Z"
+      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Paris FC",
+          "minute": 11
+        },
+        {
+          "team": "Sochaux-Montbeliard",
+          "minute": 52
+        },
+        {
+          "team": "Sochaux-Montbeliard",
+          "minute": 63
+        },
+        {
+          "team": "Sochaux-Montbeliard",
+          "minute": 69
+        },
+        {
+          "team": "Paris FC",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lemonde.fr/sport/article/2026/12/20/battu-par-sochaux-pensionnaire-de-ligue-2-l-ambitieux-paris-fc-tombe-de-haut-en-coupe-de-france_6823778_3242.html"
     },
     "recCal20261220P76735556": {
       "status": "Terminé",
@@ -40642,11 +40668,14 @@
     },
     "recCal20261220L94996": {
       "status": "Terminé",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false
+      "checkedAt": "2026-12-20T18:40:49.000Z",
+      "provider": "The Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
+      "observedLive": false,
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT"
     },
     "recCal20261220L94489": {
       "status": "Terminé",
@@ -40676,11 +40705,16 @@
     },
     "recCal20261220P72477712": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon horaire du calendrier ; score non vérifié",
-      "checkedAt": "2026-12-20T17:49:42.000Z",
+      "provider": "AS — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-20T18:40:49.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://as.com/futbol/segunda/justo-empate-para-despedir-el-ano-f202612-n/",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://as.com/futbol/segunda/justo-empate-para-despedir-el-ano-f202612-n/"
     },
     "recCal20261220P72531082": {
       "status": "Terminé",
@@ -40838,27 +40872,27 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
+          "team": "TSG Hoffenheim",
           "minute": 7
         },
         {
-          "team": "away",
+          "team": "TSG Hoffenheim",
           "minute": 14
         },
         {
-          "team": "away",
+          "team": "TSG Hoffenheim",
           "minute": 43
         },
         {
-          "team": "away",
+          "team": "TSG Hoffenheim",
           "minute": 64
         },
         {
-          "team": "home",
+          "team": "Union Berlin",
           "minute": 79
         },
         {
-          "team": "away",
+          "team": "TSG Hoffenheim",
           "minute": 90
         }
       ],
@@ -40972,9 +41006,27 @@
       "status": "Terminé",
       "checkedAt": "2026-12-20T18:40:49.000Z",
       "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon le kickoff publié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "provider": "UOL — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/20/brasileiros-decidem-e-al-jazira-conquista-supercopa-uae-qatar.ghtm",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Jazira (UAE)",
+          "minute": 44
+        },
+        {
+          "team": "Al-Gharafa SC",
+          "minute": 61
+        },
+        {
+          "team": "Al Jazira (UAE)",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/20/brasileiros-decidem-e-al-jazira-conquista-supercopa-uae-qatar.ghtm"
     },
     "recCal20261220L97437": {
       "status": "Terminé",
