@@ -39760,6 +39760,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.eurosport.fr/football/arkema-premiere-ligue/2026-2027/ol-lyonnes-fc-fleury-91_mtc21897961/live-stats.shtml"
+    },
+    "recCal20261220L93824": {
+      "status": "En cours",
+      "checkedAt": "2026-12-20T08:42:45.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu à 08:00 UTC ; direct non confirmé",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
