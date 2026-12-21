@@ -41827,28 +41827,97 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/LaLiga2/comments/1yqcmx2/match_thread_rc_celta_fortuna_vs_club_deportivo/"
     },
     "recCal20261221P72221504": {
-      "status": "En cours",
-      "provider": "The Guardian — direct actualisé",
+      "status": "Terminé",
+      "provider": "The Guardian — résultat final confirmé",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
-      "statusBasis": "Direct confirmé : 0-2 après annulation VAR à la 74e minute, score final non vérifié",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-21T21:46:22.000Z"
+      "checkedAt": "2026-12-21T22:45:56.000Z",
+      "scoreEvidenceUrl": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aston Villa",
+          "minute": 9
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 37
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates"
     },
     "recCal20261221P72478788": {
-      "status": "En cours",
-      "provider": "GlobalScoreboard — fil automatisé Reddit",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yqgpak/match_thread_athletic_club_vs_real_betis_laliga/",
-      "statusBasis": "Suivi automatisé : 2-1 à la 81e minute, score final non vérifié",
+      "status": "Terminé",
+      "provider": "AS — résultat final confirmé",
+      "sourceUrl": "https://as.com/futbol/athletic-club-betis-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-21T21:46:22.000Z"
+      "checkedAt": "2026-12-21T22:45:56.000Z",
+      "scoreEvidenceUrl": "https://as.com/futbol/athletic-club-betis-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Betis Seville",
+          "minute": 10
+        },
+        {
+          "team": "Athletic Bilbao",
+          "minute": 49
+        },
+        {
+          "team": "Athletic Bilbao",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yqgpak/match_thread_athletic_club_vs_real_betis_laliga/"
     },
     "recCal20261221P72531080": {
-      "status": "En cours",
-      "provider": "MatchPal / GlobalScoreboard — fils automatisés Reddit",
-      "sourceUrl": "https://www.reddit.com/r/fcporto/comments/1yqgo3z/match_thread_famalicão_vs_porto_liga_portugal_21/",
-      "statusBasis": "Suivi automatisé : 1-3 à la mi-temps, score final non vérifié",
+      "status": "Terminé",
+      "provider": "AS — résultat final confirmé",
+      "sourceUrl": "https://as.com/futbol/internacional/samu-asombra-en-la-gran-noche-de-un-ex-del-castilla-f202612-n/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-21T21:46:22.000Z"
+      "checkedAt": "2026-12-21T22:45:56.000Z",
+      "scoreEvidenceUrl": "https://as.com/futbol/internacional/samu-asombra-en-la-gran-noche-de-un-ex-del-castilla-f202612-n/",
+      "score": "3-4",
+      "regulationScore": "3-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Porto",
+          "minute": 15
+        },
+        {
+          "team": "FC Famalicao",
+          "minute": 26
+        },
+        {
+          "team": "FC Porto",
+          "minute": 30
+        },
+        {
+          "team": "FC Porto",
+          "minute": "45+2"
+        },
+        {
+          "team": "FC Famalicao",
+          "minute": 50
+        },
+        {
+          "team": "FC Famalicao",
+          "minute": 60
+        },
+        {
+          "team": "FC Porto",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/soccer/comments/1yqinq6/match_thread_fc_famalicao_vs_fc_porto_primeira/"
     }
   }
 }
