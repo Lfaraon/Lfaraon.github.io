@@ -41695,36 +41695,137 @@
       "regulationGoalsSourceUrl": "https://vglive.vg.no/fotball/event/hamkam-kongsvinger/780836"
     },
     "recCal20261221L95188": {
-      "status": "En cours",
-      "provider": "Flashscore — suivi actualisé",
-      "statusBasis": "Direct confirmé : 5-0 à 87:57, score final non vérifié",
-      "sourceUrl": "https://www.flashscore.ro/stiri/fotbal-superliga-live-superliga-universitatea-craiova-otelul-galati-liderul-vrea-sa-incheia-anul-cu-o-victorie/SEYdgrbl/",
+      "status": "Terminé",
+      "provider": "Flashscore — résultat final confirmé, The Fishy pour les minutes",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.flashscore.ro/stiri/universitatea-craiova-otelul-galati-etapa-21-2026-superliga-rezultat-rezumat-video-clasament/SEYdgrbl/",
       "observedLive": true,
-      "checkedAt": "2026-12-21T19:49:50.000Z"
+      "checkedAt": "2026-12-21T20:46:39.000Z",
+      "score": "6-0",
+      "regulationScore": "6-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.flashscore.ro/stiri/universitatea-craiova-otelul-galati-etapa-21-2026-superliga-rezultat-rezumat-video-clasament/SEYdgrbl/",
+      "regulationGoals": [
+        {
+          "team": "CS U Craiova",
+          "minute": "45+1"
+        },
+        {
+          "team": "CS U Craiova",
+          "minute": 57
+        },
+        {
+          "team": "CS U Craiova",
+          "minute": 59
+        },
+        {
+          "team": "CS U Craiova",
+          "minute": 65
+        },
+        {
+          "team": "CS U Craiova",
+          "minute": 83
+        },
+        {
+          "team": "CS U Craiova",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/cs-uni-craiova-v-otelul-galati-1565341"
     },
     "recCal20261221L96882": {
-      "status": "En cours",
-      "provider": "Maccabi Haifa — liveticker officiel",
-      "statusBasis": "Direct confirmé : action à la 53e minute, score final non vérifié",
+      "status": "Terminé",
+      "provider": "Maccabi Haifa — fiche officielle, résultat confirmé par Maccabi Tel Aviv",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.mhaifafc.com/matches/10019",
       "observedLive": true,
-      "checkedAt": "2026-12-21T19:49:50.000Z"
+      "checkedAt": "2026-12-21T20:46:39.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.mhaifafc.com/matches/10019",
+      "regulationGoals": [
+        {
+          "team": "Maccabi Tel Aviv",
+          "minute": 12
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mhaifafc.com/matches/10019"
     },
     "recCal20261221P72531084": {
-      "status": "En cours",
-      "provider": "SL Benfica — direct officiel",
-      "statusBasis": "Direct confirmé : 47e minute, score final non vérifié",
+      "status": "Terminé",
+      "provider": "SL Benfica — compte rendu officiel, Terminado",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026",
       "observedLive": true,
-      "checkedAt": "2026-12-21T19:49:50.000Z"
+      "checkedAt": "2026-12-21T20:46:39.000Z",
+      "score": "2-5",
+      "regulationScore": "2-5",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026",
+      "regulationGoals": [
+        {
+          "team": "Rio Ave FC",
+          "minute": 11
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 19
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 32
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 58
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 65
+        },
+        {
+          "team": "Rio Ave FC",
+          "minute": 84
+        },
+        {
+          "team": "SL Benfica",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026"
     },
     "recCal20261221P72477702": {
       "status": "En cours",
-      "checkedAt": "2026-12-21T19:49:50.000Z",
+      "checkedAt": "2026-12-21T20:46:39.000Z",
       "provider": "LaLiga — suivi officiel actualisé",
-      "statusBasis": "Début réel confirmé par actions en première période, score final non vérifié",
+      "statusBasis": "Direct confirmé : 1-3 à la 50e minute, score final non vérifié",
       "observedLive": true,
       "sourceUrl": "https://www.laliga.com/es-BR/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19"
+    },
+    "recCal20261221P72221504": {
+      "status": "En cours",
+      "provider": "The Guardian — direct actualisé",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+      "statusBasis": "Direct confirmé : 0-2 à 45+2, score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-21T20:46:39.000Z"
+    },
+    "recCal20261221P72478788": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu dépassé, début réel non confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-21T20:46:39.000Z"
+    },
+    "recCal20261221P72531080": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu dépassé, début réel non confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-21T20:46:39.000Z"
     }
   }
 }
