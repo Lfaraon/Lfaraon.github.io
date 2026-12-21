@@ -41573,6 +41573,38 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/al-riyadh-v-al-hilal-1603051"
+    },
+    "recCal20261221L96865": {
+      "status": "En cours",
+      "checkedAt": "2026-12-21T17:41:55.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261221L96856": {
+      "status": "En cours",
+      "checkedAt": "2026-12-21T17:41:55.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261221L97472": {
+      "status": "En cours",
+      "checkedAt": "2026-12-21T17:41:55.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261221P77795022": {
+      "status": "En cours",
+      "checkedAt": "2026-12-21T17:41:55.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
