@@ -41545,11 +41545,11 @@
     },
     "recCal20261221L96866": {
       "status": "En cours",
-      "checkedAt": "2026-12-21T14:45:32.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, début réel non vérifié",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-21T15:40:40.000Z",
+      "observedLive": true,
+      "provider": "The Fishy — suivi live actualisé (mi-temps)",
+      "statusBasis": "Début réel confirmé par événements et statistiques de la fiche du match ; score final non vérifié",
+      "sourceUrl": "https://www.thefishy.net/livematch2/al-riyadh-v-al-hilal-1603051"
     }
   }
 }
