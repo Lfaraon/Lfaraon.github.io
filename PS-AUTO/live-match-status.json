@@ -41544,12 +41544,35 @@
       "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Central_Coast_Mariners_FC_season"
     },
     "recCal20261221L96866": {
-      "status": "En cours",
-      "checkedAt": "2026-12-21T15:40:40.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-21T16:47:04.000Z",
       "observedLive": true,
-      "provider": "The Fishy — suivi live actualisé (mi-temps)",
-      "statusBasis": "Début réel confirmé par événements et statistiques de la fiche du match ; score final non vérifié",
-      "sourceUrl": "https://www.thefishy.net/livematch2/al-riyadh-v-al-hilal-1603051"
+      "provider": "The Fishy — FT confirmé sur fiche individuelle actualisée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.thefishy.net/livematch2/al-riyadh-v-al-hilal-1603051",
+      "score": "0-4",
+      "regulationScore": "0-4",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.thefishy.net/livematch2/al-riyadh-v-al-hilal-1603051",
+      "regulationGoals": [
+        {
+          "team": "Al Hilal",
+          "minute": 26
+        },
+        {
+          "team": "Al Hilal",
+          "minute": 43
+        },
+        {
+          "team": "Al Hilal",
+          "minute": 45
+        },
+        {
+          "team": "Al Hilal",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/al-riyadh-v-al-hilal-1603051"
     }
   }
 }
