@@ -41542,6 +41542,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Central_Coast_Mariners_FC_season"
+    },
+    "recCal20261221L96866": {
+      "status": "En cours",
+      "checkedAt": "2026-12-21T14:45:32.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, début réel non vérifié",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
