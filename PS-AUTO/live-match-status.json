@@ -41576,35 +41576,51 @@
     },
     "recCal20261221L96865": {
       "status": "En cours",
-      "checkedAt": "2026-12-21T17:41:55.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "observedLive": true,
+      "provider": "The Fishy",
+      "statusBasis": "Direct confirmé — 83e minute, score final non vérifié",
+      "sourceUrl": "https://www.thefishy.net/livematch2/al-ittihad-v-al-shabab-1603048"
     },
     "recCal20261221L96856": {
       "status": "En cours",
-      "checkedAt": "2026-12-21T17:41:55.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "observedLive": true,
+      "provider": "The Fishy",
+      "statusBasis": "Direct confirmé — 88e minute, score final non vérifié",
+      "sourceUrl": "https://www.thefishy.net/livematch2/trabzonspor-v-kocaelispor-1584510"
     },
     "recCal20261221L97472": {
       "status": "En cours",
-      "checkedAt": "2026-12-21T17:41:55.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "observedLive": true,
+      "provider": "Union Berlin — liveticker officiel",
+      "statusBasis": "Direct confirmé — 86e minute, score final non vérifié",
+      "sourceUrl": "https://app-v2.fc-union-berlin.de/de/matchcenter-lN9iUkv2tv1fQF8D4BjeC1D2K?section=liveticker"
     },
     "recCal20261221P77795022": {
       "status": "En cours",
-      "checkedAt": "2026-12-21T17:41:55.000Z",
-      "observedLive": false,
+      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "observedLive": true,
+      "provider": "VG Live",
+      "statusBasis": "Direct confirmé — 82e minute, score final non vérifié",
+      "sourceUrl": "https://vglive.vg.no/fotball/event/hamkam-kongsvinger/780836"
+    },
+    "recCal20261221L95188": {
+      "status": "En cours",
+      "provider": "Flashscore — suivi actualisé",
+      "statusBasis": "Début réel confirmé par action VAR à la 16e minute, score final non vérifié",
+      "sourceUrl": "https://www.flashscore.ro/stiri/fotbal-superliga-live-superliga-universitatea-craiova-otelul-galati-liderul-vrea-sa-incheia-anul-cu-o-victorie/SEYdgrbl/",
+      "observedLive": true,
+      "checkedAt": "2026-12-21T18:43:10.000Z"
+    },
+    "recCal20261221L96882": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-21T18:43:10.000Z"
     }
   }
 }
