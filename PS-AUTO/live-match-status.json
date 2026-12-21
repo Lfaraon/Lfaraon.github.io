@@ -41509,12 +41509,39 @@
       "statusCode": "FT"
     },
     "recCal20261221L96709": {
-      "status": "En cours",
-      "provider": "AustraliaFootball — coup d’envoi confirmé",
-      "statusBasis": "Match en cours confirmé ; suivi à la 36e minute (2-1 provisoire)",
+      "status": "Terminé",
+      "provider": "MatchBread (r/Aleague) — FT 90 min, recoupé avec les historiques de saison",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-21T08:41:39.000Z",
-      "sourceUrl": "https://www.australiafootball.com/a-league/matches/macarthur-fc-vs-central-coast-mariners-2026-12-21/"
+      "checkedAt": "2026-12-21T10:44:23.000Z",
+      "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1yq0gf1/match_thread_macarthur_vs_central_coast_mariners/",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.reddit.com/r/Aleague/comments/1yq0gf1/match_thread_macarthur_vs_central_coast_mariners/",
+      "regulationGoals": [
+        {
+          "team": "Central Coast Mariners FC",
+          "minute": 14
+        },
+        {
+          "team": "Macarthur FC",
+          "minute": 20
+        },
+        {
+          "team": "Macarthur FC",
+          "minute": 25
+        },
+        {
+          "team": "Central Coast Mariners FC",
+          "minute": 52
+        },
+        {
+          "team": "Central Coast Mariners FC",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Central_Coast_Mariners_FC_season"
     }
   }
 }
