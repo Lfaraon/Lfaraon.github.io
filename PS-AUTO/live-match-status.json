@@ -41796,36 +41796,59 @@
       "regulationGoalsSourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026"
     },
     "recCal20261221P72477702": {
-      "status": "En cours",
-      "checkedAt": "2026-12-21T20:46:39.000Z",
-      "provider": "LaLiga — suivi officiel actualisé",
-      "statusBasis": "Direct confirmé : 1-3 à la 50e minute, score final non vérifié",
+      "status": "Terminé",
+      "checkedAt": "2026-12-21T21:46:22.000Z",
+      "provider": "Cadena SER — compte rendu final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.laliga.com/es-BR/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19"
+      "sourceUrl": "https://cadenaser.com/comunitat-valenciana/2026/12/21/el-eldense-cierra-el-ano-con-una-remontada-ante-el-celta-fortuna-en-vigo-1-3-radio-elda/",
+      "scoreEvidenceUrl": "https://cadenaser.com/comunitat-valenciana/2026/12/21/el-eldense-cierra-el-ano-con-una-remontada-ante-el-celta-fortuna-en-vigo-1-3-radio-elda/",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "RC Celta Fortuna",
+          "minute": 26
+        },
+        {
+          "team": "Club Deportivo Eldense",
+          "minute": 38
+        },
+        {
+          "team": "Club Deportivo Eldense",
+          "minute": 41
+        },
+        {
+          "team": "Club Deportivo Eldense",
+          "minute": 48
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/LaLiga2/comments/1yqcmx2/match_thread_rc_celta_fortuna_vs_club_deportivo/"
     },
     "recCal20261221P72221504": {
       "status": "En cours",
       "provider": "The Guardian — direct actualisé",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
-      "statusBasis": "Direct confirmé : 0-2 à 45+2, score final non vérifié",
+      "statusBasis": "Direct confirmé : 0-2 après annulation VAR à la 74e minute, score final non vérifié",
       "observedLive": true,
-      "checkedAt": "2026-12-21T20:46:39.000Z"
+      "checkedAt": "2026-12-21T21:46:22.000Z"
     },
     "recCal20261221P72478788": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu dépassé, début réel non confirmé",
-      "observedLive": false,
-      "checkedAt": "2026-12-21T20:46:39.000Z"
+      "provider": "GlobalScoreboard — fil automatisé Reddit",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yqgpak/match_thread_athletic_club_vs_real_betis_laliga/",
+      "statusBasis": "Suivi automatisé : 2-1 à la 81e minute, score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-21T21:46:22.000Z"
     },
     "recCal20261221P72531080": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu dépassé, début réel non confirmé",
-      "observedLive": false,
-      "checkedAt": "2026-12-21T20:46:39.000Z"
+      "provider": "MatchPal / GlobalScoreboard — fils automatisés Reddit",
+      "sourceUrl": "https://www.reddit.com/r/fcporto/comments/1yqgo3z/match_thread_famalicão_vs_porto_liga_portugal_21/",
+      "statusBasis": "Suivi automatisé : 1-3 à la mi-temps, score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-21T21:46:22.000Z"
     }
   }
 }
