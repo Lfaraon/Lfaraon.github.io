@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-20T19:12:02.449Z",
+  "snapshotAt": "2026-12-21T21:51:55.772Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -23444,6 +23444,118 @@
       "kickoff": "2026-12-22T20:00:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Supercoupe d'Italie"
+    },
+    {
+      "id": "recCal20261223P72531746",
+      "name": "Portimonense SAD – Lusitania FC Lourosa",
+      "sport": "Football",
+      "kickoff": "2026-12-23T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261223P72531748",
+      "name": "CD Tondela – SL Benfica B",
+      "sport": "Football",
+      "kickoff": "2026-12-23T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Portugal - Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261222L97425",
+      "name": "CR Belouizdad – JS Kabylie",
+      "sport": "Football",
+      "kickoff": "2026-12-22T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20261222L98048",
+      "name": "Caernarfon Town FC – Haverfordwest County",
+      "sport": "Football",
+      "kickoff": "2026-12-22T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Cymru Premier Pays de Galles"
+    },
+    {
+      "id": "recCal20261223L97189",
+      "name": "Al Ittihad Kalba – FC Baniyas",
+      "sport": "Football",
+      "kickoff": "2026-12-23T12:50:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261223L97190",
+      "name": "Hatta SC – Dubai United",
+      "sport": "Football",
+      "kickoff": "2026-12-23T12:50:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261223L96258",
+      "name": "AE Kifisias – PS Kalamata",
+      "sport": "Football",
+      "kickoff": "2026-12-23T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Grèce"
+    },
+    {
+      "id": "recCal20261223L97352",
+      "name": "Al-Masry – El Gouna",
+      "sport": "Football",
+      "kickoff": "2026-12-23T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261223L96259",
+      "name": "OFI Crete – Asteras Tripolis",
+      "sport": "Football",
+      "kickoff": "2026-12-23T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Grèce"
+    },
+    {
+      "id": "recCal20261223L97196",
+      "name": "Ajman Club – Al-Wasl FC",
+      "sport": "Football",
+      "kickoff": "2026-12-23T15:35:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261223L98075",
+      "name": "Al Ahli SC – Al Nassr",
+      "sport": "Football",
+      "kickoff": "2026-12-23T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Saudi Arabia Super Cup"
+    },
+    {
+      "id": "recCal20261223L95236",
+      "name": "Olympiakos – AEK Athènes",
+      "sport": "Football",
+      "kickoff": "2026-12-23T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Super League 1 Grèce"
+    },
+    {
+      "id": "recCal20261223L97353",
+      "name": "Smouha – Pyramids",
+      "sport": "Football",
+      "kickoff": "2026-12-23T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261223L97157",
+      "name": "Zamalek – El Gaish",
+      "sport": "Football",
+      "kickoff": "2026-12-23T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
     }
   ]
 }
