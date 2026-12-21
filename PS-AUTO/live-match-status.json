@@ -41575,60 +41575,156 @@
       "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/al-riyadh-v-al-hilal-1603051"
     },
     "recCal20261221L96865": {
-      "status": "En cours",
-      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-21T19:49:50.000Z",
       "observedLive": true,
-      "provider": "The Fishy",
-      "statusBasis": "Direct confirmé — 83e minute, score final non vérifié",
-      "sourceUrl": "https://www.thefishy.net/livematch2/al-ittihad-v-al-shabab-1603048"
+      "provider": "The Fishy — FT confirmé sur fiche individuelle actualisée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.thefishy.net/livematch2/al-ittihad-v-al-shabab-1603048",
+      "score": "4-4",
+      "regulationScore": "4-4",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.thefishy.net/livematch2/al-ittihad-v-al-shabab-1603048",
+      "regulationGoals": [
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 4
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 13
+        },
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 29
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 32
+        },
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 44
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 88
+        },
+        {
+          "team": "Al Shabab (KSA)",
+          "minute": 90
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/al-ittihad-v-al-shabab-1603048"
     },
     "recCal20261221L96856": {
-      "status": "En cours",
-      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-21T19:49:50.000Z",
       "observedLive": true,
-      "provider": "The Fishy",
-      "statusBasis": "Direct confirmé — 88e minute, score final non vérifié",
-      "sourceUrl": "https://www.thefishy.net/livematch2/trabzonspor-v-kocaelispor-1584510"
+      "provider": "The Fishy — FT confirmé sur fiche individuelle actualisée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.thefishy.net/livematch2/trabzonspor-v-kocaelispor-1584510",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.thefishy.net/livematch2/trabzonspor-v-kocaelispor-1584510",
+      "regulationGoals": [
+        {
+          "team": "Kocaelispor",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.net/livematch2/trabzonspor-v-kocaelispor-1584510"
     },
     "recCal20261221L97472": {
-      "status": "En cours",
-      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-21T19:49:50.000Z",
       "observedLive": true,
-      "provider": "Union Berlin — liveticker officiel",
-      "statusBasis": "Direct confirmé — 86e minute, score final non vérifié",
-      "sourceUrl": "https://app-v2.fc-union-berlin.de/de/matchcenter-lN9iUkv2tv1fQF8D4BjeC1D2K?section=liveticker"
+      "provider": "WELT/dpa — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.welt.de/article6b297cbe369371d2290f0f51",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://www.welt.de/article6b297cbe369371d2290f0f51",
+      "regulationGoals": [
+        {
+          "team": "Wolfsburg F",
+          "minute": 25
+        },
+        {
+          "team": "Wolfsburg F",
+          "minute": 69
+        },
+        {
+          "team": "Union Berlin F",
+          "minute": 71
+        },
+        {
+          "team": "Wolfsburg F",
+          "minute": 73
+        },
+        {
+          "team": "Wolfsburg F",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.welt.de/article6b297cbe369371d2290f0f51"
     },
     "recCal20261221P77795022": {
-      "status": "En cours",
-      "checkedAt": "2026-12-21T18:43:10.000Z",
+      "status": "Terminé",
+      "checkedAt": "2026-12-21T19:49:50.000Z",
       "observedLive": true,
-      "provider": "VG Live",
-      "statusBasis": "Direct confirmé — 82e minute, score final non vérifié",
-      "sourceUrl": "https://vglive.vg.no/fotball/event/hamkam-kongsvinger/780836"
+      "provider": "VG Live — Slutt, résultat confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://vglive.vg.no/fotball/event/hamkam-kongsvinger/780836",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "scoreEvidenceUrl": "https://vglive.vg.no/fotball/event/hamkam-kongsvinger/780836",
+      "regulationGoals": [
+        {
+          "team": "HamKam",
+          "minute": "45+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://vglive.vg.no/fotball/event/hamkam-kongsvinger/780836"
     },
     "recCal20261221L95188": {
       "status": "En cours",
       "provider": "Flashscore — suivi actualisé",
-      "statusBasis": "Début réel confirmé par action VAR à la 16e minute, score final non vérifié",
+      "statusBasis": "Direct confirmé : 5-0 à 87:57, score final non vérifié",
       "sourceUrl": "https://www.flashscore.ro/stiri/fotbal-superliga-live-superliga-universitatea-craiova-otelul-galati-liderul-vrea-sa-incheia-anul-cu-o-victorie/SEYdgrbl/",
       "observedLive": true,
-      "checkedAt": "2026-12-21T18:43:10.000Z"
+      "checkedAt": "2026-12-21T19:49:50.000Z"
     },
     "recCal20261221L96882": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-21T18:43:10.000Z"
+      "provider": "Maccabi Haifa — liveticker officiel",
+      "statusBasis": "Direct confirmé : action à la 53e minute, score final non vérifié",
+      "sourceUrl": "https://www.mhaifafc.com/matches/10019",
+      "observedLive": true,
+      "checkedAt": "2026-12-21T19:49:50.000Z"
     },
     "recCal20261221P72531084": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le kickoff publié, score non vérifié",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-21T18:47:00.000Z"
+      "provider": "SL Benfica — direct officiel",
+      "statusBasis": "Direct confirmé : 47e minute, score final non vérifié",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/futebol/match-center/rio-ave-benfica-21-dezembro-2026",
+      "observedLive": true,
+      "checkedAt": "2026-12-21T19:49:50.000Z"
+    },
+    "recCal20261221P72477702": {
+      "status": "En cours",
+      "checkedAt": "2026-12-21T19:49:50.000Z",
+      "provider": "LaLiga — suivi officiel actualisé",
+      "statusBasis": "Début réel confirmé par actions en première période, score final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.laliga.com/es-BR/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19"
     }
   }
 }
