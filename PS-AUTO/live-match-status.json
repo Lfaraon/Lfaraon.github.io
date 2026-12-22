@@ -42118,11 +42118,25 @@
     },
     "recCal20261222L97425": {
       "status": "Terminé",
-      "checkedAt": "2026-12-22T21:45:55.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T21:59:24.123Z",
+      "provider": "FotMob — FT, corroboré par Foot Mercato",
+      "statusBasis": "Score final confirmé dans le temps réglementaire par FotMob et Foot Mercato",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/fr/matches/js-kabylie-vs-cr-belouizdad/9hnbcox",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "JS Kabylie",
+          "minute": 46
+        },
+        {
+          "team": "CR Belouizdad",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footmercato.net/live/2457642626396134011-cr-belouizdad-vs-js-kabylie"
     },
     "recCal20261222P77192588": {
       "status": "Terminé",
