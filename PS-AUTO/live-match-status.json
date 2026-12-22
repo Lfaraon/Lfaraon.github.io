@@ -42079,76 +42079,82 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/scbraga/comments/1yr6ect/match_thread_sporting_braga_vs_academico_viseu/"
     },
     "recCal20261222P77192604": {
-      "status": "En cours",
-      "checkedAt": "2026-12-22T20:48:17.000Z",
-      "provider": "FotMob — fiche de match",
-      "statusBasis": "Début confirmé par événements et score à la 45e minute ; résultat final non vérifié",
-      "observedLive": true,
-      "sourceUrl": "https://www.fotmob.com/pt-BR/matches/wycombe-wanderers-vs-arsenal-u21/5v777jt9"
+      "status": "Terminé",
+      "checkedAt": "2026-12-22T21:45:55.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261222L98048": {
-      "status": "En cours",
-      "checkedAt": "2026-12-22T20:48:17.000Z",
-      "provider": "Sky Sports — fiche de match et but à la 19e minute",
-      "statusBasis": "Début confirmé par événements de jeu ; résultat final non vérifié",
-      "observedLive": true,
-      "sourceUrl": "https://www.skysports.com/football/caernarfon-town-vs-haverfordwest-county/9117204787865645232"
+      "status": "Terminé",
+      "checkedAt": "2026-12-22T21:45:55.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié ; les fiches 1-2 reprennent le match abandonné du 5 décembre à The Oval, non celui rejoué à Llandudno.",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261222P77192592": {
-      "status": "En cours",
-      "checkedAt": "2026-12-22T20:48:17.000Z",
-      "provider": "Flashscore — fiche de match",
-      "statusBasis": "Début confirmé par score et statistiques à la 32e minute ; résultat final non vérifié",
-      "observedLive": true,
-      "sourceUrl": "https://www.flashscore.co.za/match/soccer/blackpool-8EFIJthC/notts-county-EwJVdqzn/"
+      "status": "Terminé",
+      "checkedAt": "2026-12-22T21:45:55.000Z",
+      "provider": "Fil de match NottsCounty — fin et tirs au but",
+      "statusBasis": "Score réglementaire confirmé 2-2 ; Blackpool gagne 3-2 aux tirs au but",
+      "observedLive": false,
+      "sourceUrl": "https://www.reddit.com/r/NottsCounty/comments/1yr73g6/match_thread_efl_trophy_rd_of_32_notts_v_blackpool/",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "PEN"
     },
     "recCal20261222P77653766": {
-      "status": "En cours",
-      "checkedAt": "2026-12-22T20:48:17.000Z",
-      "provider": "Fil de match automatisé LeagueOne — mi-temps",
-      "statusBasis": "Début confirmé par score à la mi-temps ; résultat final non vérifié",
-      "observedLive": true,
-      "sourceUrl": "https://www.reddit.com/r/LeagueOne/comments/1yr9bwg/match_thread_tuesday_22_december/"
+      "status": "Terminé",
+      "checkedAt": "2026-12-22T21:45:55.000Z",
+      "provider": "Fil de match automatisé LeagueOne — FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "sourceUrl": "https://www.reddit.com/r/LeagueOne/comments/1yr9bwg/match_thread_tuesday_22_december/",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261222L97425": {
-      "status": "En cours",
-      "checkedAt": "2026-12-22T20:48:17.000Z",
-      "provider": "TheFishy — tableau de scores en direct",
-      "statusBasis": "Début confirmé par score à la 45e minute ; résultat final non vérifié",
-      "observedLive": true,
-      "sourceUrl": "https://www.thefishy.co.uk/livescores.php?id=162806"
+      "status": "Terminé",
+      "checkedAt": "2026-12-22T21:45:55.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261222P77192588": {
-      "status": "En cours",
-      "checkedAt": "2026-12-22T20:48:17.000Z",
-      "provider": "TheFishy — tableau de scores en direct",
-      "statusBasis": "Début confirmé par score à la 45e minute ; résultat final non vérifié",
-      "observedLive": true,
-      "sourceUrl": "https://www.thefishy.co.uk/livescores.php?id=162806"
+      "status": "Terminé",
+      "checkedAt": "2026-12-22T21:45:55.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261222P77192576": {
-      "status": "En cours",
-      "checkedAt": "2026-12-22T20:48:17.000Z",
-      "provider": "Leicester City — match centre officiel",
-      "statusBasis": "Début confirmé par score à la 39e minute ; résultat final non vérifié",
-      "observedLive": true,
-      "sourceUrl": "https://www.lcfc.com/fixtures-results/match-report?matchid=3811809&tcmuri=2294438"
+      "status": "Terminé",
+      "checkedAt": "2026-12-22T21:45:55.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     },
     "recCal20261222L96936": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "checkedAt": "2026-12-22T20:48:17.000Z"
+      "provider": "ANSA — direct Supercoppa",
+      "sourceUrl": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-inter-lazio-in-campo-0-1-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+      "statusBasis": "But d’Isaksen et score en cours confirmés ; résultat final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-22T21:45:55.000Z"
     },
     "recCal20261222P72531088": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "checkedAt": "2026-12-22T20:48:17.000Z"
+      "provider": "Fil de match automatisé SportingCP — première mi-temps",
+      "sourceUrl": "https://www.reddit.com/r/SportingCP/comments/1yr9h74/match_thread_sporting_cp_vs_estoril_primeira_liga/",
+      "statusBasis": "Événements de jeu et buts confirmant le début ; score final non vérifié",
+      "observedLive": true,
+      "checkedAt": "2026-12-22T21:45:55.000Z"
     }
   }
 }
