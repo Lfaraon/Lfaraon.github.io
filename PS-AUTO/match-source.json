@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-21T21:51:55.772Z",
+  "snapshotAt": "2026-12-22T22:40:07.305Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -23554,6 +23554,78 @@
       "name": "Zamalek – El Gaish",
       "sport": "Football",
       "kickoff": "2026-12-23T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261223L98061",
+      "name": "Sanfrecce Hiroshima – Gamba Osaka",
+      "sport": "Football",
+      "kickoff": "2026-12-23T09:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup Japon"
+    },
+    {
+      "id": "recCal20261223L98064",
+      "name": "Machida Zelvia – Kashiwa Reysol",
+      "sport": "Football",
+      "kickoff": "2026-12-23T09:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup Japon"
+    },
+    {
+      "id": "recCal20261223L98062",
+      "name": "Shimizu S-Pulse – Kashima Antlers",
+      "sport": "Football",
+      "kickoff": "2026-12-23T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup Japon"
+    },
+    {
+      "id": "recCal20261223L98063",
+      "name": "Yokohama FC – Yokohama Marinos",
+      "sport": "Football",
+      "kickoff": "2026-12-23T10:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Emperors Cup Japon"
+    },
+    {
+      "id": "recCal20261224L97402",
+      "name": "Al-Nasr Dubai SC – Khor Fakkan Club",
+      "sport": "Football",
+      "kickoff": "2026-12-24T12:50:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261224L97360",
+      "name": "Al Ittihad – ZED",
+      "sport": "Football",
+      "kickoff": "2026-12-24T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261224L97397",
+      "name": "Sharjah FC – Al Ain FC",
+      "sport": "Football",
+      "kickoff": "2026-12-24T15:35:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261224L97525",
+      "name": "Petrojet – Modern Sport",
+      "sport": "Football",
+      "kickoff": "2026-12-24T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261224L97527",
+      "name": "Ceramica Cleopatra – Al Ahly (Egy)",
+      "sport": "Football",
+      "kickoff": "2026-12-24T18:00:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Premier League Egypte"
     }
