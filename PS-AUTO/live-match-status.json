@@ -41967,92 +41967,188 @@
       "regulationGoalsSourceUrl": "https://www.bongda24h.vn/truc-tiep-ket-qua/asyut-petroleum-vs-enppi-332867.html"
     },
     "recCal20261222P72531744": {
-      "status": "En cours",
-      "provider": "Zerozero — suivi de match",
-      "statusBasis": "Relato de la première mi-temps jusqu’à 45'+7 ; aucun résultat final confirmé",
-      "sourceUrl": "https://zerozero.africa/live-ao-minuto/2026-12-22-fc-porto-sporting/12278507",
+      "status": "Terminé",
+      "provider": "Fil de match Reddit — FT et chronologie (score corroboré par r/PrimeiraLiga)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.reddit.com/r/fcporto/comments/1yr60n3/match_thread_porto_ii_vs_sporting_cp_ii_liga/",
       "observedLive": true,
-      "checkedAt": "2026-12-22T19:47:04.000Z"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Porto B",
+          "minute": 69
+        },
+        {
+          "team": "Sporting CP B",
+          "minute": 71
+        },
+        {
+          "team": "Sporting CP B",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/fcporto/comments/1yr60n3/match_thread_porto_ii_vs_sporting_cp_ii_liga/"
     },
     "recCal20261222L97351": {
-      "status": "En cours",
-      "provider": "Soccer Livescore — événements de match",
-      "statusBasis": "Événements jusqu’à 47e minute ; score final non vérifié",
-      "sourceUrl": "https://livescore.soccer/match/ghazl-el-mahallahal-mokawloon-al-arab/2655624",
+      "status": "Terminé",
+      "provider": "Akhbar El Yom — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://m.akhbarelyom.com/news/newdetails/4927346/1/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%BA%D8%B2%D9%84-%D8%A7",
       "observedLive": true,
-      "checkedAt": "2026-12-22T19:47:04.000Z"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Mokawloon",
+          "minute": 47
+        },
+        {
+          "team": "Ghazl El Mahallah",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.akhbarelyom.com/news/newdetails/4927346/1/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A-%D9%8A%D8%AD%D8%B3%D9%85-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%BA%D8%B2%D9%84-%D8%A7"
     },
     "recCal20261222L97014": {
-      "status": "En cours",
-      "provider": "Flashscore — fiche de match",
-      "statusBasis": "Mi-temps affichée, but à la 21e minute ; score final non vérifié",
-      "sourceUrl": "https://www.flashscore.com.tr/mac/futbol/al-qanah-nL7hY2js/national-bank-egypt-Gx9ImdAm/?mid=hI8VkwL6",
+      "status": "Terminé",
+      "provider": "Rotascore — FT et compte rendu",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.rotascore.com/en/match/bank-el-ahly-olympic-el-qanal/zp5rzghglv9jq82",
       "observedLive": true,
-      "checkedAt": "2026-12-22T19:47:04.000Z"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "National Bank Egypt",
+          "minute": 20
+        },
+        {
+          "team": "National Bank Egypt",
+          "minute": 75
+        },
+        {
+          "team": "Alqana",
+          "minute": 85
+        },
+        {
+          "team": "Alqana",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.rotascore.com/en/match/bank-el-ahly-olympic-el-qanal/zp5rzghglv9jq82"
     },
     "recCal20261222P72531078": {
-      "status": "En cours",
-      "provider": "Fil de match Reddit — suivi détaillé",
-      "statusBasis": "Mi-temps et but à la 44e minute rapportés ; score final non vérifié",
+      "status": "Terminé",
+      "provider": "Fil de match Reddit — FT et chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.reddit.com/r/scbraga/comments/1yr6ect/match_thread_sporting_braga_vs_academico_viseu/",
       "observedLive": true,
-      "checkedAt": "2026-12-22T19:47:04.000Z"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SC Braga",
+          "minute": 44
+        },
+        {
+          "team": "Academico de Viseu FC",
+          "minute": 69
+        },
+        {
+          "team": "SC Braga",
+          "minute": 76
+        },
+        {
+          "team": "Academico de Viseu FC",
+          "minute": 90
+        },
+        {
+          "team": "SC Braga",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/scbraga/comments/1yr6ect/match_thread_sporting_braga_vs_academico_viseu/"
     },
     "recCal20261222P77192604": {
       "status": "En cours",
-      "checkedAt": "2026-12-22T19:47:04.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "provider": "FotMob — fiche de match",
+      "statusBasis": "Début confirmé par événements et score à la 45e minute ; résultat final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotmob.com/pt-BR/matches/wycombe-wanderers-vs-arsenal-u21/5v777jt9"
     },
     "recCal20261222L98048": {
       "status": "En cours",
-      "checkedAt": "2026-12-22T19:47:04.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "provider": "Sky Sports — fiche de match et but à la 19e minute",
+      "statusBasis": "Début confirmé par événements de jeu ; résultat final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.skysports.com/football/caernarfon-town-vs-haverfordwest-county/9117204787865645232"
     },
     "recCal20261222P77192592": {
       "status": "En cours",
-      "checkedAt": "2026-12-22T19:47:04.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "provider": "Flashscore — fiche de match",
+      "statusBasis": "Début confirmé par score et statistiques à la 32e minute ; résultat final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.flashscore.co.za/match/soccer/blackpool-8EFIJthC/notts-county-EwJVdqzn/"
     },
     "recCal20261222P77653766": {
       "status": "En cours",
-      "checkedAt": "2026-12-22T19:47:04.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "provider": "Fil de match automatisé LeagueOne — mi-temps",
+      "statusBasis": "Début confirmé par score à la mi-temps ; résultat final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/LeagueOne/comments/1yr9bwg/match_thread_tuesday_22_december/"
     },
     "recCal20261222L97425": {
       "status": "En cours",
-      "checkedAt": "2026-12-22T19:47:04.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "provider": "TheFishy — tableau de scores en direct",
+      "statusBasis": "Début confirmé par score à la 45e minute ; résultat final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.thefishy.co.uk/livescores.php?id=162806"
     },
     "recCal20261222P77192588": {
       "status": "En cours",
-      "checkedAt": "2026-12-22T19:47:04.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "provider": "TheFishy — tableau de scores en direct",
+      "statusBasis": "Début confirmé par score à la 45e minute ; résultat final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.thefishy.co.uk/livescores.php?id=162806"
     },
     "recCal20261222P77192576": {
       "status": "En cours",
-      "checkedAt": "2026-12-22T19:47:04.000Z",
+      "checkedAt": "2026-12-22T20:48:17.000Z",
+      "provider": "Leicester City — match centre officiel",
+      "statusBasis": "Début confirmé par score à la 39e minute ; résultat final non vérifié",
+      "observedLive": true,
+      "sourceUrl": "https://www.lcfc.com/fixtures-results/match-report?matchid=3811809&tcmuri=2294438"
+    },
+    "recCal20261222L96936": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
       "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-22T20:48:17.000Z"
+    },
+    "recCal20261222P72531088": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu passé ; suivi direct non confirmé",
+      "observedLive": false,
+      "checkedAt": "2026-12-22T20:48:17.000Z"
     }
   }
 }
