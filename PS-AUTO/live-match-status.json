@@ -42080,19 +42080,46 @@
     },
     "recCal20261222P77192604": {
       "status": "Terminé",
-      "checkedAt": "2026-12-22T21:45:55.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
+      "checkedAt": "2026-12-22T22:48:24.000Z",
+      "provider": "Sky Sports — Match ends",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.skysports.com/football/wycombe-wanderers-vs-arsenal-u21/live/6209094118025284232",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wycombe Wanderers",
+          "minute": 18
+        },
+        {
+          "team": "Wycombe Wanderers",
+          "minute": 43
+        },
+        {
+          "team": "Wycombe Wanderers",
+          "minute": "45+1"
+        },
+        {
+          "team": "Arsenal FC",
+          "minute": 57
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/wycombe-wanderers-vs-arsenal-u21/live/6209094118025284232"
     },
     "recCal20261222L98048": {
       "status": "Terminé",
-      "checkedAt": "2026-12-22T21:45:55.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié ; les fiches 1-2 reprennent le match abandonné du 5 décembre à The Oval, non celui rejoué à Llandudno.",
+      "checkedAt": "2026-12-22T22:48:24.000Z",
+      "provider": "Soccer Scoreboard — Full-time du 22 décembre ; tableau du club à Go Goodwins Stadium concordant",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yr7zhw/match_thread_caernarfon_town_fc_vs_haverfordwest/",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yr7zhw/match_thread_caernarfon_town_fc_vs_haverfordwest/"
     },
     "recCal20261222P77192592": {
       "status": "Terminé",
@@ -42140,27 +42167,105 @@
     },
     "recCal20261222P77192588": {
       "status": "Terminé",
-      "checkedAt": "2026-12-22T21:45:55.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
+      "checkedAt": "2026-12-22T22:48:24.000Z",
+      "provider": "TotalFTBL — compte rendu Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "sourceUrl": "https://totalftbl.com/news/luton-town-vs-crystal-palace-u21-report-2026-12-22",
+      "score": "5-1",
+      "regulationScore": "5-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Luton Town",
+          "minute": 18
+        },
+        {
+          "team": "Luton Town",
+          "minute": 21
+        },
+        {
+          "team": "Luton Town",
+          "minute": 57
+        },
+        {
+          "team": "Luton Town",
+          "minute": 64
+        },
+        {
+          "team": "Crystal Palace FC",
+          "minute": 88
+        },
+        {
+          "team": "Luton Town",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://totalftbl.com/news/luton-town-vs-crystal-palace-u21-report-2026-12-22"
     },
     "recCal20261222P77192576": {
       "status": "Terminé",
-      "checkedAt": "2026-12-22T21:45:55.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Plus de 120 minutes depuis le coup d’envoi prévu ; fin présumée, score final non vérifié",
+      "checkedAt": "2026-12-22T22:48:24.000Z",
+      "provider": "Filbert Way — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "sourceUrl": "https://filbertway.com/2026/12/22/barnet-1-leicester-5-positives-and-negatives-player-ratings-and-match-report-jersey-mikes-trophy-fixture/",
+      "score": "1-5",
+      "regulationScore": "1-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leicester City",
+          "minute": 19
+        },
+        {
+          "team": "Leicester City",
+          "minute": 38
+        },
+        {
+          "team": "Barnet FC",
+          "minute": 46
+        },
+        {
+          "team": "Leicester City",
+          "minute": 50
+        },
+        {
+          "team": "Leicester City",
+          "minute": 55
+        },
+        {
+          "team": "Leicester City",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lcfc.com/th/match-centre-table?gameId=2701493"
     },
     "recCal20261222L96936": {
-      "status": "En cours",
-      "provider": "ANSA — direct Supercoppa",
-      "sourceUrl": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/supercoppa-inter-lazio-in-campo-0-1-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
-      "statusBasis": "But d’Isaksen et score en cours confirmés ; résultat final non vérifié",
+      "status": "Terminé",
+      "provider": "Reuters — compte rendu final",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-22T21:45:55.000Z"
+      "checkedAt": "2026-12-22T22:48:24.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lazio Rome",
+          "minute": 29
+        },
+        {
+          "team": "Lazio Rome",
+          "minute": 56
+        },
+        {
+          "team": "Inter Milan",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reuters.com/sports/soccer/isaksen-double-earns-lazio-victory-over-inter-italian-super-cup-final-2026-12-22/"
     },
     "recCal20261222P72531088": {
       "status": "En cours",
