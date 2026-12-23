@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-23T23:07:37.621Z",
+  "snapshotAt": "2026-12-23T23:34:18.636Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -24276,6 +24276,54 @@
       "kickoff": "2026-12-26T20:00:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "England - Premier League"
+    },
+    {
+      "id": "recCal20261224L98317",
+      "name": "Goztepe – Corum",
+      "sport": "Football",
+      "kickoff": "2026-12-24T14:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe de Turquie"
+    },
+    {
+      "id": "recCal20261224L98039",
+      "name": "Ironi Nesher – Maccabi Bnei Reina",
+      "sport": "Football",
+      "kickoff": "2026-12-24T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "State Cup Israël"
+    },
+    {
+      "id": "recCal20261224L98038",
+      "name": "Hapoel Azur – Maccabi Ironi Kiryat Gat",
+      "sport": "Football",
+      "kickoff": "2026-12-24T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "State Cup Israël"
+    },
+    {
+      "id": "recCal20261224L98037",
+      "name": "Hapoel Acre FC – Maccabi Achi Nazareth FC",
+      "sport": "Football",
+      "kickoff": "2026-12-24T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "State Cup Israël"
+    },
+    {
+      "id": "recCal20261224L98041",
+      "name": "Maccabi Yavne – Maccabi Herzelia",
+      "sport": "Football",
+      "kickoff": "2026-12-24T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "State Cup Israël"
+    },
+    {
+      "id": "recCal20261224L98040",
+      "name": "Maccabi Ironi Kiryat Malakhi – Ironi Tiberias",
+      "sport": "Football",
+      "kickoff": "2026-12-24T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "State Cup Israël"
     }
   ]
 }
