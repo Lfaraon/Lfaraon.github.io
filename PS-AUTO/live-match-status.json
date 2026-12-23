@@ -42396,6 +42396,22 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/emperor/2026/122302/"
+    },
+    "recCal20261223L97189": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "All Football — direct confirmé, score provisoire 0-1 (16e sur fiche, 40e sur tableau connexe) ; score final non vérifié.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656935",
+      "checkedAt": "2026-12-23T13:44:50.000Z",
+      "observedLive": true
+    },
+    "recCal20261223L97190": {
+      "status": "En cours",
+      "provider": "All Football — direct confirmé",
+      "statusBasis": "All Football — direct confirmé, 0-0 à la 40e ; score final non vérifié.",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656934",
+      "checkedAt": "2026-12-23T13:44:50.000Z",
+      "observedLive": true
     }
   }
 }
