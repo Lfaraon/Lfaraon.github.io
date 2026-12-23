@@ -42525,18 +42525,94 @@
     },
     "recCal20261223L97196": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Plus de 120 minutes depuis le kickoff ; dernier direct retardé (1-1 à la 63e), score final non vérifié.",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-23T17:45:28.000Z"
+      "provider": "AlmanacStats / LiveScore — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": true,
+      "sourceUrl": "https://almanacstats.com/match/2026-12-23-ajman-vs-al-wasl-fc-502125",
+      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ajman Club",
+          "minute": 17
+        },
+        {
+          "team": "Al-Wasl FC",
+          "minute": 49
+        },
+        {
+          "team": "Al-Wasl FC",
+          "minute": 81
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://almanacstats.com/match/2026-12-23-ajman-vs-al-wasl-fc-502125"
     },
     "recCal20261223L98075": {
+      "status": "Terminé",
+      "provider": "FotMob — résultat final",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/al-ahli-vs-al-nassr-fc/2i7m5sy",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "observedLive": true,
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Nassr",
+          "minute": 9
+        },
+        {
+          "team": "Al Ahli SC",
+          "minute": 59
+        },
+        {
+          "team": "Al Nassr",
+          "minute": 72
+        },
+        {
+          "team": "Al Nassr",
+          "minute": 88
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/al-ahli-vs-al-nassr-fc/2i7m5sy"
+    },
+    "recCal20261223P72531746": {
       "status": "En cours",
-      "provider": "Yallakora — direct confirmé",
-      "sourceUrl": "https://www.yallakora.com/saudi-super-cup/3077/news/579246/%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-1-0-%D8%A3%D9%87%D9%84%D9%8A-%D8%AC%D8%AF%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%88%D9%84",
-      "statusBasis": "Score provisoire 1-1 ; score final non vérifié.",
-      "checkedAt": "2026-12-23T17:45:28.000Z",
+      "provider": "Soccer Livescore — début confirmé",
+      "sourceUrl": "https://livescore.soccer/match/portimonense-sadlusitania-fc-lourosa/2622810",
+      "statusBasis": "0-0 observé en première période ; flux retardé, score final non vérifié.",
+      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "observedLive": true
+    },
+    "recCal20261223L95236": {
+      "status": "En cours",
+      "provider": "SportyTV — début confirmé",
+      "sourceUrl": "https://sporty.com/football/super-league/match/olympiacos-vs-aek-athens/sr%3Amatch%3A77501824",
+      "statusBasis": "Première période confirmée, flux retardé ; score final non vérifié.",
+      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "observedLive": true
+    },
+    "recCal20261223L97353": {
+      "status": "En cours",
+      "provider": "Flashscore — direct confirmé",
+      "sourceUrl": "https://www.flashscore.com.mx/partido/futbol/pyramids-zyHMiDZ6/smouha-t6WUYDaO/",
+      "statusBasis": "0-0 à 26:30 ; score provisoire.",
+      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "observedLive": true
+    },
+    "recCal20261223L97157": {
+      "status": "En cours",
+      "provider": "AiScore — direct confirmé",
+      "sourceUrl": "https://m.aiscore.com/match-zamalek-sc-tala%27ea-el-gaish/jek33i8z0woa9ko",
+      "statusBasis": "0-0 à la 12e ; score provisoire.",
+      "checkedAt": "2026-12-23T18:42:23.000Z",
       "observedLive": true
     }
   }
