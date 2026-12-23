@@ -42584,35 +42584,71 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/al-ahli-vs-al-nassr-fc/2i7m5sy"
     },
     "recCal20261223P72531746": {
-      "status": "En cours",
-      "provider": "Tu Futbolero — suivi minute par minute",
-      "sourceUrl": "https://www.tufutbolero.com/en/match/portimonense-lusitania-lourosa-liga-portugal-2-2026-27-matchday-15",
-      "statusBasis": "1-0 à la 81e ; score provisoire, flux potentiellement retardé.",
-      "checkedAt": "2026-12-23T19:49:22.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Lusa / Notícias ao Minuto — résultat final confirmé",
+      "sourceUrl": "https://www.noticiasaominuto.com/desporto/3104579/ii-liga-lider-lourosa-travado-pelo-portimonense-no-algarve",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T20:47:23.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.noticiasaominuto.com/desporto/3104579/ii-liga-lider-lourosa-travado-pelo-portimonense-no-algarve"
     },
     "recCal20261223L95236": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé",
-      "sourceUrl": "https://www.sofascore.com/football/match/aek-athens-olympiacos-fc/Vobsapb",
-      "statusBasis": "1-0 à 65:49 ; fiche AEK affiche 1-0 sans mention explicite de fin, résultat non confirmé.",
-      "checkedAt": "2026-12-23T19:49:22.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Novasports — résultat final confirmé ; ancienne fiche AEK 1-0 périmée",
+      "sourceUrl": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306925/olympiakos-aek-1-1-roka-kai-rota-ekrinan-to-ntermpi/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T20:47:23.000Z",
+      "observedLive": false,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261223L97353": {
-      "status": "En cours",
-      "provider": "Sportradar StatsHub — suivi direct",
-      "sourceUrl": "https://statshub.sportradar.com/sportradar/en/match/73463786",
-      "statusBasis": "0-0 à 45:43 ; score provisoire, flux potentiellement retardé.",
-      "checkedAt": "2026-12-23T19:49:22.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "FilGoal — compte rendu final confirmé",
+      "sourceUrl": "https://www.filgoal.com/articles/544774/amp/%D8%A7%D9%84%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%B9-%D8%B3%D9%85%D9%88%D8%AD%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D8%A3%D9%87%D8%AF%D8%A7%D9%81",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T20:47:23.000Z",
+      "observedLive": false,
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.filgoal.com/articles/544774/amp/%D8%A7%D9%84%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D8%B9-%D8%B3%D9%85%D9%88%D8%AD%D8%A9-%D8%A8%D8%AF%D9%88%D9%86-%D8%A3%D9%87%D8%AF%D8%A7%D9%81"
     },
     "recCal20261223L97157": {
+      "status": "Terminé",
+      "provider": "Ahram Online — Full time confirmé",
+      "sourceUrl": "https://english.ahram.org.eg/NewsContent/6/51/586555/Sports/Egyptian-Football/Match-facts-Zamalek-vs-Talae-El-Gaish-Egyptian-Pre.aspx",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T20:47:23.000Z",
+      "observedLive": false,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 37
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://english.ahram.org.eg/NewsContent/6/51/586555/Sports/Egyptian-Football/Match-facts-Zamalek-vs-Talae-El-Gaish-Egyptian-Pre.aspx"
+    },
+    "recCal20261223P72531748": {
       "status": "En cours",
-      "provider": "TNT Sports — direct confirmé",
-      "sourceUrl": "https://www.tntsports.co.uk/football/nile-league/2026-2027/zamalek-tala-ea-el-gaish_mtc21932951/live-stats.shtml",
-      "statusBasis": "1-0 à la 54e ; score provisoire, flux potentiellement retardé.",
-      "checkedAt": "2026-12-23T19:49:22.000Z",
+      "provider": "Tu Futbolero — début confirmé",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/tondela-benfica-b-liga-portugal-2-2026-27-matchday-15",
+      "statusBasis": "1-0 à la 15e ; score provisoire, flux potentiellement retardé.",
+      "checkedAt": "2026-12-23T20:47:23.000Z",
       "observedLive": true
     }
   }
