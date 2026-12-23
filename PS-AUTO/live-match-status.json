@@ -42585,34 +42585,34 @@
     },
     "recCal20261223P72531746": {
       "status": "En cours",
-      "provider": "Soccer Livescore — début confirmé",
-      "sourceUrl": "https://livescore.soccer/match/portimonense-sadlusitania-fc-lourosa/2622810",
-      "statusBasis": "0-0 observé en première période ; flux retardé, score final non vérifié.",
-      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "provider": "Tu Futbolero — suivi minute par minute",
+      "sourceUrl": "https://www.tufutbolero.com/en/match/portimonense-lusitania-lourosa-liga-portugal-2-2026-27-matchday-15",
+      "statusBasis": "1-0 à la 81e ; score provisoire, flux potentiellement retardé.",
+      "checkedAt": "2026-12-23T19:49:22.000Z",
       "observedLive": true
     },
     "recCal20261223L95236": {
       "status": "En cours",
-      "provider": "SportyTV — début confirmé",
-      "sourceUrl": "https://sporty.com/football/super-league/match/olympiacos-vs-aek-athens/sr%3Amatch%3A77501824",
-      "statusBasis": "Première période confirmée, flux retardé ; score final non vérifié.",
-      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "provider": "Sofascore — direct confirmé",
+      "sourceUrl": "https://www.sofascore.com/football/match/aek-athens-olympiacos-fc/Vobsapb",
+      "statusBasis": "1-0 à 65:49 ; fiche AEK affiche 1-0 sans mention explicite de fin, résultat non confirmé.",
+      "checkedAt": "2026-12-23T19:49:22.000Z",
       "observedLive": true
     },
     "recCal20261223L97353": {
       "status": "En cours",
-      "provider": "Flashscore — direct confirmé",
-      "sourceUrl": "https://www.flashscore.com.mx/partido/futbol/pyramids-zyHMiDZ6/smouha-t6WUYDaO/",
-      "statusBasis": "0-0 à 26:30 ; score provisoire.",
-      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "provider": "Sportradar StatsHub — suivi direct",
+      "sourceUrl": "https://statshub.sportradar.com/sportradar/en/match/73463786",
+      "statusBasis": "0-0 à 45:43 ; score provisoire, flux potentiellement retardé.",
+      "checkedAt": "2026-12-23T19:49:22.000Z",
       "observedLive": true
     },
     "recCal20261223L97157": {
       "status": "En cours",
-      "provider": "AiScore — direct confirmé",
-      "sourceUrl": "https://m.aiscore.com/match-zamalek-sc-tala%27ea-el-gaish/jek33i8z0woa9ko",
-      "statusBasis": "0-0 à la 12e ; score provisoire.",
-      "checkedAt": "2026-12-23T18:42:23.000Z",
+      "provider": "TNT Sports — direct confirmé",
+      "sourceUrl": "https://www.tntsports.co.uk/football/nile-league/2026-2027/zamalek-tala-ea-el-gaish_mtc21932951/live-stats.shtml",
+      "statusBasis": "1-0 à la 54e ; score provisoire, flux potentiellement retardé.",
+      "checkedAt": "2026-12-23T19:49:22.000Z",
       "observedLive": true
     }
   }
