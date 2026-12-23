@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T15:51:26.524Z",
+  "checkedAt": "2026-12-23T16:48:27.262Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2026-12-23T15:51:26.524Z"
+      "checkedAt": "2026-12-23T16:48:27.262Z"
     },
     "tennis": {
       "state": "ok",
       "detail": "aucun match à suivre",
-      "checkedAt": "2026-12-23T15:51:26.524Z"
+      "checkedAt": "2026-12-23T16:48:27.262Z"
     }
   },
   "matches": {
