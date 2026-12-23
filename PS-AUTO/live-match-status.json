@@ -42298,34 +42298,70 @@
       "regulationGoalsSourceUrl": "https://www.thescore.com/fmf_ap/event/100619"
     },
     "recCal20261223L98061": {
-      "status": "En cours",
-      "provider": "J.LEAGUE officielle — direct confirmé",
-      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-1, 2e mi-temps (6e minute) (score provisoire, non final)",
-      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "status": "Terminé",
+      "provider": "JFA officielle — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T11:40:22.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122304/"
+      "sourceUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m84.html",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gamba Osaka",
+          "minute": 9
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m84.html"
     },
     "recCal20261223L98064": {
-      "status": "En cours",
-      "provider": "J.LEAGUE officielle — direct confirmé",
-      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 1-3, mi-temps (score provisoire, non final)",
-      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "status": "Terminé",
+      "provider": "J.LEAGUE officielle — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T11:40:22.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122303/"
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122303/",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 8
+        },
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 15
+        },
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 25
+        },
+        {
+          "team": "Machida Zelvia",
+          "minute": 42
+        },
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2026/122303/"
     },
     "recCal20261223L98062": {
       "status": "En cours",
       "provider": "J.LEAGUE officielle — direct confirmé",
-      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-0, 44e minute (score provisoire, non final)",
-      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-1 à la 59e minute (score provisoire, non final)",
+      "checkedAt": "2026-12-23T11:40:22.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122301/"
     },
     "recCal20261223L98063": {
       "status": "En cours",
       "provider": "J.LEAGUE officielle — direct confirmé",
-      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-0, 14e minute (score provisoire, non final)",
-      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 1-1 à la 56e minute (score provisoire, non final)",
+      "checkedAt": "2026-12-23T11:40:22.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122302/"
     }
