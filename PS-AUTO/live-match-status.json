@@ -42439,19 +42439,19 @@
     },
     "recCal20261223L96258": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé.",
-      "observedLive": false,
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-23T15:49:19.000Z"
+      "provider": "Flashscore — début confirmé",
+      "statusBasis": "Mi-temps observée, score provisoire 0-0 ; flux possiblement retardé.",
+      "observedLive": true,
+      "sourceUrl": "https://www.flashscore.ua/match/soccer/kalamata-4vN7O8j0/kifisia-h2QDTB2A/?mid=xrpXDQKs",
+      "checkedAt": "2026-12-23T16:46:03.000Z"
     },
     "recCal20261223L97352": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé.",
-      "observedLive": false,
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-23T15:49:19.000Z"
+      "provider": "Scorecenter Live — début confirmé",
+      "statusBasis": "Buts aux 26e et 34e minutes observés ; score provisoire 2-0.",
+      "observedLive": true,
+      "sourceUrl": "https://scorecenter.live/match/al-masry-clubel-gouna-fc/2655626",
+      "checkedAt": "2026-12-23T16:46:03.000Z"
     },
     "recCal20261223L96259": {
       "status": "En cours",
@@ -42463,11 +42463,19 @@
     },
     "recCal20261223L97196": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé.",
-      "observedLive": false,
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-23T15:49:19.000Z"
+      "provider": "Marcadores247 — début confirmé",
+      "statusBasis": "Première mi-temps observée ; flux possiblement retardé.",
+      "observedLive": true,
+      "sourceUrl": "https://marcadores247.es/partido/ajmanalwasl/2688243",
+      "checkedAt": "2026-12-23T16:46:03.000Z"
+    },
+    "recCal20261223L98075": {
+      "status": "En cours",
+      "provider": "beIN SPORTS — début confirmé",
+      "sourceUrl": "https://www.beinsports.com/en-us/soccer/articles/live-blog-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23?v=LK9zBYqTX5Q",
+      "statusBasis": "Direct à la 7e minute ; score final non vérifié.",
+      "checkedAt": "2026-12-23T16:46:03.000Z",
+      "observedLive": true
     }
   }
 }
