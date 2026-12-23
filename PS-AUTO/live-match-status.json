@@ -42299,19 +42299,35 @@
     },
     "recCal20261223L98061": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l'heure prévue du coup d'envoi",
-      "checkedAt": "2026-12-23T09:48:09.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "J.LEAGUE officielle — direct confirmé",
+      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-1, 2e mi-temps (6e minute) (score provisoire, non final)",
+      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122304/"
     },
     "recCal20261223L98064": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Statut présumé selon l'heure prévue du coup d'envoi",
-      "checkedAt": "2026-12-23T09:48:09.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "J.LEAGUE officielle — direct confirmé",
+      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 1-3, mi-temps (score provisoire, non final)",
+      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122303/"
+    },
+    "recCal20261223L98062": {
+      "status": "En cours",
+      "provider": "J.LEAGUE officielle — direct confirmé",
+      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-0, 44e minute (score provisoire, non final)",
+      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122301/"
+    },
+    "recCal20261223L98063": {
+      "status": "En cours",
+      "provider": "J.LEAGUE officielle — direct confirmé",
+      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-0, 14e minute (score provisoire, non final)",
+      "checkedAt": "2026-12-23T10:49:52.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122302/"
     }
   }
 }
