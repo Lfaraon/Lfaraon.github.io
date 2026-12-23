@@ -42655,12 +42655,34 @@
       "regulationGoalsSourceUrl": "https://english.ahram.org.eg/NewsContent/6/51/586555/Sports/Egyptian-Football/Match-facts-Zamalek-vs-Talae-El-Gaish-Egyptian-Pre.aspx"
     },
     "recCal20261223P72531748": {
-      "status": "En cours",
-      "provider": "Tu Futbolero — direct confirmé",
+      "status": "Terminé",
+      "provider": "Tu Futbolero — Full time et chronologie complète confirmés",
       "sourceUrl": "https://www.tufutbolero.com/en/match/tondela-benfica-b-liga-portugal-2-2026-27-matchday-15",
-      "statusBasis": "En-tête 2-1 à la 56e ; détail 1-1 à la pause ; flux retardé et incomplet, score final non vérifié.",
-      "checkedAt": "2026-12-23T21:44:49.000Z",
-      "observedLive": true
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T22:46:40.000Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CD Tondela",
+          "minute": 9
+        },
+        {
+          "team": "SL Benfica B",
+          "minute": 20
+        },
+        {
+          "team": "CD Tondela",
+          "minute": 75
+        },
+        {
+          "team": "SL Benfica B",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tufutbolero.com/en/match/tondela-benfica-b-liga-portugal-2-2026-27-matchday-15"
     }
   }
 }
