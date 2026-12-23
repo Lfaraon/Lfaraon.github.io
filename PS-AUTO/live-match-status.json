@@ -42350,20 +42350,52 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2026/122303/"
     },
     "recCal20261223L98062": {
-      "status": "En cours",
-      "provider": "J.LEAGUE officielle — direct confirmé",
-      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 0-1 à la 59e minute (score provisoire, non final)",
-      "checkedAt": "2026-12-23T11:40:22.000Z",
+      "status": "Terminé",
+      "provider": "J.LEAGUE officielle — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T12:45:44.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122301/"
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/122301/",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashima Antlers",
+          "minute": 54
+        },
+        {
+          "team": "Kashima Antlers",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/emperor/2026/122301/"
     },
     "recCal20261223L98063": {
-      "status": "En cours",
-      "provider": "J.LEAGUE officielle — direct confirmé",
-      "statusBasis": "Activité du match confirmée sur la fiche officielle ; 1-1 à la 56e minute (score provisoire, non final)",
-      "checkedAt": "2026-12-23T11:40:22.000Z",
+      "status": "Terminé",
+      "provider": "J.LEAGUE officielle — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-23T12:45:44.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122302/"
+      "sourceUrl": "https://www.jleague.jp/en/match/emperor/2026/122302/",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Yokohama Marinos",
+          "minute": 48
+        },
+        {
+          "team": "Yokohama FC",
+          "minute": 52
+        },
+        {
+          "team": "Yokohama FC",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/emperor/2026/122302/"
     }
   }
 }
