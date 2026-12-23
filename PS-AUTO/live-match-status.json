@@ -42296,6 +42296,22 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.thescore.com/fmf_ap/event/100619"
+    },
+    "recCal20261223L98061": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l'heure prévue du coup d'envoi",
+      "checkedAt": "2026-12-23T09:48:09.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261223L98064": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon l'heure prévue du coup d'envoi",
+      "checkedAt": "2026-12-23T09:48:09.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
