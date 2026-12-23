@@ -42438,43 +42438,105 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/hatta-vs-united-fc/hgwsddjo"
     },
     "recCal20261223L96258": {
-      "status": "En cours",
-      "provider": "Flashscore — début confirmé",
-      "statusBasis": "Mi-temps observée, score provisoire 0-0 ; flux possiblement retardé.",
+      "status": "Terminé",
+      "provider": "Sport24 — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.flashscore.ua/match/soccer/kalamata-4vN7O8j0/kifisia-h2QDTB2A/?mid=xrpXDQKs",
-      "checkedAt": "2026-12-23T16:46:03.000Z"
+      "sourceUrl": "https://www.sport24.gr/football/kifisia-kalamata-0-1-o-boneto-esteile-me-penalti-sto-finale-tin-mavri-thiella-stous-8-tou-superbet-kipellou-elladas-apenanti-stous-gipedouxous-ton-10-paikton/",
+      "checkedAt": "2026-12-23T17:45:28.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "PS Kalamata",
+          "minute": 97
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportdog.gr/podosfairo/kypelo-elladas/980846/buzzer-beater-prokrishs-h-kalamata-sto-97-kai-ranteboy-me-olympiako-binteo"
     },
     "recCal20261223L97352": {
-      "status": "En cours",
-      "provider": "Scorecenter Live — début confirmé",
-      "statusBasis": "Buts aux 26e et 34e minutes observés ; score provisoire 2-0.",
+      "status": "Terminé",
+      "provider": "The Fishy — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://scorecenter.live/match/al-masry-clubel-gouna-fc/2655626",
-      "checkedAt": "2026-12-23T16:46:03.000Z"
+      "sourceUrl": "https://www.thefishy.co.uk/livematch2/al-masry-v-el-gouna-1612313",
+      "checkedAt": "2026-12-23T17:45:28.000Z",
+      "score": "5-2",
+      "regulationScore": "5-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Masry",
+          "minute": 26
+        },
+        {
+          "team": "Al-Masry",
+          "minute": 34
+        },
+        {
+          "team": "Al-Masry",
+          "minute": 51
+        },
+        {
+          "team": "El Gouna",
+          "minute": 58
+        },
+        {
+          "team": "El Gouna",
+          "minute": 64
+        },
+        {
+          "team": "Al-Masry",
+          "minute": 69
+        },
+        {
+          "team": "Al-Masry",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://livesoccer.planetsport.com/live/soccer/match-detail/egypt-premier-league-al-masry-sc-vs-el-gouna-fc/2026-12-23/3344591/stats"
     },
     "recCal20261223L96259": {
-      "status": "En cours",
-      "provider": "Grandsport — début confirmé",
-      "statusBasis": "Coup d’envoi et première minute confirmés ; score final non vérifié.",
+      "status": "Terminé",
+      "provider": "Onsports — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://grandsport.gr/matchcenter/match/ofi-asteras-tripolis-2026-12-23/",
-      "checkedAt": "2026-12-23T15:49:19.000Z"
+      "sourceUrl": "https://www.onsports.gr/podosfairo/story/882315/ofi-asteras-aktor-0-3-parti-ton-arkadon-ki-ektos-proimitelikon-oi-kypelloyxoi-vids",
+      "checkedAt": "2026-12-23T17:45:28.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Asteras Tripolis",
+          "minute": 21
+        },
+        {
+          "team": "Asteras Tripolis",
+          "minute": 47
+        },
+        {
+          "team": "Asteras Tripolis",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.onsports.gr/podosfairo/story/882315/ofi-asteras-aktor-0-3-parti-ton-arkadon-ki-ektos-proimitelikon-oi-kypelloyxoi-vids"
     },
     "recCal20261223L97196": {
-      "status": "En cours",
-      "provider": "Marcadores247 — début confirmé",
-      "statusBasis": "Première mi-temps observée ; flux possiblement retardé.",
-      "observedLive": true,
-      "sourceUrl": "https://marcadores247.es/partido/ajmanalwasl/2688243",
-      "checkedAt": "2026-12-23T16:46:03.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Plus de 120 minutes depuis le kickoff ; dernier direct retardé (1-1 à la 63e), score final non vérifié.",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-23T17:45:28.000Z"
     },
     "recCal20261223L98075": {
       "status": "En cours",
-      "provider": "beIN SPORTS — début confirmé",
-      "sourceUrl": "https://www.beinsports.com/en-us/soccer/articles/live-blog-al-ahli-vs-al-nassr-saudi-super-cup-2026-12-23?v=LK9zBYqTX5Q",
-      "statusBasis": "Direct à la 7e minute ; score final non vérifié.",
-      "checkedAt": "2026-12-23T16:46:03.000Z",
+      "provider": "Yallakora — direct confirmé",
+      "sourceUrl": "https://www.yallakora.com/saudi-super-cup/3077/news/579246/%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-1-0-%D8%A3%D9%87%D9%84%D9%8A-%D8%AC%D8%AF%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+      "statusBasis": "Score provisoire 1-1 ; score final non vérifié.",
+      "checkedAt": "2026-12-23T17:45:28.000Z",
       "observedLive": true
     }
   }
