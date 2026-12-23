@@ -42398,20 +42398,76 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/en/match/emperor/2026/122302/"
     },
     "recCal20261223L97189": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
-      "statusBasis": "FotMob — direct confirmé, 1-1 à 87:08 ; score final non vérifié.",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/baniyas-vs-kalba-fc/zbgqouo",
-      "checkedAt": "2026-12-23T14:44:56.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-23T15:49:19.000Z",
+      "observedLive": true,
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Baniyas",
+          "minute": 3
+        },
+        {
+          "team": "Al Ittihad Kalba",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/baniyas-vs-kalba-fc/zbgqouo"
     },
     "recCal20261223L97190": {
-      "status": "En cours",
-      "provider": "FotMob — direct confirmé",
-      "statusBasis": "FotMob — direct confirmé, 0-0 à 80:03 ; score final non vérifié.",
+      "status": "Terminé",
+      "provider": "FotMob — résultat final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/hatta-vs-united-fc/hgwsddjo",
-      "checkedAt": "2026-12-23T14:44:56.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-23T15:49:19.000Z",
+      "observedLive": true,
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hatta SC",
+          "minute": 96
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/hatta-vs-united-fc/hgwsddjo"
+    },
+    "recCal20261223L96258": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé.",
+      "observedLive": false,
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-23T15:49:19.000Z"
+    },
+    "recCal20261223L97352": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé.",
+      "observedLive": false,
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-23T15:49:19.000Z"
+    },
+    "recCal20261223L96259": {
+      "status": "En cours",
+      "provider": "Grandsport — début confirmé",
+      "statusBasis": "Coup d’envoi et première minute confirmés ; score final non vérifié.",
+      "observedLive": true,
+      "sourceUrl": "https://grandsport.gr/matchcenter/match/ofi-asteras-tripolis-2026-12-23/",
+      "checkedAt": "2026-12-23T15:49:19.000Z"
+    },
+    "recCal20261223L97196": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé.",
+      "observedLive": false,
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-23T15:49:19.000Z"
     }
   }
 }
