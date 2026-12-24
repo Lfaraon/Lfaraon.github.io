@@ -42914,20 +42914,52 @@
       "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L97525": {
-      "status": "En cours",
-      "provider": "Live-Result — score provisoire 0-0 à la 12e et statistiques de jeu",
-      "statusBasis": "Début réel confirmé par score et minute de jeu",
-      "sourceUrl": "https://www.live-result.com/football/matches/match1816805_Petrojet-Modern_Sport_FC-live-online",
+      "status": "Terminé",
+      "provider": "Al-Ahram — compte rendu final et chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://gate.ahram.org.eg/News/6039453.aspx",
       "observedLive": true,
-      "checkedAt": "2026-12-24T18:47:55.000Z"
+      "checkedAt": "2026-12-24T20:44:41.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Modern Sport",
+          "minute": 38
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://gate.ahram.org.eg/News/6039453.aspx"
     },
     "recCal20261224L97527": {
-      "status": "En cours",
-      "provider": "Ahram Online — 0-0 en première période ; Flashscore indique 7:20 et statistiques",
-      "statusBasis": "Début réel confirmé par score et minute de jeu",
-      "sourceUrl": "https://www.flashscore.com.ua/match/football/al-ahly-EPsYDm4A/ceramica-cleopatra-ATasWtPS/",
+      "status": "Terminé",
+      "provider": "Ahram Online — fiche Fulltime et chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586627",
       "observedLive": true,
-      "checkedAt": "2026-12-24T18:47:55.000Z"
+      "checkedAt": "2026-12-24T20:44:41.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ceramica Cleopatra",
+          "minute": 24
+        },
+        {
+          "team": "Ceramica Cleopatra",
+          "minute": 29
+        },
+        {
+          "team": "Al Ahly (Egy)",
+          "minute": 51
+        },
+        {
+          "team": "Al Ahly (Egy)",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586627"
     }
   }
 }
