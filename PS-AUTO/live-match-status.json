@@ -42728,20 +42728,52 @@
       "regulationGoalsSourceUrl": "https://www.flashscore.com/match/football/corum-fk-0vne21BK/goztepe-0MJlDkrA/?mid=dfT5nEv9"
     },
     "recCal20261224L97360": {
-      "status": "En cours",
-      "checkedAt": "2026-12-24T17:42:55.000Z",
-      "provider": "FilGoal — reprise après panne d’éclairage, action à la 55e et score provisoire 1-0 annoncé",
-      "statusBasis": "Reprise et activité en deuxième période ; exception au seuil de 120 minutes",
+      "status": "Terminé",
+      "checkedAt": "2026-12-24T18:47:55.000Z",
+      "provider": "Al-Ahram — compte rendu final et chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.filgoal.com/articles/544821/amp/مباشر-الدوري-المصري-الاتحاد-0-0-زد-بداية-المباراة-بعد-قليل"
+      "sourceUrl": "https://gate.ahram.org.eg/News/6039365.aspx",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ittihad",
+          "minute": 60
+        },
+        {
+          "team": "Al Ittihad",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://gate.ahram.org.eg/News/6039365.aspx"
     },
     "recCal20261224L97397": {
       "status": "Terminé",
-      "checkedAt": "2026-12-24T17:42:55.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Seuil de 120 minutes dépassé ; dernier direct Sportybell 86e, 1-2 provisoire ; 365Scores affiche mi-temps malgré texte générique de fin. Score final non vérifié.",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-24T18:47:55.000Z",
+      "provider": "TNT Sports — résultat final et chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": true,
+      "sourceUrl": "https://www.tntsports.co.uk/football/uae-premier-league/2026-2027/sharjah-al-ain_mtc21898316/live.shtml",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ain FC",
+          "minute": 10
+        },
+        {
+          "team": "Al Ain FC",
+          "minute": 44
+        },
+        {
+          "team": "Sharjah FC",
+          "minute": 45
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/uae-premier-league/2026-2027/sharjah-al-ain_mtc21898316/live.shtml"
     },
     "recCal20261224L98039": {
       "status": "En cours",
@@ -42782,6 +42814,22 @@
       "statusBasis": "Début réel confirmé par score et minute de jeu",
       "observedLive": true,
       "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
+    },
+    "recCal20261224L97525": {
+      "status": "En cours",
+      "provider": "Live-Result — score provisoire 0-0 à la 12e et statistiques de jeu",
+      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "sourceUrl": "https://www.live-result.com/football/matches/match1816805_Petrojet-Modern_Sport_FC-live-online",
+      "observedLive": true,
+      "checkedAt": "2026-12-24T18:47:55.000Z"
+    },
+    "recCal20261224L97527": {
+      "status": "En cours",
+      "provider": "Ahram Online — 0-0 en première période ; Flashscore indique 7:20 et statistiques",
+      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "sourceUrl": "https://www.flashscore.com.ua/match/football/al-ahly-EPsYDm4A/ceramica-cleopatra-ATasWtPS/",
+      "observedLive": true,
+      "checkedAt": "2026-12-24T18:47:55.000Z"
     }
   }
 }
