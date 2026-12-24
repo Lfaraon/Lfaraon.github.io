@@ -42715,28 +42715,33 @@
       "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/uae-premier-league/2026-2027/al-nasr-khor-fakkan_mtc21898341/live.shtml"
     },
     "recCal20261224L98317": {
-      "status": "En cours",
-      "provider": "A Haber — début confirmé par couverture du match et score provisoire",
-      "statusBasis": "Début confirmé par suivi en direct ; nouveau créneau TFF du 24/12",
-      "checkedAt": "2026-12-24T14:42:38.000Z",
+      "status": "Terminé",
+      "provider": "Flashscore et A Haber — résultat final après prolongations confirmé",
+      "statusBasis": "Score final confirmé après prolongations ; score à 90 minutes confirmé",
+      "checkedAt": "2026-12-24T16:40:55.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.ahaber.com.tr/turkiye-kupasi/2026/12/24/canli-ziraat-turkiye-kupasinda-goztepe-corum-fk-maci"
+      "sourceUrl": "https://www.flashscore.com/match/football/corum-fk-0vne21BK/goztepe-0MJlDkrA/?mid=dfT5nEv9",
+      "score": "0-1",
+      "regulationScore": "0-0",
+      "statusCode": "AET",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.flashscore.com/match/football/corum-fk-0vne21BK/goztepe-0MJlDkrA/?mid=dfT5nEv9"
     },
     "recCal20261224L97360": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T15:48:33.000Z",
-      "provider": "1xBet — première mi-temps, score provisoire et statistiques observés",
+      "checkedAt": "2026-12-24T16:40:55.000Z",
+      "provider": "FotMob — suivi direct, fin de première mi-temps 0-0 (provisoire)",
       "statusBasis": "Début confirmé par suivi en direct",
       "observedLive": true,
-      "sourceUrl": "https://pk.1xbet.com/en/live/football/147087-egypt-premier-league/782224168-al-ittihad-alexandria-zed"
+      "sourceUrl": "https://www.fotmob.com/matches/al-ittihad-alexandria-vs-zed-fc/30jmqwyw"
     },
     "recCal20261224L97397": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T15:48:33.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu dépassé ; LiveFootball24 indique Inplay sans score exploitable",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/HEAD/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-24T16:40:55.000Z",
+      "provider": "Sportybell — suivi direct confirmé, 1-2 à la mi-temps (provisoire)",
+      "statusBasis": "Début confirmé par suivi en direct et chronologie des buts",
+      "observedLive": true,
+      "sourceUrl": "https://sportybell.com/football/match/al-sharjah-vs-al-ain-3885226/"
     }
   }
 }
