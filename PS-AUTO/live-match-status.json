@@ -42776,44 +42776,142 @@
       "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/uae-premier-league/2026-2027/sharjah-al-ain_mtc21898316/live.shtml"
     },
     "recCal20261224L98039": {
-      "status": "En cours",
-      "checkedAt": "2026-12-24T17:42:55.000Z",
-      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 1-0 à la 16e (provisoire)",
-      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "status": "Terminé",
+      "checkedAt": "2026-12-24T19:46:55.000Z",
+      "provider": "ONE.co.il — compte rendu et tableau final du 24/12 à 21:46 (Israël)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
+      "sourceUrl": "https://www.one.co.il/Article/542616.html",
+      "score": "2-5",
+      "regulationScore": "2-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ironi Nesher",
+          "minute": 2
+        },
+        {
+          "team": "Ironi Nesher",
+          "minute": 28
+        },
+        {
+          "team": "Maccabi Bnei Reina",
+          "minute": 30
+        },
+        {
+          "team": "Maccabi Bnei Reina",
+          "minute": 39
+        },
+        {
+          "team": "Maccabi Bnei Reina",
+          "minute": 48
+        },
+        {
+          "team": "Maccabi Bnei Reina",
+          "minute": 73
+        },
+        {
+          "team": "Maccabi Bnei Reina",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98038": {
-      "status": "En cours",
-      "checkedAt": "2026-12-24T17:42:55.000Z",
-      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 1-0 à la 16e (provisoire)",
-      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "status": "Terminé",
+      "checkedAt": "2026-12-24T19:46:55.000Z",
+      "provider": "ONE.co.il — compte rendu et tableau final du 24/12 à 21:46 (Israël)",
+      "statusBasis": "Score final confirmé après prolongations ; score à 90 minutes confirmé",
       "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
+      "score": "1-2",
+      "regulationScore": "1-1",
+      "statusCode": "AET",
+      "regulationGoals": [
+        {
+          "team": "Hapoel Azur",
+          "minute": 13
+        },
+        {
+          "team": "Maccabi Ironi Kiryat Gat",
+          "minute": 35
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98037": {
-      "status": "En cours",
-      "checkedAt": "2026-12-24T17:42:55.000Z",
-      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 0-0 à la 16e (provisoire)",
-      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "status": "Terminé",
+      "checkedAt": "2026-12-24T19:46:55.000Z",
+      "provider": "ONE.co.il — compte rendu et tableau final du 24/12 à 21:46 (Israël)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
+      "sourceUrl": "https://www.one.co.il/Article/542616.html",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hapoel Acre FC",
+          "minute": 45
+        },
+        {
+          "team": "Hapoel Acre FC",
+          "minute": 65
+        },
+        {
+          "team": "Maccabi Achi Nazareth FC",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98041": {
-      "status": "En cours",
-      "checkedAt": "2026-12-24T17:42:55.000Z",
-      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 0-0 à la 14e (provisoire)",
-      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "status": "Terminé",
+      "checkedAt": "2026-12-24T19:46:55.000Z",
+      "provider": "ONE.co.il — compte rendu et tableau final du 24/12 à 21:46 (Israël)",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
+      "sourceUrl": "https://www.one.co.il/Article/542616.html",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Maccabi Herzelia",
+          "minute": 29
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98040": {
-      "status": "En cours",
-      "checkedAt": "2026-12-24T17:42:55.000Z",
-      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 0-0 à la 16e (provisoire)",
-      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "status": "Terminé",
+      "checkedAt": "2026-12-24T19:46:55.000Z",
+      "provider": "ONE.co.il — compte rendu et tableau final du 24/12 à 21:46 (Israël)",
+      "statusBasis": "Score final confirmé après tirs au but (2-4) ; score à 90 minutes confirmé",
       "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "PEN",
+      "regulationGoals": [
+        {
+          "team": "Ironi Tiberias",
+          "minute": 20
+        },
+        {
+          "team": "Maccabi Ironi Kiryat Malakhi",
+          "minute": 53
+        },
+        {
+          "team": "Maccabi Ironi Kiryat Malakhi",
+          "minute": 60
+        },
+        {
+          "team": "Ironi Tiberias",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L97525": {
       "status": "En cours",
