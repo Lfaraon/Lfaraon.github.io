@@ -42729,59 +42729,59 @@
     },
     "recCal20261224L97360": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T17:07:59.000Z",
-      "provider": "FilGoal — reprise après panne d’éclairage, 32 minutes de temps additionnel en première période, 0-0 à la pause (provisoire)",
-      "statusBasis": "Reprise confirmée ; durée prolongée par interruption, exception au seuil de 120 minutes",
+      "checkedAt": "2026-12-24T17:42:55.000Z",
+      "provider": "FilGoal — reprise après panne d’éclairage, action à la 55e et score provisoire 1-0 annoncé",
+      "statusBasis": "Reprise et activité en deuxième période ; exception au seuil de 120 minutes",
       "observedLive": true,
-      "sourceUrl": "https://www.filgoal.com/articles/544821"
+      "sourceUrl": "https://www.filgoal.com/articles/544821/amp/مباشر-الدوري-المصري-الاتحاد-0-0-زد-بداية-المباراة-بعد-قليل"
     },
     "recCal20261224L97397": {
-      "status": "En cours",
-      "checkedAt": "2026-12-24T16:40:55.000Z",
-      "provider": "Sportybell — suivi direct confirmé, 1-2 à la mi-temps (provisoire)",
-      "statusBasis": "Début confirmé par suivi en direct et chronologie des buts",
-      "observedLive": true,
-      "sourceUrl": "https://sportybell.com/football/match/al-sharjah-vs-al-ain-3885226/"
+      "status": "Terminé",
+      "checkedAt": "2026-12-24T17:42:55.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Seuil de 120 minutes dépassé ; dernier direct Sportybell 86e, 1-2 provisoire ; 365Scores affiche mi-temps malgré texte générique de fin. Score final non vérifié.",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261224L98039": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T17:07:59.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-24T17:42:55.000Z",
+      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 1-0 à la 16e (provisoire)",
+      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "observedLive": true,
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98038": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T17:07:59.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-24T17:42:55.000Z",
+      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 1-0 à la 16e (provisoire)",
+      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "observedLive": true,
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98037": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T17:07:59.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-24T17:42:55.000Z",
+      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 0-0 à la 16e (provisoire)",
+      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "observedLive": true,
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98041": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T17:07:59.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-24T17:42:55.000Z",
+      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 0-0 à la 14e (provisoire)",
+      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "observedLive": true,
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261224L98040": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T17:07:59.000Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-24T17:42:55.000Z",
+      "provider": "ONE.co.il — tableau de scores daté du 24/12 à 19:15 heure israélienne, 0-0 à la 16e (provisoire)",
+      "statusBasis": "Début réel confirmé par score et minute de jeu",
+      "observedLive": true,
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     }
   }
 }
