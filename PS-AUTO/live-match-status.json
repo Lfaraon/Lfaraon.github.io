@@ -42729,11 +42729,11 @@
     },
     "recCal20261224L97360": {
       "status": "En cours",
-      "checkedAt": "2026-12-24T16:40:55.000Z",
-      "provider": "FotMob — suivi direct, fin de première mi-temps 0-0 (provisoire)",
-      "statusBasis": "Début confirmé par suivi en direct",
+      "checkedAt": "2026-12-24T17:07:59.000Z",
+      "provider": "FilGoal — reprise après panne d’éclairage, 32 minutes de temps additionnel en première période, 0-0 à la pause (provisoire)",
+      "statusBasis": "Reprise confirmée ; durée prolongée par interruption, exception au seuil de 120 minutes",
       "observedLive": true,
-      "sourceUrl": "https://www.fotmob.com/matches/al-ittihad-alexandria-vs-zed-fc/30jmqwyw"
+      "sourceUrl": "https://www.filgoal.com/articles/544821"
     },
     "recCal20261224L97397": {
       "status": "En cours",
@@ -42742,6 +42742,46 @@
       "statusBasis": "Début confirmé par suivi en direct et chronologie des buts",
       "observedLive": true,
       "sourceUrl": "https://sportybell.com/football/match/al-sharjah-vs-al-ain-3885226/"
+    },
+    "recCal20261224L98039": {
+      "status": "En cours",
+      "checkedAt": "2026-12-24T17:07:59.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261224L98038": {
+      "status": "En cours",
+      "checkedAt": "2026-12-24T17:07:59.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261224L98037": {
+      "status": "En cours",
+      "checkedAt": "2026-12-24T17:07:59.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261224L98041": {
+      "status": "En cours",
+      "checkedAt": "2026-12-24T17:07:59.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+    },
+    "recCal20261224L98040": {
+      "status": "En cours",
+      "checkedAt": "2026-12-24T17:07:59.000Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; horaire confirmé par la fédération israélienne, début réel non établi",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
