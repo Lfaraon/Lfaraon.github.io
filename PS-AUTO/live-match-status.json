@@ -43016,6 +43016,14 @@
       "observedLive": true,
       "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
       "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+    },
+    "recCal20261225L97552": {
+      "status": "En cours",
+      "checkedAt": "2026-12-25T13:41:02.000Z",
+      "observedLive": false,
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le kickoff publié (13h50 suisse), début réel non vérifié"
     }
   }
 }
