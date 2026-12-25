@@ -42973,29 +42973,51 @@
       "statusCode": "FT"
     },
     "recCal20261225L98262": {
-      "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "status": "Suspendu",
+      "provider": "Israel Hayom — compte rendu du 25/12, arrêt confirmé",
+      "checkedAt": "2026-12-25T15:43:44.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min ; ONE 15h06 suisse : 5-1 à 90e ; site du club divergent ; score final non vérifié"
+      "sourceUrl": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141715",
+      "statusBasis": "Match interrompu à 5-1, non repris ; décision administrative non confirmée, aucun score final réglementaire"
     },
     "recCal20261225L98263": {
       "status": "Terminé",
-      "provider": "ONE.co.il — Coupe d’Israël, tableau du 25/12 actualisé à 16h06 (Israël), résultat final confirmé",
-      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "provider": "LiveScore — FT ; ONE — buts 80, 85 et 98",
+      "checkedAt": "2026-12-25T15:43:44.000Z",
       "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Score final confirmé ; but à la 98e, distinction temps additionnel/prolongations non établie",
-      "score": "2-1"
+      "sourceUrl": "https://www.livescores.com/football/israel/?tz=4",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hapoel Jerusalem FC",
+          "minute": 80
+        },
+        {
+          "team": "Hapoel Haifa FC",
+          "minute": 85
+        },
+        {
+          "team": "Hapoel Jerusalem FC",
+          "minute": 98
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261225L98264": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "provider": "ONE — résultat final à 17h30 Israël ; Flashscore et LiveScore confirment 0-0 à 90 min",
+      "checkedAt": "2026-12-25T15:43:44.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min ; ONE 15h06 suisse : prolongation 0-0 ; aucun suivi plus récent ; score final non vérifié"
+      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
+      "statusBasis": "Score final confirmé après prolongations ; 0-0 à 90 minutes",
+      "score": "0-2",
+      "regulationScore": "0-0",
+      "statusCode": "AET",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.flashscore.co.za/match/soccer/hapoel-afula-j3OAwu2L/hapoel-kfar-shalem-hjn53BuM/"
     },
     "recCal20261225L98265": {
       "status": "Terminé",
@@ -43017,11 +43039,13 @@
     },
     "recCal20261225L98266": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "provider": "ONE et Predicto9 — résultat final et séance de tirs au but",
+      "checkedAt": "2026-12-25T15:43:44.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Fin présumée à +120 min ; ONE 15h06 suisse : prolongation 1-0 ; aucun suivi plus récent ; score final non vérifié"
+      "sourceUrl": "https://www.predicto9.com/blog/kiryat-yam-sc-ironi-kiryat-shmona-1-1-review",
+      "statusBasis": "1-1 après prolongations ; tirs au but 4-5 ; score à 90 minutes non établi de manière cohérente",
+      "score": "1-1",
+      "statusCode": "PEN"
     },
     "recCal20261225L98267": {
       "status": "Terminé",
@@ -43054,12 +43078,34 @@
       "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261225L97552": {
+      "status": "Terminé",
+      "checkedAt": "2026-12-25T15:43:44.000Z",
+      "observedLive": false,
+      "provider": "LiveScore — fiche précise FT",
+      "sourceUrl": "https://www.livescore.mobi/football/united-arab-emirates/uae-league/al-jazira-vs-al-dhafra/1901367/?tz=-7%2F",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Jazira (UAE)",
+          "minute": 24
+        },
+        {
+          "team": "Al Jazira (UAE)",
+          "minute": 44
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/united-arab-emirates/uae-league/al-jazira-vs-al-dhafra/1901367/?tz=-7%2F"
+    },
+    "recCal20261225L97553": {
       "status": "En cours",
-      "checkedAt": "2026-12-25T14:43:44.000Z",
-      "observedLive": true,
-      "provider": "Fun Stats — mi-temps, score provisoire et événements observés",
-      "sourceUrl": "https://funstats.fyi/en/matches/2026-12-25-al-jazira-vs-al-dhafra-1643086",
-      "statusBasis": "Début réel confirmé par une fiche de match (mi-temps) ; pas de résultat final"
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu 15:35 UTC ; début réel non vérifié",
+      "observedLive": false,
+      "checkedAt": "2026-12-25T15:43:44.000Z"
     }
   }
 }
