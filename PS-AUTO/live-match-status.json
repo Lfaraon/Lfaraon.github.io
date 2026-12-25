@@ -42962,68 +42962,104 @@
       "regulationGoalsSourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586627"
     },
     "recCal20261225L98261": {
-      "status": "En cours",
-      "provider": "ONE.co.il — tableau direct du 25/12 à 14:19 (Israël), minutes de jeu observées",
-      "checkedAt": "2026-12-25T12:42:58.000Z",
+      "status": "Terminé",
+      "provider": "ONE.co.il — Coupe d’Israël, tableau du 25/12 actualisé à 16h06 (Israël), résultat final confirmé",
+      "checkedAt": "2026-12-25T14:43:44.000Z",
       "observedLive": true,
       "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT"
     },
     "recCal20261225L98262": {
-      "status": "En cours",
-      "provider": "ONE.co.il — tableau direct du 25/12 à 14:19 (Israël), minutes de jeu observées",
-      "checkedAt": "2026-12-25T12:42:58.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 min ; ONE 15h06 suisse : 5-1 à 90e ; site du club divergent ; score final non vérifié"
     },
     "recCal20261225L98263": {
-      "status": "En cours",
-      "provider": "ONE.co.il — tableau direct du 25/12 à 14:19 (Israël), minutes de jeu observées",
-      "checkedAt": "2026-12-25T12:42:58.000Z",
+      "status": "Terminé",
+      "provider": "ONE.co.il — Coupe d’Israël, tableau du 25/12 actualisé à 16h06 (Israël), résultat final confirmé",
+      "checkedAt": "2026-12-25T14:43:44.000Z",
       "observedLive": true,
       "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+      "statusBasis": "Score final confirmé ; but à la 98e, distinction temps additionnel/prolongations non établie",
+      "score": "2-1"
     },
     "recCal20261225L98264": {
-      "status": "En cours",
-      "provider": "ONE.co.il — tableau direct du 25/12 à 14:19 (Israël), minutes de jeu observées",
-      "checkedAt": "2026-12-25T12:42:58.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 min ; ONE 15h06 suisse : prolongation 0-0 ; aucun suivi plus récent ; score final non vérifié"
     },
     "recCal20261225L98265": {
-      "status": "En cours",
-      "provider": "ONE.co.il — tableau direct du 25/12 à 14:19 (Israël), minutes de jeu observées",
-      "checkedAt": "2026-12-25T12:42:58.000Z",
+      "status": "Terminé",
+      "provider": "ONE.co.il — Coupe d’Israël, tableau du 25/12 actualisé à 16h06 (Israël), résultat final confirmé",
+      "checkedAt": "2026-12-25T14:43:44.000Z",
       "observedLive": true,
       "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hapoel Ramat Gan Givatayim FC",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261225L98266": {
-      "status": "En cours",
-      "provider": "ONE.co.il — tableau direct du 25/12 à 14:19 (Israël), minutes de jeu observées",
-      "checkedAt": "2026-12-25T12:42:58.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Fin présumée à +120 min ; ONE 15h06 suisse : prolongation 1-0 ; aucun suivi plus récent ; score final non vérifié"
     },
     "recCal20261225L98267": {
-      "status": "En cours",
-      "provider": "ONE.co.il — tableau direct du 25/12 à 14:19 (Israël), minutes de jeu observées",
-      "checkedAt": "2026-12-25T12:42:58.000Z",
+      "status": "Terminé",
+      "provider": "ONE.co.il — Coupe d’Israël, tableau du 25/12 actualisé à 16h06 (Israël), résultat final confirmé",
+      "checkedAt": "2026-12-25T14:43:44.000Z",
       "observedLive": true,
       "sourceUrl": "https://sites.one.co.il/Winner/Live.aspx",
-      "statusBasis": "Début réel confirmé par le direct ONE.co.il (18e–20e minute ; aucun score final)"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Maccabi Netanya FC",
+          "minute": 25
+        },
+        {
+          "team": "Maccabi Netanya FC",
+          "minute": 54
+        },
+        {
+          "team": "Hapoel Kfar Saba FC",
+          "minute": 69
+        },
+        {
+          "team": "Maccabi Netanya FC",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sites.one.co.il/Winner/Live.aspx"
     },
     "recCal20261225L97552": {
       "status": "En cours",
-      "checkedAt": "2026-12-25T13:41:02.000Z",
-      "observedLive": false,
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le kickoff publié (13h50 suisse), début réel non vérifié"
+      "checkedAt": "2026-12-25T14:43:44.000Z",
+      "observedLive": true,
+      "provider": "Fun Stats — mi-temps, score provisoire et événements observés",
+      "sourceUrl": "https://funstats.fyi/en/matches/2026-12-25-al-jazira-vs-al-dhafra-1643086",
+      "statusBasis": "Début réel confirmé par une fiche de match (mi-temps) ; pas de résultat final"
     }
   }
 }
