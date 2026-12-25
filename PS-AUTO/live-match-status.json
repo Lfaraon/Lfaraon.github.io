@@ -43039,13 +43039,16 @@
     },
     "recCal20261225L98266": {
       "status": "Terminé",
-      "provider": "ONE et Predicto9 — résultat final et séance de tirs au but",
-      "checkedAt": "2026-12-25T15:43:44.000Z",
+      "provider": "Ynet/ONE — compte rendu précis, 90 minutes sans but",
+      "checkedAt": "2026-12-25T16:49:10.000Z",
       "observedLive": false,
-      "sourceUrl": "https://www.predicto9.com/blog/kiryat-yam-sc-ironi-kiryat-shmona-1-1-review",
-      "statusBasis": "1-1 après prolongations ; tirs au but 4-5 ; score à 90 minutes non établi de manière cohérente",
+      "sourceUrl": "https://www.ynet.co.il/sport/article/one542714",
+      "statusBasis": "0-0 à 90 minutes ; buts aux 97e et 111e ; 1-1 après prolongations, tirs au but 4-5",
       "score": "1-1",
-      "statusCode": "PEN"
+      "statusCode": "PEN",
+      "regulationScore": "0-0",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.ynet.co.il/sport/article/one542714"
     },
     "recCal20261225L98267": {
       "status": "Terminé",
@@ -43101,11 +43104,11 @@
     },
     "recCal20261225L97553": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu 15:35 UTC ; début réel non vérifié",
-      "observedLive": false,
-      "checkedAt": "2026-12-25T15:43:44.000Z"
+      "provider": "FotMob — fiche précise, activité en deuxième mi-temps",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/shabab-al-ahli-dubai-fc-vs-al-wahda/9kxyeqr",
+      "statusBasis": "Début réel confirmé ; score provisoire 0-1 à 54:35, non enregistré comme score final",
+      "observedLive": true,
+      "checkedAt": "2026-12-25T16:49:10.000Z"
     }
   }
 }
