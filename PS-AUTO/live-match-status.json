@@ -43103,12 +43103,38 @@
       "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/united-arab-emirates/uae-league/al-jazira-vs-al-dhafra/1901367/?tz=-7%2F"
     },
     "recCal20261225L97553": {
-      "status": "En cours",
-      "provider": "FotMob — fiche précise, activité en deuxième mi-temps",
+      "status": "Terminé",
+      "provider": "FotMob — fiche précise actualisée, FT confirmé",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/shabab-al-ahli-dubai-fc-vs-al-wahda/9kxyeqr",
-      "statusBasis": "Début réel confirmé ; score provisoire 0-1 à 54:35, non enregistré comme score final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-25T16:49:10.000Z"
+      "checkedAt": "2026-12-25T17:43:23.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Wahda FC (UAE)",
+          "minute": 51
+        },
+        {
+          "team": "Al Wahda FC (UAE)",
+          "minute": 70
+        },
+        {
+          "team": "Shabab Al Ahli Dubai Club",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/shabab-al-ahli-dubai-fc-vs-al-wahda/9kxyeqr"
+    },
+    "recCal20261225L98106": {
+      "status": "En cours",
+      "provider": "MC-Alger.com — flux 365Scores actualisé",
+      "sourceUrl": "https://mc-alger.com/fr/match/2026-12-25-usm-alger-mc-alger",
+      "checkedAt": "2026-12-25T17:43:23.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; 1-0 à la 40e minute (relevé 18h42), score provisoire non enregistré comme score final"
     }
   }
 }
