@@ -43152,11 +43152,11 @@
     },
     "recCal20261226L96722": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T08:45:02.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi publié à 09h40 (Europe/Zurich), sans observation directe"
+      "provider": "FotScore / Flashscore — début réel confirmé",
+      "checkedAt": "2026-12-26T09:41:13.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotscore.com/en/match/607452-western-sydney-wanderers-vs-newcastle-jets/events",
+      "statusBasis": "Buts à 4e et 12e et suivi de première mi-temps observés ; flux non synchronisés, score final non établi."
     }
   }
 }
