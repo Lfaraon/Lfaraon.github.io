@@ -44184,44 +44184,131 @@
       "regulationGoalsSourceUrl": "https://www.sportal.it/calcio/serie-b/l-avellino-gioca-a-tennis-con-la-juve-stabia-clamoroso-6-0-nel-derby-la-classifica-della-serie-b.html"
     },
     "recCal20261226L97684": {
-      "status": "En cours",
-      "checkedAt": "2026-12-26T18:40:15.000Z",
-      "provider": "LVScore — mi-temps, événements et statistiques",
-      "statusBasis": "Début réel confirmé par une activité de match",
+      "status": "Terminé",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "provider": "LVScore — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.lvscore.fr/football/match/cr-belouizdad-olympique-akbou-1zm2fr6y/"
+      "sourceUrl": "https://www.lvscore.fr/football/match/cr-belouizdad-olympique-akbou-1zm2fr6y/",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CR Belouizdad",
+          "minute": 68
+        },
+        {
+          "team": "Olympique Akbou",
+          "minute": 72
+        },
+        {
+          "team": "CR Belouizdad",
+          "minute": 94
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lvscore.fr/football/match/cr-belouizdad-olympique-akbou-1zm2fr6y/"
     },
     "recCal20261226L97644": {
-      "status": "En cours",
-      "checkedAt": "2026-12-26T18:40:15.000Z",
-      "provider": "RMC Sport — activité à la 37e minute",
-      "statusBasis": "Début réel confirmé par une activité de match",
+      "status": "Terminé",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "provider": "FotMob — FT et événements",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://rmcsport.bfmtv.com/football/championnat-de-belgique/live/2026/match-oh-leuven-westerlo-journee-16_FM-260618335771.html"
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-westerlo/159sku",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/oh-leuven-vs-westerlo/159sku"
     },
     "recCal20261226P72221526": {
-      "status": "En cours",
-      "checkedAt": "2026-12-26T18:40:15.000Z",
-      "provider": "The Guardian — mi-temps confirmée",
-      "statusBasis": "Début réel confirmé par une activité de match",
+      "status": "Terminé",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "provider": "Sky Sports — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live"
+      "sourceUrl": "https://sport.sky.de/fussball/hull-city-vs-liverpool/spielbericht/559609",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Liverpool FC",
+          "minute": 46
+        },
+        {
+          "team": "Hull City",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.de/fussball/hull-city-vs-liverpool/spielbericht/559609"
     },
     "recCal20261226L96508": {
+      "status": "Terminé",
+      "provider": "Scottish Sun — coup de sifflet final",
+      "sourceUrl": "https://www.thescottishsun.co.uk/sport/17246236/kilmarnock-vs-rangers-live-score-team-news-updates/",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "observedLive": true,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Glasgow Rangers",
+          "minute": 6
+        },
+        {
+          "team": "Glasgow Rangers",
+          "minute": 32
+        },
+        {
+          "team": "Glasgow Rangers",
+          "minute": 56
+        },
+        {
+          "team": "Glasgow Rangers",
+          "minute": 70
+        },
+        {
+          "team": "Kilmarnock",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportsmole.co.uk/football/scottish-premiership/kilmarnock-vs-rangers_game_264816.html"
+    },
+    "recCal20261226L98453": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "observedLive": false,
+      "statusBasis": "Fin présumée à +120 min, score non vérifié"
+    },
+    "recCal20261226L97639": {
       "status": "En cours",
-      "provider": "BBC Sport relayé par SFMatchThreads — mi-temps, deux buts et statistiques",
-      "sourceUrl": "https://www.reddit.com/r/SFMatchThreads/comments/1yu4hu2/match_thread_kilmarnock_vs_rangers_scottish/",
-      "checkedAt": "2026-12-26T18:40:15.000Z",
+      "provider": "Flashscore — première mi-temps, 5:30",
+      "sourceUrl": "https://www.flashscore.fr/match/football/raal-la-louviere-K0H6jm7P/sk-beveren-QaqfE8WE/?mid=WMY1UYUP",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé par une activité de match"
     },
-    "recCal20261226L98453": {
+    "recCal20261226L97641": {
       "status": "En cours",
-      "provider": "GoalBot — coup d’envoi et 8e minute",
-      "sourceUrl": "https://scoreboard.goalbot.dev/m/2026-12-25-beitar-jerusalem-israel-ashdod-israel-state-cup-israel",
-      "checkedAt": "2026-12-26T18:40:15.000Z",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le calendrier",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+    },
+    "recCal20261226P72221532": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Début présumé selon le calendrier",
+      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
