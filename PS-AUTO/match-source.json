@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-26T08:00:50.238Z",
+  "snapshotAt": "2026-12-26T22:49:02.074Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -24620,6 +24620,150 @@
       "kickoff": "2026-12-27T18:15:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Jupiler Pro League"
+    },
+    {
+      "id": "recCal20261228P72531094",
+      "name": "Gil Vicente Barcelos – FC Arouca",
+      "sport": "Football",
+      "kickoff": "2026-12-28T18:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal"
+    },
+    {
+      "id": "recCal20261228P72531096",
+      "name": "Maritimo Madeira – SC Braga",
+      "sport": "Football",
+      "kickoff": "2026-12-28T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal"
+    },
+    {
+      "id": "recCal20261228P72531100",
+      "name": "FC Porto – Nacional da Madeira",
+      "sport": "Football",
+      "kickoff": "2026-12-28T20:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal"
+    },
+    {
+      "id": "recCal20261228P72740998",
+      "name": "Tamworth FC – Kidderminster Harriers FC",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72740996",
+      "name": "Sutton United – Southend United",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72740988",
+      "name": "Carlisle United – Hartlepool United",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72740982",
+      "name": "AFC Fylde – Gateshead FC",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72741004",
+      "name": "Worthing FC – Aldershot Town FC",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72741002",
+      "name": "Woking FC – Yeovil Town",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72740990",
+      "name": "FC Halifax Town – Scunthorpe United",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72740984",
+      "name": "Altrincham FC – Barrow AFC",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261228P72740994",
+      "name": "Hornchurch FC – Boreham Wood FC",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261227L98642",
+      "name": "H. Tel Aviv – Maccabi Tel Aviv",
+      "sport": "Football",
+      "kickoff": "2026-12-27T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "State Cup Israël"
+    },
+    {
+      "id": "recCal20261228L96708",
+      "name": "Sydney FC – Macarthur FC",
+      "sport": "Football",
+      "kickoff": "2026-12-28T08:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "A-League Australie"
+    },
+    {
+      "id": "recCal20261228L97989",
+      "name": "Al Mokawloon – Abo Qair Semads",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261228L98579",
+      "name": "El Gouna – Ghazl El Mahallah",
+      "sport": "Football",
+      "kickoff": "2026-12-28T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261228L98522",
+      "name": "Al Ahly (Egy) – Al Ittihad",
+      "sport": "Football",
+      "kickoff": "2026-12-28T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261228L98533",
+      "name": "Alqana – Petrojet",
+      "sport": "Football",
+      "kickoff": "2026-12-28T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
     }
   ]
 }
