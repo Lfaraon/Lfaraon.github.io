@@ -43151,12 +43151,42 @@
       "regulationGoalsSourceUrl": "https://mc-alger.com/fr/match/2026-12-25-usm-alger-mc-alger"
     },
     "recCal20261226L96722": {
-      "status": "En cours",
-      "provider": "FotScore / Flashscore — début réel confirmé",
-      "checkedAt": "2026-12-26T09:41:13.000Z",
+      "status": "Terminé",
+      "provider": "FotScore — fiche événements actualisée, Full Time confirmé",
+      "checkedAt": "2026-12-26T10:40:57.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.fotscore.com/en/match/607452-western-sydney-wanderers-vs-newcastle-jets/events",
-      "statusBasis": "Buts à 4e et 12e et suivi de première mi-temps observés ; flux non synchronisés, score final non établi."
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Western Sydney Wanderers FC",
+          "minute": 4
+        },
+        {
+          "team": "Newcastle United Jets",
+          "minute": 12
+        },
+        {
+          "team": "Western Sydney Wanderers FC",
+          "minute": 42
+        },
+        {
+          "team": "Newcastle United Jets",
+          "minute": 74
+        },
+        {
+          "team": "Western Sydney Wanderers FC",
+          "minute": 85
+        },
+        {
+          "team": "Western Sydney Wanderers FC",
+          "minute": 89
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotscore.com/en/match/607452-western-sydney-wanderers-vs-newcastle-jets/events"
     }
   }
 }
