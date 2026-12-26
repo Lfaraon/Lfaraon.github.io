@@ -44305,28 +44305,38 @@
       "regulationGoalsSourceUrl": "https://www.one.co.il/Article/542814.html"
     },
     "recCal20261226L97639": {
-      "status": "En cours",
-      "provider": "Flashscore — 37:30, 0-0 provisoire",
-      "sourceUrl": "https://www.flashscore.fr/match/football/raal-la-louviere-K0H6jm7P/sk-beveren-QaqfE8WE/?mid=WMY1UYUP",
-      "checkedAt": "2026-12-26T20:40:19.000Z",
+      "status": "Terminé",
+      "provider": "Pro League — fiche officielle, fin du match confirmée",
+      "sourceUrl": "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-16-raal-la-louviere-vs-sk-beveren-738",
+      "checkedAt": "2026-12-26T21:43:56.000Z",
       "observedLive": true,
-      "statusBasis": "Activité de match confirmée"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Beveren",
+          "minute": 65
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-16-raal-la-louviere-vs-sk-beveren-738"
     },
     "recCal20261226L97641": {
       "status": "En cours",
-      "provider": "Walfoot — commentaire minute par minute, 8e",
-      "statusBasis": "Début réel confirmé par une activité de match",
-      "checkedAt": "2026-12-26T20:40:19.000Z",
+      "provider": "Pro League — commentaire officiel à la 86e, 0-1 provisoire",
+      "statusBasis": "Activité de match confirmée",
+      "checkedAt": "2026-12-26T21:43:56.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.walfoot.be/belgique/jupiler-pro-league/2026-2027/calendrier/journee-16/standard/union-sg/live-premieres-minutes-agreables-entre-le-standard-et-lunion"
+      "sourceUrl": "https://www.proleague.be/fr/matchs/saison-2026-2027-jupiler-pro-league-16-standard-de-liege-vs-royale-union-saint-gilloise-739"
     },
     "recCal20261226P72221532": {
       "status": "En cours",
-      "provider": "AS — commentaire de match, 6e",
-      "statusBasis": "Début réel confirmé par une activité de match",
-      "checkedAt": "2026-12-26T20:40:19.000Z",
+      "provider": "The Guardian — commentaire à la 73e, 1-2 provisoire",
+      "statusBasis": "Activité de match confirmée",
+      "checkedAt": "2026-12-26T21:43:56.000Z",
       "observedLive": true,
-      "sourceUrl": "https://en.as.com/soccer/newcastle-united-vs-manchester-city-live-online-score-stats-goals-updates-premier-league-202627-f202612-n/"
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live"
     }
   }
 }
