@@ -43189,76 +43189,228 @@
       "regulationGoalsSourceUrl": "https://www.fotscore.com/en/match/607452-western-sydney-wanderers-vs-newcastle-jets/events"
     },
     "recCal20261226L97642": {
-      "status": "En cours",
-      "provider": "Voetbalkrant — commentaire direct et actions confirmées",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "status": "Terminé",
+      "provider": "FotMob — Full time",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/club-brugge/charleroi/live-charleroi-zorgt-voor-eerste-doelgevaar-sommer-moet-meteen-ingrijpen",
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "sourceUrl": "https://www.fotmob.com/matches/club-brugge-vs-sporting-charleroi/2s0bu6",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Club Brugge",
+          "minute": 41
+        },
+        {
+          "team": "Club Brugge",
+          "minute": 51
+        },
+        {
+          "team": "Charleroi",
+          "minute": 66
+        },
+        {
+          "team": "Charleroi",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/club-brugge-vs-sporting-charleroi/2s0bu6"
     },
     "recCal20261226P72221516": {
-      "status": "En cours",
-      "provider": "The Guardian — commentaire direct, coup d’envoi et actions confirmés",
-      "checkedAt": "2026-12-26T12:44:06.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
-      "statusBasis": "Début réel confirmé par commentaire à 7 minutes"
-    },
-    "recCal20261226P72340202": {
-      "status": "En cours",
-      "provider": "The Guardian — direct, début de seconde période et but confirmés",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "status": "Terminé",
+      "provider": "The Guardian — résultat final confirmé",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aston Villa",
+          "minute": 16
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 28
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live"
+    },
+    "recCal20261226P72340202": {
+      "status": "Terminé",
+      "provider": "The Guardian — résultat final confirmé",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bolton Wanderers",
+          "minute": 48
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 68
+        },
+        {
+          "team": "Bolton Wanderers",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurosport.de/fussball/championship/2026-2027/bolton-wanderers-fc-burnley_mtc21887486/live.shtml"
     },
     "recCal20261226P72340216": {
-      "status": "En cours",
-      "provider": "TNT Sports — direct, but à la 19e et première période confirmés",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "status": "Terminé",
+      "provider": "The Guardian — résultat final confirmé",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/sheffield-united-middlesbrough_mtc21887258/live.shtml",
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sheffield United",
+          "minute": 18
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/8942666331887878232"
     },
     "recCal20261226P72740958": {
-      "status": "En cours",
-      "provider": "The Fishy — mi-temps et buts confirmés",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://thefishy.co.uk/livematch2/aldershot-v-woking-1585413",
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé d’après le kickoff publié, score non vérifié"
     },
     "recCal20261226P72740964": {
-      "status": "En cours",
-      "provider": "SoccerPunter — 22e minute et suivi confirmés",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.soccerpunter.com/match/19748061/Eastleigh-vs-Worthing",
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé d’après le kickoff publié, score non vérifié"
     },
     "recCal20261226L98120": {
-      "status": "En cours",
-      "provider": "Soccer Scoreboard — direct, but à la 62e",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "status": "Terminé",
+      "provider": "Soccer Scoreboard — Full-time",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yty0vt/match_thread_barry_town_united_fc_vs_penybont_fc/",
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Penybont",
+          "minute": 62
+        },
+        {
+          "team": "Penybont",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yty0vt/match_thread_barry_town_united_fc_vs_penybont_fc/"
     },
     "recCal20261226L98122": {
-      "status": "En cours",
-      "provider": "Soccer Scoreboard — direct, but à la 30e",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "status": "Terminé",
+      "provider": "Soccer Scoreboard — Full-time",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
       "observedLive": true,
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ytypal/match_thread_trefelin_bgc_vs_briton_ferry_live/",
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Trefelin FC",
+          "minute": 30
+        },
+        {
+          "team": "Briton Ferry Llansawel",
+          "minute": 45
+        },
+        {
+          "team": "Briton Ferry Llansawel",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ytypal/match_thread_trefelin_bgc_vs_briton_ferry_live/"
     },
     "recCal20261226L98448": {
       "status": "En cours",
+      "provider": "Sport5 — commentaire à la 43e et mi-temps",
+      "sourceUrl": "https://playbyplay.sport5.co.il/?FLNum=28&GameID=156528",
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L98185": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — match commencé",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yu0i9v/match_thread_holywell_town_vs_flint_town_united/",
+      "observedLive": true,
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L98183": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — but et activité confirmés",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yu0i9w/match_thread_haverfordwest_county_afc_vs/",
+      "observedLive": true,
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L98182": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — but et activité confirmés",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yu0i9u/match_thread_llandudno_fc_vs_colwyn_bay_live/",
+      "observedLive": true,
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L98181": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — but et activité confirmés",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yu0i9x/match_thread_connahs_quay_nomads_fc_vs_the_new/",
+      "observedLive": true,
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L98180": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-26T13:40:46.000Z",
       "observedLive": false,
-      "statusBasis": "Statut présumé d’après le kickoff publié"
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "statusBasis": "Statut présumé d’après le kickoff publié, score non vérifié"
+    },
+    "recCal20261226L98304": {
+      "status": "Reporté",
+      "provider": "Dongqiudi — Postponed, corroboré par Football Web Pages",
+      "sourceUrl": "https://m.dongqiudi.com/en/preview/54499559",
+      "observedLive": false,
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "statusBasis": "Report signalé par la source de suivi, nouvelle date non confirmée"
+    },
+    "recCal20261226P72740960": {
+      "status": "Reporté",
+      "provider": "TNT Sports — report indiqué sur le tableau National League",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "observedLive": false,
+      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "statusBasis": "Report signalé par la source de suivi, nouvelle date non confirmée"
     }
   }
 }
