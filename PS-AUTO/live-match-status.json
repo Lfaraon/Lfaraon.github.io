@@ -43187,6 +43187,62 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.fotscore.com/en/match/607452-western-sydney-wanderers-vs-newcastle-jets/events"
+    },
+    "recCal20261226L97642": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T12:44:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+    },
+    "recCal20261226P72221516": {
+      "status": "En cours",
+      "provider": "The Guardian — commentaire direct, coup d’envoi et actions confirmés",
+      "checkedAt": "2026-12-26T12:44:06.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+      "statusBasis": "Début réel confirmé par commentaire à 7 minutes"
+    },
+    "recCal20261226P72340202": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T12:44:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+    },
+    "recCal20261226P72340216": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T12:44:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+    },
+    "recCal20261226P72740958": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T12:44:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+    },
+    "recCal20261226P72740964": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T12:44:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+    },
+    "recCal20261226L98120": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T12:44:06.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
     }
   }
 }
