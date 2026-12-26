@@ -44280,35 +44280,53 @@
     },
     "recCal20261226L98453": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-26T20:02:31.000Z",
-      "observedLive": false,
-      "statusBasis": "Fin présumée à +120 min, score non vérifié"
+      "provider": "ONE — compte rendu final",
+      "sourceUrl": "https://www.one.co.il/Article/542814.html",
+      "checkedAt": "2026-12-26T20:40:19.000Z",
+      "observedLive": true,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Beitar Jerusalem FC",
+          "minute": 21
+        },
+        {
+          "team": "Beitar Jerusalem FC",
+          "minute": "45+4"
+        },
+        {
+          "team": "Beitar Jerusalem FC",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.one.co.il/Article/542814.html"
     },
     "recCal20261226L97639": {
       "status": "En cours",
-      "provider": "Flashscore — première mi-temps, 5:30",
+      "provider": "Flashscore — 37:30, 0-0 provisoire",
       "sourceUrl": "https://www.flashscore.fr/match/football/raal-la-louviere-K0H6jm7P/sk-beveren-QaqfE8WE/?mid=WMY1UYUP",
-      "checkedAt": "2026-12-26T20:02:31.000Z",
+      "checkedAt": "2026-12-26T20:40:19.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "statusBasis": "Activité de match confirmée"
     },
     "recCal20261226L97641": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le calendrier",
-      "checkedAt": "2026-12-26T20:02:31.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "Walfoot — commentaire minute par minute, 8e",
+      "statusBasis": "Début réel confirmé par une activité de match",
+      "checkedAt": "2026-12-26T20:40:19.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.walfoot.be/belgique/jupiler-pro-league/2026-2027/calendrier/journee-16/standard/union-sg/live-premieres-minutes-agreables-entre-le-standard-et-lunion"
     },
     "recCal20261226P72221532": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Début présumé selon le calendrier",
-      "checkedAt": "2026-12-26T20:02:31.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "AS — commentaire de match, 6e",
+      "statusBasis": "Début réel confirmé par une activité de match",
+      "checkedAt": "2026-12-26T20:40:19.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://en.as.com/soccer/newcastle-united-vs-manchester-city-live-online-score-stats-goals-updates-premier-league-202627-f202612-n/"
     }
   }
 }
