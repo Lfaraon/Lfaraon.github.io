@@ -43243,6 +43243,14 @@
       "observedLive": false,
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+    },
+    "recCal20261226L98122": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-26T12:46:02.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
     }
   }
 }
