@@ -43190,11 +43190,11 @@
     },
     "recCal20261226L97642": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T12:44:06.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+      "provider": "Voetbalkrant — commentaire direct et actions confirmées",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/club-brugge/charleroi/live-charleroi-zorgt-voor-eerste-doelgevaar-sommer-moet-meteen-ingrijpen",
+      "statusBasis": "Début réel confirmé par une activité de match"
     },
     "recCal20261226P72221516": {
       "status": "En cours",
@@ -43206,51 +43206,59 @@
     },
     "recCal20261226P72340202": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T12:44:06.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+      "provider": "The Guardian — direct, début de seconde période et but confirmés",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "statusBasis": "Début réel confirmé par une activité de match"
     },
     "recCal20261226P72340216": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T12:44:06.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+      "provider": "TNT Sports — direct, but à la 19e et première période confirmés",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/sheffield-united-middlesbrough_mtc21887258/live.shtml",
+      "statusBasis": "Début réel confirmé par une activité de match"
     },
     "recCal20261226P72740958": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T12:44:06.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+      "provider": "The Fishy — mi-temps et buts confirmés",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://thefishy.co.uk/livematch2/aldershot-v-woking-1585413",
+      "statusBasis": "Début réel confirmé par une activité de match"
     },
     "recCal20261226P72740964": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T12:44:06.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+      "provider": "SoccerPunter — 22e minute et suivi confirmés",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.soccerpunter.com/match/19748061/Eastleigh-vs-Worthing",
+      "statusBasis": "Début réel confirmé par une activité de match"
     },
     "recCal20261226L98120": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T12:44:06.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+      "provider": "Soccer Scoreboard — direct, but à la 62e",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yty0vt/match_thread_barry_town_united_fc_vs_penybont_fc/",
+      "statusBasis": "Début réel confirmé par une activité de match"
     },
     "recCal20261226L98122": {
       "status": "En cours",
+      "provider": "Soccer Scoreboard — direct, but à la 30e",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ytypal/match_thread_trefelin_bgc_vs_briton_ferry_live/",
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L98448": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T12:46:02.000Z",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T13:40:46.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier, score non vérifié"
+      "statusBasis": "Statut présumé d’après le kickoff publié"
     }
   }
 }
