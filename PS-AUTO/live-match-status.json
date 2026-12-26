@@ -43286,19 +43286,47 @@
     },
     "recCal20261226P72740958": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "provider": "The Fishy — FT, chronologie confirmée",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
       "observedLive": false,
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé d’après le kickoff publié, score non vérifié"
+      "sourceUrl": "https://www.thefishy.uk/livematch2/aldershot-v-woking-1585413",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aldershot Town FC",
+          "minute": 22
+        },
+        {
+          "team": "Woking FC",
+          "minute": 41
+        },
+        {
+          "team": "Woking FC",
+          "minute": 66
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.uk/livematch2/aldershot-v-woking-1585413"
     },
     "recCal20261226P72740964": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "provider": "The Fishy — FT, chronologie confirmée",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
       "observedLive": false,
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé d’après le kickoff publié, score non vérifié"
+      "sourceUrl": "https://www.thefishy.uk/livematch2/eastleigh-v-worthing-1585416",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Eastleigh FC",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.uk/livematch2/eastleigh-v-worthing-1585416"
     },
     "recCal20261226L98120": {
       "status": "Terminé",
@@ -43349,12 +43377,15 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1ytypal/match_thread_trefelin_bgc_vs_briton_ferry_live/"
     },
     "recCal20261226L98448": {
-      "status": "En cours",
-      "provider": "Sport5 — commentaire à la 43e et mi-temps",
-      "sourceUrl": "https://playbyplay.sport5.co.il/?FLNum=28&GameID=156528",
-      "checkedAt": "2026-12-26T14:48:46.000Z",
+      "status": "Terminé",
+      "provider": "BR7 News — compte rendu final, but décisif dans le temps additionnel",
+      "sourceUrl": "https://br7news.co.il/he/sports/sport-1798297418",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par une activité de match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20261226L98185": {
       "status": "En cours",
@@ -43390,11 +43421,11 @@
     },
     "recCal20261226L98180": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-26T14:48:46.000Z",
-      "statusBasis": "Statut présumé d’après le kickoff publié, score non vérifié"
+      "provider": "Football Web Pages — score et minute de jeu observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/cymru-premier/fixtures-results/december",
+      "observedLive": true,
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "statusBasis": "Début réel confirmé par une activité de match"
     },
     "recCal20261226L98304": {
       "status": "Reporté",
@@ -43411,6 +43442,430 @@
       "observedLive": false,
       "checkedAt": "2026-12-26T14:48:46.000Z",
       "statusBasis": "Report signalé par la source de suivi, nouvelle date non confirmée"
+    },
+    "recCal20261226L96503": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L96506": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L96507": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L96509": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L97640": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72221522": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72221524": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72221528": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72221534": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72340200": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72340204": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72340206": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72340208": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72340210": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72340212": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72340214": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72340218": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72340220": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72340222": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341502": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72341504": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341506": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341508": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72341510": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341512": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72341514": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341516": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341518": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341520": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72341522": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72341524": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342502": {
+      "status": "En cours",
+      "provider": "The Guardian — activité de match en direct",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72342504": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342506": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342508": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342510": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342512": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342514": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342516": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342518": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342520": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342522": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72342524": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
+    },
+    "recCal20261226P72740962": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740966": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740968": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740970": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740972": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740974": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740976": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740978": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226P72740980": {
+      "status": "En cours",
+      "provider": "TNT Sports — minute et score de jeu observés",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/eastleigh-worthing_mtc21906495/live-matches.shtml",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par une activité de match"
+    },
+    "recCal20261226L98452": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Statut présumé selon le coup d’envoi du calendrier",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-26T15:41:25.000Z",
+      "observedLive": false
     }
   }
 }
