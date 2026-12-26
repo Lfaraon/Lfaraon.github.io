@@ -44132,7 +44132,18 @@
       "observedLive": false,
       "score": "2-0",
       "regulationScore": "2-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 60
+        },
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 70
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.one.co.il/Article/542805.html"
     },
     "recCal20261226P73093262": {
       "status": "Terminé",
@@ -44143,7 +44154,34 @@
       "observedLive": false,
       "score": "6-0",
       "regulationScore": "6-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "US Avellino",
+          "minute": 19
+        },
+        {
+          "team": "US Avellino",
+          "minute": 36
+        },
+        {
+          "team": "US Avellino",
+          "minute": 44
+        },
+        {
+          "team": "US Avellino",
+          "minute": 73
+        },
+        {
+          "team": "US Avellino",
+          "minute": 79
+        },
+        {
+          "team": "US Avellino",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sportal.it/calcio/serie-b/l-avellino-gioca-a-tennis-con-la-juve-stabia-clamoroso-6-0-nel-derby-la-classifica-della-serie-b.html"
     },
     "recCal20261226L97684": {
       "status": "En cours",
