@@ -44323,20 +44323,56 @@
       "regulationGoalsSourceUrl": "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-16-raal-la-louviere-vs-sk-beveren-738"
     },
     "recCal20261226L97641": {
-      "status": "En cours",
-      "provider": "Pro League — commentaire officiel à la 86e, 0-1 provisoire",
-      "statusBasis": "Activité de match confirmée",
-      "checkedAt": "2026-12-26T21:43:56.000Z",
+      "status": "Terminé",
+      "provider": "Pro League — fin du match confirmée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-26T22:40:21.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.proleague.be/fr/matchs/saison-2026-2027-jupiler-pro-league-16-standard-de-liege-vs-royale-union-saint-gilloise-739"
+      "sourceUrl": "https://www.proleague.be/fr/matchs/saison-2026-2027-jupiler-pro-league-16-standard-de-liege-vs-royale-union-saint-gilloise-739",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Union Saint-Gilloise",
+          "minute": 79
+        },
+        {
+          "team": "Union Saint-Gilloise",
+          "minute": 89
+        },
+        {
+          "team": "Union Saint-Gilloise",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/standard-liege-vs-union-saint-gilloise/8898681679329422232"
     },
     "recCal20261226P72221532": {
-      "status": "En cours",
-      "provider": "The Guardian — commentaire à la 73e, 1-2 provisoire",
-      "statusBasis": "Activité de match confirmée",
-      "checkedAt": "2026-12-26T21:43:56.000Z",
+      "status": "Terminé",
+      "provider": "Manchester City — compte rendu officiel, résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-26T22:40:21.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live"
+      "sourceUrl": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester City",
+          "minute": 17
+        },
+        {
+          "team": "Newcastle United",
+          "minute": 41
+        },
+        {
+          "team": "Manchester City",
+          "minute": 44
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
     }
   }
 }
