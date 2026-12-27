@@ -44408,9 +44408,17 @@
       "status": "En cours",
       "provider": "J.LEAGUE officielle — direct confirmé",
       "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122701/",
-      "checkedAt": "2026-12-27T06:46:57.000Z",
+      "checkedAt": "2026-12-27T07:44:22.000Z",
       "observedLive": true,
-      "statusBasis": "Direct confirmé : 0-0 à la 36e minute observée ; coup d’envoi réel 07h07 suisse"
+      "statusBasis": "Direct confirmé : 1-0 ; événements jusqu’à la 71e minute, coup d’envoi réel 07h07 suisse"
+    },
+    "recCal20261227L96710": {
+      "status": "En cours",
+      "provider": "FotScore — direct confirmé",
+      "sourceUrl": "https://www.fotscore.com/en/match/607453-melbourne-city-vs-auckland-fc/summary",
+      "checkedAt": "2026-12-27T07:44:22.000Z",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé : 1-0 (Delbridge 7e), score provisoire"
     }
   }
 }
