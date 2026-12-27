@@ -44449,12 +44449,46 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/melbourne-city-fc-vs-auckland-fc/lqfui4p2"
     },
     "recCal20261227L96713": {
+      "status": "Terminé",
+      "provider": "The Fishy — résultat final confirmé",
+      "sourceUrl": "https://www.thefishy.co.uk/livematch2/adelaide-united-v-central-coast-mariners-1593728",
+      "checkedAt": "2026-12-27T11:46:25.000Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": 22
+        },
+        {
+          "team": "home",
+          "minute": 54
+        },
+        {
+          "team": "home",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.co.uk/livematch2/adelaide-united-v-central-coast-mariners-1593728"
+    },
+    "recCal20261227P72531758": {
       "status": "En cours",
-      "provider": "Fil de suivi du match (r/Aleague) — direct à la 44e minute",
-      "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1yumzyk/match_thread_adelaide_united_vs_central_coast/",
-      "checkedAt": "2026-12-27T09:47:58.000Z",
+      "provider": "FotScore — début confirmé",
+      "sourceUrl": "https://www.fotscore.com/en/match/375442-chaves-vs-torreense/summary",
+      "statusBasis": "Direct observé à 11:11 UTC (9e minute, 0-0 provisoire)",
       "observedLive": true,
-      "statusBasis": "Direct signalé à la 44e minute, 1-0 provisoire ; aucun score final confirmé"
+      "checkedAt": "2026-12-27T11:46:25.000Z"
+    },
+    "recCal20261227P73093272": {
+      "status": "En cours",
+      "provider": "Fil de suivi du match (r/soccer) — direct à la 8e minute",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yuq4pl/match_thread_modena_vs_palermo_italian_serie_b/",
+      "statusBasis": "Début observé à la 8e minute, 0-0 provisoire ; fin prématurée incohérente écartée",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T11:46:25.000Z"
     }
   }
 }
