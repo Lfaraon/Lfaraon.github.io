@@ -44423,12 +44423,23 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2026/122701/"
     },
     "recCal20261227L96710": {
-      "status": "En cours",
-      "provider": "FotScore — direct confirmé",
-      "sourceUrl": "https://www.fotscore.com/en/match/607453-melbourne-city-vs-auckland-fc/summary",
-      "checkedAt": "2026-12-27T07:44:22.000Z",
+      "status": "Terminé",
+      "provider": "A-Leagues officielle — compte rendu final",
+      "sourceUrl": "https://aleagues.com.au/news/socceroos-shine-as-melbourne-city-put-three-past-auckland/",
+      "checkedAt": "2026-12-27T09:47:58.000Z",
       "observedLive": true,
-      "statusBasis": "Direct confirmé : 1-0 (Delbridge 7e), score provisoire"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
+    },
+    "recCal20261227L96713": {
+      "status": "En cours",
+      "provider": "Fil de suivi du match (r/Aleague) — direct à la 44e minute",
+      "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1yumzyk/match_thread_adelaide_united_vs_central_coast/",
+      "checkedAt": "2026-12-27T09:47:58.000Z",
+      "observedLive": true,
+      "statusBasis": "Direct signalé à la 44e minute, 1-0 provisoire ; aucun score final confirmé"
     }
   }
 }
