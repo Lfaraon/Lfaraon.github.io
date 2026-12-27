@@ -44886,52 +44886,63 @@
       "regulationGoalsSourceUrl": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611"
     },
     "recCal20261227L97799": {
-      "status": "En cours",
-      "provider": "FotMob — mi-temps 1-0 et but à la 9e",
-      "sourceUrl": "https://www.fotmob.com/en-GB/matches/royal-antwerp-vs-gent/3au4i1",
-      "checkedAt": "2026-12-27T18:49:39.000Z",
+      "status": "Terminé",
+      "provider": "Sporza (compte rendu relayé par Headliner) — victoire finale 2-0",
+      "sourceUrl": "https://sport.headliner.nl/item/live-match-gespeeld-araujo-brengt-gent-op-dubbele-voorsprong-tienkoppig-antwerp-lijkt-uitgeteld-sporza-233919",
+      "checkedAt": "2026-12-27T19:45:48.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20261227P72531764": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T18:49:39.000Z",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "provider": "Flashscore — 1-1 à la 28e, début réel confirmé",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/academica-vuU6Cfjq/fc-felgueiras-8AHslu7F/?mid=nP13zy5K",
+      "checkedAt": "2026-12-27T19:45:48.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20261227L97793": {
       "status": "En cours",
-      "provider": "Ahram Online — première mi-temps 0-0",
+      "provider": "Ahram Online — 1-0 en deuxième mi-temps",
       "sourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586771",
-      "checkedAt": "2026-12-27T18:49:39.000Z",
+      "checkedAt": "2026-12-27T19:45:48.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé"
     },
     "recCal20261227L98642": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T18:49:39.000Z",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "provider": "Futbol24 — 2-2 à la 63e",
+      "sourceUrl": "https://www.futbol24.com/match/2026/12/27/national/israel/state-cup/2026-2027/round-8/hapoel-tel-aviv/vs/maccabi-taviv",
+      "checkedAt": "2026-12-27T19:45:48.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20261227L97810": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T18:49:39.000Z",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "provider": "Voetbalkrant — 0-0 à la 45e",
+      "sourceUrl": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/kv-mechelen/zulte-waregem/match-live-live-hollerbach-kan-bij-mechelen-voor-het-eerst-beroep-doen-op-van-brederode-twee-wijzigingen-bij-essevee",
+      "checkedAt": "2026-12-27T19:45:48.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20261227P73093274": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T18:49:39.000Z",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "provider": "Virgilio — 1-0 à la 42e",
+      "sourceUrl": "https://www.virgilio.it/sport/dirette/live/serie-b/27-12-2026/sampdoria-verona/2670856/",
+      "checkedAt": "2026-12-27T19:45:48.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P72221520": {
+      "status": "En cours",
+      "provider": "The Guardian — 0-0 à la 43e",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+      "checkedAt": "2026-12-27T19:45:48.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     }
   }
 }
