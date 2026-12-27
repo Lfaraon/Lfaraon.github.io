@@ -44405,12 +44405,22 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2026/122702/live-commentary/"
     },
     "recCal20261227L98625": {
-      "status": "En cours",
-      "provider": "J.LEAGUE officielle — direct confirmé",
+      "status": "Terminé",
+      "provider": "J.LEAGUE officielle — Full Time",
       "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122701/",
-      "checkedAt": "2026-12-27T07:44:22.000Z",
+      "checkedAt": "2026-12-27T08:48:49.000Z",
       "observedLive": true,
-      "statusBasis": "Direct confirmé : 1-0 ; événements jusqu’à la 71e minute, coup d’envoi réel 07h07 suisse"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Kashima Antlers",
+          "minute": 57
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2026/122701/"
     },
     "recCal20261227L96710": {
       "status": "En cours",
