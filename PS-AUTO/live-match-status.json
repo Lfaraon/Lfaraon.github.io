@@ -45076,12 +45076,26 @@
       "regulationGoalsSourceUrl": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
     },
     "recCal20261227P72531760": {
-      "status": "En cours",
-      "provider": "Flashscore — début réel confirmé, flux en retard",
-      "sourceUrl": "https://www.flashscore.co.uk/match/football/farense-0YgpqHGj/portimonense-6ecm9Xlr/?mid=n5B9Egr1",
-      "checkedAt": "2026-12-27T21:42:45.000Z",
+      "status": "Terminé",
+      "provider": "Sofascore et Flashscore — fiches actualisées FT",
+      "sourceUrl": "https://www.sofascore.com/pt-pt/football/match/portimonense-sad-sc-farense/YjbsBkb",
+      "checkedAt": "2026-12-27T22:43:08.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé, dernier score provisoire 0-0 à 11:51 ; flux en retard, score final non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Portimonense SAD",
+          "minute": 20
+        },
+        {
+          "team": "SC Farense",
+          "minute": 94
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/pt-pt/football/match/portimonense-sad-sc-farense/YjbsBkb"
     }
   }
 }
