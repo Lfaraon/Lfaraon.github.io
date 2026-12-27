@@ -44475,36 +44475,64 @@
       "regulationGoalsSourceUrl": "https://www.thefishy.co.uk/livematch2/adelaide-united-v-central-coast-mariners-1593728"
     },
     "recCal20261227P72531758": {
-      "status": "En cours",
-      "provider": "FotMob — suivi du match",
+      "status": "Terminé",
+      "provider": "FotMob — Full time",
       "sourceUrl": "https://www.fotmob.com/en-GB/matches/chaves-vs-torreense/bdpwcfl",
-      "statusBasis": "Dernier direct consulté : 52e minute, 0-1 provisoire ; flux en retard sur l'horaire",
-      "observedLive": true,
-      "checkedAt": "2026-12-27T12:44:48.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-27T13:46:30.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "SCU Torreense",
+          "minute": 29
+        },
+        {
+          "team": "SCU Torreense",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/chaves-vs-torreense/bdpwcfl"
     },
     "recCal20261227P73093272": {
-      "status": "En cours",
-      "provider": "FotMob — suivi du match",
-      "sourceUrl": "https://www.fotmob.com/en/matches/palermo-vs-modena/2t3bmx",
-      "statusBasis": "Dernier direct consulté : 41e minute, 0-1 provisoire ; flux en retard sur l'horaire",
-      "observedLive": true,
-      "checkedAt": "2026-12-27T12:44:48.000Z"
+      "status": "Terminé",
+      "provider": "Parlando di Sport — partita finita",
+      "sourceUrl": "https://www.parlandodisport.it/2026/12/27/live-serie-b-modena-palermo-le-formazioni-ufficiali-4/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2026-12-27T13:46:30.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Palermo FC",
+          "minute": 36
+        },
+        {
+          "team": "Modena FC",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.parlandodisport.it/2026/12/27/live-serie-b-modena-palermo-le-formazioni-ufficiali-4/"
     },
     "recCal20261227L96510": {
       "status": "En cours",
-      "provider": "Fil de suivi BBC Sport (r/SFMatchThreads) — événements de jeu",
-      "sourceUrl": "https://www.reddit.com/r/SFMatchThreads/comments/1yupstf/match_thread_heart_of_midlothian_vs_hibernian/",
-      "statusBasis": "43e minute, 0-0 provisoire, événements et statistiques ; Sky Sports confirme le direct",
+      "provider": "r/ScottishFootball — fil de suivi avec événements",
+      "sourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1yuqlo6/match_thread_heart_of_midlothian_vs_hibernian/",
+      "statusBasis": "Dernier direct consulté : 80e minute, 1-0 provisoire, but Altena 68e ; flux en retard sur l'horaire",
       "observedLive": true,
-      "checkedAt": "2026-12-27T12:44:48.000Z"
+      "checkedAt": "2026-12-27T13:46:30.000Z"
     },
     "recCal20261227L97808": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d'envoi prévu à 12:30 UTC ; aucun événement de jeu vérifié, fiche Le Soir signale le démarrage sans données fiables de jeu",
-      "observedLive": false,
-      "checkedAt": "2026-12-27T12:44:48.000Z"
+      "provider": "Voetbalkrant — direct avec événements",
+      "sourceUrl": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/anderlecht/sint-truiden/live-bertaccini-zet-anderlecht-weer-op-voorsprong-maar-wat-steekt-kokubo-vandaag-allemaal-uit",
+      "statusBasis": "Dernier direct consulté : 45e minute, 2-1 provisoire, buts aux 13e, 25e et 40e minutes",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T13:46:30.000Z"
     }
   }
 }
