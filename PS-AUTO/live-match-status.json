@@ -44476,19 +44476,35 @@
     },
     "recCal20261227P72531758": {
       "status": "En cours",
-      "provider": "FotScore — début confirmé",
-      "sourceUrl": "https://www.fotscore.com/en/match/375442-chaves-vs-torreense/summary",
-      "statusBasis": "Direct observé à 11:11 UTC (9e minute, 0-0 provisoire)",
+      "provider": "FotMob — suivi du match",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/chaves-vs-torreense/bdpwcfl",
+      "statusBasis": "Dernier direct consulté : 52e minute, 0-1 provisoire ; flux en retard sur l'horaire",
       "observedLive": true,
-      "checkedAt": "2026-12-27T11:46:25.000Z"
+      "checkedAt": "2026-12-27T12:44:48.000Z"
     },
     "recCal20261227P73093272": {
       "status": "En cours",
-      "provider": "Fil de suivi du match (r/soccer) — direct à la 8e minute",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yuq4pl/match_thread_modena_vs_palermo_italian_serie_b/",
-      "statusBasis": "Début observé à la 8e minute, 0-0 provisoire ; fin prématurée incohérente écartée",
+      "provider": "FotMob — suivi du match",
+      "sourceUrl": "https://www.fotmob.com/en/matches/palermo-vs-modena/2t3bmx",
+      "statusBasis": "Dernier direct consulté : 41e minute, 0-1 provisoire ; flux en retard sur l'horaire",
       "observedLive": true,
-      "checkedAt": "2026-12-27T11:46:25.000Z"
+      "checkedAt": "2026-12-27T12:44:48.000Z"
+    },
+    "recCal20261227L96510": {
+      "status": "En cours",
+      "provider": "Fil de suivi BBC Sport (r/SFMatchThreads) — événements de jeu",
+      "sourceUrl": "https://www.reddit.com/r/SFMatchThreads/comments/1yupstf/match_thread_heart_of_midlothian_vs_hibernian/",
+      "statusBasis": "43e minute, 0-0 provisoire, événements et statistiques ; Sky Sports confirme le direct",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T12:44:48.000Z"
+    },
+    "recCal20261227L97808": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d'envoi prévu à 12:30 UTC ; aucun événement de jeu vérifié, fiche Le Soir signale le démarrage sans données fiables de jeu",
+      "observedLive": false,
+      "checkedAt": "2026-12-27T12:44:48.000Z"
     }
   }
 }
