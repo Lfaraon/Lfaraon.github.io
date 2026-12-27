@@ -44426,12 +44426,27 @@
       "status": "Terminé",
       "provider": "A-Leagues officielle — compte rendu final",
       "sourceUrl": "https://aleagues.com.au/news/socceroos-shine-as-melbourne-city-put-three-past-auckland/",
-      "checkedAt": "2026-12-27T09:47:58.000Z",
+      "checkedAt": "2026-12-27T10:48:12.000Z",
       "observedLive": true,
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "3-0",
       "regulationScore": "3-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Melbourne City FC",
+          "minute": 7
+        },
+        {
+          "team": "Melbourne City FC",
+          "minute": 51
+        },
+        {
+          "team": "Melbourne City FC",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/melbourne-city-fc-vs-auckland-fc/lqfui4p2"
     },
     "recCal20261227L96713": {
       "status": "En cours",
