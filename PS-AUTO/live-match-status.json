@@ -44375,12 +44375,42 @@
       "regulationGoalsSourceUrl": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909"
     },
     "recCal20261227L98622": {
-      "status": "En cours",
-      "provider": "All Football (Dongqiudi) — direct confirmé",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4684226",
-      "checkedAt": "2026-12-27T05:48:09.000Z",
+      "status": "Terminé",
+      "provider": "J.LEAGUE officielle — Full Time",
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122702/live-commentary/",
+      "checkedAt": "2026-12-27T06:46:57.000Z",
       "observedLive": true,
-      "statusBasis": "Direct confirmé : 0-3 à la 78e minute observée (score provisoire)"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Gamba Osaka",
+          "minute": 29
+        },
+        {
+          "team": "Gamba Osaka",
+          "minute": 42
+        },
+        {
+          "team": "Gamba Osaka",
+          "minute": 58
+        },
+        {
+          "team": "Kashiwa Reysol",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2026/122702/live-commentary/"
+    },
+    "recCal20261227L98625": {
+      "status": "En cours",
+      "provider": "J.LEAGUE officielle — direct confirmé",
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2026/122701/",
+      "checkedAt": "2026-12-27T06:46:57.000Z",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé : 0-0 à la 36e minute observée ; coup d’envoi réel 07h07 suisse"
     }
   }
 }
