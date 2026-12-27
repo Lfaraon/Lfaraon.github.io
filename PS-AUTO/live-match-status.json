@@ -44816,34 +44816,120 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj?player=1542030"
     },
     "recCal20261227L94716": {
-      "status": "En cours",
-      "provider": "Escore — but à 18 min, suivi direct",
-      "sourceUrl": "https://escore.com/en/en/game/al-nassr-club-al-wasl-fc/714109/summary",
-      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "status": "Terminé",
+      "provider": "Flashscore — Finished",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/al-nassr-h4I89ZuE/al-wasl-OQuUcn3P/?mid=IqCgHrPM",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Wasl FC",
+          "minute": 18
+        },
+        {
+          "team": "Al-Wasl FC",
+          "minute": 66
+        },
+        {
+          "team": "Al Nassr",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.co.uk/match/football/al-nassr-h4I89ZuE/al-wasl-OQuUcn3P/?mid=IqCgHrPM"
     },
     "recCal20261227P73093266": {
-      "status": "En cours",
-      "provider": "Eurosport — direct, but et 22e minute",
-      "sourceUrl": "https://www.eurosport.it/calcio/serie-b/2026-2027/cesena-pisa_mtc21920449/live.shtml",
-      "checkedAt": "2026-12-27T17:42:35.000Z",
+      "status": "Terminé",
+      "provider": "TuttoCesena — coup de sifflet final",
+      "sourceUrl": "https://www.tuttocesena.it/campionato/cesena-pisa-2-0-cavalluccio-torna-vincere-quattro-sconfitte-35776",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cesena FC",
+          "minute": 15
+        },
+        {
+          "team": "Cesena FC",
+          "minute": 48
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tuttocesena.it/campionato/cesena-pisa-2-0-cavalluccio-torna-vincere-quattro-sconfitte-35776"
     },
     "recCal20261227P72221530": {
-      "status": "En cours",
-      "provider": "Premier League officielle — coup d'envoi confirmé",
-      "sourceUrl": "https://www.premierleague.com/en/matchweek/2026_17/blog",
-      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "status": "Terminé",
+      "provider": "RTÉ — Full-time",
+      "sourceUrl": "https://www.rte.ie/sport/soccer/2026/1227/1604094-premier-league-man-united-v-nottingham-forest-updates/",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester United",
+          "minute": 47
+        },
+        {
+          "team": "Manchester United",
+          "minute": 51
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611"
     },
     "recCal20261227L97799": {
       "status": "En cours",
+      "provider": "FotMob — mi-temps 1-0 et but à la 9e",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/royal-antwerp-vs-gent/3au4i1",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P72531764": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T17:42:35.000Z",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20261227L97793": {
+      "status": "En cours",
+      "provider": "Ahram Online — première mi-temps 0-0",
+      "sourceUrl": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586771",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227L98642": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20261227L97810": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20261227P73093274": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-27T18:49:39.000Z",
       "observedLive": false,
       "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
     }
