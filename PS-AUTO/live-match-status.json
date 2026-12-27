@@ -44538,11 +44538,33 @@
     },
     "recCal20261227L97808": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "provider": "Anderlecht-Online — résultat final et chronologie confirmés",
+      "sourceUrl": "https://www.anderlecht-online.be/de/article/255777",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2026-12-27T14:44:24.000Z"
+      "checkedAt": "2026-12-27T15:40:53.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Anderlecht",
+          "minute": 12
+        },
+        {
+          "team": "Saint-Trond",
+          "minute": 25
+        },
+        {
+          "team": "Anderlecht",
+          "minute": 39
+        },
+        {
+          "team": "Saint-Trond",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.anderlecht-online.be/de/article/255777"
     },
     "recCal20261227P72221518": {
       "status": "En cours",
@@ -44607,6 +44629,30 @@
       "observedLive": true,
       "checkedAt": "2026-12-27T14:44:24.000Z",
       "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227L97815": {
+      "status": "En cours",
+      "provider": "Voetbalkrant — direct, actions à 14 min",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/krc-genk/lommel-sk/live-genk-gaat-voorzichtig-naar-voor-maar-kan-pieklak-nog-niet-bedreigen",
+      "checkedAt": "2026-12-27T15:40:53.000Z"
+    },
+    "recCal20261227L97840": {
+      "status": "En cours",
+      "provider": "KQBĐTT — direct 1-0 à 14 min",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://ketquatructuyen.net/en/tran-dau/enppi-vs-national-bank-of-egypt-27-12-2026",
+      "checkedAt": "2026-12-27T15:40:53.000Z"
+    },
+    "recCal20261227P72531102": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-27T15:40:53.000Z"
     }
   }
 }
