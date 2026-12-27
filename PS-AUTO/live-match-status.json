@@ -44567,68 +44567,187 @@
       "regulationGoalsSourceUrl": "https://www.anderlecht-online.be/de/article/255777"
     },
     "recCal20261227P72221518": {
-      "status": "En cours",
-      "provider": "The Guardian — direct, but de João Pedro à 7 min",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "status": "Terminé",
+      "provider": "Sky Sports — Full Time",
+      "sourceUrl": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Chelsea FC",
+          "minute": 7
+        },
+        {
+          "team": "Chelsea FC",
+          "minute": 56
+        },
+        {
+          "team": "Chelsea FC",
+          "minute": 62
+        },
+        {
+          "team": "Coventry City",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
     },
     "recCal20261227P72531754": {
-      "status": "En cours",
-      "provider": "Camel Live — première mi-temps, statistiques observées",
-      "sourceUrl": "https://www.camel1.to/es/football/match/avs-futebol-sad-vs-porto-b/n54qllhngxoxqvy",
+      "status": "Terminé",
+      "provider": "FotScore — Full Time",
+      "sourceUrl": "https://www.fotscore.com/en/match/375441-avs-futebol-sad-vs-fc-porto-b/summary",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AVS Futebol SAD",
+          "minute": 11
+        },
+        {
+          "team": "FC Porto B",
+          "minute": 20
+        },
+        {
+          "team": "AVS Futebol SAD",
+          "minute": 64
+        },
+        {
+          "team": "FC Porto B",
+          "minute": 71
+        },
+        {
+          "team": "FC Porto B",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotscore.com/en/match/375441-avs-futebol-sad-vs-fc-porto-b/summary"
     },
     "recCal20261227P73093260": {
-      "status": "En cours",
-      "provider": "Lega B — rencontre Live au tableau officiel",
-      "sourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
+      "status": "Terminé",
+      "provider": "Sky Sport — Fine",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/arezzo-vicenza/risultato-gol",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "L.R. Vicenza",
+          "minute": 41
+        },
+        {
+          "team": "SS Arezzo",
+          "minute": 42
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/arezzo-vicenza/risultato-gol"
     },
     "recCal20261227P73093264": {
-      "status": "En cours",
-      "provider": "Sky Sport — première mi-temps en direct",
-      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/catanzaro-empoli/risultato-gol",
+      "status": "Terminé",
+      "provider": "Virgilio Sport — Partita finita",
+      "sourceUrl": "https://www.virgilio.it/sport/dirette/live/serie-b/27-12-2026/catanzaro-empoli/2670851/",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.virgilio.it/sport/dirette/live/serie-b/27-12-2026/catanzaro-empoli/2670851/"
     },
     "recCal20261227P73093268": {
-      "status": "En cours",
-      "provider": "Cuore Grigiorosso — coup d’envoi et action à 2 min",
-      "sourceUrl": "https://www.cuoregrigiorosso.com/live-cremonese-ascoli-2026-2027/",
+      "status": "Terminé",
+      "provider": "US Cremonese — compte rendu officiel",
+      "sourceUrl": "https://uscremonese.it/parita-allo-zini-cremonese-ascoli-1-1/",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "US Cremonese",
+          "minute": 60
+        },
+        {
+          "team": "Ascoli Calcio 1898",
+          "minute": 75
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://uscremonese.it/parita-allo-zini-cremonese-ascoli-1-1/"
     },
     "recCal20261227P73093270": {
-      "status": "En cours",
-      "provider": "La Repubblica — direct à 12 min",
-      "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-b-2026/diretta-mantova-padova-g2670854/",
+      "status": "Terminé",
+      "provider": "Virgilio Sport — Partita finita",
+      "sourceUrl": "https://www.virgilio.it/sport/dirette/live/serie-b/27-12-2026/mantova-padova/2670854/",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Mantova 1911",
+          "minute": 51
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.virgilio.it/sport/dirette/live/serie-b/27-12-2026/mantova-padova/2670854/"
     },
     "recCal20261227P73093276": {
-      "status": "En cours",
-      "provider": "La Repubblica — direct à 20 min, but à 5 min",
-      "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-b-2026/diretta-sudtirol-carrarese-g2670857/",
+      "status": "Terminé",
+      "provider": "Sky Sport — Fine",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/sudtirol-carrarese/risultato-gol",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Carrarese Calcio",
+          "minute": 5
+        },
+        {
+          "team": "Carrarese Calcio",
+          "minute": 23
+        },
+        {
+          "team": "Carrarese Calcio",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/sudtirol-carrarese/risultato-gol"
     },
     "recCal20261227P73093278": {
-      "status": "En cours",
-      "provider": "Sky Sport — première mi-temps en direct",
+      "status": "Terminé",
+      "provider": "Sky Sport — Fine",
       "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/virtus-entella-benevento/risultato-gol",
       "observedLive": true,
-      "checkedAt": "2026-12-27T14:44:24.000Z",
-      "statusBasis": "Début réel confirmé"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Virtus Entella",
+          "minute": 11
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/virtus-entella-benevento/risultato-gol"
     },
     "recCal20261227L97815": {
       "status": "En cours",
@@ -44648,11 +44767,35 @@
     },
     "recCal20261227P72531102": {
       "status": "En cours",
+      "provider": "Fil de suivi Primeira Liga — but à 43 min et statistiques",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yuun35/match_thread_santa_clara_vs_estrela_amadora_liga/",
+      "checkedAt": "2026-12-27T16:46:39.000Z"
+    },
+    "recCal20261227L94716": {
+      "status": "En cours",
+      "provider": "Escore — but à 18 min, suivi direct",
+      "sourceUrl": "https://escore.com/en/en/game/al-nassr-club-al-wasl-fc/714109/summary",
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P73093266": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T15:40:53.000Z"
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20261227P72221530": {
+      "status": "En cours",
+      "provider": "Premier League officielle — coup d'envoi confirmé",
+      "sourceUrl": "https://www.premierleague.com/en/matchweek/2026_17/blog",
+      "checkedAt": "2026-12-27T16:46:39.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     }
   }
 }
