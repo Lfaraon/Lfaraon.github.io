@@ -45021,27 +45021,67 @@
     },
     "recCal20261227P73093274": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T20:42:09.000Z",
-      "observedLive": false,
-      "statusBasis": "Fin présumée après 120 minutes ; dernier score provisoire 2-3 à la 67e selon Virgilio, score final non vérifié"
+      "provider": "TNT Sports — fiche Finished",
+      "sourceUrl": "https://www.tntsports.co.uk/football/serie-b/2026-2027/sampdoria-hellas-verona_mtc21920352/live.shtml",
+      "checkedAt": "2026-12-27T21:42:45.000Z",
+      "observedLive": true,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sampdoria",
+          "minute": "43"
+        },
+        {
+          "team": "Hellas Verona",
+          "minute": "49"
+        },
+        {
+          "team": "Sampdoria",
+          "minute": "60"
+        },
+        {
+          "team": "Hellas Verona",
+          "minute": "63"
+        },
+        {
+          "team": "Hellas Verona",
+          "minute": "68"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/serie-b/2026-2027/sampdoria-hellas-verona_mtc21920352/live.shtml"
     },
     "recCal20261227P72221520": {
-      "status": "En cours",
-      "provider": "The Times — dernier score 1-1 après égalisation à la 80e",
-      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-chelea-manchester-united-nottingham-forest-crystal-palace-arsenal-latest-news-577v9mdbb",
-      "checkedAt": "2026-12-27T20:42:09.000Z",
+      "status": "Terminé",
+      "provider": "Sky Sports — fiche FT",
+      "sourceUrl": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+      "checkedAt": "2026-12-27T21:42:45.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; fin non établie dans le flux détaillé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Arsenal FC",
+          "minute": "71"
+        },
+        {
+          "team": "Crystal Palace",
+          "minute": "80"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
     },
     "recCal20261227P72531760": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T20:42:09.000Z",
-      "observedLive": false,
-      "statusBasis": "Heure prévue dépassée ; suivi direct fiable non confirmé"
+      "provider": "Flashscore — début réel confirmé, flux en retard",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/farense-0YgpqHGj/portimonense-6ecm9Xlr/?mid=n5B9Egr1",
+      "checkedAt": "2026-12-27T21:42:45.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé, dernier score provisoire 0-0 à 11:51 ; flux en retard, score final non vérifié"
     }
   }
 }
