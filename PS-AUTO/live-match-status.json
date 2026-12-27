@@ -44519,20 +44519,94 @@
       "regulationGoalsSourceUrl": "https://www.parlandodisport.it/2026/12/27/live-serie-b-modena-palermo-le-formazioni-ufficiali-4/"
     },
     "recCal20261227L96510": {
-      "status": "En cours",
-      "provider": "r/ScottishFootball — fil de suivi avec événements",
-      "sourceUrl": "https://www.reddit.com/r/ScottishFootball/comments/1yuqlo6/match_thread_heart_of_midlothian_vs_hibernian/",
-      "statusBasis": "Dernier direct consulté : 80e minute, 1-0 provisoire, but Altena 68e ; flux en retard sur l'horaire",
+      "status": "Terminé",
+      "provider": "SPFL — compte rendu officiel final",
+      "sourceUrl": "https://spfl.co.uk/news/hearts-win-edinburgh-derby-51599",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2026-12-27T13:46:30.000Z"
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hearts",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://bigworldsports.com/match/scotland/heart-of-midlothian-fc-hibernian-fc/2586837"
     },
     "recCal20261227L97808": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "checkedAt": "2026-12-27T14:44:24.000Z"
+    },
+    "recCal20261227P72221518": {
       "status": "En cours",
-      "provider": "Voetbalkrant — direct avec événements",
-      "sourceUrl": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/anderlecht/sint-truiden/live-bertaccini-zet-anderlecht-weer-op-voorsprong-maar-wat-steekt-kokubo-vandaag-allemaal-uit",
-      "statusBasis": "Dernier direct consulté : 45e minute, 2-1 provisoire, buts aux 13e, 25e et 40e minutes",
+      "provider": "The Guardian — direct, but de João Pedro à 7 min",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
       "observedLive": true,
-      "checkedAt": "2026-12-27T13:46:30.000Z"
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P72531754": {
+      "status": "En cours",
+      "provider": "Camel Live — première mi-temps, statistiques observées",
+      "sourceUrl": "https://www.camel1.to/es/football/match/avs-futebol-sad-vs-porto-b/n54qllhngxoxqvy",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P73093260": {
+      "status": "En cours",
+      "provider": "Lega B — rencontre Live au tableau officiel",
+      "sourceUrl": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P73093264": {
+      "status": "En cours",
+      "provider": "Sky Sport — première mi-temps en direct",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/catanzaro-empoli/risultato-gol",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P73093268": {
+      "status": "En cours",
+      "provider": "Cuore Grigiorosso — coup d’envoi et action à 2 min",
+      "sourceUrl": "https://www.cuoregrigiorosso.com/live-cremonese-ascoli-2026-2027/",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P73093270": {
+      "status": "En cours",
+      "provider": "La Repubblica — direct à 12 min",
+      "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-b-2026/diretta-mantova-padova-g2670854/",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P73093276": {
+      "status": "En cours",
+      "provider": "La Repubblica — direct à 20 min, but à 5 min",
+      "sourceUrl": "https://www.repubblica.it/sport/dirette/calcio/serie-b-2026/diretta-sudtirol-carrarese-g2670857/",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227P73093278": {
+      "status": "En cours",
+      "provider": "Sky Sport — première mi-temps en direct",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/virtus-entella-benevento/risultato-gol",
+      "observedLive": true,
+      "checkedAt": "2026-12-27T14:44:24.000Z",
+      "statusBasis": "Début réel confirmé"
     }
   }
 }
