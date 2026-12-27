@@ -44750,28 +44750,70 @@
       "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-19/virtus-entella-benevento/risultato-gol"
     },
     "recCal20261227L97815": {
-      "status": "En cours",
-      "provider": "Voetbalkrant — direct, actions à 14 min",
+      "status": "Terminé",
+      "provider": "Pro League officielle — résultat final",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/krc-genk/lommel-sk/live-genk-gaat-voorzichtig-naar-voor-maar-kan-pieklak-nog-niet-bedreigen",
-      "checkedAt": "2026-12-27T15:40:53.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-16-krc-genk-vs-lommel-sk-733",
+      "checkedAt": "2026-12-27T17:42:35.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lommel SK",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.proleague.be/wedstrijden/seizoen-2026-2027-jupiler-pro-league-16-krc-genk-vs-lommel-sk-733"
     },
     "recCal20261227L97840": {
-      "status": "En cours",
-      "provider": "KQBĐTT — direct 1-0 à 14 min",
+      "status": "Terminé",
+      "provider": "Futbol24 — Full-time",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://ketquatructuyen.net/en/tran-dau/enppi-vs-national-bank-of-egypt-27-12-2026",
-      "checkedAt": "2026-12-27T15:40:53.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://futbol24.mobi/football/egypt/premier-league/enppi-vs-national-bank-of-egypt/1612320",
+      "checkedAt": "2026-12-27T17:42:35.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Enppi",
+          "minute": 11
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://futbol24.mobi/football/egypt/premier-league/enppi-vs-national-bank-of-egypt/1612320"
     },
     "recCal20261227P72531102": {
-      "status": "En cours",
-      "provider": "Fil de suivi Primeira Liga — but à 43 min et statistiques",
+      "status": "Terminé",
+      "provider": "FotMob — FT",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé",
-      "sourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yuun35/match_thread_santa_clara_vs_estrela_amadora_liga/",
-      "checkedAt": "2026-12-27T16:46:39.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj?player=1542030",
+      "checkedAt": "2026-12-27T17:42:35.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Santa Clara Azores",
+          "minute": 43
+        },
+        {
+          "team": "Santa Clara Azores",
+          "minute": 58
+        },
+        {
+          "team": "Santa Clara Azores",
+          "minute": 68
+        },
+        {
+          "team": "Santa Clara Azores",
+          "minute": 85
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj?player=1542030"
     },
     "recCal20261227L94716": {
       "status": "En cours",
@@ -44783,11 +44825,11 @@
     },
     "recCal20261227P73093266": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-27T16:46:39.000Z",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "provider": "Eurosport — direct, but et 22e minute",
+      "sourceUrl": "https://www.eurosport.it/calcio/serie-b/2026-2027/cesena-pisa_mtc21920449/live.shtml",
+      "checkedAt": "2026-12-27T17:42:35.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20261227P72221530": {
       "status": "En cours",
@@ -44796,6 +44838,14 @@
       "checkedAt": "2026-12-27T16:46:39.000Z",
       "observedLive": true,
       "statusBasis": "Début réel confirmé"
+    },
+    "recCal20261227L97799": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-27T17:42:35.000Z",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
     }
   }
 }
