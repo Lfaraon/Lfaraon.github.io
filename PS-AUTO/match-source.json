@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-26T22:49:02.074Z",
+  "snapshotAt": "2026-12-28T10:22:45.568Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -24764,6 +24764,662 @@
       "kickoff": "2026-12-28T18:00:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261229P72340246",
+      "name": "Wrexham AFC – Blackburn Rovers",
+      "sport": "Football",
+      "kickoff": "2026-12-29T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72531768",
+      "name": "FC Penafiel – Amarante FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261229P72531090",
+      "name": "Casa Pia Lisbon – FC Famalicao",
+      "sport": "Football",
+      "kickoff": "2026-12-29T18:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal"
+    },
+    {
+      "id": "recCal20261229P72740992",
+      "name": "Forest Green Rovers – Solihull Moors FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261229P72221546",
+      "name": "Hull City – Leeds United",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261229P72221554",
+      "name": "Tottenham Hotspur – Brighton & Hove Albion",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261229P72341532",
+      "name": "Bromley FC – Oxford United",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72342528",
+      "name": "Colchester United – Crawley Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72341534",
+      "name": "Cambridge United – Doncaster Rovers",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72340234",
+      "name": "Millwall FC – Portsmouth FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72342544",
+      "name": "Swindon Town – Exeter City",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72341542",
+      "name": "Stockport County FC – Huddersfield Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72340240",
+      "name": "Swansea City – Queens Park Rangers",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72342548",
+      "name": "York City FC – Fleetwood Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72342530",
+      "name": "Crewe Alexandra – Tranmere Rovers FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72342540",
+      "name": "Port Vale – Bristol Rovers",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72340244",
+      "name": "West Bromwich Albion – Preston North End",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72342538",
+      "name": "Northampton Town – Cheltenham Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72342536",
+      "name": "Newport County – Shrewsbury Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72341544",
+      "name": "Wigan Athletic – Notts County",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72342534",
+      "name": "Grimsby Town – Oldham Athletic",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72741000",
+      "name": "Wealdstone FC – Eastleigh FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261229P72340226",
+      "name": "Bristol City – Stoke City",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72342532",
+      "name": "Gillingham FC – Barnet FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72341536",
+      "name": "Leyton Orient London – Leicester City",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72341546",
+      "name": "Wycombe Wanderers – Stevenage FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72340232",
+      "name": "Middlesbrough FC – Bolton Wanderers",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72740986",
+      "name": "Boston United FC – Harrogate Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "England - National League"
+    },
+    {
+      "id": "recCal20261229P72341528",
+      "name": "Barnsley FC – Burton Albion",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72341526",
+      "name": "AFC Wimbledon – Luton Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72342546",
+      "name": "Walsall FC – Chesterfield FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72341530",
+      "name": "Blackpool FC – Bradford City FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72340242",
+      "name": "Watford FC – Wolverhampton Wanderers",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72340236",
+      "name": "Norwich City – Charlton Athletic",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72340230",
+      "name": "Derby County – Sheffield United",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72342526",
+      "name": "Accrington Stanley – Rotherham United",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72341540",
+      "name": "Sheffield Wednesday – Mansfield Town",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72341538",
+      "name": "Plymouth Argyle – Milton Keynes Dons",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72342542",
+      "name": "Rochdale AFC – Salford City",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League Two (D4)"
+    },
+    {
+      "id": "recCal20261229P72340228",
+      "name": "Burnley FC – Lincoln City",
+      "sport": "Football",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72341548",
+      "name": "Reading FC – Peterborough United",
+      "sport": "Football",
+      "kickoff": "2026-12-29T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "League One (D3)"
+    },
+    {
+      "id": "recCal20261229P72340224",
+      "name": "Birmingham City – Cardiff City",
+      "sport": "Football",
+      "kickoff": "2026-12-29T20:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72340238",
+      "name": "Southampton FC – West Ham United",
+      "sport": "Football",
+      "kickoff": "2026-12-29T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Championship (D2)"
+    },
+    {
+      "id": "recCal20261229P72221542",
+      "name": "Everton FC – Manchester City",
+      "sport": "Football",
+      "kickoff": "2026-12-29T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261229P72531104",
+      "name": "SL Benfica – Sporting CP",
+      "sport": "Football",
+      "kickoff": "2026-12-29T20:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal"
+    },
+    {
+      "id": "recCal20261230P72531756",
+      "name": "SL Benfica B – Sporting CP B",
+      "sport": "Football",
+      "kickoff": "2026-12-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261230P72531762",
+      "name": "CD Feirense – CD Tondela",
+      "sport": "Football",
+      "kickoff": "2026-12-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261230P72221550",
+      "name": "Manchester United – Sunderland AFC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261230P72221552",
+      "name": "Newcastle United – Nottingham Forest",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261230P72221544",
+      "name": "Fulham FC – Arsenal FC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261230P72221540",
+      "name": "Crystal Palace – AFC Bournemouth",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261230P72221538",
+      "name": "Coventry City – Brentford FC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261230P72531092",
+      "name": "Estoril Praia – FC Alverca SAD",
+      "sport": "Football",
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal"
+    },
+    {
+      "id": "recCal20261230P72221536",
+      "name": "Aston Villa – Liverpool FC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261230P72531766",
+      "name": "Lusitania FC Lourosa – UD Leiria",
+      "sport": "Football",
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Liga Portugal 2"
+    },
+    {
+      "id": "recCal20261230P72221548",
+      "name": "Ipswich Town – Chelsea FC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League"
+    },
+    {
+      "id": "recCal20261228L98784",
+      "name": "Al-Arabi Doha – Lusail City",
+      "sport": "Football",
+      "kickoff": "2026-12-28T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Stars Cup Qatar"
+    },
+    {
+      "id": "recCal20261229L96711",
+      "name": "Melbourne Victory FC – Wellington Phoenix FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T08:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "A-League Australie"
+    },
+    {
+      "id": "recCal20261229L98249",
+      "name": "Dubai United – Khor Fakkan Club",
+      "sport": "Football",
+      "kickoff": "2026-12-29T12:55:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261229L98303",
+      "name": "Sharjah FC – Al-Nasr Dubai SC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T12:55:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261229L98217",
+      "name": "Wadi Degla – Asyut Petroleum",
+      "sport": "Football",
+      "kickoff": "2026-12-29T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261229L98253",
+      "name": "El Gaish – Ceramica Cleopatra",
+      "sport": "Football",
+      "kickoff": "2026-12-29T15:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261229L98620",
+      "name": "Al Ain FC – Ajman Club",
+      "sport": "Football",
+      "kickoff": "2026-12-29T15:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261229L98301",
+      "name": "Ironi Kiryat Shmona FC – Hapoel Jerusalem FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T17:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261229L98299",
+      "name": "Ironi Tiberias – Maccabi Ironi Petah Tikva FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T17:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261229L98300",
+      "name": "Hapoel Petah Tikva FC – Maccabi Haifa FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T17:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261229L98626",
+      "name": "Modern Sport – Al-Masry",
+      "sport": "Football",
+      "kickoff": "2026-12-29T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261229L98221",
+      "name": "ZED – Smouha",
+      "sport": "Football",
+      "kickoff": "2026-12-29T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premier League Egypte"
+    },
+    {
+      "id": "recCal20261229L98352",
+      "name": "Beitar Jerusalem FC – Bnei Sakhnin FC",
+      "sport": "Football",
+      "kickoff": "2026-12-29T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261230L97903",
+      "name": "Brisbane Roar FC – Perth Glory FC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T08:40:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "A-League Australie"
+    },
+    {
+      "id": "recCal20261230L98727",
+      "name": "Al Wahda FC (UAE) – Hatta SC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T12:55:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261230L98433",
+      "name": "Shabab Al Ahli Dubai Club – Al Ittihad Kalba",
+      "sport": "Football",
+      "kickoff": "2026-12-30T12:55:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261230L98694",
+      "name": "Al Jazira (UAE) – FC Baniyas",
+      "sport": "Football",
+      "kickoff": "2026-12-30T15:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "UAE League"
+    },
+    {
+      "id": "recCal20261230L98423",
+      "name": "Hapoel Haifa FC – Maccabi Netanya FC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T17:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261230L98518",
+      "name": "Hapoel Ramat Gan Givatayim FC – H. Tel Aviv",
+      "sport": "Football",
+      "kickoff": "2026-12-30T18:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261230L98519",
+      "name": "Maccabi Tel Aviv – H. Beer Sheva",
+      "sport": "Football",
+      "kickoff": "2026-12-30T18:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligat ha'Al Israël"
+    },
+    {
+      "id": "recCal20261230L97769",
+      "name": "Hibernian – St. Mirren",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261230L97768",
+      "name": "Glasgow Rangers – Dundee FC",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261230L97772",
+      "name": "St. Johnstone – Hearts",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261230L97773",
+      "name": "Aberdeen – Motherwell",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261230L97770",
+      "name": "Kilmarnock – Falkirk",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261230L97771",
+      "name": "Dundee Utd – Celtic Glasgow",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Premiership Ecosse"
     }
   ]
 }
