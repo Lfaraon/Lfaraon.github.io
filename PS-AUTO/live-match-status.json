@@ -45120,12 +45120,118 @@
       "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2026/12/28/national/australia/a-league/2026-2027/regular-season/sydney-fc/vs/macarthur-fc"
     },
     "recCal20261228L98784": {
-      "status": "En cours",
-      "provider": "Sofascore — direct confirmé par score et minute de jeu",
-      "sourceUrl": "https://www.sofascore.com/football/match/lusail-sc-al-arabi-sc/UNrsbdKc",
-      "checkedAt": "2026-12-28T13:46:37.000Z",
+      "status": "Terminé",
+      "provider": "Qatar Stars League — compte rendu officiel (FT)",
+      "sourceUrl": "https://www.qsl.qa/index.php/ar/node/23157",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur la fiche du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Lusail City",
+          "minute": 7
+        },
+        {
+          "team": "Al-Arabi Doha",
+          "minute": 41
+        },
+        {
+          "team": "Lusail City",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.qsl.qa/index.php/ar/node/23157"
+    },
+    "recCal20261228P72740998": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/tamworth/kidderminster-harriers/572723",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72740996": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/sutton-united/southend-united/572722",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72740988": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/carlisle-united/hartlepool-united/572717",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72740982": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/afc-fylde/gateshead/572719",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72741004": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/worthing/aldershot-town/572726",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72741002": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/woking/yeovil-town/572725",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72740990": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/fc-halifax-town/scunthorpe-united/572720",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72740984": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/altrincham/barrow/572715",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228P72740994": {
+      "status": "En cours",
+      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/hornchurch/boreham-wood/572721",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
+    },
+    "recCal20261228L97989": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": false,
+      "statusBasis": "Horaire dépassé ; début réel non confirmé, sources encore programmées"
+    },
+    "recCal20261228L98579": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "observedLive": false,
+      "statusBasis": "Horaire dépassé ; début réel non confirmé, sources encore programmées"
     }
   }
 }
