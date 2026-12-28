@@ -45403,12 +45403,19 @@
       "status": "Terminé",
       "provider": "Sportradar StatsHub — résultat final confirmé (FT)",
       "sourceUrl": "https://statshub.sportradar.com/sportradar/en/match/73463802",
-      "checkedAt": "2026-12-28T17:44:27.000Z",
+      "checkedAt": "2026-12-28T18:46:51.612Z",
       "observedLive": true,
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "1-0",
       "regulationScore": "1-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Mokawloon",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoremondo.com/fr/match/al-moqaouloun-al-arab-abu-qir-semad-fc-31991884"
     },
     "recCal20261228L98579": {
       "status": "Terminé",
@@ -45427,6 +45434,38 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.thefishy.uk/livematch2/el-gouna-v-ghazl-el-mehalla-1612319"
+    },
+    "recCal20261228P72531096": {
+      "status": "En cours",
+      "provider": "Fussball-liveticker — première mi-temps observée",
+      "sourceUrl": "https://fussball-liveticker.com/spiel/maritimo-madeirasc-braga/2615949",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par suivi du match",
+      "checkedAt": "2026-12-28T18:46:51.612Z"
+    },
+    "recCal20261228L98522": {
+      "status": "En cours",
+      "provider": "Flashscore — première mi-temps et statistiques observées",
+      "sourceUrl": "https://www.flashscore.nl/wedstrijd/voetbal/al-ahly-EPsYDm4A/el-ettehad-el-sakandary-WpApD7JG/?mid=2VjeBpmp",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par suivi du match",
+      "checkedAt": "2026-12-28T18:46:51.612Z"
+    },
+    "recCal20261228L98533": {
+      "status": "En cours",
+      "provider": "FlashSport — première mi-temps et chronologie observées",
+      "sourceUrl": "https://flashsportapp.com/fr/football/match/olympic-el-qanah-petrojet-2026-12-28-1612325/",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par suivi du match",
+      "checkedAt": "2026-12-28T18:46:51.612Z"
+    },
+    "recCal20261228P72531094": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Coup d'envoi prévu dépassé, début non confirmé",
+      "checkedAt": "2026-12-28T18:46:51.612Z"
     }
   }
 }
