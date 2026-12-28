@@ -45146,92 +45146,287 @@
       "regulationGoalsSourceUrl": "https://www.qsl.qa/index.php/ar/node/23157"
     },
     "recCal20261228P72740998": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/tamworth/kidderminster-harriers/572723",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "status": "Terminé",
+      "provider": "Flashscore — résultat final confirmé (FT)",
+      "sourceUrl": "https://www.flashscore.fr/match/football/kidderminster-UZCe41Bj/tamworth-6kmzF1qt/",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-6",
+      "regulationScore": "2-6",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tamworth FC",
+          "minute": 23
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 26
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 41
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 44
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 55
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 58
+        },
+        {
+          "team": "Tamworth FC",
+          "minute": 83
+        },
+        {
+          "team": "Kidderminster Harriers FC",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.fr/match/football/kidderminster-UZCe41Bj/tamworth-6kmzF1qt/"
     },
     "recCal20261228P72740996": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final confirmé (FT)",
       "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/sutton-united/southend-united/572722",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Southend United",
+          "minute": 18
+        },
+        {
+          "team": "Southend United",
+          "minute": 34
+        },
+        {
+          "team": "Southend United",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/sutton-united/southend-united/572722"
     },
     "recCal20261228P72740988": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/carlisle-united/hartlepool-united/572717",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "status": "Terminé",
+      "provider": "TNT Sports — résultat final confirmé (FT)",
+      "sourceUrl": "https://www.tntsports.co.uk/football/national-league/2026-2027/carlisle-united-hartlepool-united_mtc21906414/live.shtml",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hartlepool United",
+          "minute": 29
+        },
+        {
+          "team": "Hartlepool United",
+          "minute": 46
+        },
+        {
+          "team": "Carlisle United",
+          "minute": 48
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/carlisle-united/hartlepool-united/572717"
     },
     "recCal20261228P72740982": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/afc-fylde/gateshead/572719",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "status": "Terminé",
+      "provider": "Futbol24 — résultat final confirmé (FT)",
+      "sourceUrl": "https://www.futbol24.com/match/2026/12/28/national/england/national-league/2026-2027/afc-fylde/vs/gateshead",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AFC Fylde",
+          "minute": 28
+        },
+        {
+          "team": "Gateshead FC",
+          "minute": 57
+        },
+        {
+          "team": "AFC Fylde",
+          "minute": 95
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2026/12/28/national/england/national-league/2026-2027/afc-fylde/vs/gateshead"
     },
     "recCal20261228P72741004": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/worthing/aldershot-town/572726",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "status": "Terminé",
+      "provider": "Sportradar StatsHub — résultat final confirmé (FT)",
+      "sourceUrl": "https://statshub.sportradar.com/sportradar/en/match/72741004/report",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Aldershot Town FC",
+          "minute": 10
+        },
+        {
+          "team": "Worthing FC",
+          "minute": 59
+        },
+        {
+          "team": "Worthing FC",
+          "minute": 60
+        },
+        {
+          "team": "Worthing FC",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://statshub.sportradar.com/sportradar/en/match/72741004/report"
     },
     "recCal20261228P72741002": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final confirmé (FT)",
       "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/woking/yeovil-town/572725",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Woking FC",
+          "minute": 58
+        },
+        {
+          "team": "Yeovil Town",
+          "minute": 77
+        },
+        {
+          "team": "Woking FC",
+          "minute": 94
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/woking/yeovil-town/572725"
     },
     "recCal20261228P72740990": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final confirmé (FT)",
       "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/fc-halifax-town/scunthorpe-united/572720",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Scunthorpe United",
+          "minute": 3
+        },
+        {
+          "team": "Scunthorpe United",
+          "minute": 50
+        },
+        {
+          "team": "FC Halifax Town",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.co.uk/match/football/halifax-nXxWpLmT/scunthorpe-r5LLTyT3/?mid=0xyKCe3E"
     },
     "recCal20261228P72740984": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/altrincham/barrow/572715",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "status": "Terminé",
+      "provider": "Sportradar StatsHub — résultat final confirmé (FT)",
+      "sourceUrl": "https://statshub.sportradar.com/sportradar/en/match/72740984/report",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Barrow AFC",
+          "minute": 60
+        },
+        {
+          "team": "Altrincham FC",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://statshub.sportradar.com/sportradar/en/match/72740984/report"
     },
     "recCal20261228P72740994": {
-      "status": "En cours",
-      "provider": "Football Web Pages — première mi-temps, score et minute observés",
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final confirmé (FT)",
       "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/hornchurch/boreham-wood/572721",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Boreham Wood FC",
+          "minute": 6
+        },
+        {
+          "team": "Boreham Wood FC",
+          "minute": 70
+        },
+        {
+          "team": "Boreham Wood FC",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/national-league/hornchurch/boreham-wood/572721"
     },
     "recCal20261228L97989": {
-      "status": "En cours",
-      "provider": "Sportradar StatsHub — deuxième mi-temps, score et minute observés",
+      "status": "Terminé",
+      "provider": "Sportradar StatsHub — résultat final confirmé (FT)",
       "sourceUrl": "https://statshub.sportradar.com/sportradar/en/match/73463802",
-      "checkedAt": "2026-12-28T16:47:38.000Z",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20261228L98579": {
-      "status": "En cours",
-      "provider": "All Football — score et minute observés",
-      "sourceUrl": "https://m.dongqiudi.com/en/live/ghazl-el-mahallah-vs-el-gouna-fc/50002847-50008202",
-      "checkedAt": "2026-12-28T16:47:38.000Z",
+      "status": "Terminé",
+      "provider": "The Fishy — résultat final confirmé (FT)",
+      "sourceUrl": "https://www.thefishy.uk/livematch2/el-gouna-v-ghazl-el-mehalla-1612319",
+      "checkedAt": "2026-12-28T17:44:27.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé sur le suivi du match"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ghazl El Mahallah",
+          "minute": 37
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.uk/livematch2/el-gouna-v-ghazl-el-mehalla-1612319"
     }
   }
 }
