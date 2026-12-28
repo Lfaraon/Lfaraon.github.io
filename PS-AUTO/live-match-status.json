@@ -45498,19 +45498,33 @@
     },
     "recCal20261228P72531094": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Fin présumée à +120 min, score non vérifié",
-      "checkedAt": "2026-12-28T20:45:03.000Z"
+      "provider": "Sky Sports — résultat final confirmé (FT)",
+      "sourceUrl": "https://www.skysports.com/football/gil-vicente-vs-arouca/564301",
+      "observedLive": true,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-28T21:46:01.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Arouca",
+          "minute": 13
+        },
+        {
+          "team": "Gil Vicente Barcelos",
+          "minute": 29
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/gil-vicente-vs-arouca/564301"
     },
     "recCal20261228P72531100": {
       "status": "En cours",
-      "statusBasis": "Début présumé à l'heure prévue",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-28T20:45:03.000Z"
+      "statusBasis": "Début réel confirmé (buts à 12, 20 et 33 min)",
+      "provider": "Escore — suivi détaillé du match, corroboré par Flashscore",
+      "observedLive": true,
+      "sourceUrl": "https://escore.com/en/en/game/fc-porto-nacional-da-madeir/575244/summary",
+      "checkedAt": "2026-12-28T21:46:01.000Z"
     }
   }
 }
