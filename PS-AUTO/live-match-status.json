@@ -45461,11 +45461,11 @@
     },
     "recCal20261228P72531094": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://raw.githubusercontent.com/Lfaraon/Lfaraon.github.io/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Coup d'envoi prévu dépassé, début non confirmé",
-      "checkedAt": "2026-12-28T18:46:51.612Z"
+      "provider": "Sky Sports — commentaires de jeu et mi-temps confirmés",
+      "sourceUrl": "https://www.skysports.com/football/gil-vicente-vs-arouca/live/8462025414374898232",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par suivi du match",
+      "checkedAt": "2026-12-28T19:47:05.000Z"
     }
   }
 }
