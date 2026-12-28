@@ -45519,12 +45519,34 @@
       "regulationGoalsSourceUrl": "https://www.skysports.com/football/gil-vicente-vs-arouca/564301"
     },
     "recCal20261228P72531100": {
-      "status": "En cours",
-      "statusBasis": "Début réel confirmé (buts à 12, 20 et 33 min)",
-      "provider": "Escore — suivi détaillé du match, corroboré par Flashscore",
+      "status": "Terminé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "provider": "Football-data.org — match 567394 FINISHED / REGULAR ; FOX Sports — chronologie confirmée",
       "observedLive": true,
-      "sourceUrl": "https://escore.com/en/en/game/fc-porto-nacional-da-madeir/575244/summary",
-      "checkedAt": "2026-12-28T21:46:01.000Z"
+      "sourceUrl": "https://www.foxsports.com/soccer/primeria-liga-fc-porto-vs-nacional-dec-28-2026-game-boxscore-912993",
+      "checkedAt": "2026-12-28T22:46:38.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Porto",
+          "minute": 12
+        },
+        {
+          "team": "Nacional da Madeira",
+          "minute": 20
+        },
+        {
+          "team": "FC Porto",
+          "minute": 33
+        },
+        {
+          "team": "FC Porto",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.foxsports.com/soccer/primeria-liga-fc-porto-vs-nacional-dec-28-2026-game-boxscore-912993"
     }
   }
 }
