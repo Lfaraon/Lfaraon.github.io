@@ -45219,19 +45219,19 @@
     },
     "recCal20261228L97989": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
-      "observedLive": false,
-      "statusBasis": "Horaire dépassé ; début réel non confirmé, sources encore programmées"
+      "provider": "Sportradar StatsHub — deuxième mi-temps, score et minute observés",
+      "sourceUrl": "https://statshub.sportradar.com/sportradar/en/match/73463802",
+      "checkedAt": "2026-12-28T16:47:38.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
     },
     "recCal20261228L98579": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-28T15:46:15.000Z",
-      "observedLive": false,
-      "statusBasis": "Horaire dépassé ; début réel non confirmé, sources encore programmées"
+      "provider": "All Football — score et minute observés",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/ghazl-el-mahallah-vs-el-gouna-fc/50002847-50008202",
+      "checkedAt": "2026-12-28T16:47:38.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur le suivi du match"
     }
   }
 }
