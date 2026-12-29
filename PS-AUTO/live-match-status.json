@@ -45872,308 +45872,413 @@
       "regulationGoalsSourceUrl": "https://www.ynet.co.il/sport/israelisoccer/article/b1fb6lbfqe"
     },
     "recCal20261229P72531090": {
-      "status": "En cours",
-      "provider": "Flashscore — 59′, 1-2 provisoire ; flux décalé",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "Flashscore — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.flashscore.pl/mecz/pilka-nozna/casa-pia-QFHt9Zgs/famalicao-ABBgitC3/?mid=88HjCGUp",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "sourceUrl": "https://www.flashscore.pt/noticias/o-castigo-da-casa-emprestada-casa-pia-empata-com-o-famalicao/OURJPxAk/",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": "4"
+        },
+        {
+          "team": "home",
+          "minute": "27"
+        },
+        {
+          "team": "away",
+          "minute": "53"
+        },
+        {
+          "team": "home",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.pt/noticias/o-castigo-da-casa-emprestada-casa-pia-empata-com-o-famalicao/OURJPxAk/"
     },
     "recCal20261229P72740992": {
-      "status": "En cours",
-      "provider": "Flashscore — 45+4′, 3-0 provisoire",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
-      "observedLive": true,
-      "sourceUrl": "https://www.flashscore.co.za/match/soccer/forest-green-v7ZNnsJG/solihull-moors-xAcLgIDU/",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72221546": {
-      "status": "En cours",
-      "provider": "Guardian — 0-3 à la pause",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "TNT Sports — Finished",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "sourceUrl": "https://www.tntsports.co.uk/football/premier-league/2026-2027/hull-city-leeds-united_mtc21883065/live.shtml",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "0-5",
+      "regulationScore": "0-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": "5"
+        },
+        {
+          "team": "away",
+          "minute": "37"
+        },
+        {
+          "team": "away",
+          "minute": "40"
+        },
+        {
+          "team": "away",
+          "minute": "80"
+        },
+        {
+          "team": "away",
+          "minute": "87"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/premier-league/2026-2027/hull-city-leeds-united_mtc21883065/live.shtml"
     },
     "recCal20261229P72221554": {
-      "status": "En cours",
-      "provider": "Guardian — 1-1 à la pause",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "Guardian — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": "4"
+        },
+        {
+          "team": "away",
+          "minute": "32"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch"
     },
     "recCal20261229P72341532": {
-      "status": "En cours",
-      "provider": "TNT Sports — 42′, 0-1 provisoire",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
-      "observedLive": true,
-      "sourceUrl": "https://www.tntsports.co.uk/football/league-one/2026-2027/bromley-oxford-united_mtc21886755/live.shtml",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342528": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341534": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72340234": {
-      "status": "En cours",
-      "provider": "Guardian — score provisoire 1-1",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
-      "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342544": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341542": {
-      "status": "En cours",
-      "provider": "Guardian — score provisoire 1-0",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20261229P72340240": {
-      "status": "En cours",
-      "provider": "Guardian — score provisoire 1-1",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
-      "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342548": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342530": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342540": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72340244": {
-      "status": "En cours",
-      "provider": "Guardian — score provisoire 0-4",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "0-6",
+      "regulationScore": "0-6",
+      "statusCode": "FT"
     },
     "recCal20261229P72342538": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342536": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341544": {
-      "status": "En cours",
-      "provider": "TNT Sports — 31′, 0-0 provisoire",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
-      "observedLive": true,
-      "sourceUrl": "https://www.tntsports.co.uk/football/league-one/2026-2027/wigan-athletic-notts-county_mtc21886756/live.shtml",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342534": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72741000": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72340226": {
-      "status": "En cours",
-      "provider": "TNT Sports — 0-0 à la pause",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "TNT Sports — Finished",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/bristol-city-stoke-city_mtc21887587/live.shtml",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": "52"
+        },
+        {
+          "team": "away",
+          "minute": "70"
+        },
+        {
+          "team": "away",
+          "minute": "79"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/bristol-city-stoke-city_mtc21887587/live.shtml"
     },
     "recCal20261229P72342532": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341536": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341546": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72340232": {
-      "status": "En cours",
-      "provider": "Guardian — score provisoire 1-1",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20261229P72740986": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341528": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341526": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
-    },
-    "recCal20261229P72342546": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
-    },
-    "recCal20261229P72341530": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
-    },
-    "recCal20261229P72340242": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
-    },
-    "recCal20261229P72340236": {
-      "status": "En cours",
-      "provider": "Guardian — score provisoire 1-0",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT"
+    },
+    "recCal20261229P72342546": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
+    },
+    "recCal20261229P72341530": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
+    },
+    "recCal20261229P72340242": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
+    },
+    "recCal20261229P72340236": {
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72340230": {
-      "status": "En cours",
-      "provider": "TNT Sports — 2-0 à la pause",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
-      "observedLive": true,
-      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/derby-county-sheffield-united_mtc21887690/live.shtml",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342526": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "status": "Terminé",
+      "provider": "Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT"
     },
     "recCal20261229P72341540": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72341538": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72342542": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
-      "observedLive": true,
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T21:47:45.000Z"
     },
     "recCal20261229P72340228": {
-      "status": "En cours",
-      "provider": "TNT Sports — 33′, 0-0 provisoire",
-      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "status": "Terminé",
+      "provider": "Guardian — résultat final confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/burnley-lincoln-city_mtc21887683/live.shtml",
-      "checkedAt": "2026-12-29T20:47:28.000Z"
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "home",
+          "minute": "67"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/burnley-lincoln-city_mtc21887683/live.shtml"
     },
     "recCal20261229P72340238": {
       "status": "En cours",
@@ -46192,12 +46297,15 @@
       "statusBasis": "Activité observée ; flux potentiellement décalé"
     },
     "recCal20261229P72340224": {
-      "status": "En cours",
-      "provider": "Guardian — score provisoire 1-1",
+      "status": "Terminé",
+      "provider": "Guardian — résultat final confirmé",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
       "observedLive": true,
-      "statusBasis": "Activité observée ; flux potentiellement décalé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT"
     },
     "recCal20261229P72341548": {
       "status": "En cours",
@@ -46209,11 +46317,11 @@
     },
     "recCal20261229P72531104": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T20:47:28.000Z",
-      "observedLive": false,
-      "statusBasis": "Coup d’envoi présumé selon calendrier ; activité non confirmée"
+      "provider": "Sky Sports — but de Zalazar à la 5e minute ; début réel confirmé",
+      "sourceUrl": "https://www.skysports.com/football/benfica-vs-sporting-lisbon/teams/8148373160871701232",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé ; score final non établi"
     }
   }
 }
