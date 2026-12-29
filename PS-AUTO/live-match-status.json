@@ -45883,19 +45883,19 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
-          "minute": "4"
+          "team": "FC Famalicao",
+          "minute": 4
         },
         {
-          "team": "home",
-          "minute": "27"
+          "team": "Casa Pia Lisbon",
+          "minute": 27
         },
         {
-          "team": "away",
-          "minute": "53"
+          "team": "FC Famalicao",
+          "minute": 53
         },
         {
-          "team": "home",
+          "team": "Casa Pia Lisbon",
           "minute": "90+4"
         }
       ],
@@ -45903,11 +45903,14 @@
     },
     "recCal20261229P72740992": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "provider": "Press Association — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": true,
+      "sourceUrl": "https://www.expressandstar.com/uk-sports/forest-green-put-six-past-solihull-moors-in-their-biggest-win-of-the-season-9531332",
+      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "score": "6-0",
+      "regulationScore": "6-0",
+      "statusCode": "FT"
     },
     "recCal20261229P72221546": {
       "status": "Terminé",
@@ -45921,24 +45924,24 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
-          "minute": "5"
+          "team": "Leeds United",
+          "minute": 5
         },
         {
-          "team": "away",
-          "minute": "37"
+          "team": "Leeds United",
+          "minute": 37
         },
         {
-          "team": "away",
-          "minute": "40"
+          "team": "Leeds United",
+          "minute": 40
         },
         {
-          "team": "away",
-          "minute": "80"
+          "team": "Leeds United",
+          "minute": 80
         },
         {
-          "team": "away",
-          "minute": "87"
+          "team": "Leeds United",
+          "minute": 87
         }
       ],
       "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/premier-league/2026-2027/hull-city-leeds-united_mtc21883065/live.shtml"
@@ -45955,12 +45958,12 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
-          "minute": "4"
+          "team": "Tottenham Hotspur",
+          "minute": 4
         },
         {
-          "team": "away",
-          "minute": "32"
+          "team": "Brighton & Hove Albion",
+          "minute": 32
         }
       ],
       "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch"
@@ -46111,16 +46114,16 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "away",
-          "minute": "52"
+          "team": "Stoke City",
+          "minute": 52
         },
         {
-          "team": "away",
-          "minute": "70"
+          "team": "Stoke City",
+          "minute": 70
         },
         {
-          "team": "away",
-          "minute": "79"
+          "team": "Stoke City",
+          "minute": 79
         }
       ],
       "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/bristol-city-stoke-city_mtc21887587/live.shtml"
@@ -46274,8 +46277,8 @@
       "statusCode": "FT",
       "regulationGoals": [
         {
-          "team": "home",
-          "minute": "67"
+          "team": "Burnley FC",
+          "minute": 67
         }
       ],
       "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/burnley-lincoln-city_mtc21887683/live.shtml"
