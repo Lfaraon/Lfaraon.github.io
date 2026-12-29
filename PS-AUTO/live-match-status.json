@@ -45594,13 +45594,13 @@
     },
     "recCal20261229L98303": {
       "status": "Terminé",
-      "provider": "Statz — résultat final confirmé (FT) et chronologie des buts",
-      "sourceUrl": "https://statz.ai/h2h/al-sharjah-vs-al-nasr/19889047",
-      "checkedAt": "2026-12-29T14:51:37.000Z",
+      "provider": "UAE Pro League — résultat officiel corrigeant 3-0",
+      "sourceUrl": "https://www.uaepl.ae/en/fixtures/22e17f74-7604-11f1-b32b-0289588efdb9",
+      "checkedAt": "2026-12-29T20:49:00.000Z",
       "observedLive": true,
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "score": "3-0",
-      "regulationScore": "3-0",
+      "score": "4-0",
+      "regulationScore": "4-0",
       "statusCode": "FT",
       "regulationGoals": [
         {
@@ -45614,9 +45614,13 @@
         {
           "team": "Sharjah FC",
           "minute": "45+3"
+        },
+        {
+          "team": "Sharjah FC",
+          "minute": 70
         }
       ],
-      "regulationGoalsSourceUrl": "https://statz.ai/h2h/al-sharjah-vs-al-nasr/19889047"
+      "regulationGoalsSourceUrl": "https://us.soccerway.com/game/al-nasr-40ZYZrBI/al-sharjah-YqFkJ2t6/"
     },
     "recCal20261229L98217": {
       "status": "Terminé",
@@ -45829,19 +45833,43 @@
     },
     "recCal20261229L98221": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-29T20:47:28.000Z",
-      "statusBasis": "Fin présumée à +120 min ; aucun FT disponible (Flashscore, Sofascore, FilGoal, fédération égyptienne)"
+      "provider": "Korascore — compte rendu final confirmé",
+      "sourceUrl": "https://korascore.net/masr-vs-smouha-sc-result-2026-12-29/",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T20:49:00.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "ZED",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://korascore.net/masr-vs-smouha-sc-result-2026-12-29/"
     },
     "recCal20261229L98352": {
-      "status": "En cours",
-      "provider": "Sport5 — 98′ affichée ; pas de fin explicite",
-      "sourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150319",
+      "status": "Terminé",
+      "provider": "Ynet — compte rendu final confirmé ; The Fishy FT",
+      "sourceUrl": "https://www.ynet.co.il/sport/israelisoccer/article/b1fb6lbfqe",
       "observedLive": true,
-      "checkedAt": "2026-12-29T20:47:28.000Z",
-      "statusBasis": "Activité observée ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T20:49:00.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Beitar Jerusalem FC",
+          "minute": 61
+        },
+        {
+          "team": "Beitar Jerusalem FC",
+          "minute": "90+5"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.ynet.co.il/sport/israelisoccer/article/b1fb6lbfqe"
     },
     "recCal20261229P72531090": {
       "status": "En cours",
@@ -45885,19 +45913,19 @@
     },
     "recCal20261229P72342528": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341534": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72340234": {
       "status": "En cours",
@@ -45909,11 +45937,11 @@
     },
     "recCal20261229P72342544": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341542": {
       "status": "En cours",
@@ -45933,27 +45961,27 @@
     },
     "recCal20261229P72342548": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72342530": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72342540": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72340244": {
       "status": "En cours",
@@ -45965,19 +45993,19 @@
     },
     "recCal20261229P72342538": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72342536": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341544": {
       "status": "En cours",
@@ -45989,19 +46017,19 @@
     },
     "recCal20261229P72342534": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72741000": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72340226": {
       "status": "En cours",
@@ -46013,27 +46041,27 @@
     },
     "recCal20261229P72342532": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341536": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341546": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72340232": {
       "status": "En cours",
@@ -46045,51 +46073,51 @@
     },
     "recCal20261229P72740986": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341528": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341526": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72342546": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341530": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72340242": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72340236": {
       "status": "En cours",
@@ -46109,35 +46137,35 @@
     },
     "recCal20261229P72342526": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341540": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72341538": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72342542": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi",
+      "observedLive": true,
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z"
     },
     "recCal20261229P72340228": {
       "status": "En cours",
@@ -46173,11 +46201,11 @@
     },
     "recCal20261229P72341548": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T20:47:28.000Z",
-      "observedLive": false,
-      "statusBasis": "Coup d’envoi présumé selon calendrier ; activité non confirmée"
+      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
+      "sourceUrl": "https://www.tipcrown.com/livescores",
+      "checkedAt": "2026-12-29T20:49:00.000Z",
+      "observedLive": true,
+      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi"
     },
     "recCal20261229P72531104": {
       "status": "En cours",
