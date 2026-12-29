@@ -45663,28 +45663,79 @@
       "regulationGoalsSourceUrl": "https://www.btolat.com/news/419094"
     },
     "recCal20261229L98620": {
-      "status": "En cours",
-      "provider": "ATSCORE — activité confirmée à la 63e minute",
-      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19781214",
+      "status": "Terminé",
+      "provider": "BeSoccer — résultat final et événements confirmés",
+      "sourceUrl": "https://www.besoccer.com/match/al-ain-62/ajman/2027244729/events",
       "observedLive": true,
-      "checkedAt": "2026-12-29T17:41:49.000Z",
-      "statusBasis": "Activité réelle confirmée sur la fiche du match ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T18:41:48.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20261229L98301": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T17:41:49.000Z"
+      "provider": "ATSCORE — activité observée 31′",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19764772",
+      "checkedAt": "2026-12-29T18:41:48.000Z"
     },
     "recCal20261229L98299": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T17:41:49.000Z"
+      "provider": "Futbol24 — coup d’envoi observé",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.futbol24.com/match/2026/12/29/national/israel/premier-league/2026-2027/ironi-tiberias/vs/maccabi-pt",
+      "checkedAt": "2026-12-29T18:41:48.000Z"
+    },
+    "recCal20261229L98300": {
+      "status": "En cours",
+      "provider": "TribuneScore — activité observée 5′",
+      "sourceUrl": "https://tribunescore.com/en/match/1555586-hapoel-petah-tikva-maccabi-haifa",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T18:41:48.000Z",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé"
+    },
+    "recCal20261229P72340246": {
+      "status": "En cours",
+      "provider": "Flashscore — activité observée 5′",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/blackburn-6Nl8nagD/wrexham-IgO7K1ZA/?mid=2Z2MSJzP",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T18:41:48.000Z",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé"
+    },
+    "recCal20261229P72531768": {
+      "status": "En cours",
+      "provider": "GoalFox — activité observée 8′",
+      "sourceUrl": "https://goalfox.app/match/penafiel-vs-amarante-480680",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T18:41:48.000Z",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé"
+    },
+    "recCal20261229L98626": {
+      "status": "En cours",
+      "provider": "TheFishy — activité observée 4′",
+      "sourceUrl": "https://thefishy.co.uk/livematch2/modern-sport-fc-v-al-masry-1612321",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T18:41:48.000Z",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé"
+    },
+    "recCal20261229L98221": {
+      "status": "En cours",
+      "provider": "eScore — activité observée 13′",
+      "sourceUrl": "https://escore.com/en/en/game/zed-fc-smouha-sc/621657/statistics",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T18:41:48.000Z",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé"
+    },
+    "recCal20261229L98352": {
+      "status": "En cours",
+      "provider": "Flashscore — activité observée 17′",
+      "sourceUrl": "https://www.flashscore.de/spiel/fussball/b-jerusalem-t2BgeFT0/sakhnin-jHv2BXr7/",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T18:41:48.000Z",
+      "statusBasis": "Début réel confirmé sur la fiche du match ; flux potentiellement décalé"
     }
   }
 }
