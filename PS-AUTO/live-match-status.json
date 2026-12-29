@@ -45575,20 +45575,48 @@
       "regulationGoalsSourceUrl": "https://futbol24.mobi/football/australia/a-league/melbourne-victory-vs-wellington-phoenix/1593730"
     },
     "recCal20261229L98249": {
-      "status": "En cours",
-      "provider": "Tahminal — activité live observée (13e minute, corners et attaques)",
-      "sourceUrl": "https://tahminal.com/de/mac-analizi/dubai-united-khor-fakkan-2026-12-29",
-      "checkedAt": "2026-12-29T13:48:58.000Z",
+      "status": "Terminé",
+      "provider": "Statz — résultat final confirmé (FT) et chronologie des buts",
+      "sourceUrl": "https://statz.ai/h2h/dubai-united-vs-khorfakkan-club/19889044",
+      "checkedAt": "2026-12-29T14:51:37.000Z",
       "observedLive": true,
-      "statusBasis": "Début confirmé par activité en direct"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Khor Fakkan Club",
+          "minute": 51
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://statz.ai/h2h/dubai-united-vs-khorfakkan-club/19889044"
     },
     "recCal20261229L98303": {
-      "status": "En cours",
-      "provider": "Rotascore — activité live observée (40e minute, but à la 17e)",
-      "sourceUrl": "https://www.rotascore.com/en/match/al-sharjah-al-nasr-dubai/vjxm8ghkv1zor6o",
-      "checkedAt": "2026-12-29T13:48:58.000Z",
+      "status": "Terminé",
+      "provider": "Statz — résultat final confirmé (FT) et chronologie des buts",
+      "sourceUrl": "https://statz.ai/h2h/al-sharjah-vs-al-nasr/19889047",
+      "checkedAt": "2026-12-29T14:51:37.000Z",
       "observedLive": true,
-      "statusBasis": "Début confirmé par activité en direct"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sharjah FC",
+          "minute": 17
+        },
+        {
+          "team": "Sharjah FC",
+          "minute": 45
+        },
+        {
+          "team": "Sharjah FC",
+          "minute": "45+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://statz.ai/h2h/al-sharjah-vs-al-nasr/19889047"
     }
   }
 }
