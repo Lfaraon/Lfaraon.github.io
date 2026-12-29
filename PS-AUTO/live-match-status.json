@@ -45620,27 +45620,27 @@
     },
     "recCal20261229L98217": {
       "status": "En cours",
-      "provider": "Global Sports Archive — début confirmé",
-      "sourceUrl": "https://globalsportsarchive.com/en/soccer/match/2026-12-29/wadi-degla-sc-vs-asyut-petroleum-sc/4444284/overview",
+      "provider": "Flashscore — activité confirmée à la mi-temps",
+      "sourceUrl": "https://www.flashscore.com.mx/partido/futbol/asyut-petroleum-W0hTETl4/wadi-degla-8hYMzzVB/?mid=6a5PG6PM",
       "observedLive": true,
-      "checkedAt": "2026-12-29T15:47:08.000Z",
-      "statusBasis": "Début réel confirmé sur la fiche du match"
+      "checkedAt": "2026-12-29T16:44:55.000Z",
+      "statusBasis": "Activité réelle confirmée sur la fiche du match ; flux potentiellement décalé"
     },
     "recCal20261229L98253": {
       "status": "En cours",
-      "provider": "LodiScore — début confirmé",
-      "sourceUrl": "https://lodiscore.com/football/match/talaea-ei-gaish-vs-ceramica-cleopatra-fc-3059541/",
+      "provider": "ATSCORE — activité confirmée à la 59e minute",
+      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19889081",
       "observedLive": true,
-      "checkedAt": "2026-12-29T15:47:08.000Z",
-      "statusBasis": "Début réel confirmé sur la fiche du match"
+      "checkedAt": "2026-12-29T16:44:55.000Z",
+      "statusBasis": "Activité réelle confirmée sur la fiche du match ; flux potentiellement décalé"
     },
     "recCal20261229L98620": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-29T15:47:08.000Z",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié"
+      "provider": "Scores247 — début réel confirmé par les événements du match",
+      "sourceUrl": "https://scores247.live/match/al-ain-fcajman-club/2694409",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T16:44:55.000Z",
+      "statusBasis": "Activité réelle confirmée sur la fiche du match ; flux potentiellement décalé"
     }
   }
 }
