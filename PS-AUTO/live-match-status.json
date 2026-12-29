@@ -45619,28 +45619,72 @@
       "regulationGoalsSourceUrl": "https://statz.ai/h2h/al-sharjah-vs-al-nasr/19889047"
     },
     "recCal20261229L98217": {
-      "status": "En cours",
-      "provider": "Flashscore — activité confirmée à la mi-temps",
-      "sourceUrl": "https://www.flashscore.com.mx/partido/futbol/asyut-petroleum-W0hTETl4/wadi-degla-8hYMzzVB/?mid=6a5PG6PM",
+      "status": "Terminé",
+      "provider": "The Fishy — résultat final confirmé (FT) et chronologie des buts",
+      "sourceUrl": "https://www.thefishy.co.uk/livematch2/wadi-degla-v-asyut-petrol-1612326",
       "observedLive": true,
-      "checkedAt": "2026-12-29T16:44:55.000Z",
-      "statusBasis": "Activité réelle confirmée sur la fiche du match ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T17:41:49.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wadi Degla",
+          "minute": 29
+        },
+        {
+          "team": "Asyut Petroleum",
+          "minute": 45
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.thefishy.co.uk/livematch2/wadi-degla-v-asyut-petrol-1612326"
     },
     "recCal20261229L98253": {
-      "status": "En cours",
-      "provider": "ATSCORE — activité confirmée à la 59e minute",
-      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19889081",
+      "status": "Terminé",
+      "provider": "Btolat — résultat final confirmé et chronologie des buts",
+      "sourceUrl": "https://www.btolat.com/news/419094",
       "observedLive": true,
-      "checkedAt": "2026-12-29T16:44:55.000Z",
-      "statusBasis": "Activité réelle confirmée sur la fiche du match ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T17:41:49.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "El Gaish",
+          "minute": 50
+        },
+        {
+          "team": "Ceramica Cleopatra",
+          "minute": 58
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.btolat.com/news/419094"
     },
     "recCal20261229L98620": {
       "status": "En cours",
-      "provider": "Scores247 — début réel confirmé par les événements du match",
-      "sourceUrl": "https://scores247.live/match/al-ain-fcajman-club/2694409",
+      "provider": "ATSCORE — activité confirmée à la 63e minute",
+      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19781214",
       "observedLive": true,
-      "checkedAt": "2026-12-29T16:44:55.000Z",
+      "checkedAt": "2026-12-29T17:41:49.000Z",
       "statusBasis": "Activité réelle confirmée sur la fiche du match ; flux potentiellement décalé"
+    },
+    "recCal20261229L98301": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T17:41:49.000Z"
+    },
+    "recCal20261229L98299": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé ; début réel non confirmé",
+      "observedLive": false,
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T17:41:49.000Z"
     }
   }
 }
