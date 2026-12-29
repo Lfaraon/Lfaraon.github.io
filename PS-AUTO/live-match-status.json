@@ -45970,43 +45970,129 @@
     },
     "recCal20261229P72341532": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Oxford United",
+          "minute": "30"
+        },
+        {
+          "team": "Bromley FC",
+          "minute": "76"
+        },
+        {
+          "team": "Bromley FC",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72342528": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Colchester United",
+          "minute": "35"
+        },
+        {
+          "team": "Colchester United",
+          "minute": "55"
+        },
+        {
+          "team": "Colchester United",
+          "minute": "74"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72341534": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cambridge United",
+          "minute": "68"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72340234": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — Championship FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Portsmouth FC",
+          "minute": "32"
+        },
+        {
+          "team": "Millwall FC",
+          "minute": "40"
+        },
+        {
+          "team": "Portsmouth FC",
+          "minute": "51"
+        },
+        {
+          "team": "Millwall FC",
+          "minute": "80"
+        },
+        {
+          "team": "Millwall FC",
+          "minute": "85"
+        },
+        {
+          "team": "Millwall FC",
+          "minute": "90"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship"
     },
     "recCal20261229P72342544": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Exeter City",
+          "minute": "68"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72341542": {
       "status": "Terminé",
@@ -46021,35 +46107,99 @@
     },
     "recCal20261229P72340240": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — Championship FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Queens Park Rangers",
+          "minute": "25"
+        },
+        {
+          "team": "Swansea City",
+          "minute": "38"
+        },
+        {
+          "team": "Swansea City",
+          "minute": "83"
+        },
+        {
+          "team": "Queens Park Rangers",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship"
     },
     "recCal20261229P72342548": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "York City FC",
+          "minute": "2"
+        },
+        {
+          "team": "Fleetwood Town",
+          "minute": "47"
+        },
+        {
+          "team": "York City FC",
+          "minute": "52"
+        },
+        {
+          "team": "Fleetwood Town",
+          "minute": "60"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72342530": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Crewe Alexandra",
+          "minute": "1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72342540": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Port Vale",
+          "minute": "88"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72340244": {
       "status": "Terminé",
@@ -46064,43 +46214,104 @@
     },
     "recCal20261229P72342538": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Northampton Town",
+          "minute": "74"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72342536": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Shropshire Star — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.shropshirestar.com/sport/football/shrewsbury-town-fc/newport-0-0-shrewsbury-salop-end-2026-with-goalless-stalemate-at-rodney-parade-9531281",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.shropshirestar.com/sport/football/shrewsbury-town-fc/newport-0-0-shrewsbury-salop-end-2026-with-goalless-stalemate-at-rodney-parade-9531281"
     },
     "recCal20261229P72341544": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Notts County",
+          "minute": "36"
+        },
+        {
+          "team": "Wigan Athletic",
+          "minute": "90+5"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72342534": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Grimsby Town",
+          "minute": "18"
+        },
+        {
+          "team": "Grimsby Town",
+          "minute": "41"
+        },
+        {
+          "team": "Oldham Athletic",
+          "minute": "78"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72741000": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Eastleigh FC — compte rendu officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://eastleighfc.com/2026/12/report-wealdstone-1-1-eastleigh/",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wealdstone FC",
+          "minute": "20"
+        },
+        {
+          "team": "Eastleigh FC",
+          "minute": "54"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://eastleighfc.com/2026/12/report-wealdstone-1-1-eastleigh/"
     },
     "recCal20261229P72340226": {
       "status": "Terminé",
@@ -46130,27 +46341,85 @@
     },
     "recCal20261229P72342532": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Barnet FC",
+          "minute": "1"
+        },
+        {
+          "team": "Gillingham FC",
+          "minute": "9"
+        },
+        {
+          "team": "Gillingham FC",
+          "minute": "27"
+        },
+        {
+          "team": "Gillingham FC",
+          "minute": "58"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72341536": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leyton Orient London",
+          "minute": "46"
+        },
+        {
+          "team": "Leicester City",
+          "minute": "90"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72341546": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wycombe Wanderers",
+          "minute": "45+1"
+        },
+        {
+          "team": "Wycombe Wanderers",
+          "minute": "53"
+        },
+        {
+          "team": "Wycombe Wanderers",
+          "minute": "75"
+        },
+        {
+          "team": "Wycombe Wanderers",
+          "minute": "80"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72340232": {
       "status": "Terminé",
@@ -46165,70 +46434,191 @@
     },
     "recCal20261229P72740986": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
-    },
-    "recCal20261229P72341528": {
-      "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
-    },
-    "recCal20261229P72341526": {
-      "status": "Terminé",
-      "provider": "Guardian — résultat final confirmé",
+      "provider": "Soccerbase — résultat du 29 décembre",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.soccerbase.com/matches/results.sd?date=2021-06-17%2F1000",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
       "score": "0-3",
       "regulationScore": "0-3",
       "statusCode": "FT"
     },
+    "recCal20261229P72341528": {
+      "status": "Terminé",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Barnsley FC",
+          "minute": "7"
+        },
+        {
+          "team": "Burton Albion",
+          "minute": "49"
+        },
+        {
+          "team": "Barnsley FC",
+          "minute": "55"
+        },
+        {
+          "team": "Barnsley FC",
+          "minute": "71"
+        },
+        {
+          "team": "Barnsley FC",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
+    },
+    "recCal20261229P72341526": {
+      "status": "Terminé",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": true,
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Luton Town",
+          "minute": "7"
+        },
+        {
+          "team": "Luton Town",
+          "minute": "42"
+        },
+        {
+          "team": "Luton Town",
+          "minute": "61"
+        },
+        {
+          "team": "AFC Wimbledon",
+          "minute": "68"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
+    },
     "recCal20261229P72342546": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Chesterfield FC",
+          "minute": "45"
+        },
+        {
+          "team": "Walsall FC",
+          "minute": "89"
+        },
+        {
+          "team": "Walsall FC",
+          "minute": "90+8"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72341530": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bradford City FC",
+          "minute": "22"
+        },
+        {
+          "team": "Bradford City FC",
+          "minute": "45"
+        },
+        {
+          "team": "Bradford City FC",
+          "minute": "67"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72340242": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Sky Sports — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.skysports.com/football/news/13621978/watford-0-0-wolves-adam-armstrong-sees-late-red-in-goalless-draw",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/news/13621978/watford-0-0-wolves-adam-armstrong-sees-late-red-in-goalless-draw"
     },
     "recCal20261229P72340236": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — Championship FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Norwich City",
+          "minute": "36"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship"
     },
     "recCal20261229P72340230": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — Championship FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Derby County",
+          "minute": "44"
+        },
+        {
+          "team": "Derby County",
+          "minute": "45+1"
+        },
+        {
+          "team": "Sheffield United",
+          "minute": "62"
+        },
+        {
+          "team": "Sheffield United",
+          "minute": "80"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/uefa-champions-league/fixtures-results/championship"
     },
     "recCal20261229P72342526": {
       "status": "Terminé",
@@ -46243,27 +46633,76 @@
     },
     "recCal20261229P72341540": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "5-0",
+      "regulationScore": "5-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sheffield Wednesday",
+          "minute": "34"
+        },
+        {
+          "team": "Sheffield Wednesday",
+          "minute": "56"
+        },
+        {
+          "team": "Sheffield Wednesday",
+          "minute": "65"
+        },
+        {
+          "team": "Sheffield Wednesday",
+          "minute": "69"
+        },
+        {
+          "team": "Sheffield Wednesday",
+          "minute": "75"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72341538": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League One FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Milton Keynes Dons",
+          "minute": "30"
+        },
+        {
+          "team": "Milton Keynes Dons",
+          "minute": "36"
+        },
+        {
+          "team": "Plymouth Argyle",
+          "minute": "87"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results"
     },
     "recCal20261229P72342542": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score final non vérifié",
+      "provider": "Football Web Pages — League Two FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T21:47:45.000Z"
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/league-two/league-two/fixtures-results/league-two"
     },
     "recCal20261229P72340228": {
       "status": "Terminé",
@@ -46284,20 +46723,43 @@
       "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/burnley-lincoln-city_mtc21887683/live.shtml"
     },
     "recCal20261229P72340238": {
-      "status": "En cours",
-      "provider": "TNT Sports — 13′, 0-0 provisoire",
+      "status": "Terminé",
+      "provider": "TNT Sports — fiche FT",
       "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/southampton-west-ham-united_mtc21887265/live.shtml",
-      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
       "observedLive": true,
-      "statusBasis": "Activité observée ; flux potentiellement décalé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "West Ham United",
+          "minute": "60"
+        },
+        {
+          "team": "West Ham United",
+          "minute": "82"
+        },
+        {
+          "team": "West Ham United",
+          "minute": "89"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/southampton-west-ham-united_mtc21887265/live.shtml"
     },
     "recCal20261229P72221542": {
-      "status": "En cours",
-      "provider": "Guardian — 29′, activité confirmée",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "status": "Terminé",
+      "provider": "Reuters — compte rendu final",
+      "sourceUrl": "https://www.reuters.com/sports/soccer/man-city-manager-maresca-drops-donnarumma-everton-game-2026-12-29/",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
       "observedLive": true,
-      "statusBasis": "Activité observée ; flux potentiellement décalé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.reuters.com/sports/soccer/man-city-manager-maresca-drops-donnarumma-everton-game-2026-12-29/"
     },
     "recCal20261229P72340224": {
       "status": "Terminé",
@@ -46311,12 +46773,30 @@
       "statusCode": "FT"
     },
     "recCal20261229P72341548": {
-      "status": "En cours",
-      "provider": "TipCrown — minute de jeu et score provisoire affichés dans le tableau des directs",
-      "sourceUrl": "https://www.tipcrown.com/livescores",
-      "checkedAt": "2026-12-29T20:49:00.000Z",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche FT",
+      "sourceUrl": "https://www.sofascore.com/football/match/peterborough-united-reading/Dseb",
+      "checkedAt": "2026-12-29T22:41:02.000Z",
       "observedLive": true,
-      "statusBasis": "Début observé sur tableau de scores ; flux décalé, score final non établi"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Reading FC",
+          "minute": "30"
+        },
+        {
+          "team": "Peterborough United",
+          "minute": "88"
+        },
+        {
+          "team": "Peterborough United",
+          "minute": "89"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/peterborough-united-reading/Dseb"
     },
     "recCal20261229P72531104": {
       "status": "En cours",
