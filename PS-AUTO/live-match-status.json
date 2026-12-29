@@ -45549,12 +45549,30 @@
       "regulationGoalsSourceUrl": "https://www.foxsports.com/soccer/primeria-liga-fc-porto-vs-nacional-dec-28-2026-game-boxscore-912993"
     },
     "recCal20261229L96711": {
-      "status": "En cours",
-      "provider": "All Football / Dongqiudi — direct observé",
-      "statusBasis": "Début confirmé par score en cours (0-2 à la 44e, provisoire)",
-      "checkedAt": "2026-12-29T09:40:48.000Z",
+      "status": "Terminé",
+      "provider": "Shensuan Sports — FULL TIME confirmé ; Futbol24 — chronologie des buts",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-29T10:48:21.000Z",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/preview/54522400"
+      "sourceUrl": "https://www.shensuansports.com/en/match/melbourne-victory-13967-v-wellington-phoenix-14753-2026-12-29-4590445",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wellington Phoenix FC",
+          "minute": 5
+        },
+        {
+          "team": "Wellington Phoenix FC",
+          "minute": 13
+        },
+        {
+          "team": "Melbourne Victory FC",
+          "minute": 55
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://futbol24.mobi/football/australia/a-league/melbourne-victory-vs-wellington-phoenix/1593730"
     }
   }
 }
