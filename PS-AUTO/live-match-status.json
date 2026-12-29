@@ -45573,6 +45573,22 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://futbol24.mobi/football/australia/a-league/melbourne-victory-vs-wellington-phoenix/1593730"
+    },
+    "recCal20261229L98249": {
+      "status": "En cours",
+      "provider": "Tahminal — activité live observée (13e minute, corners et attaques)",
+      "sourceUrl": "https://tahminal.com/de/mac-analizi/dubai-united-khor-fakkan-2026-12-29",
+      "checkedAt": "2026-12-29T13:48:58.000Z",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par activité en direct"
+    },
+    "recCal20261229L98303": {
+      "status": "En cours",
+      "provider": "Rotascore — activité live observée (40e minute, but à la 17e)",
+      "sourceUrl": "https://www.rotascore.com/en/match/al-sharjah-al-nasr-dubai/vjxm8ghkv1zor6o",
+      "checkedAt": "2026-12-29T13:48:58.000Z",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par activité en direct"
     }
   }
 }
