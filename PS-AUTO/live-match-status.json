@@ -45690,107 +45690,198 @@
     },
     "recCal20261229L98301": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié. Dernière fiche TheFishy : 63′, flux décalé ; aucun FT trouvé.",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Sport5 — fin confirmée",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": true,
+      "sourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150314",
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hapoel Jerusalem FC",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150314"
     },
     "recCal20261229L98299": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié. Dernière fiche TheFishy : 68′, flux décalé ; aucun FT trouvé.",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Futbol24 — FT confirmé",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": true,
+      "sourceUrl": "https://www.futbol24.com/match/2026/12/29/national/israel/premier-league/2026-2027/ironi-tiberias/vs/maccabi-pt",
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Ironi Tiberias",
+          "minute": 56
+        },
+        {
+          "team": "Maccabi Ironi Petah Tikva FC",
+          "minute": 71
+        },
+        {
+          "team": "Ironi Tiberias",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2026/12/29/national/israel/premier-league/2026-2027/ironi-tiberias/vs/maccabi-pt"
     },
     "recCal20261229L98300": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-29T19:46:12.000Z",
-      "statusBasis": "Fin présumée à +120 min ; score non vérifié. Dernière fiche Flashscore : mi-temps, flux décalé ; aucun FT trouvé."
+      "provider": "ONE — résultat final confirmé ; Sport5 — buts",
+      "sourceUrl": "https://www.one.co.il/Article/543062.html",
+      "observedLive": true,
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-5",
+      "regulationScore": "2-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Hapoel Petah Tikva FC",
+          "minute": 11
+        },
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 20
+        },
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 39
+        },
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 60
+        },
+        {
+          "team": "Hapoel Petah Tikva FC",
+          "minute": 62
+        },
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 68
+        },
+        {
+          "team": "Maccabi Haifa FC",
+          "minute": 72
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150315"
     },
     "recCal20261229P72340246": {
-      "status": "En cours",
-      "provider": "Flashscore — 64′, 0-1 provisoire",
-      "sourceUrl": "https://www.flashscore.co.uk/match/football/blackburn-6Nl8nagD/wrexham-IgO7K1ZA/?mid=2Z2MSJzP",
+      "status": "Terminé",
+      "provider": "Sky Sports — fin du temps réglementaire confirmée",
+      "sourceUrl": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
       "observedLive": true,
-      "checkedAt": "2026-12-29T19:46:12.000Z",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Blackburn Rovers",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785"
     },
     "recCal20261229P72531768": {
-      "status": "En cours",
-      "provider": "Flashscore — 44′, 1-1 provisoire",
-      "sourceUrl": "https://www.flashscore.fr/match/football/amarante-fc-MyEKFJxd/penafiel-lGALDDtR/",
+      "status": "Terminé",
+      "provider": "Placar de Futebol — encerrado",
+      "sourceUrl": "https://www.placardefutebol.com.br/campeonato-portugues-2-divisao/29-12-2026-penafiel-x-amarante.html",
       "observedLive": true,
-      "checkedAt": "2026-12-29T19:46:12.000Z",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Penafiel",
+          "minute": 22
+        },
+        {
+          "team": "Amarante FC",
+          "minute": 38
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.placardefutebol.com.br/campeonato-portugues-2-divisao/29-12-2026-penafiel-x-amarante.html"
     },
     "recCal20261229L98626": {
-      "status": "En cours",
-      "provider": "Flashscore — 48′, 0-0 provisoire",
-      "sourceUrl": "https://www.flashscore.com.ng/match/football/al-masry-4b8hBolT/modern-sport-KCzFp0OB/",
+      "status": "Terminé",
+      "provider": "FilGoal — fin confirmée",
+      "sourceUrl": "https://www.filgoal.com/articles/545198/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%85%D9%88%D8%AF%D8%B1%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-0-0-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9",
       "observedLive": true,
-      "checkedAt": "2026-12-29T19:46:12.000Z",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.filgoal.com/articles/545198/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D9%85%D9%88%D8%AF%D8%B1%D9%86-%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-0-0-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9"
     },
     "recCal20261229L98221": {
-      "status": "En cours",
-      "provider": "Sportfeeds — 61′, 0-0 provisoire",
-      "sourceUrl": "https://www.sportfeeds.live/en/soccer/egypt/egyptian-premier-league-eg/zed-vs-smouha/736379",
-      "observedLive": true,
-      "checkedAt": "2026-12-29T19:46:12.000Z",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "statusBasis": "Fin présumée à +120 min ; aucun FT disponible (Flashscore, Sofascore, FilGoal, fédération égyptienne)"
     },
     "recCal20261229L98352": {
       "status": "En cours",
-      "provider": "Scorix — 45′, 0-0 provisoire",
-      "sourceUrl": "https://scorix.io/match-details.html?id=1555584",
+      "provider": "Sport5 — 98′ affichée ; pas de fin explicite",
+      "sourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150319",
       "observedLive": true,
-      "checkedAt": "2026-12-29T19:46:12.000Z",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé"
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "statusBasis": "Activité observée ; flux potentiellement décalé"
     },
     "recCal20261229P72531090": {
       "status": "En cours",
-      "provider": "Flashscore — 32′, 1-1 provisoire",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé",
+      "provider": "Flashscore — 59′, 1-2 provisoire ; flux décalé",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
       "observedLive": true,
       "sourceUrl": "https://www.flashscore.pl/mecz/pilka-nozna/casa-pia-QFHt9Zgs/famalicao-ABBgitC3/?mid=88HjCGUp",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72740992": {
       "status": "En cours",
-      "provider": "FotScore — 8′, 0-0 provisoire",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé",
+      "provider": "Flashscore — 45+4′, 3-0 provisoire",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
       "observedLive": true,
-      "sourceUrl": "https://www.fotscore.com/en/match/588398-forest-green-rovers-vs-solihull-moors/summary",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "sourceUrl": "https://www.flashscore.co.za/match/soccer/forest-green-v7ZNnsJG/solihull-moors-xAcLgIDU/",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72221546": {
       "status": "En cours",
-      "provider": "TNT Sports — 4′, activité observée",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé",
+      "provider": "Guardian — 0-3 à la pause",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
       "observedLive": true,
-      "sourceUrl": "https://www.tntsports.co.uk/football/premier-league/2026-2027/hull-city-leeds-united_mtc21883065/live.shtml",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72221554": {
       "status": "En cours",
-      "provider": "The Guardian — but de Tottenham signalé",
-      "statusBasis": "Activité observée sur la fiche ou le direct ; flux potentiellement décalé",
+      "provider": "Guardian — 1-1 à la pause",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
       "observedLive": true,
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72341532": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TNT Sports — 42′, 0-1 provisoire",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.tntsports.co.uk/football/league-one/2026-2027/bromley-oxford-united_mtc21886755/live.shtml",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72342528": {
       "status": "En cours",
@@ -45810,11 +45901,11 @@
     },
     "recCal20261229P72340234": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Guardian — score provisoire 1-1",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72342544": {
       "status": "En cours",
@@ -45826,19 +45917,19 @@
     },
     "recCal20261229P72341542": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Guardian — score provisoire 1-0",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72340240": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Guardian — score provisoire 1-1",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72342548": {
       "status": "En cours",
@@ -45866,11 +45957,11 @@
     },
     "recCal20261229P72340244": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Guardian — score provisoire 0-4",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72342538": {
       "status": "En cours",
@@ -45890,11 +45981,11 @@
     },
     "recCal20261229P72341544": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TNT Sports — 31′, 0-0 provisoire",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.tntsports.co.uk/football/league-one/2026-2027/wigan-athletic-notts-county_mtc21886756/live.shtml",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72342534": {
       "status": "En cours",
@@ -45914,11 +46005,11 @@
     },
     "recCal20261229P72340226": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TNT Sports — 0-0 à la pause",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/bristol-city-stoke-city_mtc21887587/live.shtml",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72342532": {
       "status": "En cours",
@@ -45946,11 +46037,11 @@
     },
     "recCal20261229P72340232": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Guardian — score provisoire 1-1",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72740986": {
       "status": "En cours",
@@ -46002,19 +46093,19 @@
     },
     "recCal20261229P72340236": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "Guardian — score provisoire 1-0",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72340230": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
-      "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "provider": "TNT Sports — 2-0 à la pause",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/derby-county-sheffield-united_mtc21887690/live.shtml",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
     },
     "recCal20261229P72342526": {
       "status": "En cours",
@@ -46050,11 +46141,51 @@
     },
     "recCal20261229P72340228": {
       "status": "En cours",
+      "provider": "TNT Sports — 33′, 0-0 provisoire",
+      "statusBasis": "Activité observée ; flux potentiellement décalé",
+      "observedLive": true,
+      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/burnley-lincoln-city_mtc21887683/live.shtml",
+      "checkedAt": "2026-12-29T20:47:28.000Z"
+    },
+    "recCal20261229P72340238": {
+      "status": "En cours",
+      "provider": "TNT Sports — 13′, 0-0 provisoire",
+      "sourceUrl": "https://www.tntsports.co.uk/football/championship/2026-2027/southampton-west-ham-united_mtc21887265/live.shtml",
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "observedLive": true,
+      "statusBasis": "Activité observée ; flux potentiellement décalé"
+    },
+    "recCal20261229P72221542": {
+      "status": "En cours",
+      "provider": "Guardian — 29′, activité confirmée",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "observedLive": true,
+      "statusBasis": "Activité observée ; flux potentiellement décalé"
+    },
+    "recCal20261229P72340224": {
+      "status": "En cours",
+      "provider": "Guardian — score provisoire 1-1",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "observedLive": true,
+      "statusBasis": "Activité observée ; flux potentiellement décalé"
+    },
+    "recCal20261229P72341548": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi présumé selon horaire du calendrier ; activité non confirmée",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T20:47:28.000Z",
       "observedLive": false,
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-29T19:46:12.000Z"
+      "statusBasis": "Coup d’envoi présumé selon calendrier ; activité non confirmée"
+    },
+    "recCal20261229P72531104": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-29T20:47:28.000Z",
+      "observedLive": false,
+      "statusBasis": "Coup d’envoi présumé selon calendrier ; activité non confirmée"
     }
   }
 }
