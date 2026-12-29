@@ -45671,7 +45671,22 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "3-0",
       "regulationScore": "3-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ain FC",
+          "minute": 7
+        },
+        {
+          "team": "Al Ain FC",
+          "minute": 59
+        },
+        {
+          "team": "Al Ain FC",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.besoccer.com/match/al-ain-62/ajman/2027244729/events"
     },
     "recCal20261229L98301": {
       "status": "En cours",
