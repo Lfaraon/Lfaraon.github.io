@@ -46799,12 +46799,34 @@
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/peterborough-united-reading/Dseb"
     },
     "recCal20261229P72531104": {
-      "status": "En cours",
-      "provider": "Sky Sports — but de Zalazar à la 5e minute ; début réel confirmé",
-      "sourceUrl": "https://www.skysports.com/football/benfica-vs-sporting-lisbon/teams/8148373160871701232",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final FT confirmé",
+      "sourceUrl": "https://www.sofascore.com/football/match/benfica-sporting-cp/bkbsgkb",
+      "checkedAt": "2026-12-29T23:42:01.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé ; score final non établi"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sporting CP",
+          "minute": "5"
+        },
+        {
+          "team": "SL Benfica",
+          "minute": "25"
+        },
+        {
+          "team": "SL Benfica",
+          "minute": "34"
+        },
+        {
+          "team": "SL Benfica",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/benfica-sporting-cp/bkbsgkb"
     }
   }
 }
