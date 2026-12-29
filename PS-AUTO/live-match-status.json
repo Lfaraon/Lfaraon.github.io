@@ -45547,6 +45547,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.foxsports.com/soccer/primeria-liga-fc-porto-vs-nacional-dec-28-2026-game-boxscore-912993"
+    },
+    "recCal20261229L96711": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2026-12-29T08:48:41.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
