@@ -46763,14 +46763,45 @@
     },
     "recCal20261229P72340224": {
       "status": "Terminé",
-      "provider": "Guardian — résultat final confirmé",
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "provider": "Sky Sports — résultat final FT et chronologie confirmés",
+      "sourceUrl": "https://www.skysports.com/football/birmingham-city-vs-cardiff-city/report/5334273924813626232",
+      "checkedAt": "2026-12-30T01:49:37.000Z",
       "observedLive": true,
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "score": "2-3",
-      "regulationScore": "2-3",
-      "statusCode": "FT"
+      "score": "3-4",
+      "regulationScore": "3-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cardiff City",
+          "minute": 26
+        },
+        {
+          "team": "Birmingham City",
+          "minute": 32
+        },
+        {
+          "team": "Cardiff City",
+          "minute": 45
+        },
+        {
+          "team": "Birmingham City",
+          "minute": 46
+        },
+        {
+          "team": "Cardiff City",
+          "minute": 62
+        },
+        {
+          "team": "Cardiff City",
+          "minute": 69
+        },
+        {
+          "team": "Birmingham City",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/birmingham-city-vs-cardiff-city/report/5334273924813626232"
     },
     "recCal20261229P72341548": {
       "status": "Terminé",
