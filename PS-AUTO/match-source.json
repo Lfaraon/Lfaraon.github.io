@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2026-12-28T10:22:45.568Z",
+  "snapshotAt": "2026-12-30T14:49:29.865Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -25420,6 +25420,94 @@
       "kickoff": "2026-12-30T19:45:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Premiership Ecosse"
+    },
+    {
+      "id": "recCal20261230L98989",
+      "name": "CR Belouizdad – CS Constantine",
+      "sport": "Football",
+      "kickoff": "2026-12-30T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20261231L97900",
+      "name": "Central Coast Mariners FC – Melbourne City FC",
+      "sport": "Football",
+      "kickoff": "2026-12-31T08:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "A-League Australie"
+    },
+    {
+      "id": "recCal20261231P77238856",
+      "name": "FC Felgueiras 1932 – Estrela Amadora",
+      "sport": "Football",
+      "kickoff": "2026-12-31T11:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe du Portugal"
+    },
+    {
+      "id": "recCal20261231L98802",
+      "name": "Airbus Uk Broughton FC – Connahs Quay Nomads FC",
+      "sport": "Football",
+      "kickoff": "2026-12-31T12:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Cymru Premier Pays de Galles"
+    },
+    {
+      "id": "recCal20261231L98803",
+      "name": "Cardiff Metropolitan University FC – Barry Town United FC",
+      "sport": "Football",
+      "kickoff": "2026-12-31T12:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Cymru Premier Pays de Galles"
+    },
+    {
+      "id": "recCal20261231L99243",
+      "name": "The New Saints FC – Holywell Town",
+      "sport": "Football",
+      "kickoff": "2026-12-31T12:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Cymru Premier Pays de Galles"
+    },
+    {
+      "id": "recCal20261231L98610",
+      "name": "Zamalek – Enppi",
+      "sport": "Football",
+      "kickoff": "2026-12-31T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe d'Egypte"
+    },
+    {
+      "id": "recCal20261231L98559",
+      "name": "Al Ettifaq – Al Fayha",
+      "sport": "Football",
+      "kickoff": "2026-12-31T13:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Saudi Pro League"
+    },
+    {
+      "id": "recCal20261231L99232",
+      "name": "Ammanford – Trefelin FC",
+      "sport": "Football",
+      "kickoff": "2026-12-31T14:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Cymru Premier Pays de Galles"
+    },
+    {
+      "id": "recCal20261231L98558",
+      "name": "Al Khlood – Al Hazem",
+      "sport": "Football",
+      "kickoff": "2026-12-31T15:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Saudi Pro League"
+    },
+    {
+      "id": "recCal20261231L98557",
+      "name": "Al-Ittihad – Al Taawoun",
+      "sport": "Football",
+      "kickoff": "2026-12-31T17:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Saudi Pro League"
     }
   ]
 }
