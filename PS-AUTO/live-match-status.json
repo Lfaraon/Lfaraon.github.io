@@ -46434,14 +46434,29 @@
     },
     "recCal20261229P72740986": {
       "status": "Terminé",
-      "provider": "Soccerbase — résultat du 29 décembre",
+      "provider": "LiveFootball24 — résultat final FT et chronologie confirmés",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "sourceUrl": "https://www.soccerbase.com/matches/results.sd?date=2021-06-17%2F1000",
-      "checkedAt": "2026-12-29T22:41:02.000Z",
+      "sourceUrl": "https://livefootball24.com/match/boston-united-fcharrogate-town/2619205",
+      "checkedAt": "2026-12-30T02:48:45.000Z",
       "score": "0-3",
       "regulationScore": "0-3",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Harrogate Town",
+          "minute": 15
+        },
+        {
+          "team": "Harrogate Town",
+          "minute": 36
+        },
+        {
+          "team": "Harrogate Town",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://livefootball24.com/match/boston-united-fcharrogate-town/2619205"
     },
     "recCal20261229P72341528": {
       "status": "Terminé",
