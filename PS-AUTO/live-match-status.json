@@ -46990,12 +46990,34 @@
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/benfica-sporting-cp/bkbsgkb"
     },
     "recCal20261230L97903": {
-      "status": "En cours",
-      "provider": "RotaScore — commentaire détaillé du match, début réel confirmé",
-      "statusBasis": "Début réel confirmé par événements à 30′ (09:11 UTC), score provisoire non enregistré",
-      "checkedAt": "2026-12-30T09:48:41.000Z",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche actualisée, FT et chronologie confirmés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-30T10:40:28.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.rotascore.com/en/match/brisbane-roar-perth-glory/y0or5jh8plzdqwz"
+      "sourceUrl": "https://www.sofascore.com/football/match/brisbane-roar-perth-glory/Vibstuc",
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Perth Glory FC",
+          "minute": 4
+        },
+        {
+          "team": "Brisbane Roar FC",
+          "minute": 22
+        },
+        {
+          "team": "Perth Glory FC",
+          "minute": 45
+        },
+        {
+          "team": "Perth Glory FC",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/brisbane-roar-perth-glory/Vibstuc"
     }
   }
 }
