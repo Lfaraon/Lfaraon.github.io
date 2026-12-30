@@ -45903,14 +45903,41 @@
     },
     "recCal20261229P72740992": {
       "status": "Terminé",
-      "provider": "Press Association — compte rendu final",
+      "provider": "FotMob — fiche FT et chronologie complète",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.expressandstar.com/uk-sports/forest-green-put-six-past-solihull-moors-in-their-biggest-win-of-the-season-9531332",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/forest-green-rovers-vs-solihull-moors/6rkvphr",
+      "checkedAt": "2026-12-30T03:43:19.000Z",
       "score": "6-0",
       "regulationScore": "6-0",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Forest Green Rovers",
+          "minute": "18"
+        },
+        {
+          "team": "Forest Green Rovers",
+          "minute": "37"
+        },
+        {
+          "team": "Forest Green Rovers",
+          "minute": "42"
+        },
+        {
+          "team": "Forest Green Rovers",
+          "minute": "58"
+        },
+        {
+          "team": "Forest Green Rovers",
+          "minute": "63"
+        },
+        {
+          "team": "Forest Green Rovers",
+          "minute": "68"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/forest-green-rovers-vs-solihull-moors/6rkvphr"
     },
     "recCal20261229P72221546": {
       "status": "Terminé",
@@ -46096,14 +46123,25 @@
     },
     "recCal20261229P72341542": {
       "status": "Terminé",
-      "provider": "Guardian — résultat final confirmé",
+      "provider": "Stativo — fiche FT et chronologie complète",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "sourceUrl": "https://stativo.net/football/matches/2585214/stockport-county-vs-huddersfield",
+      "checkedAt": "2026-12-30T03:43:19.000Z",
       "score": "1-1",
       "regulationScore": "1-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stockport County FC",
+          "minute": "36"
+        },
+        {
+          "team": "Huddersfield Town",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://stativo.net/football/matches/2585214/stockport-county-vs-huddersfield"
     },
     "recCal20261229P72340240": {
       "status": "Terminé",
@@ -46203,14 +46241,41 @@
     },
     "recCal20261229P72340244": {
       "status": "Terminé",
-      "provider": "Guardian — résultat final confirmé",
+      "provider": "Preston North End — compte rendu officiel FT",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "sourceUrl": "https://www.pnefc.net/news/2026/december/29/match-report--west-brom-0-6-pne/",
+      "checkedAt": "2026-12-30T03:43:19.000Z",
       "score": "0-6",
       "regulationScore": "0-6",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Preston North End",
+          "minute": "22"
+        },
+        {
+          "team": "Preston North End",
+          "minute": "32"
+        },
+        {
+          "team": "Preston North End",
+          "minute": "36"
+        },
+        {
+          "team": "Preston North End",
+          "minute": "42"
+        },
+        {
+          "team": "Preston North End",
+          "minute": "57"
+        },
+        {
+          "team": "Preston North End",
+          "minute": "75"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.pnefc.net/news/2026/december/29/match-report--west-brom-0-6-pne/"
     },
     "recCal20261229P72342538": {
       "status": "Terminé",
@@ -46423,14 +46488,37 @@
     },
     "recCal20261229P72340232": {
       "status": "Terminé",
-      "provider": "Guardian — résultat final confirmé",
+      "provider": "Sky Sports — fiche FT et chronologie complète",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "sourceUrl": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/560778",
+      "checkedAt": "2026-12-30T03:43:19.000Z",
       "score": "3-2",
       "regulationScore": "3-2",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Middlesbrough FC",
+          "minute": "32"
+        },
+        {
+          "team": "Bolton Wanderers",
+          "minute": "39"
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": "65"
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": "68"
+        },
+        {
+          "team": "Bolton Wanderers",
+          "minute": "81"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/560778"
     },
     "recCal20261229P72740986": {
       "status": "Terminé",
@@ -46637,14 +46725,41 @@
     },
     "recCal20261229P72342526": {
       "status": "Terminé",
-      "provider": "Guardian — résultat final confirmé",
+      "provider": "Sky Sports — fiche FT et chronologie complète",
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
-      "checkedAt": "2026-12-29T21:47:45.000Z",
+      "sourceUrl": "https://www.skysports.com/football/accrington-vs-rotherham/report/561302",
+      "checkedAt": "2026-12-30T03:43:19.000Z",
       "score": "3-3",
       "regulationScore": "3-3",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Accrington Stanley",
+          "minute": "25"
+        },
+        {
+          "team": "Accrington Stanley",
+          "minute": "41"
+        },
+        {
+          "team": "Accrington Stanley",
+          "minute": "50"
+        },
+        {
+          "team": "Rotherham United",
+          "minute": "70"
+        },
+        {
+          "team": "Rotherham United",
+          "minute": "72"
+        },
+        {
+          "team": "Rotherham United",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/accrington-vs-rotherham/report/561302"
     },
     "recCal20261229P72341540": {
       "status": "Terminé",
