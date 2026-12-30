@@ -47077,11 +47077,11 @@
     },
     "recCal20261230L98694": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu dépassé, début non vérifié",
-      "checkedAt": "2026-12-30T15:46:20.000Z",
-      "observedLive": false,
-      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
+      "provider": "BeSoccer — suivi réel, buts et statistiques de jeu",
+      "statusBasis": "Début réel confirmé : 47e minute, deux buts et statistiques de jeu (score provisoire non enregistré)",
+      "checkedAt": "2026-12-30T16:44:55.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.besoccer.com/match/al-jazira/banni-yas/2027244734"
     }
   }
 }
