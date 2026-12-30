@@ -47111,11 +47111,43 @@
     },
     "recCal20261230L98423": {
       "status": "En cours",
+      "provider": "ATSCORE — statistiques et événement de jeu observés",
+      "statusBasis": "Début réel confirmé (31e minute, tirs et carton)",
+      "checkedAt": "2026-12-30T18:44:10.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19736723"
+    },
+    "recCal20261230P72531762": {
+      "status": "En cours",
+      "provider": "Flashscore — première période et statistiques",
+      "statusBasis": "Début réel confirmé (0-1 à 8:56, statistiques de jeu)",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/feirense-t4p0iC41/tondela-nFFgCnVo/",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T18:44:10.000Z"
+    },
+    "recCal20261230L98518": {
+      "status": "En cours",
+      "provider": "GlobalScoreX — première période et notes de joueurs",
+      "statusBasis": "Début réel confirmé (12e minute, 0-0)",
+      "sourceUrl": "https://www.globalscorex.com/football/match/1555587/hapoel-ramat-gan-vs-hapoel-tel-aviv-2026-12-29",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T18:44:10.000Z"
+    },
+    "recCal20261230P72531756": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "checkedAt": "2026-12-30T17:47:51.000Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "checkedAt": "2026-12-30T18:44:10.000Z"
+    },
+    "recCal20261230L98519": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-30T18:44:10.000Z"
     }
   }
 }
