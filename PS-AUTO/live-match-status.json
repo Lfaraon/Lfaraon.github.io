@@ -47579,19 +47579,63 @@
     },
     "recCal20261230P72531092": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "120 minutes dépassées ; Sporting Life affiche encore 1-1 à 75 minutes, sans fin confirmée",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "A Bola — compte rendu final et chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.abola.pt/futebol/jogo/estoril-alverca-11216391/liveblog",
       "observedLive": false,
-      "checkedAt": "2026-12-30T22:42:53.000Z"
+      "checkedAt": "2026-12-30T23:47:36.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Estoril Praia",
+          "minute": 3
+        },
+        {
+          "team": "FC Alverca SAD",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.abola.pt/futebol/jogo/estoril-alverca-11216391/liveblog"
     },
     "recCal20261230P72531766": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "120 minutes dépassées ; dernier relevé Sofascore 2-3 à 86:02, sans fin confirmée",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Liga Portugal — compte rendu officiel final ; A Bola/Fotscore — chronologie complète",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ligaportugal.pt/news/29531/l.-lourosa-fc-resgata-empate-na-ultima-meia-hora",
       "observedLive": false,
-      "checkedAt": "2026-12-30T22:42:53.000Z"
+      "checkedAt": "2026-12-30T23:47:36.000Z",
+      "score": "3-3",
+      "regulationScore": "3-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "UD Leiria",
+          "minute": 43
+        },
+        {
+          "team": "UD Leiria",
+          "minute": 49
+        },
+        {
+          "team": "UD Leiria",
+          "minute": 52
+        },
+        {
+          "team": "Lusitania FC Lourosa",
+          "minute": 69
+        },
+        {
+          "team": "Lusitania FC Lourosa",
+          "minute": 78
+        },
+        {
+          "team": "Lusitania FC Lourosa",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotscore.com/pt/match/375445-lusitania-lourosa-vs-uniao-de-leiria/events"
     }
   }
 }
