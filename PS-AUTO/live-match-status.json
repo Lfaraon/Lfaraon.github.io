@@ -47111,43 +47111,58 @@
     },
     "recCal20261230L98423": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "120 minutes écoulées ; dernier relevé ATSCORE 69e minute non rafraîchi ; fin et score non vérifiés",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "provider": "Sport5 — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
       "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
+      "sourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150318",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Maccabi Netanya",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150318"
     },
     "recCal20261230P72531762": {
-      "status": "En cours",
-      "provider": "Flashscore — statistiques deuxième période",
-      "statusBasis": "Jeu observé à 70:23, score provisoire non enregistré",
-      "sourceUrl": "https://www.flashscore.co.uk/match/football/feirense-t4p0iC41/tondela-nFFgCnVo/",
-      "observedLive": true,
-      "checkedAt": "2026-12-30T19:45:10.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "120 minutes écoulées ; Flashscore bloqué à 76e minute, fin non vérifiée",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-30T20:43:45.000Z"
     },
     "recCal20261230L98518": {
-      "status": "En cours",
-      "provider": "Hapoel Tel Aviv — commentaire du match, date confirmée par fédération",
-      "statusBasis": "Début confirmé par événements de jeu, but à la 24e minute ; pas de score final",
-      "sourceUrl": "https://www.htafc.co.il/?lang=en%2F",
-      "observedLive": true,
-      "checkedAt": "2026-12-30T19:45:10.000Z"
+      "status": "Terminé",
+      "provider": "Israel Hayom — compte rendu final",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22179763",
+      "observedLive": false,
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22179763"
     },
     "recCal20261230P72531756": {
-      "status": "En cours",
-      "provider": "SL Benfica — commentaire officiel du match",
-      "statusBasis": "Début réel confirmé : but à la 24e minute",
-      "sourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/30/futebol-formacao-benfica-b-sporting-b-liga-2-16-jornada",
-      "observedLive": true,
-      "checkedAt": "2026-12-30T19:45:10.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "120 minutes écoulées ; Benfica officiel bloqué à 70e minute, fin non vérifiée",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-30T20:43:45.000Z"
     },
     "recCal20261230L98519": {
-      "status": "En cours",
-      "provider": "SoccerPunter — fiche match du 30 décembre",
-      "statusBasis": "Début réel confirmé : jeu à la 33e minute ; score provisoire non enregistré",
-      "sourceUrl": "https://www.soccerpunter.com/match/19721127/Maccabi-Tel-Aviv-vs-Hapoel-Be-er-Sheva",
-      "observedLive": true,
-      "checkedAt": "2026-12-30T19:45:10.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "120 minutes écoulées ; Sport5 et Israel Hayom donnent des relevés provisoires contradictoires ; fin non vérifiée",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-30T20:43:45.000Z"
     },
     "recCal20261230P72221550": {
       "status": "En cours",
@@ -47159,27 +47174,27 @@
     },
     "recCal20261230P72221552": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "Buts à 10e et 20e minutes, mi-temps confirmée ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "observedLive": true
     },
     "recCal20261230P72221544": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "Mi-temps et trois buts observés ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "observedLive": true
     },
     "recCal20261230P72221540": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "Mi-temps et occasions de jeu confirmées ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "observedLive": true
     },
     "recCal20261230P72221538": {
       "status": "En cours",
@@ -47199,11 +47214,11 @@
     },
     "recCal20261230L97768": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "Deux buts de Rangers et carton rouge Dundee ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "observedLive": true
     },
     "recCal20261230L97772": {
       "status": "En cours",
@@ -47215,27 +47230,27 @@
     },
     "recCal20261230L97773": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "But de Motherwell confirmé ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "observedLive": true
     },
     "recCal20261230L97770": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "But de Kilmarnock confirmé ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "observedLive": true
     },
     "recCal20261230L97771": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "Égalisation Dundee United avant la pause ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "checkedAt": "2026-12-30T20:43:45.000Z",
+      "observedLive": true
     },
     "recCal20261230L98989": {
       "status": "En cours",
@@ -47244,6 +47259,38 @@
       "statusBasis": "Événement de jeu à la 32e minute ; affichage minute/score divergent, aucun score enregistré",
       "checkedAt": "2026-12-30T19:45:10.000Z",
       "observedLive": true
+    },
+    "recCal20261230P72221536": {
+      "status": "En cours",
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "Début confirmé par le direct et état de jeu ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T20:43:45.000Z"
+    },
+    "recCal20261230P72221548": {
+      "status": "En cours",
+      "provider": "The Guardian — direct du 30 décembre",
+      "statusBasis": "Début confirmé par le direct à 21h23 CET ; aucun score final enregistré",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T20:43:45.000Z"
+    },
+    "recCal20261230P72531092": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-30T20:43:45.000Z"
+    },
+    "recCal20261230P72531766": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2026-12-30T20:43:45.000Z"
     }
   }
 }
