@@ -47129,14 +47129,37 @@
     },
     "recCal20261230P72531762": {
       "status": "Terminé",
-      "provider": "Renascença — compte rendu de la journée, victoire finale de Tondela",
+      "provider": "Flashscore — fiche terminée et chronologie complète",
       "statusBasis": "Score confirmé dans le temps réglementaire",
-      "sourceUrl": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/30/sporting-vence-benfica-no-derbi-das-equipas-b/499421/",
+      "sourceUrl": "https://www.flashscore.fr/match/football/feirense-t4p0iC41/tondela-nFFgCnVo/?mid=fVEHCXCD",
       "observedLive": false,
-      "checkedAt": "2026-12-30T20:47:05.583Z",
+      "checkedAt": "2026-12-30T21:41:40.000Z",
       "score": "2-3",
       "regulationScore": "2-3",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CD Tondela",
+          "minute": 7
+        },
+        {
+          "team": "CD Feirense",
+          "minute": 10
+        },
+        {
+          "team": "CD Feirense",
+          "minute": 30
+        },
+        {
+          "team": "CD Tondela",
+          "minute": 44
+        },
+        {
+          "team": "CD Tondela",
+          "minute": "90+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.fr/match/football/feirense-t4p0iC41/tondela-nFFgCnVo/?mid=fVEHCXCD"
     },
     "recCal20261230L98518": {
       "status": "Terminé",
@@ -47200,52 +47223,142 @@
       "regulationGoalsSourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150316"
     },
     "recCal20261230P72221550": {
-      "status": "En cours",
-      "provider": "The Times — direct Premier League",
-      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-arsenal-liverpool-leeds-aston-villa-latest-news-cbsqjhqh5",
-      "statusBasis": "Début réel confirmé par but à la 2e minute",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "TNT Sports — fiche Finished et buts",
+      "sourceUrl": "https://www.tntsports.co.uk/football/premier-league/2026-2027/manchester-united-sunderland_mtc21883185/live.shtml",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": true,
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Manchester United",
+          "minute": 2
+        },
+        {
+          "team": "Manchester United",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.tntsports.co.uk/football/premier-league/2026-2027/manchester-united-sunderland_mtc21883185/live.shtml"
     },
     "recCal20261230P72221552": {
-      "status": "En cours",
-      "provider": "The Guardian — direct du 30 décembre",
-      "statusBasis": "Buts à 10e et 20e minutes, mi-temps confirmée ; aucun score final enregistré",
+      "status": "Terminé",
+      "provider": "The Guardian — résultats finaux et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-      "checkedAt": "2026-12-30T20:43:45.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": true,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Newcastle United",
+          "minute": 10
+        },
+        {
+          "team": "Newcastle United",
+          "minute": 20
+        },
+        {
+          "team": "Nottingham Forest",
+          "minute": 49
+        },
+        {
+          "team": "Nottingham Forest",
+          "minute": 62
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
     },
     "recCal20261230P72221544": {
-      "status": "En cours",
-      "provider": "The Guardian — direct du 30 décembre",
-      "statusBasis": "Mi-temps et trois buts observés ; aucun score final enregistré",
+      "status": "Terminé",
+      "provider": "The Guardian — full-time et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-      "checkedAt": "2026-12-30T20:43:45.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": true,
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Fulham FC",
+          "minute": 12
+        },
+        {
+          "team": "Arsenal FC",
+          "minute": 20
+        },
+        {
+          "team": "Arsenal FC",
+          "minute": 41
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
     },
     "recCal20261230P72221540": {
-      "status": "En cours",
-      "provider": "The Guardian — direct du 30 décembre",
-      "statusBasis": "Mi-temps et occasions de jeu confirmées ; aucun score final enregistré",
+      "status": "Terminé",
+      "provider": "The Guardian — résultats finaux et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
-      "checkedAt": "2026-12-30T20:43:45.000Z",
-      "observedLive": true
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": true,
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AFC Bournemouth",
+          "minute": 72
+        },
+        {
+          "team": "AFC Bournemouth",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
     },
     "recCal20261230P72221538": {
-      "status": "En cours",
-      "provider": "The Times — direct Premier League",
-      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-arsenal-liverpool-leeds-aston-villa-latest-news-cbsqjhqh5",
-      "statusBasis": "Début réel confirmé par but à la 5e minute",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "The Guardian — résultats finaux et chronologie",
+      "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": true,
+      "score": "1-3",
+      "regulationScore": "1-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Brentford FC",
+          "minute": 5
+        },
+        {
+          "team": "Coventry City",
+          "minute": 27
+        },
+        {
+          "team": "Brentford FC",
+          "minute": 45
+        },
+        {
+          "team": "Brentford FC",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
     },
     "recCal20261230L97769": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "Sporting Life — score en cours",
+      "statusBasis": "Dernier relevé disponible : 1-0 à 61 min ; aucun score final",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/scottish-premiership/62/scores-and-fixtures",
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": true
     },
     "recCal20261230L97768": {
       "status": "En cours",
@@ -47257,11 +47370,11 @@
     },
     "recCal20261230L97772": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": false
+      "provider": "FotMob — fiche du match",
+      "statusBasis": "Début réel confirmé par statistiques et carton ; score final non établi",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/st-johnstone-vs-heart-midlothian/2rzxlk",
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": true
     },
     "recCal20261230L97773": {
       "status": "En cours",
@@ -47288,12 +47401,12 @@
       "observedLive": true
     },
     "recCal20261230L98989": {
-      "status": "En cours",
-      "provider": "Scorwave — chronologie du match",
-      "sourceUrl": "https://scorwave.com/football/match/cr-belouizdad-vs-constantine-2026-12-30/",
-      "statusBasis": "Événement de jeu à la 32e minute ; affichage minute/score divergent, aucun score enregistré",
-      "checkedAt": "2026-12-30T19:45:10.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "120 minutes dépassées ; dernier relevé Football247 à 82 minutes sans confirmation de fin",
+      "checkedAt": "2026-12-30T21:41:40.000Z",
+      "observedLive": false
     },
     "recCal20261230P72221536": {
       "status": "En cours",
@@ -47313,19 +47426,19 @@
     },
     "recCal20261230P72531092": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-30T20:43:45.000Z"
+      "provider": "FotMob — fiche du match",
+      "statusBasis": "Début réel confirmé par but à la 3e minute et statistiques",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/estoril-vs-alverca/2kgbgx",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T21:41:40.000Z"
     },
     "recCal20261230P72531766": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-30T20:43:45.000Z"
+      "provider": "SoccerPunter — fiche du match",
+      "statusBasis": "Score provisoire 0-0 à 23 min ; début réel confirmé",
+      "sourceUrl": "https://www.soccerpunter.com/match/19736408/Lusitania-FC-Lourosa-vs-Uniao-de-Leiria",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T21:41:40.000Z"
     }
   }
 }
