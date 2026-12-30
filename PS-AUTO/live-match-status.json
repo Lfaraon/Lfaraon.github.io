@@ -47129,11 +47129,14 @@
     },
     "recCal20261230P72531762": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "120 minutes écoulées ; Flashscore bloqué à 76e minute, fin non vérifiée",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Renascença — compte rendu de la journée, victoire finale de Tondela",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://rr.pt/bola-branca/noticia/futebol-nacional/2026/12/30/sporting-vence-benfica-no-derbi-das-equipas-b/499421/",
       "observedLive": false,
-      "checkedAt": "2026-12-30T20:43:45.000Z"
+      "checkedAt": "2026-12-30T20:47:05.583Z",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT"
     },
     "recCal20261230L98518": {
       "status": "Terminé",
@@ -47150,19 +47153,51 @@
     },
     "recCal20261230P72531756": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "120 minutes écoulées ; Benfica officiel bloqué à 70e minute, fin non vérifiée",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "SL Benfica — résultat final officiel",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/30/futebol-formacao-benfica-b-sporting-b-liga-2-16-jornada",
       "observedLive": false,
-      "checkedAt": "2026-12-30T20:43:45.000Z"
+      "checkedAt": "2026-12-30T20:47:05.583Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sporting CP B",
+          "minute": 24
+        },
+        {
+          "team": "Sporting CP B",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/30/futebol-formacao-benfica-b-sporting-b-liga-2-16-jornada"
     },
     "recCal20261230L98519": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "120 minutes écoulées ; Sport5 et Israel Hayom donnent des relevés provisoires contradictoires ; fin non vérifiée",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Maccabi Tel Aviv — résultat officiel, rubrique Previous Game",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.maccabi-tlv.co.il/en/result-fixtures/first-team/results/",
       "observedLive": false,
-      "checkedAt": "2026-12-30T20:43:45.000Z"
+      "checkedAt": "2026-12-30T20:47:05.583Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "H. Beer Sheva",
+          "minute": 7
+        },
+        {
+          "team": "Maccabi Tel Aviv",
+          "minute": 35
+        },
+        {
+          "team": "Maccabi Tel Aviv",
+          "minute": 41
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://playbyplay.sport5.co.il/?FLNum=16&GameID=150316"
     },
     "recCal20261230P72221550": {
       "status": "En cours",
