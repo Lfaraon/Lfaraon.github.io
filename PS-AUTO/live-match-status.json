@@ -46988,6 +46988,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/benfica-sporting-cp/bkbsgkb"
+    },
+    "recCal20261230L97903": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu dépassé, début non vérifié",
+      "checkedAt": "2026-12-30T08:40:25.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     }
   }
 }
