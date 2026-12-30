@@ -47110,44 +47110,140 @@
       "regulationGoalsSourceUrl": "https://www.besoccer.com/match/al-jazira/banni-yas/2027244734"
     },
     "recCal20261230L98423": {
-      "status": "En cours",
-      "provider": "ATSCORE — statistiques et événement de jeu observés",
-      "statusBasis": "Début réel confirmé (31e minute, tirs et carton)",
-      "checkedAt": "2026-12-30T18:44:10.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19736723"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "120 minutes écoulées ; dernier relevé ATSCORE 69e minute non rafraîchi ; fin et score non vérifiés",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json"
     },
     "recCal20261230P72531762": {
       "status": "En cours",
-      "provider": "Flashscore — première période et statistiques",
-      "statusBasis": "Début réel confirmé (0-1 à 8:56, statistiques de jeu)",
+      "provider": "Flashscore — statistiques deuxième période",
+      "statusBasis": "Jeu observé à 70:23, score provisoire non enregistré",
       "sourceUrl": "https://www.flashscore.co.uk/match/football/feirense-t4p0iC41/tondela-nFFgCnVo/",
       "observedLive": true,
-      "checkedAt": "2026-12-30T18:44:10.000Z"
+      "checkedAt": "2026-12-30T19:45:10.000Z"
     },
     "recCal20261230L98518": {
       "status": "En cours",
-      "provider": "GlobalScoreX — première période et notes de joueurs",
-      "statusBasis": "Début réel confirmé (12e minute, 0-0)",
-      "sourceUrl": "https://www.globalscorex.com/football/match/1555587/hapoel-ramat-gan-vs-hapoel-tel-aviv-2026-12-29",
+      "provider": "Hapoel Tel Aviv — commentaire du match, date confirmée par fédération",
+      "statusBasis": "Début confirmé par événements de jeu, but à la 24e minute ; pas de score final",
+      "sourceUrl": "https://www.htafc.co.il/?lang=en%2F",
       "observedLive": true,
-      "checkedAt": "2026-12-30T18:44:10.000Z"
+      "checkedAt": "2026-12-30T19:45:10.000Z"
     },
     "recCal20261230P72531756": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-30T18:44:10.000Z"
+      "provider": "SL Benfica — commentaire officiel du match",
+      "statusBasis": "Début réel confirmé : but à la 24e minute",
+      "sourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/30/futebol-formacao-benfica-b-sporting-b-liga-2-16-jornada",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T19:45:10.000Z"
     },
     "recCal20261230L98519": {
+      "status": "En cours",
+      "provider": "SoccerPunter — fiche match du 30 décembre",
+      "statusBasis": "Début réel confirmé : jeu à la 33e minute ; score provisoire non enregistré",
+      "sourceUrl": "https://www.soccerpunter.com/match/19721127/Maccabi-Tel-Aviv-vs-Hapoel-Be-er-Sheva",
+      "observedLive": true,
+      "checkedAt": "2026-12-30T19:45:10.000Z"
+    },
+    "recCal20261230P72221550": {
+      "status": "En cours",
+      "provider": "The Times — direct Premier League",
+      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-arsenal-liverpool-leeds-aston-villa-latest-news-cbsqjhqh5",
+      "statusBasis": "Début réel confirmé par but à la 2e minute",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": true
+    },
+    "recCal20261230P72221552": {
       "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
       "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2026-12-30T18:44:10.000Z"
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230P72221544": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230P72221540": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230P72221538": {
+      "status": "En cours",
+      "provider": "The Times — direct Premier League",
+      "sourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-arsenal-liverpool-leeds-aston-villa-latest-news-cbsqjhqh5",
+      "statusBasis": "Début réel confirmé par but à la 5e minute",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": true
+    },
+    "recCal20261230L97769": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230L97768": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230L97772": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230L97773": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230L97770": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230L97771": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d'envoi prévu passé ; début réel non confirmé",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": false
+    },
+    "recCal20261230L98989": {
+      "status": "En cours",
+      "provider": "Scorwave — chronologie du match",
+      "sourceUrl": "https://scorwave.com/football/match/cr-belouizdad-vs-constantine-2026-12-30/",
+      "statusBasis": "Événement de jeu à la 32e minute ; affichage minute/score divergent, aucun score enregistré",
+      "checkedAt": "2026-12-30T19:45:10.000Z",
+      "observedLive": true
     }
   }
 }
