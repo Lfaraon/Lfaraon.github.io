@@ -47018,6 +47018,22 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/brisbane-roar-perth-glory/Vibstuc"
+    },
+    "recCal20261230L98727": {
+      "status": "En cours",
+      "provider": "All Football — fiche live (25e minute), corroborée par Jadwal Live ; anciens statuts de report contradictoires",
+      "statusBasis": "Début réel confirmé par suivi du match",
+      "checkedAt": "2026-12-30T13:40:56.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4656903"
+    },
+    "recCal20261230L98433": {
+      "status": "En cours",
+      "provider": "Sportfeeds — première mi-temps et statistiques de jeu, corroborées par All Football",
+      "statusBasis": "Début réel confirmé par suivi du match",
+      "checkedAt": "2026-12-30T13:40:56.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.sportfeeds.live/en/soccer/united-arab-emirates/uae-pro-league-ae/shabab-al-ahli-dubai-vs-ittihad-kalba/390408"
     }
   }
 }
