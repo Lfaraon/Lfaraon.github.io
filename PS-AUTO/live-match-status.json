@@ -47020,20 +47020,68 @@
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/brisbane-roar-perth-glory/Vibstuc"
     },
     "recCal20261230L98727": {
-      "status": "En cours",
-      "provider": "All Football — fiche live (25e minute), corroborée par Jadwal Live ; anciens statuts de report contradictoires",
-      "statusBasis": "Début réel confirmé par suivi du match",
-      "checkedAt": "2026-12-30T13:40:56.000Z",
+      "status": "Terminé",
+      "provider": "Flashscore — résultat final et buts ; All Football confirme FT",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-30T15:46:20.000Z",
       "observedLive": true,
-      "sourceUrl": "https://m.dongqiudi.com/en/live/4656903"
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/al-wahda-21AL1RQp/hatta-YuLeXbqH/?mid=Ae0wYNU9",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Wahda FC (UAE)",
+          "minute": 30
+        },
+        {
+          "team": "Al Wahda FC (UAE)",
+          "minute": 49
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.co.uk/match/football/al-wahda-21AL1RQp/hatta-YuLeXbqH/?mid=Ae0wYNU9"
     },
     "recCal20261230L98433": {
-      "status": "En cours",
-      "provider": "Sportfeeds — première mi-temps et statistiques de jeu, corroborées par All Football",
-      "statusBasis": "Début réel confirmé par suivi du match",
-      "checkedAt": "2026-12-30T13:40:56.000Z",
+      "status": "Terminé",
+      "provider": "FotMob — Full time et chronologie complète ; Jadwal Live confirme la fin",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-30T15:46:20.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.sportfeeds.live/en/soccer/united-arab-emirates/uae-pro-league-ae/shabab-al-ahli-dubai-vs-ittihad-kalba/390408"
+      "sourceUrl": "https://www.fotmob.com/matches/shabab-al-ahli-dubai-fc-vs-kalba-fc/m9e1xfl",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ittihad Kalba",
+          "minute": 10
+        },
+        {
+          "team": "Shabab Al Ahli Dubai Club",
+          "minute": 15
+        },
+        {
+          "team": "Al Ittihad Kalba",
+          "minute": 70
+        },
+        {
+          "team": "Al Ittihad Kalba",
+          "minute": 81
+        },
+        {
+          "team": "Shabab Al Ahli Dubai Club",
+          "minute": 91
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/shabab-al-ahli-dubai-fc-vs-kalba-fc/m9e1xfl"
+    },
+    "recCal20261230L98694": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu dépassé, début non vérifié",
+      "checkedAt": "2026-12-30T15:46:20.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://github.com/Lfaraon/Lfaraon.github.io/blob/main/PS-AUTO/match-source.json"
     }
   }
 }
