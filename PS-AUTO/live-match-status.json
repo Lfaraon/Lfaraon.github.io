@@ -47640,6 +47640,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.fotscore.com/pt/match/375445-lusitania-lourosa-vs-uniao-de-leiria/events"
+    },
+    "recCal20261231L97900": {
+      "status": "En cours",
+      "provider": "Fotscore — début confirmé (activité de jeu à 18e, actualisation 08:19 UTC)",
+      "checkedAt": "2026-12-31T08:45:33.000Z",
+      "observedLive": true,
+      "sourceUrl": "https://www.fotscore.com/pt/match/607458-central-coast-mariners-vs-melbourne-city/summary",
+      "statusBasis": "Début confirmé par activité de jeu ; score final non vérifié"
     }
   }
 }
