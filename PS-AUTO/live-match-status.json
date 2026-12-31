@@ -47690,6 +47690,30 @@
       "observedLive": true,
       "sourceUrl": "https://www.abola.pt/futebol/jogo/felgueiras-estrela-da-amadora-12365585/liveblog",
       "statusBasis": "Début confirmé par le direct (27e minute)"
+    },
+    "recCal20261231L98802": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé",
+      "checkedAt": "2026-12-31T12:46:50.000Z"
+    },
+    "recCal20261231L98803": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — fil de match actualisé",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjj/match_thread_cardiff_metropolitan_university_fc/",
+      "statusBasis": "Début confirmé par événement de jeu (but à la 5e minute)",
+      "checkedAt": "2026-12-31T12:46:50.000Z"
+    },
+    "recCal20261231L99243": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — fil de match actualisé",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yji/match_thread_the_new_saints_fc_vs_holywell_town/",
+      "statusBasis": "Début confirmé par événement de début de match",
+      "checkedAt": "2026-12-31T12:46:50.000Z"
     }
   }
 }
