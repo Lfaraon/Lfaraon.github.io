@@ -47706,44 +47706,100 @@
       "regulationGoalsSourceUrl": "https://www.fotscore.com/pt/match/656542-felgueiras-vs-cf-estrela-amadora/summary"
     },
     "recCal20261231L98802": {
-      "status": "En cours",
-      "provider": "Soccer Scoreboard — fil de match actualisé (Sportybell confirme le début)",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "Soccer Scoreboard — fin confirmée, score contradictoire (0-2 vs 0-3)",
+      "observedLive": false,
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjh/match_thread_airbus_uk_broughton_vs_connahs_quay/",
-      "statusBasis": "Direct confirmé par but et début de seconde période",
-      "checkedAt": "2026-12-31T13:47:40.000Z"
+      "statusBasis": "Fin confirmée ; score non vérifié",
+      "checkedAt": "2026-12-31T14:49:09.000Z"
     },
     "recCal20261231L98803": {
-      "status": "En cours",
-      "provider": "Soccer Scoreboard — fil de match actualisé (Flashscore confirme le début)",
-      "observedLive": true,
+      "status": "Terminé",
+      "provider": "Soccer Scoreboard — résultat et chronologie confirmés",
+      "observedLive": false,
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjj/match_thread_cardiff_metropolitan_university_fc/",
-      "statusBasis": "Direct confirmé par buts et début de seconde période",
-      "checkedAt": "2026-12-31T13:47:40.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-31T14:49:09.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cardiff Metropolitan University FC",
+          "minute": 5
+        },
+        {
+          "team": "Cardiff Metropolitan University FC",
+          "minute": 43
+        },
+        {
+          "team": "Cardiff Metropolitan University FC",
+          "minute": 85
+        },
+        {
+          "team": "Cardiff Metropolitan University FC",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjj/match_thread_cardiff_metropolitan_university_fc/"
     },
     "recCal20261231L99243": {
-      "status": "En cours",
-      "provider": "Soccer Scoreboard — fil de match actualisé (GioScore confirme le début)",
-      "observedLive": true,
-      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yji/match_thread_the_new_saints_fc_vs_holywell_town/",
-      "statusBasis": "Direct confirmé par buts et début de seconde période",
-      "checkedAt": "2026-12-31T13:47:40.000Z"
+      "status": "Terminé",
+      "provider": "SoccersAPI — FT confirmé ; chronologie Soccer Scoreboard",
+      "observedLive": false,
+      "sourceUrl": "https://livescore.soccersapi.com/match/the-new-saints-fcholywell-town/2608842",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-31T14:49:09.000Z",
+      "score": "4-1",
+      "regulationScore": "4-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "The New Saints FC",
+          "minute": 16
+        },
+        {
+          "team": "Holywell Town",
+          "minute": 37
+        },
+        {
+          "team": "The New Saints FC",
+          "minute": 39
+        },
+        {
+          "team": "The New Saints FC",
+          "minute": 45
+        },
+        {
+          "team": "The New Saints FC",
+          "minute": 64
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yji/match_thread_the_new_saints_fc_vs_holywell_town/"
     },
     "recCal20261231L98610": {
       "status": "En cours",
-      "provider": "YS Scores — fiche de match, 28e minute et statistiques",
-      "sourceUrl": "https://www.ysscores.com/ar/match/21278988/Zamalek-SC-vs-El-Sharkia-Enppi-FC-live",
+      "provider": "YS Scores — seconde période confirmée",
+      "sourceUrl": "https://www.ysscores.com/en/match/21278988/Zamalek-SC-vs-El-Sharkia-Enppi-FC-live",
       "observedLive": true,
-      "statusBasis": "Début confirmé par données de jeu en première période",
-      "checkedAt": "2026-12-31T13:47:40.000Z"
+      "statusBasis": "Seconde période observée",
+      "checkedAt": "2026-12-31T14:49:09.000Z"
     },
     "recCal20261231L98559": {
       "status": "En cours",
-      "provider": "1827 Live — fiche de match, but et minute de jeu",
-      "sourceUrl": "https://www.1827.com/en/live/92139",
+      "provider": "ATSCORE — mi-temps confirmée",
+      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19889083",
       "observedLive": true,
-      "statusBasis": "Début confirmé par score et minute de jeu",
-      "checkedAt": "2026-12-31T13:47:40.000Z"
+      "statusBasis": "Mi-temps confirmée par données de jeu",
+      "checkedAt": "2026-12-31T14:49:09.000Z"
+    },
+    "recCal20261231L99232": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — coup d'envoi confirmé",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy43a9/match_thread_ammanford_vs_trefelin_bgc_live_score/",
+      "statusBasis": "Début confirmé par chronologie de match",
+      "observedLive": true,
+      "checkedAt": "2026-12-31T14:49:09.000Z"
     }
   }
 }
