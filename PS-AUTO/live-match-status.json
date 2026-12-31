@@ -47642,12 +47642,46 @@
       "regulationGoalsSourceUrl": "https://www.fotscore.com/pt/match/375445-lusitania-lourosa-vs-uniao-de-leiria/events"
     },
     "recCal20261231L97900": {
-      "status": "En cours",
-      "provider": "Fotscore — début confirmé (activité de jeu à 18e, actualisation 08:19 UTC)",
-      "checkedAt": "2026-12-31T08:45:33.000Z",
+      "status": "Terminé",
+      "provider": "Flashscore — fiche du match masculin, résultat final et chronologie confirmés",
+      "checkedAt": "2026-12-31T10:41:32.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.fotscore.com/pt/match/607458-central-coast-mariners-vs-melbourne-city/summary",
-      "statusBasis": "Début confirmé par activité de jeu ; score final non vérifié"
+      "sourceUrl": "https://www.flashscore.com/match/football/central-coast-Wzp1wFWg/melbourne-city-OKfoGJBe/?mid=d8jjAgpg",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-5",
+      "regulationScore": "2-5",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Melbourne City FC",
+          "minute": 14
+        },
+        {
+          "team": "Melbourne City FC",
+          "minute": 41
+        },
+        {
+          "team": "Melbourne City FC",
+          "minute": 54
+        },
+        {
+          "team": "Central Coast Mariners FC",
+          "minute": 62
+        },
+        {
+          "team": "Melbourne City FC",
+          "minute": 72
+        },
+        {
+          "team": "Melbourne City FC",
+          "minute": 77
+        },
+        {
+          "team": "Central Coast Mariners FC",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.com/match/football/central-coast-Wzp1wFWg/melbourne-city-OKfoGJBe/?mid=d8jjAgpg"
     }
   }
 }
