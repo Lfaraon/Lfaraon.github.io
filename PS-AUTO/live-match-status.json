@@ -47685,18 +47685,18 @@
     },
     "recCal20261231P77238856": {
       "status": "En cours",
-      "provider": "A Bola — direct du match, début confirmé",
-      "checkedAt": "2026-12-31T11:42:05.000Z",
+      "provider": "MatchPal — fil de match actualisé",
+      "checkedAt": "2026-12-31T12:46:50.000Z",
       "observedLive": true,
-      "sourceUrl": "https://www.abola.pt/futebol/jogo/felgueiras-estrela-da-amadora-12365585/liveblog",
-      "statusBasis": "Début confirmé par le direct (27e minute)"
+      "sourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yy165g/match_thread_felgueiras_1932_vs_estrela_amadora/",
+      "statusBasis": "Direct confirmé par événements de jeu aux 72e et 78e minutes ; résultat final non confirmé"
     },
     "recCal20261231L98802": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Coup d’envoi prévu dépassé ; direct non confirmé",
+      "provider": "Soccer Scoreboard — fil de match actualisé",
+      "observedLive": true,
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjh/match_thread_airbus_uk_broughton_vs_connahs_quay/",
+      "statusBasis": "Début confirmé par événement de début de match",
       "checkedAt": "2026-12-31T12:46:50.000Z"
     },
     "recCal20261231L98803": {
