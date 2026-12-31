@@ -47684,36 +47684,66 @@
       "regulationGoalsSourceUrl": "https://www.flashscore.com/match/football/central-coast-Wzp1wFWg/melbourne-city-OKfoGJBe/?mid=d8jjAgpg"
     },
     "recCal20261231P77238856": {
-      "status": "En cours",
-      "provider": "MatchPal — fil de match actualisé",
-      "checkedAt": "2026-12-31T12:46:50.000Z",
-      "observedLive": true,
-      "sourceUrl": "https://www.reddit.com/r/PrimeiraLiga/comments/1yy165g/match_thread_felgueiras_1932_vs_estrela_amadora/",
-      "statusBasis": "Direct confirmé par événements de jeu aux 72e et 78e minutes ; résultat final non confirmé"
+      "status": "Terminé",
+      "provider": "A Bola — direct terminé à 90+6, résultat et chronologie confirmés",
+      "checkedAt": "2026-12-31T13:47:40.000Z",
+      "observedLive": false,
+      "sourceUrl": "https://www.abola.pt/futebol/jogo/felgueiras-estrela-da-amadora-12365585/liveblog",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "FC Felgueiras 1932",
+          "minute": 72
+        },
+        {
+          "team": "FC Felgueiras 1932",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotscore.com/pt/match/656542-felgueiras-vs-cf-estrela-amadora/summary"
     },
     "recCal20261231L98802": {
       "status": "En cours",
-      "provider": "Soccer Scoreboard — fil de match actualisé",
+      "provider": "Soccer Scoreboard — fil de match actualisé (Sportybell confirme le début)",
       "observedLive": true,
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjh/match_thread_airbus_uk_broughton_vs_connahs_quay/",
-      "statusBasis": "Début confirmé par événement de début de match",
-      "checkedAt": "2026-12-31T12:46:50.000Z"
+      "statusBasis": "Direct confirmé par but et début de seconde période",
+      "checkedAt": "2026-12-31T13:47:40.000Z"
     },
     "recCal20261231L98803": {
       "status": "En cours",
-      "provider": "Soccer Scoreboard — fil de match actualisé",
+      "provider": "Soccer Scoreboard — fil de match actualisé (Flashscore confirme le début)",
       "observedLive": true,
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjj/match_thread_cardiff_metropolitan_university_fc/",
-      "statusBasis": "Début confirmé par événement de jeu (but à la 5e minute)",
-      "checkedAt": "2026-12-31T12:46:50.000Z"
+      "statusBasis": "Direct confirmé par buts et début de seconde période",
+      "checkedAt": "2026-12-31T13:47:40.000Z"
     },
     "recCal20261231L99243": {
       "status": "En cours",
-      "provider": "Soccer Scoreboard — fil de match actualisé",
+      "provider": "Soccer Scoreboard — fil de match actualisé (GioScore confirme le début)",
       "observedLive": true,
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yji/match_thread_the_new_saints_fc_vs_holywell_town/",
-      "statusBasis": "Début confirmé par événement de début de match",
-      "checkedAt": "2026-12-31T12:46:50.000Z"
+      "statusBasis": "Direct confirmé par buts et début de seconde période",
+      "checkedAt": "2026-12-31T13:47:40.000Z"
+    },
+    "recCal20261231L98610": {
+      "status": "En cours",
+      "provider": "YS Scores — fiche de match, 28e minute et statistiques",
+      "sourceUrl": "https://www.ysscores.com/ar/match/21278988/Zamalek-SC-vs-El-Sharkia-Enppi-FC-live",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par données de jeu en première période",
+      "checkedAt": "2026-12-31T13:47:40.000Z"
+    },
+    "recCal20261231L98559": {
+      "status": "En cours",
+      "provider": "1827 Live — fiche de match, but et minute de jeu",
+      "sourceUrl": "https://www.1827.com/en/live/92139",
+      "observedLive": true,
+      "statusBasis": "Début confirmé par score et minute de jeu",
+      "checkedAt": "2026-12-31T13:47:40.000Z"
     }
   }
 }
