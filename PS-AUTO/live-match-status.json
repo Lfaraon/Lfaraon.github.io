@@ -47707,11 +47707,29 @@
     },
     "recCal20261231L98802": {
       "status": "Terminé",
-      "provider": "Soccer Scoreboard — fin confirmée, score contradictoire (0-2 vs 0-3)",
+      "provider": "Flashscore — résultat final et chronologie confirmés",
       "observedLive": false,
-      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yjh/match_thread_airbus_uk_broughton_vs_connahs_quay/",
-      "statusBasis": "Fin confirmée ; score non vérifié",
-      "checkedAt": "2026-12-31T14:49:09.000Z"
+      "sourceUrl": "https://www.flashscore.de/spiel/fussball/airbus-0hRd6c1g/connah-s-q-ncsr4F0I/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-31T15:43:42.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 21
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 51
+        },
+        {
+          "team": "Connahs Quay Nomads FC",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.de/spiel/fussball/airbus-0hRd6c1g/connah-s-q-ncsr4F0I/"
     },
     "recCal20261231L98803": {
       "status": "Terminé",
@@ -47778,28 +47796,64 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy1yji/match_thread_the_new_saints_fc_vs_holywell_town/"
     },
     "recCal20261231L98610": {
-      "status": "En cours",
-      "provider": "YS Scores — seconde période confirmée",
-      "sourceUrl": "https://www.ysscores.com/en/match/21278988/Zamalek-SC-vs-El-Sharkia-Enppi-FC-live",
-      "observedLive": true,
-      "statusBasis": "Seconde période observée",
-      "checkedAt": "2026-12-31T14:49:09.000Z"
+      "status": "Terminé",
+      "provider": "FilGoal — résultat final et chronologie confirmés",
+      "sourceUrl": "https://www.filgoal.com/articles/545317",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-31T15:43:42.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Enppi",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.filgoal.com/articles/545317"
     },
     "recCal20261231L98559": {
-      "status": "En cours",
-      "provider": "ATSCORE — mi-temps confirmée",
-      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19889083",
-      "observedLive": true,
-      "statusBasis": "Mi-temps confirmée par données de jeu",
-      "checkedAt": "2026-12-31T14:49:09.000Z"
+      "status": "Terminé",
+      "provider": "FilGoal — résultat final et chronologie confirmés (journée 17)",
+      "sourceUrl": "https://www.filgoal.com/matches/381210/over/%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2026-12-31T15:43:42.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ettifaq",
+          "minute": 3
+        },
+        {
+          "team": "Al Ettifaq",
+          "minute": 56
+        },
+        {
+          "team": "Al Fayha",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.filgoal.com/matches/381210/over/%D8%A7%D9%84%D9%81%D9%8A%D8%AD%D8%A7%D8%A1"
     },
     "recCal20261231L99232": {
       "status": "En cours",
-      "provider": "Soccer Scoreboard — coup d'envoi confirmé",
+      "provider": "Soccer Scoreboard — deux buts observés, score provisoire 1-1",
       "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yy43a9/match_thread_ammanford_vs_trefelin_bgc_live_score/",
-      "statusBasis": "Début confirmé par chronologie de match",
+      "statusBasis": "Chronologie de jeu observée : buts aux 16e et 32e minutes",
       "observedLive": true,
-      "checkedAt": "2026-12-31T14:49:09.000Z"
+      "checkedAt": "2026-12-31T15:43:42.000Z"
+    },
+    "recCal20261231L98558": {
+      "status": "En cours",
+      "provider": "GoFootball — première période et compteur de jeu observés",
+      "sourceUrl": "https://gofootball.live/match/al-khloodalhazm/2695054",
+      "statusBasis": "Première période confirmée par compteur de jeu",
+      "observedLive": true,
+      "checkedAt": "2026-12-31T15:43:42.000Z"
     }
   }
 }
