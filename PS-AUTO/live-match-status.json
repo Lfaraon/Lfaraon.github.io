@@ -47900,12 +47900,34 @@
       "regulationGoalsSourceUrl": "https://en.as.com/resultados/futbol/arabia_saudi/2026_2027/directo/regular_a_17_6a645424589c696/"
     },
     "recCal20261231L98557": {
-      "status": "En cours",
-      "provider": "ATSCORE — première période, 20e minute, 0-0 provisoire",
-      "statusBasis": "Début réel confirmé par le suivi du match",
-      "sourceUrl": "https://www.atscore.com/?selected=sm-match-19920233",
-      "observedLive": true,
-      "checkedAt": "2026-12-31T17:47:21.000Z"
+      "status": "Terminé",
+      "provider": "YS Scores — résultat final confirmé ; chronologie ATSCORE",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.ysscores.com/ar/match/5970237/Al-Ittihad-Club-vs-Al-Taawoun-FC-events",
+      "observedLive": false,
+      "checkedAt": "2026-12-31T19:04:00.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Ittihad",
+          "minute": 29
+        },
+        {
+          "team": "Al Taawoun",
+          "minute": 57
+        },
+        {
+          "team": "Al-Ittihad",
+          "minute": 88
+        },
+        {
+          "team": "Al Taawoun",
+          "minute": "90+3"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.atscore.com/?selected=sm-match-19920233"
     }
   }
 }
