@@ -49106,12 +49106,34 @@
       "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/burnley/sheffield-united/568164"
     },
     "recCal20270101P72221566": {
-      "status": "En cours",
-      "provider": "The Guardian — direct détaillé rafraîchi, 90e minute observée",
-      "statusBasis": "Direct confirmé, 3-1 provisoire à la 90e minute ; fin non vérifiée",
+      "status": "Terminé",
+      "provider": "The Guardian — compte rendu final Full time",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2027-01-01T21:51:00.000Z",
-      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates"
+      "checkedAt": "2027-01-01T22:41:39.000Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leeds United",
+          "minute": 9
+        },
+        {
+          "team": "Leeds United",
+          "minute": 24
+        },
+        {
+          "team": "Leeds United",
+          "minute": "45+1"
+        },
+        {
+          "team": "Everton FC",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates"
     }
   }
 }
