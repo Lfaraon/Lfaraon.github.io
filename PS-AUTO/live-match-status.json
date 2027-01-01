@@ -47978,12 +47978,14 @@
       "statusBasis": "Score final et sets confirmés"
     },
     "recCal20270102L98702": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "En cours",
+      "provider": "Flashscore — fiche dynamique : jeux et points du premier set observés",
       "providerId": "235016",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
-      "observedLive": false,
-      "reversed": false
+      "checkedAt": "2027-01-01T23:45:33.000Z",
+      "observedLive": true,
+      "reversed": false,
+      "statusBasis": "Début réel confirmé par jeux et points en direct",
+      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/parry-diane-hQQLzcNT/raducanu-emma-YmIZde1B/"
     },
     "recCal20270102L98703": {
       "status": "À venir",
