@@ -48110,20 +48110,22 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2027/010101/"
     },
     "recCal20270101L99564": {
-      "status": "En cours",
-      "provider": "TennisTemple — suivi du double mixte CRO–KAZ, jeux et points affichés",
-      "sourceUrl": "https://fr.tennistemple.com/cup/united-cup/2027/croatia-kazakhstan-cr10089001",
-      "statusBasis": "Même rencontre CRO–KAZ ; jeux et points affichés ; Aleksandr Shevchenko remplace Dmitry Popko, composition initiale annulée ; aucun score final confirmé.",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T08:40:35.000Z"
+      "status": "Terminé",
+      "provider": "EFE — compte rendu final ; TennisTemple — résultat concordant",
+      "sourceUrl": "https://www.infobae.com/espana/agencias/2027/01/01/el-dobles-mixto-vekic-y-pavic-dan-el-primer-triunfo-a-croacia-ante-kazajistan/",
+      "statusBasis": "Double mixte CRO–KAZ effectivement terminé ; Aleksandr Shevchenko remplace Dmitry Popko. Score du double réellement joué, dans l’ordre Croatie–Kazakhstan ; ne constitue pas un résultat de la paire initiale avec Popko.",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T09:43:46.000Z",
+      "score": "2-1",
+      "sets": "6-4, 2-6, 10-3"
     },
     "recCal20270101L97901": {
       "status": "En cours",
-      "provider": "Scorecenter Live — début confirmé ; suivi horodaté du match A-League à 38 min",
-      "sourceUrl": "https://scorecenter.live/match/western-sydney-wanderersmacarthur-fc/2647575",
-      "statusBasis": "Début confirmé par événements du match et suivi horodaté à 38 min (https://www.reddit.com/r/Aleague/comments/1yyocyx/match_thread_western_sydney_wanderers_vs/) ; aucun score final.",
+      "provider": "ATSCORE — fiche actualisée, événements et 85e minute",
+      "sourceUrl": "https://www.atscore.com/match/sm-match-19758768",
+      "statusBasis": "Direct observé à la 85e minute ; score provisoire 3-1, aucun score final confirmé.",
       "observedLive": true,
-      "checkedAt": "2027-01-01T08:40:35.000Z"
+      "checkedAt": "2027-01-01T09:43:46.000Z"
     }
   }
 }
