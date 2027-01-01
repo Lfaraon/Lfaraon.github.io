@@ -47967,13 +47967,13 @@
     },
     "recCal20270101L98701": {
       "status": "En cours",
-      "provider": "TVP Sport — tableau de jeux du 1er set (5-6)",
+      "provider": "TNT Sports — 6-7(5), 6-1, 3e set à 0-0 (provisoire)",
       "providerId": "234985",
-      "checkedAt": "2027-01-01T12:52:31.000Z",
+      "checkedAt": "2027-01-01T13:40:48.000Z",
       "observedLive": true,
       "reversed": false,
-      "sourceUrl": "https://sport.tvp.pl/97314155/hubert-hurkacz-jerome-kym-na-zywo-relacja-online-dzisiaj-z-meczu-united-cup-112027",
-      "statusBasis": "Début réel confirmé ; progression 5-5 puis 5-6"
+      "sourceUrl": "https://www.tntsports.co.uk/tennis/united-cup/2027/hubert-hurkacz-jerome-kym_mtc22086905/live.shtml",
+      "statusBasis": "Direct confirmé par progression des manches; résultat final non établi"
     },
     "recCal20270102L98702": {
       "status": "À venir",
@@ -48158,19 +48158,19 @@
     },
     "recCal20270101P72340258": {
       "status": "En cours",
-      "provider": "Sofascore — 1re mi-temps, 18:49, 1-0 provisoire",
-      "sourceUrl": "https://www.sofascore.com/football/match/millwall-wolverhampton/dsA",
+      "provider": "The Guardian — mi-temps 2-0, suivi horodaté",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par événements du match",
-      "checkedAt": "2027-01-01T12:47:22.000Z"
+      "statusBasis": "Direct confirmé par événements et mi-temps horodatée",
+      "checkedAt": "2027-01-01T13:40:48.000Z"
     },
     "recCal20270101L98658": {
       "status": "En cours",
-      "provider": "Sofascore — début de première mi-temps confirmé (00:59)",
-      "sourceUrl": "https://www.sofascore.com/football/match/abha-al-fateh/yvxsPlrb",
+      "provider": "FotMob — 2-0 à 43:53, buts 5e et 12e",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/abha-vs-al-fateh-fc/oodo6ob",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par commentaire et chronomètre",
-      "checkedAt": "2027-01-01T12:50:59.000Z"
+      "statusBasis": "Direct confirmé par chronomètre et événements",
+      "checkedAt": "2027-01-01T13:40:48.000Z"
     }
   }
 }
