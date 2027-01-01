@@ -48260,179 +48260,559 @@
     },
     "recCal20270101L98983": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "120 minutes écoulées ; dernier flux accessible antérieur à la fin, score non vérifié",
+      "provider": "LiveScore — résultat final et chronologie",
+      "sourceUrl": "https://www.livescore.mobi/football/wales/cymru-premier/flint-town-united-vs-llandudno-fc/1813227/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Llandudno FC",
+          "minute": 18
+        },
+        {
+          "team": "Flint Town United FC",
+          "minute": 43
+        },
+        {
+          "team": "Flint Town United FC",
+          "minute": 69
+        },
+        {
+          "team": "Llandudno FC",
+          "minute": 76
+        },
+        {
+          "team": "Flint Town United FC",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.livescore.mobi/football/wales/cymru-premier/flint-town-united-vs-llandudno-fc/1813227/"
     },
     "recCal20270101L98984": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "120 minutes écoulées ; dernier flux accessible antérieur à la fin, score non vérifié",
+      "provider": "Sofascore — résultat final et chronologie",
+      "sourceUrl": "https://www.sofascore.com/football/match/penybont-cambrian-united/XQosKdW",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": false,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Penybont",
+          "minute": 13
+        },
+        {
+          "team": "Penybont",
+          "minute": 21
+        },
+        {
+          "team": "Penybont",
+          "minute": 25
+        },
+        {
+          "team": "Penybont",
+          "minute": "90+1"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/penybont-cambrian-united/XQosKdW"
     },
     "recCal20270101P72341566": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/sheffield-wednesday/huddersfield-town/568698",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sheffield Wednesday",
+          "minute": 75
+        },
+        {
+          "team": "Huddersfield Town",
+          "minute": 77
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/sheffield-wednesday/huddersfield-town/568698"
     },
     "recCal20270101P72341564": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/reading/milton-keynes-dons/568697",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Milton Keynes Dons",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/reading/milton-keynes-dons/568697"
     },
     "recCal20270101P72341560": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/leyton-orient/oxford-united/568695",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leyton Orient London",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/leyton-orient/oxford-united/568695"
     },
     "recCal20270101P72341552": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/barnsley/notts-county/568691",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Notts County",
+          "minute": 11
+        },
+        {
+          "team": "Barnsley FC",
+          "minute": 41
+        },
+        {
+          "team": "Notts County",
+          "minute": 55
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/barnsley/notts-county/568691"
     },
     "recCal20270101P72341570": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/wigan-athletic/bradford-city/568700",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wigan Athletic",
+          "minute": 39
+        },
+        {
+          "team": "Bradford City FC",
+          "minute": 83
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/wigan-athletic/bradford-city/568700"
     },
     "recCal20270101P72340250": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/bristol-city/west-ham-united/568163",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "West Ham United",
+          "minute": 3
+        },
+        {
+          "team": "Bristol City",
+          "minute": 55
+        },
+        {
+          "team": "West Ham United",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/bristol-city/west-ham-united/568163"
     },
     "recCal20270101P72341556": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/bromley/stevenage/568693",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stevenage FC",
+          "minute": 8
+        },
+        {
+          "team": "Stevenage FC",
+          "minute": "45+7"
+        },
+        {
+          "team": "Bromley FC",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/bromley/stevenage/568693"
     },
     "recCal20270101P72340254": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/derby-county/blackburn-rovers/568165",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Blackburn Rovers",
+          "minute": 18
+        },
+        {
+          "team": "Derby County",
+          "minute": 74
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/derby-county/blackburn-rovers/568165"
     },
     "recCal20270101P72340264": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/swansea-city/charlton-athletic/568170",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Swansea City",
+          "minute": 8
+        },
+        {
+          "team": "Swansea City",
+          "minute": 25
+        },
+        {
+          "team": "Charlton Athletic",
+          "minute": 42
+        },
+        {
+          "team": "Swansea City",
+          "minute": "45+4"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/swansea-city/charlton-athletic/568170"
     },
     "recCal20270101P72341572": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/wycombe-wanderers/leicester-city/568701",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Leicester City",
+          "minute": 26
+        },
+        {
+          "team": "Leicester City",
+          "minute": 73
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/wycombe-wanderers/leicester-city/568701"
     },
     "recCal20270101P72340268": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/west-bromwich-albion/stoke-city/568172",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "West Bromwich Albion",
+          "minute": 57
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/west-bromwich-albion/stoke-city/568172"
     },
     "recCal20270101P72340248": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/birmingham-city/portsmouth/568162",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Portsmouth FC",
+          "minute": 17
+        },
+        {
+          "team": "Birmingham City",
+          "minute": 57
+        },
+        {
+          "team": "Birmingham City",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/birmingham-city/portsmouth/568162"
     },
     "recCal20270101P72341554": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/blackpool/doncaster-rovers/568692",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Blackpool FC",
+          "minute": 25
+        },
+        {
+          "team": "Doncaster Rovers",
+          "minute": 37
+        },
+        {
+          "team": "Blackpool FC",
+          "minute": 43
+        },
+        {
+          "team": "Doncaster Rovers",
+          "minute": 80
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/blackpool/doncaster-rovers/568692"
     },
     "recCal20270101P72341550": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/afc-wimbledon/peterborough-united/568690",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "0-3",
+      "regulationScore": "0-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Peterborough United",
+          "minute": 29
+        },
+        {
+          "team": "Peterborough United",
+          "minute": 74
+        },
+        {
+          "team": "Peterborough United",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-one/afc-wimbledon/peterborough-united/568690"
     },
     "recCal20270101P72340270": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/wrexham/bolton-wanderers/568173",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Bolton Wanderers",
+          "minute": 15
+        },
+        {
+          "team": "Bolton Wanderers",
+          "minute": 56
+        },
+        {
+          "team": "Wrexham AFC",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/wrexham/bolton-wanderers/568173"
     },
     "recCal20270101P72340266": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/watford/queens-park-rangers/568171",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Queens Park Rangers",
+          "minute": 3
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/watford/queens-park-rangers/568171"
     },
     "recCal20270101P72340256": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/middlesbrough/preston-north-end/568166",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "7-1",
+      "regulationScore": "7-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Middlesbrough FC",
+          "minute": 16
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 18
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 35
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 38
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 48
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 54
+        },
+        {
+          "team": "Middlesbrough FC",
+          "minute": 77
+        },
+        {
+          "team": "Preston North End",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/middlesbrough/preston-north-end/568166"
     },
     "recCal20270101P72340262": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/southampton/cardiff-city/568169",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Southampton FC",
+          "minute": 40
+        },
+        {
+          "team": "Southampton FC",
+          "minute": 53
+        },
+        {
+          "team": "Cardiff City",
+          "minute": 87
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/southampton/cardiff-city/568169"
     },
     "recCal20270101P72340260": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/norwich-city/lincoln-city/568168",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Norwich City",
+          "minute": 28
+        },
+        {
+          "team": "Norwich City",
+          "minute": 53
+        },
+        {
+          "team": "Norwich City",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/norwich-city/lincoln-city/568168"
     },
     "recCal20270101P72342550": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/accrington-stanley/shrewsbury-town/569242",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Accrington Stanley",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/accrington-stanley/shrewsbury-town/569242"
     },
     "recCal20270101P72342552": {
       "status": "Reporté",
@@ -48443,44 +48823,126 @@
       "checkedAt": "2027-01-01T15:41:31.000Z"
     },
     "recCal20270101P72342554": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/crewe-alexandra/oldham-athletic/569244",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Oldham Athletic",
+          "minute": 31
+        },
+        {
+          "team": "Oldham Athletic",
+          "minute": 39
+        },
+        {
+          "team": "Crewe Alexandra",
+          "minute": 54
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/crewe-alexandra/oldham-athletic/569244"
     },
     "recCal20270101P72342558": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/grimsby-town/tranmere-rovers/569246",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Tranmere Rovers FC",
+          "minute": 13
+        },
+        {
+          "team": "Tranmere Rovers FC",
+          "minute": 32
+        },
+        {
+          "team": "Grimsby Town",
+          "minute": 40
+        },
+        {
+          "team": "Grimsby Town",
+          "minute": 86
+        },
+        {
+          "team": "Grimsby Town",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/grimsby-town/tranmere-rovers/569246"
     },
     "recCal20270101P72342560": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/newport-county/barnet/569247",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Newport County",
+          "minute": 43
+        },
+        {
+          "team": "Newport County",
+          "minute": 48
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/newport-county/barnet/569247"
     },
     "recCal20270101P72342564": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/port-vale/fleetwood-town/569249",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Fleetwood Town",
+          "minute": 11
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/port-vale/fleetwood-town/569249"
     },
     "recCal20270101P72342566": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/rochdale/chesterfield/569250",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Chesterfield FC",
+          "minute": 36
+        },
+        {
+          "team": "Chesterfield FC",
+          "minute": 45
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/rochdale/chesterfield/569250"
     },
     "recCal20270101P72342568": {
       "status": "Reporté",
@@ -48491,36 +48953,96 @@
       "checkedAt": "2027-01-01T15:41:31.000Z"
     },
     "recCal20270101P72342570": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/walsall/cheltenham-town/569252",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Cheltenham Town",
+          "minute": 8
+        },
+        {
+          "team": "Cheltenham Town",
+          "minute": "45+2"
+        },
+        {
+          "team": "Walsall FC",
+          "minute": 67
+        },
+        {
+          "team": "Walsall FC",
+          "minute": 77
+        },
+        {
+          "team": "Walsall FC",
+          "minute": "90+2"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/walsall/cheltenham-town/569252"
     },
     "recCal20270101P72342572": {
-      "status": "En cours",
-      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
-      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "status": "Terminé",
+      "provider": "Football Web Pages — résultat final et chronologie",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/york-city/salford-city/569253",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "York City FC",
+          "minute": 2
+        },
+        {
+          "team": "Salford City",
+          "minute": 53
+        },
+        {
+          "team": "Salford City",
+          "minute": 78
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/york-city/salford-city/569253"
     },
     "recCal20270101L99158": {
       "status": "En cours",
-      "provider": "Flashscore — mi-temps 0-0 et événements",
-      "sourceUrl": "https://www.flashscore.in/match/football/al-ahly-EPsYDm4A/petrojet-0ImETQmG/",
-      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "provider": "FotMob — prolongation observée",
+      "sourceUrl": "https://www.fotmob.com/id/matches/al-ahly-sc-vs-suez-petrojet/9mpe2i0",
+      "statusBasis": "Dernier flux 109:15, 0-0 ; prolongation attestée, fin non confirmée",
       "observedLive": true,
-      "checkedAt": "2027-01-01T16:44:13.000Z"
+      "checkedAt": "2027-01-01T17:45:30.000Z"
     },
     "recCal20270101L98659": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Coup d’envoi prévu passé ; aucune preuve actuelle du début",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2027-01-01T16:44:13.000Z",
-      "observedLive": false
+      "provider": "LiveFootball24 — événements de première mi-temps",
+      "statusBasis": "Début confirmé ; dernier flux accessible 0-1 à 29 minutes, score provisoire",
+      "sourceUrl": "https://livefootball24.com/match/al-nassr-clubal-hilal-sfc/2695058",
+      "checkedAt": "2027-01-01T17:45:30.000Z",
+      "observedLive": true
+    },
+    "recCal20270101L98988": {
+      "status": "En cours",
+      "provider": "Soccer Scoreboard — début déclaré dans le suivi de la rencontre",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yyxxh3/match_thread_colwyn_bay_vs_caernarfon_town_fc/",
+      "statusBasis": "Début confirmé par événement Match Started ; autres sources non rafraîchies",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T17:45:30.000Z"
+    },
+    "recCal20270101P72340252": {
+      "status": "En cours",
+      "provider": "Football Web Pages — suivi de la rencontre",
+      "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/burnley/sheffield-united/568164",
+      "statusBasis": "Début confirmé, 0-1 provisoire",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T17:45:30.000Z"
     }
   }
 }
