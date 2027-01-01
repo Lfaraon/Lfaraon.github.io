@@ -47955,11 +47955,13 @@
     },
     "recCal20270101L98700": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "WP SportoweFakty — direct actualisé, point par point et statistiques de service",
       "providerId": "234982",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T09:45:00.000Z",
       "observedLive": true,
-      "reversed": true
+      "reversed": true,
+      "statusBasis": "Début réel après retard de la session : 1er set, 0-0 en jeux, 0-30 en points, Chwalinska au service ; début signalé à 10:45 CET. Aucun score final.",
+      "sourceUrl": "https://sportowefakty.wp.pl/tenis/relacja-na-zywo/186040/maja-chwalinska-belinda-bencic-live"
     },
     "recCal20270101L98701": {
       "status": "À venir",
