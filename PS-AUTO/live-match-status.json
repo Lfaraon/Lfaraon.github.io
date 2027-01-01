@@ -47954,20 +47954,26 @@
       "sets": "5-7, 3-6"
     },
     "recCal20270101L98700": {
-      "status": "En cours",
-      "provider": "Live Tennis API",
+      "status": "Terminé",
+      "provider": "WP SportoweFakty — fiche précise terminée, score et sets confirmés",
       "providerId": "234982",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
-      "observedLive": true,
-      "reversed": true
+      "checkedAt": "2027-01-01T11:46:01.000Z",
+      "observedLive": false,
+      "reversed": true,
+      "score": "2-0",
+      "sets": "7-5, 6-1",
+      "sourceUrl": "https://sportowefakty.wp.pl/tenis/relacja-na-zywo/186040/maja-chwalinska-belinda-bencic-live",
+      "statusBasis": "Score final et sets confirmés par la fiche détaillée et le dernier point"
     },
     "recCal20270101L98701": {
       "status": "À venir",
-      "provider": "Live Tennis API",
+      "provider": "WP SportoweFakty — fiche actualisée sans cache",
       "providerId": "234985",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:46:01.000Z",
       "observedLive": false,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://sportowefakty.wp.pl/tenis/relacja-na-zywo/186041/hubert-hurkacz-jerome-kym-live",
+      "statusBasis": "Nouveau créneau annoncé à 12h55 suisse, après le simple féminin ; aucun point joué observé"
     },
     "recCal20270102L98702": {
       "status": "À venir",
