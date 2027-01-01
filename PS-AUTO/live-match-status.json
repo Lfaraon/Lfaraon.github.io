@@ -49042,20 +49042,68 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/al-hilal-vs-al-nassr-fc/2i7jx7l"
     },
     "recCal20270101L98988": {
-      "status": "En cours",
-      "provider": "ScoreMondo — fiche rafraîchie sans cache",
+      "status": "Terminé",
+      "provider": "ScoreMondo — fiche rafraîchie sans cache, fin confirmée",
       "sourceUrl": "https://scoremondo.com/fr/match/colwyn-bay-caernarfon-town-31951412",
-      "statusBasis": "71e minute, 2-0 provisoire ; événements et jeu observés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2027-01-01T18:48:04.000Z"
+      "checkedAt": "2027-01-01T19:45:05.000Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Colwyn Bay",
+          "minute": 27
+        },
+        {
+          "team": "Colwyn Bay",
+          "minute": 34
+        },
+        {
+          "team": "Colwyn Bay",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://scoremondo.com/fr/match/colwyn-bay-caernarfon-town-31951412"
     },
     "recCal20270101P72340252": {
-      "status": "En cours",
-      "provider": "Football Web Pages — fiche rafraîchie sans cache",
+      "status": "Terminé",
+      "provider": "Football Web Pages — fiche rafraîchie sans cache, FT confirmé",
       "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/burnley/sheffield-united/568164",
-      "statusBasis": "62e minute, 2-2 provisoire ; buts et progression observés",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2027-01-01T18:48:04.000Z"
+      "checkedAt": "2027-01-01T19:45:05.000Z",
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Sheffield United",
+          "minute": 1
+        },
+        {
+          "team": "Sheffield United",
+          "minute": 10
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 54
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 56
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 74
+        },
+        {
+          "team": "Burnley FC",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/burnley/sheffield-united/568164"
     }
   }
 }
