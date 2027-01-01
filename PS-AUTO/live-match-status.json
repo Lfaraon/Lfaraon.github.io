@@ -47931,11 +47931,13 @@
     },
     "recCal20270101L98698": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "Sofascore — suivi point par point, 3e set",
       "providerId": "234984",
-      "checkedAt": "2027-01-01T03:08:03.231Z",
+      "checkedAt": "2027-01-01T03:43:50.000Z",
       "observedLive": true,
-      "reversed": true
+      "reversed": true,
+      "sourceUrl": "https://www.sofascore.com/tennis/match/dino-prizmic-aleksandr-shevchenko/ULfcsOGOc",
+      "statusBasis": "Début réel confirmé par les points du match"
     },
     "recCal20270101L98699": {
       "status": "À venir",
@@ -48040,6 +48042,14 @@
       "checkedAt": "2027-01-01T03:08:03.231Z",
       "observedLive": false,
       "reversed": false
+    },
+    "recCal20270101P78324930": {
+      "status": "En cours",
+      "provider": "WTA Match Center — 1er set, points observés",
+      "sourceUrl": "https://www.wtatennis.com/tournaments/800/brisbane/2027/scores/RS025",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T03:43:50.000Z",
+      "statusBasis": "Début réel confirmé par les points du match"
     }
   }
 }
