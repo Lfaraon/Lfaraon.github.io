@@ -48119,14 +48119,12 @@
       "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2027/010101/"
     },
     "recCal20270101L99564": {
-      "status": "Terminé",
-      "provider": "EFE — compte rendu final ; TennisTemple — résultat concordant",
-      "sourceUrl": "https://www.infobae.com/espana/agencias/2027/01/01/el-dobles-mixto-vekic-y-pavic-dan-el-primer-triunfo-a-croacia-ante-kazajistan/",
-      "statusBasis": "Double mixte CRO–KAZ effectivement terminé ; Aleksandr Shevchenko remplace Dmitry Popko. Score du double réellement joué, dans l’ordre Croatie–Kazakhstan ; ne constitue pas un résultat de la paire initiale avec Popko.",
+      "status": "Annulé",
+      "provider": "Sofascore — fiche précise de la paire initiale annulée",
+      "sourceUrl": "https://www.sofascore.com/tennis/match/popko-kulambayeva-pavic-vekic/rwxeswTri",
+      "statusBasis": "Popko remplacé par Shevchenko ; le score 2-1 (6-4, 2-6, 10-3) appartient à une autre paire et ne doit pas être associé à cette affiche",
       "observedLive": false,
-      "checkedAt": "2027-01-01T09:43:46.000Z",
-      "score": "2-1",
-      "sets": "6-4, 2-6, 10-3"
+      "checkedAt": "2027-01-01T18:48:04.000Z"
     },
     "recCal20270101L97901": {
       "status": "Terminé",
@@ -49013,36 +49011,51 @@
       "regulationGoalsSourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/league-two/york-city/salford-city/569253"
     },
     "recCal20270101L99158": {
-      "status": "En cours",
-      "provider": "FotMob — prolongation observée",
-      "sourceUrl": "https://www.fotmob.com/id/matches/al-ahly-sc-vs-suez-petrojet/9mpe2i0",
-      "statusBasis": "Dernier flux 109:15, 0-0 ; prolongation attestée, fin non confirmée",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T17:45:30.000Z"
+      "status": "Terminé",
+      "provider": "Ahram Online — compte rendu final après prolongation",
+      "sourceUrl": "https://english.ahram.org.eg/NewsContent/6/51/587152/Sports/Egyptian-Football/Two-extratime-goals-against-Suez-Petrojet-help-Ahl.aspx",
+      "statusBasis": "0-0 confirmé à 90 minutes ; Al Ahly gagne 2-0 après prolongation",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T18:48:04.000Z",
+      "score": "2-0",
+      "regulationScore": "0-0",
+      "statusCode": "AET",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://english.ahram.org.eg/NewsContent/6/51/587152/Sports/Egyptian-Football/Two-extratime-goals-against-Suez-Petrojet-help-Ahl.aspx"
     },
     "recCal20270101L98659": {
-      "status": "En cours",
-      "provider": "LiveFootball24 — événements de première mi-temps",
-      "statusBasis": "Début confirmé ; dernier flux accessible 0-1 à 29 minutes, score provisoire",
-      "sourceUrl": "https://livefootball24.com/match/al-nassr-clubal-hilal-sfc/2695058",
-      "checkedAt": "2027-01-01T17:45:30.000Z",
-      "observedLive": true
+      "status": "Terminé",
+      "provider": "FotMob — fiche rafraîchie sans cache, FT et chronologie",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "sourceUrl": "https://www.fotmob.com/matches/al-hilal-vs-al-nassr-fc/2i7jx7l",
+      "checkedAt": "2027-01-01T18:48:04.000Z",
+      "observedLive": false,
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Hilal",
+          "minute": 29
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/al-hilal-vs-al-nassr-fc/2i7jx7l"
     },
     "recCal20270101L98988": {
       "status": "En cours",
-      "provider": "Soccer Scoreboard — début déclaré dans le suivi de la rencontre",
-      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yyxxh3/match_thread_colwyn_bay_vs_caernarfon_town_fc/",
-      "statusBasis": "Début confirmé par événement Match Started ; autres sources non rafraîchies",
+      "provider": "ScoreMondo — fiche rafraîchie sans cache",
+      "sourceUrl": "https://scoremondo.com/fr/match/colwyn-bay-caernarfon-town-31951412",
+      "statusBasis": "71e minute, 2-0 provisoire ; événements et jeu observés",
       "observedLive": true,
-      "checkedAt": "2027-01-01T17:45:30.000Z"
+      "checkedAt": "2027-01-01T18:48:04.000Z"
     },
     "recCal20270101P72340252": {
       "status": "En cours",
-      "provider": "Football Web Pages — suivi de la rencontre",
+      "provider": "Football Web Pages — fiche rafraîchie sans cache",
       "sourceUrl": "https://www.footballwebpages.co.uk/match/2026-2027/championship/burnley/sheffield-united/568164",
-      "statusBasis": "Début confirmé, 0-1 provisoire",
+      "statusBasis": "62e minute, 2-2 provisoire ; buts et progression observés",
       "observedLive": true,
-      "checkedAt": "2027-01-01T17:45:30.000Z"
+      "checkedAt": "2027-01-01T18:48:04.000Z"
     }
   }
 }
