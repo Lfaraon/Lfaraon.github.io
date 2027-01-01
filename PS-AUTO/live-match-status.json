@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T12:50:08.763Z",
+  "checkedAt": "2027-01-01T13:43:01.598Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-01T12:50:08.763Z"
+      "checkedAt": "2027-01-01T13:43:01.598Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "11 directs, 104 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-01T12:50:08.763Z"
+      "detail": "6 directs, 102 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-01T13:43:01.598Z"
     }
   },
   "matches": {
@@ -47967,19 +47967,17 @@
     },
     "recCal20270101L98701": {
       "status": "En cours",
-      "provider": "TNT Sports — 6-7(5), 6-1, 3e set à 0-0 (provisoire)",
+      "provider": "Live Tennis API",
       "providerId": "234985",
-      "checkedAt": "2027-01-01T13:40:48.000Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": true,
-      "reversed": false,
-      "sourceUrl": "https://www.tntsports.co.uk/tennis/united-cup/2027/hubert-hurkacz-jerome-kym_mtc22086905/live.shtml",
-      "statusBasis": "Direct confirmé par progression des manches; résultat final non établi"
+      "reversed": false
     },
     "recCal20270102L98702": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235016",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47987,7 +47985,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235027",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47995,7 +47993,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235024",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48003,7 +48001,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235028",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48011,7 +48009,7 @@
       "status": "Annulé",
       "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": true,
       "statusCode": "cancelled"
@@ -48020,7 +48018,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235029",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48028,7 +48026,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48036,7 +48034,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48044,7 +48042,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48052,7 +48050,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T13:43:01.598Z",
       "observedLive": false,
       "reversed": false
     },
