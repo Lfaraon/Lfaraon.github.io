@@ -47942,12 +47942,16 @@
       "sets": "4-6, 6-3, 6-4"
     },
     "recCal20270101L98699": {
-      "status": "En cours",
-      "provider": "Live Tennis API",
+      "status": "Terminé",
+      "provider": "Sports.kz — compte rendu final ; Tennis.com Completed",
       "providerId": "234981",
-      "checkedAt": "2027-01-01T06:44:22.888Z",
-      "observedLive": true,
-      "reversed": false
+      "checkedAt": "2027-01-01T07:42:01.000Z",
+      "observedLive": false,
+      "reversed": false,
+      "sourceUrl": "https://m.sports.kz/news/putintseva-sravnyala-schet-vmatche-kazahstan-horvatiya-naunited-cup-2027",
+      "statusBasis": "Score final et sets confirmés",
+      "score": "0-2",
+      "sets": "5-7, 3-6"
     },
     "recCal20270101L98700": {
       "status": "À venir",
@@ -48092,12 +48096,26 @@
       "regulationGoalsSourceUrl": "https://www.sportsmole.co.uk/football/a-league/auckland-fc-vs-adelaide-united_game_264905.html"
     },
     "recCal20270101L99089": {
-      "status": "En cours",
-      "provider": "J.LEAGUE — fiche officielle, mi-temps confirmée",
+      "status": "Terminé",
+      "provider": "J.LEAGUE — fiche officielle rafraîchie, match terminé",
       "sourceUrl": "https://www.jleague.jp/match/emperor/2027/010101/",
-      "statusBasis": "Début réel confirmé par le suivi officiel",
+      "statusBasis": "0-0 à 90 et 120 minutes ; Kashima gagne 4-3 aux tirs au but",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T07:42:01.000Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "PEN",
+      "penaltyScore": "4-3",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.jleague.jp/match/emperor/2027/010101/"
+    },
+    "recCal20270101L99564": {
+      "status": "En cours",
+      "provider": "TNT Sports — fiche du double mixte actualisée, jeux observés",
+      "sourceUrl": "https://www.tntsports.co.uk/tennis/united-cup/2027/donna-vekicmate-pavic-zhibek-kulambayevadmitry-popko_mtc22086923/live.shtml",
+      "statusBasis": "Même rencontre CRO–KAZ ; 3-2 observé ; Aleksandr Shevchenko remplace Dmitry Popko dans la composition affichée ; score final non renseigné",
       "observedLive": true,
-      "checkedAt": "2027-01-01T05:42:47.000Z"
+      "checkedAt": "2027-01-01T07:42:01.000Z"
     }
   }
 }
