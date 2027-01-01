@@ -48111,11 +48111,19 @@
     },
     "recCal20270101L99564": {
       "status": "En cours",
-      "provider": "TNT Sports — fiche du double mixte actualisée, jeux observés",
-      "sourceUrl": "https://www.tntsports.co.uk/tennis/united-cup/2027/donna-vekicmate-pavic-zhibek-kulambayevadmitry-popko_mtc22086923/live.shtml",
-      "statusBasis": "Même rencontre CRO–KAZ ; 3-2 observé ; Aleksandr Shevchenko remplace Dmitry Popko dans la composition affichée ; score final non renseigné",
+      "provider": "TennisTemple — suivi du double mixte CRO–KAZ, jeux et points affichés",
+      "sourceUrl": "https://fr.tennistemple.com/cup/united-cup/2027/croatia-kazakhstan-cr10089001",
+      "statusBasis": "Même rencontre CRO–KAZ ; jeux et points affichés ; Aleksandr Shevchenko remplace Dmitry Popko, composition initiale annulée ; aucun score final confirmé.",
       "observedLive": true,
-      "checkedAt": "2027-01-01T07:42:01.000Z"
+      "checkedAt": "2027-01-01T08:40:35.000Z"
+    },
+    "recCal20270101L97901": {
+      "status": "En cours",
+      "provider": "Scorecenter Live — début confirmé ; suivi horodaté du match A-League à 38 min",
+      "sourceUrl": "https://scorecenter.live/match/western-sydney-wanderersmacarthur-fc/2647575",
+      "statusBasis": "Début confirmé par événements du match et suivi horodaté à 38 min (https://www.reddit.com/r/Aleague/comments/1yyocyx/match_thread_western_sydney_wanderers_vs/) ; aucun score final.",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T08:40:35.000Z"
     }
   }
 }
