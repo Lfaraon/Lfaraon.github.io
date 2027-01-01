@@ -47967,11 +47967,13 @@
     },
     "recCal20270101L98701": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "TVP Sport — tableau de jeux du 1er set (5-6)",
       "providerId": "234985",
-      "checkedAt": "2027-01-01T12:50:08.763Z",
+      "checkedAt": "2027-01-01T12:52:31.000Z",
       "observedLive": true,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://sport.tvp.pl/97314155/hubert-hurkacz-jerome-kym-na-zywo-relacja-online-dzisiaj-z-meczu-united-cup-112027",
+      "statusBasis": "Début réel confirmé ; progression 5-5 puis 5-6"
     },
     "recCal20270102L98702": {
       "status": "À venir",
