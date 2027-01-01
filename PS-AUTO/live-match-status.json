@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T10:44:24.688Z",
+  "checkedAt": "2027-01-01T11:48:59.103Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-01T10:44:24.688Z"
+      "checkedAt": "2027-01-01T11:48:59.103Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "13 directs, 96 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-01T10:44:24.688Z"
+      "detail": "10 directs, 106 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-01T11:48:59.103Z"
     }
   },
   "matches": {
@@ -47967,19 +47967,17 @@
     },
     "recCal20270101L98701": {
       "status": "À venir",
-      "provider": "WP SportoweFakty — fiche actualisée sans cache",
+      "provider": "Live Tennis API",
       "providerId": "234985",
-      "checkedAt": "2027-01-01T11:46:01.000Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
-      "reversed": false,
-      "sourceUrl": "https://sportowefakty.wp.pl/tenis/relacja-na-zywo/186041/hubert-hurkacz-jerome-kym-live",
-      "statusBasis": "Nouveau créneau annoncé à 12h55 suisse, après le simple féminin ; aucun point joué observé"
+      "reversed": false
     },
     "recCal20270102L98702": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235016",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47987,7 +47985,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235027",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47995,7 +47993,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235024",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48003,23 +48001,24 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235028",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": false
     },
     "recCal20270102L98706": {
-      "status": "À venir",
+      "status": "Annulé",
       "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
-      "reversed": true
+      "reversed": true,
+      "statusCode": "cancelled"
     },
     "recCal20270102L98707": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235029",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48027,7 +48026,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48035,7 +48034,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48043,7 +48042,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48051,7 +48050,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-01T10:44:24.688Z",
+      "checkedAt": "2027-01-01T11:48:59.103Z",
       "observedLive": false,
       "reversed": false
     },
