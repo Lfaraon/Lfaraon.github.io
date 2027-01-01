@@ -47930,14 +47930,16 @@
       "regulationGoalsSourceUrl": "https://www.atscore.com/?selected=sm-match-19920233"
     },
     "recCal20270101L98698": {
-      "status": "En cours",
-      "provider": "Sofascore — suivi point par point, 3e set",
+      "status": "Terminé",
+      "provider": "Footboom — résultat final 2-1 ; sets corroborés par compte rendu Reddit et suivi ScoreMondo",
       "providerId": "234984",
-      "checkedAt": "2027-01-01T03:43:50.000Z",
-      "observedLive": true,
+      "checkedAt": "2027-01-01T04:47:01.000Z",
+      "observedLive": false,
       "reversed": true,
-      "sourceUrl": "https://www.sofascore.com/tennis/match/dino-prizmic-aleksandr-shevchenko/ULfcsOGOc",
-      "statusBasis": "Début réel confirmé par les points du match"
+      "sourceUrl": "https://www.footboom1.com/en/tennis/predictions/dino-prizmic-alexander-shevchenko-2027-01-01",
+      "statusBasis": "Résultat final publié ; sets corroborés",
+      "score": "2-1",
+      "sets": "4-6, 6-3, 6-4"
     },
     "recCal20270101L98699": {
       "status": "À venir",
@@ -48045,11 +48047,35 @@
     },
     "recCal20270101P78324930": {
       "status": "En cours",
-      "provider": "WTA Match Center — 1er set, points observés",
-      "sourceUrl": "https://www.wtatennis.com/tournaments/800/brisbane/2027/scores/RS025",
+      "provider": "The World of Tennis — jeux et points du premier set",
+      "sourceUrl": "https://theworldoftennis.com/match/mia-wan-elizara-yaneva/",
       "observedLive": true,
-      "checkedAt": "2027-01-01T03:43:50.000Z",
-      "statusBasis": "Début réel confirmé par les points du match"
+      "checkedAt": "2027-01-01T04:47:01.000Z",
+      "statusBasis": "Jeux et points du match observés"
+    },
+    "recCal20270101P78324946": {
+      "status": "En cours",
+      "provider": "Stadiro — premier set, points et service, données changées à 04:23 UTC",
+      "sourceUrl": "https://stadiro.com/matches/wta-brisbane/2027-01-01/j-teichmann-v-k-kawa/",
+      "statusBasis": "Début réel confirmé par les points du match",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T04:47:01.000Z"
+    },
+    "recCal20270101L97902": {
+      "status": "En cours",
+      "provider": "Soccerway — première mi-temps, chronomètre et statistiques",
+      "sourceUrl": "https://ke.soccerway.com/match/adelaide-utd-4AZ2ueHm/auckland-fc-2J7jacL6/",
+      "statusBasis": "Début confirmé par suivi du match",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T04:47:01.000Z"
+    },
+    "recCal20270101L99089": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "Statut présumé d'après le kickoff publié",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T04:47:01.000Z"
     }
   }
 }
