@@ -47955,12 +47955,12 @@
     },
     "recCal20270101L98700": {
       "status": "En cours",
-      "provider": "WP SportoweFakty — direct actualisé, point par point et statistiques de service",
+      "provider": "WP SportoweFakty — fiche actualisée, jeux et points",
       "providerId": "234982",
-      "checkedAt": "2027-01-01T09:45:00.000Z",
+      "checkedAt": "2027-01-01T10:42:26.000Z",
       "observedLive": true,
       "reversed": true,
-      "statusBasis": "Début réel après retard de la session : 1er set, 0-0 en jeux, 0-30 en points, Chwalinska au service ; début signalé à 10:45 CET. Aucun score final.",
+      "statusBasis": "1er set, 2-3 en jeux, 15-0 en points ; aucun score final.",
       "sourceUrl": "https://sportowefakty.wp.pl/tenis/relacja-na-zywo/186040/maja-chwalinska-belinda-bencic-live"
     },
     "recCal20270101L98701": {
@@ -48122,12 +48122,34 @@
       "sets": "6-4, 2-6, 10-3"
     },
     "recCal20270101L97901": {
-      "status": "En cours",
-      "provider": "ATSCORE — fiche actualisée, événements et 85e minute",
+      "status": "Terminé",
+      "provider": "ATSCORE — fiche Full time, score réglementaire confirmé",
       "sourceUrl": "https://www.atscore.com/match/sm-match-19758768",
-      "statusBasis": "Direct observé à la 85e minute ; score provisoire 3-1, aucun score final confirmé.",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
       "observedLive": true,
-      "checkedAt": "2027-01-01T09:43:46.000Z"
+      "checkedAt": "2027-01-01T10:42:26.000Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "away",
+          "minute": 2
+        },
+        {
+          "team": "home",
+          "minute": 32
+        },
+        {
+          "team": "home",
+          "minute": 39
+        },
+        {
+          "team": "home",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotscore.com/en/match/607460-western-sydney-wanderers-vs-macarthur-fc/news"
     }
   }
 }
