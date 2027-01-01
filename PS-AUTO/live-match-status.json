@@ -47942,12 +47942,14 @@
       "sets": "4-6, 6-3, 6-4"
     },
     "recCal20270101L98699": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "En cours",
+      "provider": "Tennislive.net — consultation dynamique, set 1 à 5-5, 40-40, dernier point il y a 15 secondes",
       "providerId": "234981",
-      "checkedAt": "2027-01-01T04:49:18.208Z",
-      "observedLive": false,
-      "reversed": false
+      "checkedAt": "2027-01-01T05:42:47.000Z",
+      "observedLive": true,
+      "reversed": false,
+      "sourceUrl": "https://www.tennislive.net/wta/match/donna-vekic-VS-yulia-putintseva/united-cup-australia-2027/",
+      "statusBasis": "Début réel confirmé par les jeux et points du match"
     },
     "recCal20270101L98700": {
       "status": "À venir",
@@ -48046,36 +48048,38 @@
       "reversed": false
     },
     "recCal20270101P78324930": {
-      "status": "En cours",
-      "provider": "The World of Tennis — jeux et points du premier set",
-      "sourceUrl": "https://theworldoftennis.com/match/mia-wan-elizara-yaneva/",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T04:47:01.000Z",
-      "statusBasis": "Jeux et points du match observés"
+      "status": "Terminé",
+      "provider": "WTA — fiche officielle, Finished 1:37",
+      "sourceUrl": "https://www.wtatennis.com/tournaments/800/brisbane/2027/scores/RS025",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T05:42:47.000Z",
+      "statusBasis": "Score final confirmé par la WTA",
+      "score": "0-2",
+      "sets": "1-6, 6-7(4)"
     },
     "recCal20270101P78324946": {
       "status": "En cours",
-      "provider": "Stadiro — premier set, points et service, données changées à 04:23 UTC",
-      "sourceUrl": "https://stadiro.com/matches/wta-brisbane/2027-01-01/j-teichmann-v-k-kawa/",
-      "statusBasis": "Début réel confirmé par les points du match",
+      "provider": "Tennislive.net — consultation dynamique, set 2, 6-4 puis 3-2, point par point",
+      "sourceUrl": "https://www.tennislive.net/wta/match/jil-belen-teichmann-VS-katarzyna-kawa/brisbane-international-brisbane-2027/",
+      "statusBasis": "Jeux et points du match observés",
       "observedLive": true,
-      "checkedAt": "2027-01-01T04:47:01.000Z"
+      "checkedAt": "2027-01-01T05:42:47.000Z"
     },
     "recCal20270101L97902": {
       "status": "En cours",
-      "provider": "Soccerway — première mi-temps, chronomètre et statistiques",
+      "provider": "Soccerway — consultation dynamique, 86e minute",
       "sourceUrl": "https://ke.soccerway.com/match/adelaide-utd-4AZ2ueHm/auckland-fc-2J7jacL6/",
-      "statusBasis": "Début confirmé par suivi du match",
+      "statusBasis": "Suivi réel confirmé, score provisoire non enregistré comme final",
       "observedLive": true,
-      "checkedAt": "2027-01-01T04:47:01.000Z"
+      "checkedAt": "2027-01-01T05:42:47.000Z"
     },
     "recCal20270101L99089": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé d'après le kickoff publié",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T04:47:01.000Z"
+      "provider": "J.LEAGUE — fiche officielle, mi-temps confirmée",
+      "sourceUrl": "https://www.jleague.jp/match/emperor/2027/010101/",
+      "statusBasis": "Début réel confirmé par le suivi officiel",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T05:42:47.000Z"
     }
   }
 }
