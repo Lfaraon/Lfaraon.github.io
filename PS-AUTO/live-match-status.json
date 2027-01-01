@@ -48203,196 +48203,236 @@
       "regulationGoalsSourceUrl": "https://www.fotmob.com/en-GB/matches/abha-vs-al-fateh-fc/oodo6ob"
     },
     "recCal20270101L98661": {
-      "status": "En cours",
-      "provider": "FotMob — 1-2 à 75:01",
+      "status": "Terminé",
+      "provider": "FotMob — Full time et chronologie complète",
       "sourceUrl": "https://www.fotmob.com/matches/al-ahli-vs-neom-sc/ihex4nds",
-      "statusBasis": "Direct confirmé par chronomètre et événements",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T16:44:13.000Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ahli SC",
+          "minute": 9
+        },
+        {
+          "team": "Neom SC",
+          "minute": "45+1"
+        },
+        {
+          "team": "Al Ahli SC",
+          "minute": 49
+        },
+        {
+          "team": "Neom SC",
+          "minute": "90+6"
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.fotmob.com/matches/al-ahli-vs-neom-sc/ihex4nds"
     },
     "recCal20270101L98982": {
-      "status": "En cours",
-      "provider": "LiveFootball24 — événements de première mi-temps ; suivi Soccer Scoreboard en seconde mi-temps",
-      "sourceUrl": "https://livefootball24.com/match/briton-ferryhaverfordwest-county-afc/2608838",
-      "statusBasis": "Début confirmé par événements du match",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "status": "Terminé",
+      "provider": "Soccer Scoreboard — fil automatisé Full-time, score corroboré par le centre de match du club",
+      "sourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yyug5a/match_thread_briton_ferry_vs_haverfordwest_county/",
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T16:44:13.000Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Haverfordwest County",
+          "minute": 5
+        },
+        {
+          "team": "Briton Ferry Llansawel",
+          "minute": 23
+        },
+        {
+          "team": "Briton Ferry Llansawel",
+          "minute": 32
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/cymruleagues/comments/1yyug5a/match_thread_briton_ferry_vs_haverfordwest_county/"
     },
     "recCal20270101L98983": {
-      "status": "En cours",
-      "provider": "Sofascore — première mi-temps et chronomètre",
-      "sourceUrl": "https://www.sofascore.com/football/match/flint-town-united-llandudno-fc/LQosPQo",
-      "statusBasis": "Direct confirmé par chronomètre",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T14:49:58.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "120 minutes écoulées ; dernier flux accessible antérieur à la fin, score non vérifié",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101L98984": {
-      "status": "En cours",
-      "provider": "Sofascore — première mi-temps et chronomètre",
-      "sourceUrl": "https://www.sofascore.com/football/match/penybont-cambrian-united/XQosKdW",
-      "statusBasis": "Direct confirmé par chronomètre ; score provisoire divergent non stocké",
-      "observedLive": true,
-      "checkedAt": "2027-01-01T14:49:58.000Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
+      "statusBasis": "120 minutes écoulées ; dernier flux accessible antérieur à la fin, score non vérifié",
+      "observedLive": false,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341566": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341564": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341560": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341552": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341570": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340250": {
       "status": "En cours",
-      "provider": "The Guardian — suivi horodaté, but(s) observé(s)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "statusBasis": "Début confirmé par événements du match",
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
       "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341556": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340254": {
       "status": "En cours",
-      "provider": "The Guardian — suivi horodaté, but(s) observé(s)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "statusBasis": "Début confirmé par événements du match",
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
       "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340264": {
       "status": "En cours",
-      "provider": "The Guardian — suivi horodaté, but(s) observé(s)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "statusBasis": "Début confirmé par événements du match",
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
       "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341572": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340268": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340248": {
       "status": "En cours",
-      "provider": "The Guardian — suivi horodaté, but(s) observé(s)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "statusBasis": "Début confirmé par événements du match",
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
       "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341554": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72341550": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-one/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340270": {
       "status": "En cours",
-      "provider": "The Guardian — suivi horodaté, but(s) observé(s)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "statusBasis": "Début confirmé par événements du match",
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
       "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340266": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340256": {
       "status": "En cours",
-      "provider": "The Guardian — suivi horodaté, but(s) observé(s)",
-      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "statusBasis": "Début confirmé par événements du match",
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
       "observedLive": true,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340262": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72340260": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342550": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342552": {
       "status": "Reporté",
@@ -48404,43 +48444,43 @@
     },
     "recCal20270101P72342554": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342558": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342560": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342564": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342566": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342568": {
       "status": "Reporté",
@@ -48452,27 +48492,35 @@
     },
     "recCal20270101P72342570": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101P72342572": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "provider": "Football Web Pages — suivi de la journée, minute et score provisoire observés",
+      "sourceUrl": "https://www.footballwebpages.co.uk/league-two/fixtures-results",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
     },
     "recCal20270101L99158": {
       "status": "En cours",
+      "provider": "Flashscore — mi-temps 0-0 et événements",
+      "sourceUrl": "https://www.flashscore.in/match/football/al-ahly-EPsYDm4A/petrojet-0ImETQmG/",
+      "statusBasis": "Dernier état public en cours, résultat final non confirmé",
+      "observedLive": true,
+      "checkedAt": "2027-01-01T16:44:13.000Z"
+    },
+    "recCal20270101L98659": {
+      "status": "En cours",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Coup d’envoi prévu passé ; aucune preuve actuelle du début",
       "sourceUrl": "https://Lfaraon.github.io/PS-AUTO/match-source.json",
-      "statusBasis": "Statut présumé selon le coup d'envoi publié ; aucun score final déduit",
-      "observedLive": false,
-      "checkedAt": "2027-01-01T15:41:31.000Z"
+      "checkedAt": "2027-01-01T16:44:13.000Z",
+      "observedLive": false
     }
   }
 }
