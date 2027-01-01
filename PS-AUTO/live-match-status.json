@@ -47966,12 +47966,14 @@
       "statusBasis": "Score final et sets confirmés par la fiche détaillée et le dernier point"
     },
     "recCal20270101L98701": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "En cours",
+      "provider": "TVP Sport — 1er set 5-5 observé",
       "providerId": "234985",
-      "checkedAt": "2027-01-01T11:48:59.103Z",
-      "observedLive": false,
-      "reversed": false
+      "checkedAt": "2027-01-01T12:47:22.000Z",
+      "observedLive": true,
+      "reversed": false,
+      "sourceUrl": "https://sport.tvp.pl/97314155/hubert-hurkacz-jerome-kym-na-zywo-relacja-online-dzisiaj-z-meczu-united-cup-112027",
+      "statusBasis": "Début réel confirmé par jeux observés"
     },
     "recCal20270102L98702": {
       "status": "À venir",
@@ -48153,6 +48155,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.fotscore.com/en/match/607460-western-sydney-wanderers-vs-macarthur-fc/news"
+    },
+    "recCal20270101P72340258": {
+      "status": "En cours",
+      "provider": "Sofascore — 1re mi-temps, 18:49, 1-0 provisoire",
+      "sourceUrl": "https://www.sofascore.com/football/match/millwall-wolverhampton/dsA",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par événements du match",
+      "checkedAt": "2027-01-01T12:47:22.000Z"
     }
   }
 }
