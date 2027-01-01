@@ -48161,6 +48161,14 @@
       "observedLive": true,
       "statusBasis": "Début réel confirmé par événements du match",
       "checkedAt": "2027-01-01T12:47:22.000Z"
+    },
+    "recCal20270101L98658": {
+      "status": "En cours",
+      "provider": "Sofascore — début de première mi-temps confirmé (00:59)",
+      "sourceUrl": "https://www.sofascore.com/football/match/abha-al-fateh/yvxsPlrb",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par commentaire et chronomètre",
+      "checkedAt": "2027-01-01T12:50:59.000Z"
     }
   }
 }
