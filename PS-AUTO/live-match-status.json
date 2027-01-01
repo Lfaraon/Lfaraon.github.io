@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T09:46:53.783Z",
+  "checkedAt": "2027-01-01T10:44:24.688Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-01T09:46:53.783Z"
+      "checkedAt": "2027-01-01T10:44:24.688Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "8 directs, 104 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-01T09:46:53.783Z"
+      "detail": "13 directs, 96 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-01T10:44:24.688Z"
     }
   },
   "matches": {
@@ -47955,19 +47955,17 @@
     },
     "recCal20270101L98700": {
       "status": "En cours",
-      "provider": "WP SportoweFakty — fiche actualisée, jeux et points",
+      "provider": "Live Tennis API",
       "providerId": "234982",
-      "checkedAt": "2027-01-01T10:42:26.000Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": true,
-      "reversed": true,
-      "statusBasis": "1er set, 2-3 en jeux, 15-0 en points ; aucun score final.",
-      "sourceUrl": "https://sportowefakty.wp.pl/tenis/relacja-na-zywo/186040/maja-chwalinska-belinda-bencic-live"
+      "reversed": true
     },
     "recCal20270101L98701": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "234985",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47975,7 +47973,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235016",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47983,7 +47981,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235027",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47991,7 +47989,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235024",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47999,7 +47997,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235028",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48007,7 +48005,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48015,7 +48013,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235029",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48023,7 +48021,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48031,7 +48029,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48039,7 +48037,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48047,7 +48045,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-01T09:46:53.783Z",
+      "checkedAt": "2027-01-01T10:44:24.688Z",
       "observedLive": false,
       "reversed": false
     },
