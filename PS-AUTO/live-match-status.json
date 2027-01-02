@@ -48047,13 +48047,13 @@
     },
     "recCal20270102L99246": {
       "status": "En cours",
-      "provider": "Flashscore — deuxième set, progression des points vérifiée",
+      "provider": "Flashscore — troisième set, progression de 1-0 (15-40) à 1-1 (0-0)",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T11:46:00.000Z",
+      "checkedAt": "2027-01-02T12:50:00.000Z",
       "observedLive": true,
       "reversed": false,
       "sourceUrl": "https://www.flashscore.co.uk/match/tennis/shelton-ben-QNuG0Gzb/shevchenko-alexander-jTIB3FIA/",
-      "statusBasis": "Début réel confirmé, points progressant de 0-0 à 30-0"
+      "statusBasis": "Direct réel rafraîchi : 6-3, 6-7(5), 1-1 au troisième set"
     },
     "recCal20270103L98708": {
       "status": "À venir",
@@ -49239,11 +49239,27 @@
     },
     "recCal20270102P71945510": {
       "status": "En cours",
-      "provider": "Direct match thread — 8e minute, 0-0",
-      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yzksq1/match_thread_cagliari_vs_genoa_serie_a/",
-      "checkedAt": "2027-01-02T11:42:48.000Z",
+      "provider": "Sky Sport — direct deuxième mi-temps, 2-1 provisoire",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/cagliari-genoa/risultato-gol",
+      "checkedAt": "2027-01-02T12:50:00.000Z",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par le suivi du match"
+      "statusBasis": "Direct réel confirmé en deuxième mi-temps"
+    },
+    "recCal20270102P72221562": {
+      "status": "En cours",
+      "provider": "Sofascore — première mi-temps, 1-0 provisoire",
+      "sourceUrl": "https://www.sofascore.com/football/match/manchester-united-brighton-and-hove-albion/FsK",
+      "statusBasis": "Début réel confirmé : 19:52 et événements du match",
+      "checkedAt": "2027-01-02T12:50:00.000Z",
+      "observedLive": true
+    },
+    "recCal20270102L98801": {
+      "status": "En cours",
+      "provider": "Sofascore — première mi-temps, 1-1 provisoire",
+      "sourceUrl": "https://www.sofascore.com/football/match/dundee-fc-dundee-united/ZWshX",
+      "statusBasis": "Début réel confirmé : 17:54 et événements du match",
+      "checkedAt": "2027-01-02T12:50:00.000Z",
+      "observedLive": true
     }
   }
 }
