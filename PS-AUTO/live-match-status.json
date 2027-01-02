@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T02:50:43.900Z",
+  "checkedAt": "2027-01-02T03:42:57.318Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-02T02:50:43.900Z"
+      "checkedAt": "2027-01-02T03:42:57.318Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "15 directs, 94 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-02T02:50:43.900Z"
+      "detail": "18 directs, 92 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T03:42:57.318Z"
     }
   },
   "matches": {
@@ -47993,26 +47993,24 @@
       "status": "Annulé",
       "provider": "Live Tennis API",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": false,
       "statusCode": "cancelled"
     },
     "recCal20270102L98704": {
       "status": "En cours",
-      "provider": "Flashscore — fiche dynamique actualisée sans cache, jeux et points confirmés",
+      "provider": "Live Tennis API",
       "providerId": "235024",
-      "checkedAt": "2027-01-02T03:40:36.000Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": true,
-      "reversed": false,
-      "sourceUrl": "https://www.flashscore.com/match/tennis/cocciaretto-elisabetta-pA0aW3EL/tauson-clara-2PPTHPya/",
-      "statusBasis": "Direct reconfirmé : 4-6 au premier set, 5-1 (15-0) au deuxième set, 1h31 de jeu"
+      "reversed": false
     },
     "recCal20270102L98705": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235028",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48020,7 +48018,7 @@
       "status": "Annulé",
       "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": true,
       "statusCode": "cancelled"
@@ -48029,7 +48027,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235029",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48037,7 +48035,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48045,7 +48043,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48053,7 +48051,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48061,7 +48059,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T03:42:57.318Z",
       "observedLive": false,
       "reversed": false
     },
