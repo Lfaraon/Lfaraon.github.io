@@ -47991,12 +47991,14 @@
     },
     "recCal20270102L98703": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "Tennis Majors — forfait de Fils, remplacé par Blancaneaux",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T07:47:25.456Z",
+      "checkedAt": "2027-01-02T08:44:14Z",
       "observedLive": false,
       "reversed": false,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.tennismajors.com/atp/united-cup-atp/it-means-so-much-raducanu-wins-on-her-return-as-britain-sweeps-a-fils-less-france-868784.html",
+      "statusBasis": "Forfait confirmé"
     },
     "recCal20270102L98704": {
       "status": "Terminé",
@@ -48024,20 +48026,24 @@
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "WTA — forfait de Noskova, remplacée par Samson",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T07:47:25.456Z",
+      "checkedAt": "2027-01-02T08:44:14Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+      "statusBasis": "Forfait confirmé"
     },
     "recCal20270102L98707": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "En cours",
+      "provider": "Onlajny — début réel, jeux et points confirmés",
       "providerId": "235029",
-      "checkedAt": "2027-01-02T07:47:25.456Z",
-      "observedLive": false,
-      "reversed": false
+      "checkedAt": "2027-01-02T08:44:14Z",
+      "observedLive": true,
+      "reversed": false,
+      "sourceUrl": "https://m.onlajny.com/match/index/date/2027-01-02/id/560131",
+      "statusBasis": "Début réel confirmé par jeux et points"
     },
     "recCal20270102L99246": {
       "status": "À venir",
@@ -49197,6 +49203,14 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2027/01/02/national/australia/a-league/2026-2027/regular-season/wellington-pho/vs/newcastle-jets"
+    },
+    "recCal20270102L97904": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Statut présumé selon horaire",
+      "checkedAt": "2027-01-02T08:44:14Z"
     }
   }
 }
