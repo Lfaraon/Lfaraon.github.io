@@ -49561,11 +49561,45 @@
     },
     "recCal20270102P71945514": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "checkedAt": "2027-01-02T16:14:06Z",
+      "provider": "Sky Sport — résultat final confirmé",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/fiorentina-lazio/risultato-gol",
+      "checkedAt": "2027-01-02T16:46:59Z",
       "observedLive": false,
-      "statusBasis": "Fin présumée à +120 min ; dernière fiche Sofascore à 75:18, score non vérifié"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "5-2",
+      "regulationScore": "5-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "ACF Fiorentina",
+          "minute": 5
+        },
+        {
+          "team": "ACF Fiorentina",
+          "minute": 12
+        },
+        {
+          "team": "Lazio Rome",
+          "minute": 24
+        },
+        {
+          "team": "ACF Fiorentina",
+          "minute": 49
+        },
+        {
+          "team": "ACF Fiorentina",
+          "minute": 53
+        },
+        {
+          "team": "ACF Fiorentina",
+          "minute": 64
+        },
+        {
+          "team": "Lazio Rome",
+          "minute": 84
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/fiorentina-lazio/risultato-gol"
     },
     "recCal20270102P71945524": {
       "status": "Terminé",
@@ -49594,12 +49628,12 @@
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/torino-venezia/NdbsWdb"
     },
     "recCal20270102L98827": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Reporté",
+      "provider": "Saudi Pro League — communiqué officiel",
+      "sourceUrl": "https://www.spl.com.sa/en/news/postponement-of-al-diriyah-vs-al-shabab-and-al-qadsiah-vs-al-khaleej-matches-in-round-17",
       "observedLive": false,
-      "statusBasis": "Début présumé selon horaire publié",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "statusBasis": "Report confirmé par la compétition",
+      "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102P72221568": {
       "status": "En cours",
@@ -49824,6 +49858,14 @@
       "observedLive": false,
       "statusBasis": "Début présumé selon horaire publié",
       "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L98850": {
+      "status": "Reporté",
+      "provider": "Saudi Pro League — communiqué officiel",
+      "statusBasis": "Report confirmé par la compétition",
+      "sourceUrl": "https://www.spl.com.sa/en/news/postponement-of-al-diriyah-vs-al-shabab-and-al-qadsiah-vs-al-khaleej-matches-in-round-17",
+      "observedLive": false,
+      "checkedAt": "2027-01-02T16:46:59Z"
     }
   }
 }
