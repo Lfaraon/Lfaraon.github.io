@@ -48026,20 +48026,26 @@
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "WTA — forfait de Noskova, remplacée par Samson",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T09:52:44.691Z",
+      "checkedAt": "2027-01-02T10:48:16Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+      "statusBasis": "Forfait confirmé"
     },
     "recCal20270102L98707": {
-      "status": "En cours",
-      "provider": "Live Tennis API",
+      "status": "Terminé",
+      "provider": "Tennis.com — résultat final Completed, confirmé par Onlajny",
       "providerId": "235029",
-      "checkedAt": "2027-01-02T09:52:44.691Z",
-      "observedLive": true,
-      "reversed": false
+      "checkedAt": "2027-01-02T10:48:16Z",
+      "observedLive": false,
+      "reversed": false,
+      "score": "2-1",
+      "sets": "7-6, 4-6, 6-1",
+      "sourceUrl": "https://www.tennis.com/tournaments/united-cup/matches/j-lehecka-vs-s-tsitsipas-2027-01-02",
+      "statusBasis": "Score final confirmé"
     },
     "recCal20270102L99246": {
       "status": "À venir",
@@ -49201,13 +49207,27 @@
       "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2027/01/02/national/australia/a-league/2026-2027/regular-season/wellington-pho/vs/newcastle-jets"
     },
     "recCal20270102L97904": {
-      "status": "En cours",
-      "provider": "Sofascore — deuxième mi-temps et chronomètre confirmés sans cache",
-      "sourceUrl": "https://www.sofascore.com/football/match/sydney-fc-brisbane-roar/tucswuc",
-      "observedLive": true,
-      "statusBasis": "Direct réel confirmé en deuxième mi-temps",
-      "checkedAt": "2027-01-02T09:48:49Z",
-      "providerId": "16541585"
+      "status": "Terminé",
+      "provider": "MatchBread — fiche FT à 90 min rafraîchie ; buts corroborés par Sofascore",
+      "sourceUrl": "https://www.reddit.com/r/Aleague/comments/1yzhdnw/match_thread_sydney_vs_brisbane_roar_aleague/",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T10:48:16Z",
+      "providerId": "16541585",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Brisbane Roar FC",
+          "minute": 9
+        },
+        {
+          "team": "Sydney FC",
+          "minute": 61
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.reddit.com/r/Aleague/comments/1yzhdnw/match_thread_sydney_vs_brisbane_roar_aleague/"
     },
     "recCal20270102P72741026": {
       "status": "À venir",
