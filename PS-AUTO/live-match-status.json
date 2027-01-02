@@ -49235,12 +49235,15 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/Aleague/comments/1yzhdnw/match_thread_sydney_vs_brisbane_roar_aleague/"
     },
     "recCal20270102P72741026": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20270102P71945510": {
       "status": "Terminé",
@@ -49636,188 +49639,254 @@
       "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102P72221568": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
-      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72221574": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
-      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72221560": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
-      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "4-4",
+      "regulationScore": "4-4",
+      "statusCode": "FT"
     },
     "recCal20270102P72221572": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
-      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20270102P72221556": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
-      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.theguardian.com",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20270102P72341558": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20270102P72341568": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20270102L98832": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20270102L98836": {
-      "status": "En cours",
-      "provider": "Sportybet — scores et première mi-temps",
-      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A72759660&marketGroupsName=Main&marketId=1&odds=4.25&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — clublogin.spfl.co.uk",
+      "sourceUrl": "https://clublogin.spfl.co.uk/league/premiership/results/2643892",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT"
     },
     "recCal20270102L98837": {
-      "status": "En cours",
-      "provider": "Sportybet — scores et première mi-temps",
-      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A72759660&marketGroupsName=Main&marketId=1&odds=4.25&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — clublogin.spfl.co.uk",
+      "sourceUrl": "https://clublogin.spfl.co.uk/league/premiership/results/2643892",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20270102P72342556": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72342562": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et minutes de jeu",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT"
     },
     "recCal20270102L98852": {
-      "status": "En cours",
-      "provider": "Sportybet — scores et première mi-temps",
-      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A72759660&marketGroupsName=Main&marketId=1&odds=4.25&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — clublogin.spfl.co.uk",
+      "sourceUrl": "https://clublogin.spfl.co.uk/league/premiership/results/2643892",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "3-0",
+      "regulationScore": "3-0",
+      "statusCode": "FT"
     },
     "recCal20270102P72741006": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20270102P72741008": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72741010": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72741012": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "4-3",
+      "regulationScore": "4-3",
+      "statusCode": "FT"
     },
     "recCal20270102P72741014": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "1-0",
+      "regulationScore": "1-0",
+      "statusCode": "FT"
     },
     "recCal20270102P72741020": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT"
     },
     "recCal20270102P72741022": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "5-3",
+      "regulationScore": "5-3",
+      "statusCode": "FT"
     },
     "recCal20270102P72741028": {
-      "status": "En cours",
-      "provider": "Sporting Life — scores et mi-temps",
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — www.sportinglife.com",
       "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "2-0",
+      "regulationScore": "2-0",
+      "statusCode": "FT"
     },
     "recCal20270102P72478812": {
-      "status": "En cours",
-      "provider": "LaLiga — événements du match confirmés",
-      "sourceUrl": "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-ea-sports-levante-ud-valencia-cf-18",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé",
-      "checkedAt": "2027-01-02T16:46:59Z"
+      "status": "Terminé",
+      "provider": "Résultat final confirmé — livesoccer.planetsport.com",
+      "sourceUrl": "https://livesoccer.planetsport.com/backserver/api/api/application/getApplicationAbstract",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT"
     },
     "recCal20270102P72477722": {
-      "status": "En cours",
-      "provider": "LaLiga — première mi-temps et événements",
-      "sourceUrl": "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-hypermotion-girona-fc-ce-sabadell-20",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par tableau de scores daté",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2027-01-02T17:41:22Z"
     },
     "recCal20270102L99090": {
       "status": "Reporté",
@@ -49874,6 +49943,38 @@
       "sourceUrl": "https://www.one.co.il/Article/543425.html",
       "observedLive": false,
       "checkedAt": "2027-01-02T16:46:59Z"
+    },
+    "recCal20270102P71945522": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "sourceUrl": "https://livesoccer.planetsport.com/backserver/api/api/application/getApplicationAbstract",
+      "provider": "PlanetSport — jeu effectif confirmé",
+      "observedLive": true,
+      "statusBasis": "PlanetSport — jeu effectif confirmé"
+    },
+    "recCal20270102P72478822": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270102P72221558": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270102P72477734": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T17:41:22Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
     }
   }
 }
