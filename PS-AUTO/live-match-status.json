@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T11:45:29.454Z",
+  "checkedAt": "2027-01-02T12:51:12.281Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-02T11:45:29.454Z"
+      "checkedAt": "2027-01-02T12:51:12.281Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "12 directs, 146 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-02T11:45:29.454Z"
+      "detail": "8 directs, 143 à venir ; 1 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T12:51:12.281Z"
     }
   },
   "matches": {
@@ -48028,10 +48028,11 @@
       "status": "Annulé",
       "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T11:45:29.454Z",
+      "checkedAt": "2027-01-02T12:51:12.281Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "lastDetailedAt": "2027-01-02T12:51:12.281Z"
     },
     "recCal20270102L98707": {
       "status": "Terminé",
@@ -48047,19 +48048,17 @@
     },
     "recCal20270102L99246": {
       "status": "En cours",
-      "provider": "Flashscore — troisième set, progression de 1-0 (15-40) à 1-1 (0-0)",
+      "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T12:50:00.000Z",
+      "checkedAt": "2027-01-02T12:51:12.281Z",
       "observedLive": true,
-      "reversed": false,
-      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/shelton-ben-QNuG0Gzb/shevchenko-alexander-jTIB3FIA/",
-      "statusBasis": "Direct réel rafraîchi : 6-3, 6-7(5), 1-1 au troisième set"
+      "reversed": false
     },
     "recCal20270103L98708": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-02T11:45:29.454Z",
+      "checkedAt": "2027-01-02T12:51:12.281Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48067,7 +48066,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-02T11:45:29.454Z",
+      "checkedAt": "2027-01-02T12:51:12.281Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48075,7 +48074,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-02T11:45:29.454Z",
+      "checkedAt": "2027-01-02T12:51:12.281Z",
       "observedLive": false,
       "reversed": false
     },
