@@ -47991,12 +47991,14 @@
     },
     "recCal20270102L98703": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "United Cup — programme officiel actualisé",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T06:51:57.933Z",
+      "checkedAt": "2027-01-02T07:44:43Z",
       "observedLive": false,
       "reversed": false,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "statusBasis": "Forfait d’Arthur Fils (maladie), remplacé par Geoffrey Blancaneaux",
+      "sourceUrl": "https://www.unitedcup.com/en/scores/schedule?day=2"
     },
     "recCal20270102L98704": {
       "status": "Terminé",
@@ -48024,12 +48026,14 @@
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "WTA — communiqué officiel",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T06:51:57.933Z",
+      "checkedAt": "2027-01-02T07:44:43Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "statusBasis": "Forfait de Linda Noskova (blessure), remplacée par Laura Samson",
+      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson"
     },
     "recCal20270102L98707": {
       "status": "À venir",
