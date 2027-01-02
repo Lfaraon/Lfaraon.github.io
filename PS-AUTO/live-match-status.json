@@ -48048,12 +48048,14 @@
       "statusBasis": "Score final confirmé"
     },
     "recCal20270102L99246": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "En cours",
+      "provider": "Flashscore — deuxième set, jeux vérifiés",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T10:52:37.005Z",
-      "observedLive": false,
-      "reversed": false
+      "checkedAt": "2027-01-02T11:42:48.000Z",
+      "observedLive": true,
+      "reversed": false,
+      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/shelton-ben-QNuG0Gzb/shevchenko-alexander-jTIB3FIA/",
+      "statusBasis": "Début réel confirmé par le suivi du match"
     },
     "recCal20270103L98708": {
       "status": "À venir",
@@ -49236,6 +49238,14 @@
       "observedLive": false,
       "statusBasis": "Maintien officiel du coup d'envoi à 15:00 UTC après inspection",
       "checkedAt": "2027-01-02T09:48:49Z"
+    },
+    "recCal20270102P71945510": {
+      "status": "En cours",
+      "provider": "Direct match thread — 8e minute, 0-0",
+      "sourceUrl": "https://www.reddit.com/r/soccer/comments/1yzksq1/match_thread_cagliari_vs_genoa_serie_a/",
+      "checkedAt": "2027-01-02T11:42:48.000Z",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par le suivi du match"
     }
   }
 }
