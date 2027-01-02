@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T17:43:57.076Z",
+  "checkedAt": "2027-01-02T18:48:03.176Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-02T17:43:57.076Z"
+      "checkedAt": "2027-01-02T18:48:03.176Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "10 directs, 200 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-02T17:43:57.076Z"
+      "detail": "6 directs, 200 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T18:48:03.176Z"
     }
   },
   "matches": {
@@ -48064,7 +48064,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-02T17:43:57.076Z",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48072,7 +48072,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-02T17:43:57.076Z",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48080,7 +48080,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-02T17:43:57.076Z",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
       "observedLive": false,
       "reversed": false
     },
@@ -50089,6 +50089,86 @@
       "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
       "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270103P78388116": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "236065",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": false
+    },
+    "recCal20270103P78349648": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "235865",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": true
+    },
+    "recCal20270103P78349642": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "235860",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": false
+    },
+    "recCal20270103P78349646": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "235859",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": false
+    },
+    "recCal20270103P78388114": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "236064",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": true
+    },
+    "recCal20270103P78388112": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "236067",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": false
+    },
+    "recCal20270103P78349650": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "235858",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": true
+    },
+    "recCal20270103L99338": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "235155",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": true
+    },
+    "recCal20270103L99339": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "235156",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": false
+    },
+    "recCal20270103L99255": {
+      "status": "À venir",
+      "provider": "Live Tennis API",
+      "providerId": "235152",
+      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "observedLive": false,
+      "reversed": false
     }
   }
 }
