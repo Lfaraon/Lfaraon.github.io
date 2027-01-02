@@ -50089,7 +50089,22 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "2-1",
       "regulationScore": "2-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Real Valladolid",
+          "minute": 28
+        },
+        {
+          "team": "Burgos CF",
+          "minute": 35
+        },
+        {
+          "team": "Real Valladolid",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://m.dongqiudi.com/en/live/4567432"
     },
     "recCal20270102P72037512": {
       "status": "Terminé",
@@ -50111,7 +50126,22 @@
       "statusBasis": "Score confirmé dans le temps réglementaire",
       "score": "2-1",
       "regulationScore": "2-1",
-      "statusCode": "FT"
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Dijon FCO",
+          "minute": 42
+        },
+        {
+          "team": "FC Nantes",
+          "minute": "45+7"
+        },
+        {
+          "team": "Dijon FCO",
+          "minute": 56
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.eurosport.fr/football/ligue-2/2026-2027/dijon-fco-fc-nantes_mtc21875385/live.shtml"
     },
     "recCal20270102P72037508": {
       "status": "Terminé",
