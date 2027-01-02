@@ -48000,11 +48000,13 @@
     },
     "recCal20270102L98704": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "Flashscore — fiche dynamique actualisée sans cache, jeux et points confirmés",
       "providerId": "235024",
-      "checkedAt": "2027-01-02T02:50:43.900Z",
+      "checkedAt": "2027-01-02T02:52:08.000Z",
       "observedLive": true,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://www.flashscore.com/match/tennis/cocciaretto-elisabetta-pA0aW3EL/tauson-clara-2PPTHPya/",
+      "statusBasis": "Début réel observé ; progression vérifiée : premier set 3-3, points 30-30, 41 min de jeu"
     },
     "recCal20270102L98705": {
       "status": "À venir",
