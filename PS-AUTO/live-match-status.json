@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T16:18:12.902Z",
+  "checkedAt": "2027-01-02T17:43:57.076Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-02T16:18:12.902Z"
+      "checkedAt": "2027-01-02T17:43:57.076Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "14 directs, 182 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-02T16:18:12.902Z"
+      "detail": "10 directs, 200 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T17:43:57.076Z"
     }
   },
   "matches": {
@@ -48064,7 +48064,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-02T16:18:12.902Z",
+      "checkedAt": "2027-01-02T17:43:57.076Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48072,7 +48072,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-02T16:18:12.902Z",
+      "checkedAt": "2027-01-02T17:43:57.076Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48080,7 +48080,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-02T16:18:12.902Z",
+      "checkedAt": "2027-01-02T17:43:57.076Z",
       "observedLive": false,
       "reversed": false
     },
