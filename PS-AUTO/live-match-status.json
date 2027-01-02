@@ -50082,59 +50082,80 @@
     },
     "recCal20270102P72477734": {
       "status": "Terminé",
-      "checkedAt": "2027-01-02T19:48:26Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4567432",
+      "provider": "All Football — résultat final confirmé",
       "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72037512": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T19:48:26Z",
-      "provider": "RMC Sport — coup d'envoi et événements confirmés",
-      "sourceUrl": "https://rmcsport.bfmtv.com/football/ligue-2/live/2026/match-dunkerque-boulogne-journee-16_FM-260610600509.html",
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "Maxifoot — résultat final confirmé",
+      "sourceUrl": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-470631.htm",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72037510": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T19:48:26Z",
-      "provider": "Eurosport — mi-temps confirmée",
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "Eurosport — résultat final confirmé",
       "sourceUrl": "https://www.eurosport.fr/football/ligue-2/2026-2027/dijon-fco-fc-nantes_mtc21875385/live.shtml",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72037508": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T19:48:26Z",
-      "provider": "TNT Sports — deuxième mi-temps confirmée",
-      "sourceUrl": "https://www.tntsports.co.uk/football/ligue-2-bkt/2026-2027/clermont-foot-pau-fc_mtc21875301/live-stats.shtml",
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "Maxifoot — résultat final confirmé",
+      "sourceUrl": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-470631.htm",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-1",
+      "regulationScore": "0-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72037518": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T19:48:26Z",
-      "provider": "Sofascore — jeu effectif confirmé sur tableau collectif",
-      "sourceUrl": "https://www.sofascore.com/fr/football/france/2027-01-02",
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "Maxifoot — résultat final confirmé",
+      "sourceUrl": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-470631.htm",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT"
     },
     "recCal20270102P72037514": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T19:48:26Z",
-      "provider": "Flashscore — mi-temps et événements confirmés",
-      "sourceUrl": "https://www.flashscore.fr/match/football/grenoble-UgPj1p1N/sochaux-jPojkLXK/?mid=AcNS4j3k",
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "Maxifoot — résultat final confirmé",
+      "sourceUrl": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-470631.htm",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT"
     },
     "recCal20270102P72037522": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T19:48:26Z",
-      "provider": "Sofascore — jeu effectif confirmé sur tableau collectif",
-      "sourceUrl": "https://www.sofascore.com/fr/football/france/2027-01-02",
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "Maxifoot — résultat final confirmé",
+      "sourceUrl": "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-470631.htm",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT"
     },
     "recCal20270103P78388116": {
       "status": "À venir",
@@ -50218,11 +50239,67 @@
     },
     "recCal20270102P71945518": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "checkedAt": "2027-01-02T19:48:26Z"
+      "provider": "All Football — score et minute de jeu observés",
+      "statusBasis": "Début réel confirmé",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4549202",
+      "observedLive": true,
+      "checkedAt": "2027-01-02T20:45:19Z"
+    },
+    "recCal20270102P72036378": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "All Football — score et minute de jeu observés",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550974",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20270102P72036374": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "All Football — score et minute de jeu observés",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550972",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20270102P72036372": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "All Football — score et minute de jeu observés",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550971",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20270102P72036380": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "All Football — score et minute de jeu observés",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4550975",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20270102P72478810": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "All Football — score et minute de jeu observés",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4565685",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20270102P72477724": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "All Football — score et minute de jeu sur tableau collectif",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4549202",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur tableau collectif"
+    },
+    "recCal20270102P72531124": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T20:45:19Z",
+      "provider": "All Football — score et minute de jeu sur tableau collectif",
+      "sourceUrl": "https://m.dongqiudi.com/en/live/4549202",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé sur tableau collectif"
     }
   }
 }
