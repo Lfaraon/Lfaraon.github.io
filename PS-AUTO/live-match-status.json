@@ -48012,11 +48012,13 @@
     },
     "recCal20270102L98705": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "Flashscore — premier jeu et points observés",
       "providerId": "235028",
-      "checkedAt": "2027-01-02T04:50:34.094Z",
+      "checkedAt": "2027-01-02T04:48:12Z",
       "observedLive": true,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://www.flashscore.es/partido/tenis/cobolli-flavio-zDtaCcPe/rune-holger-2kRS8swG/?mid=fmW4Qk14",
+      "statusBasis": "Début réel confirmé par score de points"
     },
     "recCal20270102L98706": {
       "status": "Annulé",
