@@ -49235,12 +49235,12 @@
       "regulationGoalsSourceUrl": "https://www.reddit.com/r/Aleague/comments/1yzhdnw/match_thread_sydney_vs_brisbane_roar_aleague/"
     },
     "recCal20270102P72741026": {
-      "status": "À venir",
-      "provider": "Woking FC — inspection du terrain favorable",
-      "sourceUrl": "https://wokingfc.co.uk/01/02/scunthorpe-united-fixture-confirmed-to-go-ahead/",
-      "observedLive": false,
-      "statusBasis": "Maintien officiel du coup d'envoi à 15:00 UTC après inspection",
-      "checkedAt": "2027-01-02T09:48:49Z"
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
     },
     "recCal20270102P71945510": {
       "status": "Terminé",
@@ -49337,36 +49337,111 @@
       "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/dundee-fc-dundee-united/ZWshX"
     },
     "recCal20270102L99136": {
-      "status": "En cours",
-      "provider": "Sofascore — 1-3, 80:19 (provisoire)",
-      "sourceUrl": "https://www.sofascore.com/football/match/al-dhafra-ajman/MyysfBH",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "status": "Terminé",
+      "provider": "UAE Pro League — résultat final confirmé",
+      "sourceUrl": "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-1073",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "1-4",
+      "regulationScore": "1-4",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Dhafra SCC",
+          "minute": 4
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 33
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 59
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 68
+        },
+        {
+          "team": "Ajman Club",
+          "minute": 94
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-1073"
     },
     "recCal20270102L99137": {
-      "status": "En cours",
-      "provider": "Escore — 2-1, 89:05 (provisoire)",
-      "sourceUrl": "https://escore.com/en/en/game/dubai-united-fc-al-ain-fc/678231",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "status": "Terminé",
+      "provider": "Flashscore — résultat final confirmé",
+      "sourceUrl": "https://www.flashscore.co.za/match/soccer/al-ain-UX1exRBg/united-fc-6s1W4sXk/",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Ain FC",
+          "minute": 14
+        },
+        {
+          "team": "Dubai United",
+          "minute": 32
+        },
+        {
+          "team": "Dubai United",
+          "minute": 42
+        },
+        {
+          "team": "Al Ain FC",
+          "minute": 85
+        },
+        {
+          "team": "Dubai United",
+          "minute": 93
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.co.za/match/soccer/al-ain-UX1exRBg/united-fc-6s1W4sXk/"
     },
     "recCal20270102P72478818": {
-      "status": "En cours",
-      "provider": "Sofascore — 1-2, 81:51 (provisoire)",
-      "sourceUrl": "https://www.sofascore.com/football/match/atletico-madrid-rayo-vallecano/tgbsLgb",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "status": "Terminé",
+      "provider": "LaLiga — résultat final confirmé",
+      "sourceUrl": "https://www.laliga.com/en-EG/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-atletico-de-madrid-18",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Atletico Madrid",
+          "minute": 21
+        },
+        {
+          "team": "Rayo Vallecano",
+          "minute": 45
+        },
+        {
+          "team": "Atletico Madrid",
+          "minute": 68
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.laliga.com/en-EG/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-atletico-de-madrid-18"
     },
     "recCal20270102P72477718": {
-      "status": "En cours",
-      "provider": "Sofascore — 0-0, 82:18 (provisoire)",
-      "sourceUrl": "https://www.sofascore.com/football/match/real-sociedad-eibar/OgbskMj",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "status": "Terminé",
+      "provider": "Mundo Deportivo — résultat final confirmé",
+      "sourceUrl": "https://www.mundodeportivo.com/futbol/liga-segunda-division/20270102/1004268100/eibar-real-sociedad-b-directo-laliga-hypermotion-segunda-division-futbol.html",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "0-0",
+      "regulationScore": "0-0",
+      "statusCode": "FT",
+      "regulationGoals": [],
+      "regulationGoalsSourceUrl": "https://www.mundodeportivo.com/futbol/liga-segunda-division/20270102/1004268100/eibar-real-sociedad-b-directo-laliga-hypermotion-segunda-division-futbol.html"
     },
     "recCal20270102L99141": {
       "status": "Reporté",
@@ -49377,52 +49452,378 @@
       "checkedAt": "2027-01-02T13:40:12Z"
     },
     "recCal20270102L99142": {
-      "status": "En cours",
-      "provider": "Sofascore — 0-2, 77:31 (provisoire)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/mb-rouissat-mc-oran/batsIrVb",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "0-2",
+      "regulationScore": "0-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "MC Oran",
+          "minute": 38
+        },
+        {
+          "team": "MC Oran",
+          "minute": 50
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/mb-rouissat-mc-oran/batsIrVb"
     },
     "recCal20270102L99143": {
-      "status": "En cours",
-      "provider": "Sofascore — 1-2, 81:35 (provisoire)",
-      "sourceUrl": "https://www.sofascore.com/football/match/olympique-akbou-us-biskra/EUJbsrGxc",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "status": "Terminé",
+      "provider": "Flashscore — résultat final confirmé",
+      "sourceUrl": "https://www.flashscore.co.uk/match/football/biskra-pMubgZIP/olympique-akbou-dhMQsMOh/?mid=I9k10BYo",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "1-2",
+      "regulationScore": "1-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Olympique Akbou",
+          "minute": 30
+        },
+        {
+          "team": "Olympique Akbou",
+          "minute": 40
+        },
+        {
+          "team": "US Biskra",
+          "minute": 67
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.flashscore.co.uk/match/football/biskra-pMubgZIP/olympique-akbou-dhMQsMOh/?mid=I9k10BYo"
     },
     "recCal20270102P72741024": {
-      "status": "En cours",
-      "provider": "Sky Sports — 4-0, 75e minute (provisoire)",
+      "status": "Terminé",
+      "provider": "Sky Sports — résultat final confirmé",
       "sourceUrl": "https://www.skysports.com/football/wealdstone-vs-aldershot-town/566660",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "4-0",
+      "regulationScore": "4-0",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wealdstone FC",
+          "minute": 12
+        },
+        {
+          "team": "Wealdstone FC",
+          "minute": 50
+        },
+        {
+          "team": "Wealdstone FC",
+          "minute": 58
+        },
+        {
+          "team": "Wealdstone FC",
+          "minute": 76
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.skysports.com/football/wealdstone-vs-aldershot-town/566660"
     },
     "recCal20270102L98806": {
-      "status": "En cours",
-      "provider": "Sofascore — 1-0, 49:30 (provisoire)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/al-riyadh-al-faisaly/KvxsNlrb",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match",
-      "checkedAt": "2027-01-02T14:40:06Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "score": "3-1",
+      "regulationScore": "3-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al Faisaly",
+          "minute": 10
+        },
+        {
+          "team": "Al Faisaly",
+          "minute": 55
+        },
+        {
+          "team": "Al Riyadh",
+          "minute": 58
+        },
+        {
+          "team": "Al Faisaly",
+          "minute": 71
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/al-riyadh-al-faisaly/KvxsNlrb"
     },
     "recCal20270102P71945514": {
-      "status": "En cours",
-      "provider": "SS Lazio — 2-0, première mi-temps (provisoire)",
-      "sourceUrl": "https://www.sslazio.it/en/news/match-report/serie-a-enilive-or-fiorentina-lazio-le-formazioni-ufficiali-asad",
-      "checkedAt": "2027-01-02T14:40:06Z",
-      "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match"
+      "status": "Terminé",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "observedLive": false,
+      "statusBasis": "Fin présumée à +120 min ; dernière fiche Sofascore à 75:18, score non vérifié"
     },
     "recCal20270102P71945524": {
-      "status": "En cours",
-      "provider": "Sofascore — 1-1, 41:25 (provisoire)",
+      "status": "Terminé",
+      "provider": "Sofascore — résultat final confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/torino-venezia/NdbsWdb",
-      "checkedAt": "2027-01-02T14:40:06Z",
+      "checkedAt": "2027-01-02T16:14:06Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Torino FC",
+          "minute": 7
+        },
+        {
+          "team": "Venezia FC",
+          "minute": 29
+        },
+        {
+          "team": "Torino FC",
+          "minute": 86
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/torino-venezia/NdbsWdb"
+    },
+    "recCal20270102L98827": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Début présumé selon horaire publié",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72221568": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
       "observedLive": true,
-      "statusBasis": "Direct confirmé par la fiche du match"
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72221574": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72221560": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72221572": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72221556": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72341558": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72341568": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L98832": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L98836": {
+      "status": "En cours",
+      "provider": "Sportybet — scores et première mi-temps",
+      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A72759660&marketGroupsName=Main&marketId=1&odds=4.25&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L98837": {
+      "status": "En cours",
+      "provider": "Sportybet — scores et première mi-temps",
+      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A72759660&marketGroupsName=Main&marketId=1&odds=4.25&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72342556": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72342562": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et minutes de jeu",
+      "sourceUrl": "https://www.sportinglife.com/football/fixtures-results/_2",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L98852": {
+      "status": "En cours",
+      "provider": "Sportybet — scores et première mi-temps",
+      "sourceUrl": "https://www.sportybet.com/ng/lite/live/list?eventId=sr%3Amatch%3A72759660&marketGroupsName=Main&marketId=1&odds=4.25&outcomeId=3&productId=1&selected=0&sportId=sr%3Asport%3A1",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741006": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741008": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741010": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741012": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741014": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741020": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741022": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72741028": {
+      "status": "En cours",
+      "provider": "Sporting Life — scores et mi-temps",
+      "sourceUrl": "https://www.sportinglife.com/football/league-tables/english-national-league/7/scores-and-fixtures",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72478812": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Début présumé selon horaire publié",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72477722": {
+      "status": "En cours",
+      "provider": "LaLiga — première mi-temps et événements",
+      "sourceUrl": "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-hypermotion-girona-fc-ce-sabadell-20",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par tableau de scores daté",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L99090": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Début présumé selon horaire publié",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102P72036364": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Début présumé selon horaire publié",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L99138": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Début présumé selon horaire publié",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L99139": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Début présumé selon horaire publié",
+      "checkedAt": "2027-01-02T16:14:06Z"
+    },
+    "recCal20270102L99140": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Début présumé selon horaire publié",
+      "checkedAt": "2027-01-02T16:14:06Z"
     }
   }
 }
