@@ -47990,12 +47990,15 @@
       "statusBasis": "Score final et sets confirmés sur la fiche précise"
     },
     "recCal20270102L98703": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "Annulé",
+      "provider": "United Cup — ordre de jeu officiel actualisé ; Univers Tennis confirme le forfait",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T01:46:22.412Z",
+      "checkedAt": "2027-01-02T01:46:30.000Z",
       "observedLive": false,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://www.universtennis.com/2027/01/02/united-cup-2027-arthur-fils-forfait-malade-geoffrey-blancaneaux/",
+      "statusBasis": "Forfait d'Arthur Fils ; Geoffrey Blancaneaux remplace Fils face à Arthur Fery ; affiche initiale non disputée",
+      "statusCode": "cancelled"
     },
     "recCal20270102L98704": {
       "status": "À venir",
