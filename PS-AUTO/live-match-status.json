@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T00:50:41.964Z",
+  "checkedAt": "2027-01-02T01:46:22.412Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-02T00:50:41.964Z"
+      "checkedAt": "2027-01-02T01:46:22.412Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "13 directs, 94 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-02T00:50:41.964Z"
+      "detail": "16 directs, 92 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T01:46:22.412Z"
     }
   },
   "matches": {
@@ -47990,20 +47990,18 @@
       "statusBasis": "Score final et sets confirmés sur la fiche précise"
     },
     "recCal20270102L98703": {
-      "status": "Annulé",
-      "provider": "United Cup — ordre de jeu officiel actualisé",
+      "status": "À venir",
+      "provider": "Live Tennis API",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T01:43:34.000Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
-      "reversed": false,
-      "sourceUrl": "https://www.unitedcup.com/en/scores/schedule?day=2",
-      "statusBasis": "Geoffrey Blancaneaux remplace Arthur Fils ; affiche initiale non disputée"
+      "reversed": false
     },
     "recCal20270102L98704": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235024",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48011,7 +48009,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235028",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48019,7 +48017,7 @@
       "status": "Annulé",
       "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": true,
       "statusCode": "cancelled"
@@ -48028,7 +48026,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235029",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48036,7 +48034,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48044,7 +48042,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48052,7 +48050,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48060,7 +48058,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:46:22.412Z",
       "observedLive": false,
       "reversed": false
     },
