@@ -49805,11 +49805,11 @@
     },
     "recCal20270102P72478812": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Début présumé selon horaire publié",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "provider": "LaLiga — événements du match confirmés",
+      "sourceUrl": "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-ea-sports-levante-ud-valencia-cf-18",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé",
+      "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102P72477722": {
       "status": "En cours",
@@ -49820,50 +49820,58 @@
       "checkedAt": "2027-01-02T16:14:06Z"
     },
     "recCal20270102L99090": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Reporté",
+      "provider": "Report confirmé — décision de la ligue israélienne",
+      "sourceUrl": "https://pipokolik.com/en/match/maccabi-netanya-hapoel-ramat-gan-2027-01-02-13820",
       "observedLive": false,
-      "statusBasis": "Début présumé selon horaire publié",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "statusBasis": "Report officiel de la journée 17, nouveau créneau non annoncé",
+      "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102P72036364": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Début présumé selon horaire publié",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "provider": "Le Figaro — événements du match confirmés",
+      "sourceUrl": "https://www.lefigaro.fr/sports/football/live/ligue-1/2026/2640685/brest-marseille",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé",
+      "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102L99138": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Début présumé selon horaire publié",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "provider": "Escore — événements du match confirmés",
+      "sourceUrl": "https://escore.com/en/en/game/al-wasl-fc-al-nasr-dubai-csc/678232/summary",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé",
+      "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102L99139": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Reporté",
+      "provider": "Report confirmé — décision de la ligue israélienne",
+      "sourceUrl": "https://www.one.co.il/Article/543425.html",
       "observedLive": false,
-      "statusBasis": "Début présumé selon horaire publié",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "statusBasis": "Report officiel de la journée 17, nouveau créneau non annoncé",
+      "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102L99140": {
-      "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "status": "Reporté",
+      "provider": "Report confirmé — décision de la ligue israélienne",
+      "sourceUrl": "https://www.fotmob.com/en-GB/matches/hapoel-haifa-vs-bnei-sakhnin/2e8fko",
       "observedLive": false,
-      "statusBasis": "Début présumé selon horaire publié",
-      "checkedAt": "2027-01-02T16:14:06Z"
+      "statusBasis": "Report officiel de la journée 17, nouveau créneau non annoncé",
+      "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102L98850": {
       "status": "Reporté",
       "provider": "Saudi Pro League — communiqué officiel",
       "statusBasis": "Report confirmé par la compétition",
       "sourceUrl": "https://www.spl.com.sa/en/news/postponement-of-al-diriyah-vs-al-shabab-and-al-qadsiah-vs-al-khaleej-matches-in-round-17",
+      "observedLive": false,
+      "checkedAt": "2027-01-02T16:46:59Z"
+    },
+    "recCal20270102L99093": {
+      "status": "Reporté",
+      "provider": "Report confirmé — décision de la ligue israélienne",
+      "statusBasis": "Report officiel de la journée 17, nouveau créneau non annoncé",
+      "sourceUrl": "https://www.one.co.il/Article/543425.html",
       "observedLive": false,
       "checkedAt": "2027-01-02T16:46:59Z"
     }
