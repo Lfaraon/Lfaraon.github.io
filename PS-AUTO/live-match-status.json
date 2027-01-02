@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T18:48:03.176Z",
+  "checkedAt": "2027-01-02T19:51:24.529Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-02T18:48:03.176Z"
+      "checkedAt": "2027-01-02T19:51:24.529Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "6 directs, 200 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-02T18:48:03.176Z"
+      "detail": "3 directs, 200 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T19:51:24.529Z"
     }
   },
   "matches": {
@@ -48064,7 +48064,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48072,7 +48072,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48080,7 +48080,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": false
     },
@@ -50140,7 +50140,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "236065",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": false
     },
@@ -50148,7 +50148,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235865",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": true
     },
@@ -50156,7 +50156,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235860",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": false
     },
@@ -50164,7 +50164,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235859",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": false
     },
@@ -50172,7 +50172,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "236064",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": true
     },
@@ -50180,7 +50180,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "236067",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": false
     },
@@ -50188,7 +50188,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235858",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": true
     },
@@ -50196,7 +50196,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235155",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": true
     },
@@ -50204,7 +50204,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235156",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": false
     },
@@ -50212,7 +50212,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235152",
-      "checkedAt": "2027-01-02T18:48:03.176Z",
+      "checkedAt": "2027-01-02T19:51:24.529Z",
       "observedLive": false,
       "reversed": false
     },
