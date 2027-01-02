@@ -49882,11 +49882,37 @@
     },
     "recCal20270102P72477722": {
       "status": "Terminé",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "LaLiga — fiche officielle Full Time",
+      "sourceUrl": "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-hypermotion-girona-fc-ce-sabadell-20",
       "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
-      "checkedAt": "2027-01-02T17:41:22Z"
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "score": "3-2",
+      "regulationScore": "3-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Girona FC",
+          "minute": 51
+        },
+        {
+          "team": "Girona FC",
+          "minute": 55
+        },
+        {
+          "team": "CE Sabadell FC",
+          "minute": 64
+        },
+        {
+          "team": "Girona FC",
+          "minute": 73
+        },
+        {
+          "team": "CE Sabadell FC",
+          "minute": 81
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-hypermotion-girona-fc-ce-sabadell-20"
     },
     "recCal20270102L99090": {
       "status": "Reporté",
@@ -49897,20 +49923,60 @@
       "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102P72036364": {
-      "status": "En cours",
-      "provider": "Le Figaro — événements du match confirmés",
+      "status": "Terminé",
+      "provider": "Le Figaro — fin explicite et chronologie",
       "sourceUrl": "https://www.lefigaro.fr/sports/football/live/ligue-1/2026/2640685/brest-marseille",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé",
-      "checkedAt": "2027-01-02T16:46:59Z"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Stade Brest 29",
+          "minute": 65
+        },
+        {
+          "team": "Stade Brest 29",
+          "minute": 77
+        },
+        {
+          "team": "Olympique Marseille",
+          "minute": 79
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.lefigaro.fr/sports/football/live/ligue-1/2026/2640685/brest-marseille"
     },
     "recCal20270102L99138": {
-      "status": "En cours",
-      "provider": "Escore — événements du match confirmés",
-      "sourceUrl": "https://escore.com/en/en/game/al-wasl-fc-al-nasr-dubai-csc/678232/summary",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé",
-      "checkedAt": "2027-01-02T16:46:59Z"
+      "status": "Terminé",
+      "provider": "Al Bayan — compte rendu final, buts confirmés (45+3 enregistré à 45)",
+      "sourceUrl": "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575734",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Al-Wasl FC",
+          "minute": 13
+        },
+        {
+          "team": "Al-Nasr Dubai SC",
+          "minute": 44
+        },
+        {
+          "team": "Al-Wasl FC",
+          "minute": 45
+        },
+        {
+          "team": "Al-Nasr Dubai SC",
+          "minute": 60
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575734"
     },
     "recCal20270102L99139": {
       "status": "Reporté",
@@ -49954,25 +50020,73 @@
     },
     "recCal20270102P72478822": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T17:41:22Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "sourceUrl": "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-ca-osasuna-18",
+      "provider": "LaLiga — événements du match confirmés",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270102P72221558": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T17:41:22Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "sourceUrl": "https://www.sofascore.com/football/match/bournemouth-aston-villa/Pkb",
+      "provider": "Sofascore — événements du match confirmés",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270102P72477734": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T17:41:22Z",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "sourceUrl": "https://www.flashscore.fr/match/football/burgos-cf-vTxTEFi6/valladolid-zkpajjvm/",
+      "provider": "Flashscore — événements du match confirmés",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
+    },
+    "recCal20270102P72037512": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T18:44:52Z",
       "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270102P72037510": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270102P72037508": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270102P72037518": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270102P72037514": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+    },
+    "recCal20270102P72037522": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T18:44:52Z",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
       "observedLive": false,
       "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
     }
