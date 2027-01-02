@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T10:52:37.005Z",
+  "checkedAt": "2027-01-02T11:45:29.454Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-02T10:52:37.005Z"
+      "checkedAt": "2027-01-02T11:45:29.454Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "13 directs, 104 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-02T10:52:37.005Z"
+      "detail": "12 directs, 146 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T11:45:29.454Z"
     }
   },
   "matches": {
@@ -48026,14 +48026,12 @@
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "WTA — forfait de Noskova, remplacée par Samson",
+      "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T10:52:37.005Z",
+      "checkedAt": "2027-01-02T11:45:29.454Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled",
-      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
-      "statusBasis": "Forfait confirmé"
+      "statusCode": "cancelled"
     },
     "recCal20270102L98707": {
       "status": "Terminé",
@@ -48049,19 +48047,17 @@
     },
     "recCal20270102L99246": {
       "status": "En cours",
-      "provider": "Flashscore — deuxième set, jeux vérifiés",
+      "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T11:42:48.000Z",
+      "checkedAt": "2027-01-02T11:45:29.454Z",
       "observedLive": true,
-      "reversed": false,
-      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/shelton-ben-QNuG0Gzb/shevchenko-alexander-jTIB3FIA/",
-      "statusBasis": "Début réel confirmé par le suivi du match"
+      "reversed": false
     },
     "recCal20270103L98708": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-02T10:52:37.005Z",
+      "checkedAt": "2027-01-02T11:45:29.454Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48069,7 +48065,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-02T10:52:37.005Z",
+      "checkedAt": "2027-01-02T11:45:29.454Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48077,7 +48073,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-02T10:52:37.005Z",
+      "checkedAt": "2027-01-02T11:45:29.454Z",
       "observedLive": false,
       "reversed": false
     },
