@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T23:37:58.949Z",
+  "checkedAt": "2027-01-02T00:50:41.964Z",
   "providers": {
     "football": {
       "state": "erreur",
       "detail": "Source momentanément indisponible",
-      "checkedAt": "2027-01-01T23:37:58.949Z"
+      "checkedAt": "2027-01-02T00:50:41.964Z"
     },
     "tennis": {
       "state": "ok",
-      "detail": "5 directs, 100 à venir ; 0 fiche(s) revérifiée(s)",
-      "checkedAt": "2027-01-01T23:37:58.949Z"
+      "detail": "13 directs, 94 à venir ; 0 fiche(s) revérifiée(s)",
+      "checkedAt": "2027-01-02T00:50:41.964Z"
     }
   },
   "matches": {
@@ -47979,19 +47979,17 @@
     },
     "recCal20270102L98702": {
       "status": "En cours",
-      "provider": "Flashscore — fiche dynamique sans cache : deuxième set, jeux et points observés",
+      "provider": "Live Tennis API",
       "providerId": "235016",
-      "checkedAt": "2027-01-02T00:48:04.000Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": true,
-      "reversed": false,
-      "statusBasis": "Direct reconfirmé : 5-7, deuxième set 0-1, A-40 (provisoire, pas de score final)",
-      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/parry-diane-hQQLzcNT/raducanu-emma-YmIZde1B/"
+      "reversed": false
     },
     "recCal20270102L98703": {
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235027",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": false
     },
@@ -47999,7 +47997,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235024",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48007,7 +48005,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235028",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48015,7 +48013,7 @@
       "status": "Annulé",
       "provider": "Live Tennis API",
       "providerId": "235025",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": true,
       "statusCode": "cancelled"
@@ -48024,7 +48022,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235029",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48032,7 +48030,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235030",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": false
     },
@@ -48040,7 +48038,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235147",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48048,7 +48046,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235154",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": true
     },
@@ -48056,7 +48054,7 @@
       "status": "À venir",
       "provider": "Live Tennis API",
       "providerId": "235151",
-      "checkedAt": "2027-01-01T23:37:58.949Z",
+      "checkedAt": "2027-01-02T00:50:41.964Z",
       "observedLive": false,
       "reversed": false
     },
