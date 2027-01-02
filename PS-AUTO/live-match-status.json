@@ -47978,20 +47978,26 @@
       "statusBasis": "Score final et sets confirmés"
     },
     "recCal20270102L98702": {
-      "status": "En cours",
-      "provider": "Live Tennis API",
+      "status": "Terminé",
+      "provider": "Flashscore — fiche dynamique Finished, score final et sets confirmés",
       "providerId": "235016",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
-      "observedLive": true,
-      "reversed": false
+      "checkedAt": "2027-01-02T01:43:34.000Z",
+      "observedLive": false,
+      "reversed": false,
+      "score": "0-2",
+      "sets": "5-7, 4-6",
+      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/parry-diane-hQQLzcNT/raducanu-emma-YmIZde1B/",
+      "statusBasis": "Score final et sets confirmés sur la fiche précise"
     },
     "recCal20270102L98703": {
-      "status": "À venir",
-      "provider": "Live Tennis API",
+      "status": "Annulé",
+      "provider": "United Cup — ordre de jeu officiel actualisé",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T00:50:41.964Z",
+      "checkedAt": "2027-01-02T01:43:34.000Z",
       "observedLive": false,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://www.unitedcup.com/en/scores/schedule?day=2",
+      "statusBasis": "Geoffrey Blancaneaux remplace Arthur Fils ; affiche initiale non disputée"
     },
     "recCal20270102L98704": {
       "status": "À venir",
