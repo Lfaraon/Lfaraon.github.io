@@ -48026,13 +48026,15 @@
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "WTA — forfait confirmé, remplacée par Samson",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T13:43:35.429Z",
+      "checkedAt": "2027-01-02T14:40:06Z",
       "observedLive": false,
       "reversed": true,
       "statusCode": "cancelled",
-      "lastDetailedAt": "2027-01-02T13:43:35.429Z"
+      "lastDetailedAt": "2027-01-02T13:43:35.429Z",
+      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+      "statusBasis": "Forfait confirmé officiellement"
     },
     "recCal20270102L98707": {
       "status": "Terminé",
@@ -49267,52 +49269,104 @@
       "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/cagliari-genoa/risultato-gol"
     },
     "recCal20270102P72221562": {
-      "status": "En cours",
-      "provider": "Sofascore — 2-2 provisoire, commentaire 53e minute",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche du match, FT confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/manchester-united-brighton-and-hove-albion/FsK",
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z",
-      "observedLive": true
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T14:40:06Z",
+      "observedLive": false,
+      "score": "4-2",
+      "regulationScore": "4-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Brighton & Hove Albion",
+          "minute": 9
+        },
+        {
+          "team": "Manchester United",
+          "minute": 47
+        },
+        {
+          "team": "Brighton & Hove Albion",
+          "minute": 49
+        },
+        {
+          "team": "Manchester United",
+          "minute": 51
+        },
+        {
+          "team": "Brighton & Hove Albion",
+          "minute": 69
+        },
+        {
+          "team": "Brighton & Hove Albion",
+          "minute": 82
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/manchester-united-brighton-and-hove-albion/FsK"
     },
     "recCal20270102L98801": {
-      "status": "En cours",
-      "provider": "Sofascore — 1-2 provisoire, 51:48",
+      "status": "Terminé",
+      "provider": "Sofascore — fiche du match, FT confirmé",
       "sourceUrl": "https://www.sofascore.com/football/match/dundee-fc-dundee-united/ZWshX",
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z",
-      "observedLive": true
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "checkedAt": "2027-01-02T14:40:06Z",
+      "observedLive": false,
+      "score": "2-2",
+      "regulationScore": "2-2",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Dundee FC",
+          "minute": 3
+        },
+        {
+          "team": "Dundee Utd",
+          "minute": 7
+        },
+        {
+          "team": "Dundee FC",
+          "minute": 66
+        },
+        {
+          "team": "Dundee Utd",
+          "minute": 92
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.sofascore.com/football/match/dundee-fc-dundee-united/ZWshX"
     },
     "recCal20270102L99136": {
       "status": "En cours",
-      "provider": "Sofascore — 1-1 provisoire, 41:55",
+      "provider": "Sofascore — 1-3, 80:19 (provisoire)",
       "sourceUrl": "https://www.sofascore.com/football/match/al-dhafra-ajman/MyysfBH",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
     },
     "recCal20270102L99137": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Horaire dépassé, direct non confirmé",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "provider": "Escore — 2-1, 89:05 (provisoire)",
+      "sourceUrl": "https://escore.com/en/en/game/dubai-united-fc-al-ain-fc/678231",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
     },
     "recCal20270102P72478818": {
       "status": "En cours",
-      "provider": "Sofascore — 0-1 provisoire, 41:37",
+      "provider": "Sofascore — 1-2, 81:51 (provisoire)",
       "sourceUrl": "https://www.sofascore.com/football/match/atletico-madrid-rayo-vallecano/tgbsLgb",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
     },
     "recCal20270102P72477718": {
       "status": "En cours",
-      "provider": "Sofascore — 0-0 provisoire, 41:24",
+      "provider": "Sofascore — 0-0, 82:18 (provisoire)",
       "sourceUrl": "https://www.sofascore.com/football/match/real-sociedad-eibar/OgbskMj",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
     },
     "recCal20270102L99141": {
       "status": "Reporté",
@@ -49324,35 +49378,51 @@
     },
     "recCal20270102L99142": {
       "status": "En cours",
-      "provider": "Sofascore — 0-1 provisoire, 38:56",
+      "provider": "Sofascore — 0-2, 77:31 (provisoire)",
       "sourceUrl": "https://www.sofascore.com/football/match/mb-rouissat-mc-oran/batsIrVb",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
     },
     "recCal20270102L99143": {
       "status": "En cours",
-      "provider": "Sofascore — 0-2 provisoire, 39:53",
+      "provider": "Sofascore — 1-2, 81:35 (provisoire)",
       "sourceUrl": "https://www.sofascore.com/football/match/olympique-akbou-us-biskra/EUJbsrGxc",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
     },
     "recCal20270102P72741024": {
       "status": "En cours",
-      "provider": "Sky Sports — but à la 11e minute et début de première mi-temps",
+      "provider": "Sky Sports — 4-0, 75e minute (provisoire)",
       "sourceUrl": "https://www.skysports.com/football/wealdstone-vs-aldershot-town/566660",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
     },
     "recCal20270102L98806": {
       "status": "En cours",
-      "provider": "Sofascore — 1-0 provisoire, 11:35",
+      "provider": "Sofascore — 1-0, 49:30 (provisoire)",
       "sourceUrl": "https://www.sofascore.com/football/match/al-riyadh-al-faisaly/KvxsNlrb",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
-      "checkedAt": "2027-01-02T13:40:12Z"
+      "statusBasis": "Direct confirmé par la fiche du match",
+      "checkedAt": "2027-01-02T14:40:06Z"
+    },
+    "recCal20270102P71945514": {
+      "status": "En cours",
+      "provider": "SS Lazio — 2-0, première mi-temps (provisoire)",
+      "sourceUrl": "https://www.sslazio.it/en/news/match-report/serie-a-enilive-or-fiorentina-lazio-le-formazioni-ufficiali-asad",
+      "checkedAt": "2027-01-02T14:40:06Z",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par la fiche du match"
+    },
+    "recCal20270102P71945524": {
+      "status": "En cours",
+      "provider": "Sofascore — 1-1, 41:25 (provisoire)",
+      "sourceUrl": "https://www.sofascore.com/football/match/torino-venezia/NdbsWdb",
+      "checkedAt": "2027-01-02T14:40:06Z",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par la fiche du match"
     }
   }
 }
