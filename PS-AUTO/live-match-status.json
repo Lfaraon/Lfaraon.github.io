@@ -47991,12 +47991,14 @@
     },
     "recCal20270102L98703": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "United Cup — programme officiel actualisé",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T05:43:49.032Z",
+      "checkedAt": "2027-01-02T06:48:35Z",
       "observedLive": false,
       "reversed": false,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.unitedcup.com/en/scores/schedule?day=2",
+      "statusBasis": "Arthur Fils remplacé par Geoffrey Blancaneaux ; affiche initiale annulée"
     },
     "recCal20270102L98704": {
       "status": "Terminé",
@@ -48011,21 +48013,27 @@
       "statusBasis": "Score final confirmé"
     },
     "recCal20270102L98705": {
-      "status": "En cours",
-      "provider": "Live Tennis API",
+      "status": "Terminé",
+      "provider": "OA Sport — direct point par point rafraîchi sans cache, Game set and match",
       "providerId": "235028",
-      "checkedAt": "2027-01-02T05:43:49.032Z",
-      "observedLive": true,
-      "reversed": false
+      "checkedAt": "2027-01-02T06:48:35Z",
+      "observedLive": false,
+      "reversed": false,
+      "score": "0-2",
+      "sets": "4-6, 6-7(4)",
+      "sourceUrl": "https://www.oasport.it/2027/01/live-cobolli-rune-italia-danimarca-united-cup-2027-in-diretta-gli-azzurri-sognano-lultimo-trofeo-mancante/",
+      "statusBasis": "Score final et sets confirmés"
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "Onlajny — fiche du match de remplacement, confirmée par programme officiel United Cup",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T05:43:49.032Z",
+      "checkedAt": "2027-01-02T06:48:35Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://m.onlajny.com/match/index/date/2027-01-02/id/560130",
+      "statusBasis": "Linda Noskova remplacée par Laura Samson ; affiche initiale annulée"
     },
     "recCal20270102L98707": {
       "status": "À venir",
@@ -49161,12 +49169,38 @@
       "observedLive": false
     },
     "recCal20270102L97906": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T05:40:52Z",
-      "provider": "Futbol24 — suivi de match et chronologie consultés",
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T06:48:35Z",
+      "provider": "Futbol24 — fiche rafraîchie sans cache, fin explicite et chronologie",
       "sourceUrl": "https://www.futbol24.com/match/2027/01/02/national/australia/a-league/2026-2027/regular-season/wellington-pho/vs/newcastle-jets",
-      "observedLive": true,
-      "statusBasis": "Dernier affichage consulté : 1-1 à 45+2 ; aucune fin confirmée"
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-3",
+      "regulationScore": "2-3",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Wellington Phoenix FC",
+          "minute": 19
+        },
+        {
+          "team": "Newcastle United Jets",
+          "minute": 28
+        },
+        {
+          "team": "Newcastle United Jets",
+          "minute": 47
+        },
+        {
+          "team": "Newcastle United Jets",
+          "minute": 82
+        },
+        {
+          "team": "Wellington Phoenix FC",
+          "minute": 90
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.futbol24.com/match/2027/01/02/national/australia/a-league/2026-2027/regular-season/wellington-pho/vs/newcastle-jets"
     }
   }
 }
