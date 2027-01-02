@@ -48047,12 +48047,16 @@
       "statusBasis": "Score final confirmé"
     },
     "recCal20270102L99246": {
-      "status": "En cours",
-      "provider": "Live Tennis API",
+      "status": "Terminé",
+      "provider": "Flashscore — fiche rafraîchie sans cache, Finished",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T12:51:12.281Z",
-      "observedLive": true,
-      "reversed": false
+      "checkedAt": "2027-01-02T13:40:12Z",
+      "observedLive": false,
+      "reversed": false,
+      "score": "2-1",
+      "sets": "6-3, 6-7(5), 7-5",
+      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/shelton-ben-QNuG0Gzb/shevchenko-alexander-jTIB3FIA/",
+      "statusBasis": "Score final et sets confirmés"
     },
     "recCal20270103L98708": {
       "status": "À venir",
@@ -49237,28 +49241,118 @@
       "checkedAt": "2027-01-02T09:48:49Z"
     },
     "recCal20270102P71945510": {
-      "status": "En cours",
-      "provider": "Sky Sport — direct deuxième mi-temps, 2-1 provisoire",
+      "status": "Terminé",
+      "provider": "Sky Sport — fiche rafraîchie sans cache, Fine et chronologie",
       "sourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/cagliari-genoa/risultato-gol",
-      "checkedAt": "2027-01-02T12:50:00.000Z",
-      "observedLive": true,
-      "statusBasis": "Direct réel confirmé en deuxième mi-temps"
+      "checkedAt": "2027-01-02T13:40:12Z",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Genoa CFC",
+          "minute": 24
+        },
+        {
+          "team": "Cagliari Calcio",
+          "minute": 28
+        },
+        {
+          "team": "Cagliari Calcio",
+          "minute": 47
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/cagliari-genoa/risultato-gol"
     },
     "recCal20270102P72221562": {
       "status": "En cours",
-      "provider": "Sofascore — première mi-temps, 1-0 provisoire",
+      "provider": "Sofascore — 2-2 provisoire, commentaire 53e minute",
       "sourceUrl": "https://www.sofascore.com/football/match/manchester-united-brighton-and-hove-albion/FsK",
-      "statusBasis": "Début réel confirmé : 19:52 et événements du match",
-      "checkedAt": "2027-01-02T12:50:00.000Z",
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z",
       "observedLive": true
     },
     "recCal20270102L98801": {
       "status": "En cours",
-      "provider": "Sofascore — première mi-temps, 1-1 provisoire",
+      "provider": "Sofascore — 1-2 provisoire, 51:48",
       "sourceUrl": "https://www.sofascore.com/football/match/dundee-fc-dundee-united/ZWshX",
-      "statusBasis": "Début réel confirmé : 17:54 et événements du match",
-      "checkedAt": "2027-01-02T12:50:00.000Z",
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z",
       "observedLive": true
+    },
+    "recCal20270102L99136": {
+      "status": "En cours",
+      "provider": "Sofascore — 1-1 provisoire, 41:55",
+      "sourceUrl": "https://www.sofascore.com/football/match/al-dhafra-ajman/MyysfBH",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102L99137": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "statusBasis": "Horaire dépassé, direct non confirmé",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102P72478818": {
+      "status": "En cours",
+      "provider": "Sofascore — 0-1 provisoire, 41:37",
+      "sourceUrl": "https://www.sofascore.com/football/match/atletico-madrid-rayo-vallecano/tgbsLgb",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102P72477718": {
+      "status": "En cours",
+      "provider": "Sofascore — 0-0 provisoire, 41:24",
+      "sourceUrl": "https://www.sofascore.com/football/match/real-sociedad-eibar/OgbskMj",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102L99141": {
+      "status": "Reporté",
+      "provider": "Sofascore — fiche rafraîchie, Postponed",
+      "sourceUrl": "https://www.sofascore.com/football/match/hapoel-ironi-kiryat-shmona-maccabi-haifa/XdcsZhc",
+      "observedLive": false,
+      "statusBasis": "Report explicitement affiché sur la fiche",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102L99142": {
+      "status": "En cours",
+      "provider": "Sofascore — 0-1 provisoire, 38:56",
+      "sourceUrl": "https://www.sofascore.com/football/match/mb-rouissat-mc-oran/batsIrVb",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102L99143": {
+      "status": "En cours",
+      "provider": "Sofascore — 0-2 provisoire, 39:53",
+      "sourceUrl": "https://www.sofascore.com/football/match/olympique-akbou-us-biskra/EUJbsrGxc",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102P72741024": {
+      "status": "En cours",
+      "provider": "Sky Sports — but à la 11e minute et début de première mi-temps",
+      "sourceUrl": "https://www.skysports.com/football/wealdstone-vs-aldershot-town/566660",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z"
+    },
+    "recCal20270102L98806": {
+      "status": "En cours",
+      "provider": "Sofascore — 1-0 provisoire, 11:35",
+      "sourceUrl": "https://www.sofascore.com/football/match/al-riyadh-al-faisaly/KvxsNlrb",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par la fiche rafraîchie sans cache",
+      "checkedAt": "2027-01-02T13:40:12Z"
     }
   }
 }
