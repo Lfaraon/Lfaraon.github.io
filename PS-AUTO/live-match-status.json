@@ -48047,11 +48047,13 @@
     },
     "recCal20270102L99246": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "Flashscore — deuxième set, progression des points vérifiée",
       "providerId": "235030",
-      "checkedAt": "2027-01-02T11:45:29.454Z",
+      "checkedAt": "2027-01-02T11:46:00.000Z",
       "observedLive": true,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://www.flashscore.co.uk/match/tennis/shelton-ben-QNuG0Gzb/shevchenko-alexander-jTIB3FIA/",
+      "statusBasis": "Début réel confirmé, points progressant de 0-0 à 30-0"
     },
     "recCal20270103L98708": {
       "status": "À venir",
