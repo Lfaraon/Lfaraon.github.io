@@ -48026,12 +48026,14 @@
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "WTA — forfait de Noskova, remplacée par Samson",
       "providerId": "235025",
       "checkedAt": "2027-01-02T10:52:37.005Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+      "statusBasis": "Forfait confirmé"
     },
     "recCal20270102L98707": {
       "status": "Terminé",
