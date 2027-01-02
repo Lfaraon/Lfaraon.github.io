@@ -49202,11 +49202,12 @@
     },
     "recCal20270102L97904": {
       "status": "En cours",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Statut présumé selon horaire",
-      "checkedAt": "2027-01-02T08:44:14Z"
+      "provider": "Sofascore — première mi-temps confirmée",
+      "sourceUrl": "https://www.sofascore.com/football/match/sydney-fc-brisbane-roar/tucswuc",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé par chronomètre et commentaire",
+      "checkedAt": "2027-01-02T08:44:14Z",
+      "providerId": "16541585"
     }
   }
 }
