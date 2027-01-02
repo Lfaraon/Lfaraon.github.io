@@ -49139,6 +49139,22 @@
         }
       ],
       "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates"
+    },
+    "recCal20270102P72741016": {
+      "status": "Reporté",
+      "provider": "Forest Green Rovers — communiqué officiel du 1er janvier : neige et inondations",
+      "sourceUrl": "https://www.fgr.co.uk/news/barrow-postponed-again/",
+      "statusBasis": "Report confirmé par le club ; nouvelle date non annoncée",
+      "checkedAt": "2027-01-02T02:48:35.000Z",
+      "observedLive": false
+    },
+    "recCal20270102P72741018": {
+      "status": "Reporté",
+      "provider": "Hartlepool United — communiqué officiel du 1er janvier : terrain gorgé d'eau",
+      "sourceUrl": "https://www.hartlepoolunited.co.uk/match-postponed-hartlepool-uniteds-fixture-with-hornchurch-called-off-due-to-waterlogged-pitch/",
+      "statusBasis": "Report confirmé par le club ; nouvelle date non annoncée",
+      "checkedAt": "2027-01-02T02:48:35.000Z",
+      "observedLive": false
     }
   }
 }
