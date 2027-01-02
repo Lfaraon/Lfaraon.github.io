@@ -47999,12 +47999,16 @@
       "statusCode": "cancelled"
     },
     "recCal20270102L98704": {
-      "status": "En cours",
-      "provider": "Live Tennis API",
+      "status": "Terminé",
+      "provider": "OA Sport — résultat final confirmé point par point",
       "providerId": "235024",
-      "checkedAt": "2027-01-02T03:42:57.318Z",
-      "observedLive": true,
-      "reversed": false
+      "checkedAt": "2027-01-02T04:48:12Z",
+      "observedLive": false,
+      "reversed": false,
+      "score": "1-2",
+      "sets": "4-6, 6-1, 3-6",
+      "sourceUrl": "https://www.oasport.it/2027/01/live-cocciaretto-tauson-italia-danimarca-united-cup-2027-in-diretta-inizia-il-cammino-degli-azzurri/amp/",
+      "statusBasis": "Score final confirmé"
     },
     "recCal20270102L98705": {
       "status": "À venir",
@@ -49155,6 +49159,14 @@
       "statusBasis": "Report confirmé par le club ; nouvelle date non annoncée",
       "checkedAt": "2027-01-02T02:48:35.000Z",
       "observedLive": false
+    },
+    "recCal20270102L97906": {
+      "status": "En cours",
+      "checkedAt": "2027-01-02T04:48:12Z",
+      "provider": "LiveScore — activité en direct confirmée",
+      "sourceUrl": "https://www.livescore.mobi/football/australia/a-league/wellington-phoenix-vs-newcastle-jets/1843543/",
+      "observedLive": true,
+      "statusBasis": "Direct confirmé par score et minute"
     }
   }
 }
