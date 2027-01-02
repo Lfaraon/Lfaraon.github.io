@@ -47991,12 +47991,14 @@
     },
     "recCal20270102L98703": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "United Cup — tableau officiel de la rencontre de remplacement",
       "providerId": "235027",
-      "checkedAt": "2027-01-02T04:50:34.094Z",
+      "checkedAt": "2027-01-02T05:40:52Z",
       "observedLive": false,
       "reversed": false,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.unitedcup.com/en/scores/schedule?day=2",
+      "statusBasis": "Arthur Fils remplacé par Geoffrey Blancaneaux ; résultat du remplaçant non attribué à Fils"
     },
     "recCal20270102L98704": {
       "status": "Terminé",
@@ -48012,22 +48014,24 @@
     },
     "recCal20270102L98705": {
       "status": "En cours",
-      "provider": "Flashscore — premier jeu et points observés",
+      "provider": "OA Sport — direct point par point confirmé",
       "providerId": "235028",
-      "checkedAt": "2027-01-02T04:48:12Z",
+      "checkedAt": "2027-01-02T05:40:52Z",
       "observedLive": true,
       "reversed": false,
-      "sourceUrl": "https://www.flashscore.es/partido/tenis/cobolli-flavio-zDtaCcPe/rune-holger-2kRS8swG/?mid=fmW4Qk14",
-      "statusBasis": "Début réel confirmé par score de points"
+      "sourceUrl": "https://www.oasport.it/2027/01/live-cobolli-rune-italia-danimarca-united-cup-2027-in-diretta-gli-azzurri-sognano-lultimo-trofeo-mancante/",
+      "statusBasis": "Premier set 2-3 et points en cours observés ; score provisoire"
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "WTA — forfait officiel de Linda Noskova",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T04:50:34.094Z",
+      "checkedAt": "2027-01-02T05:40:52Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+      "statusBasis": "Forfait confirmé ; Laura Samson remplace Linda Noskova"
     },
     "recCal20270102L98707": {
       "status": "À venir",
@@ -49164,11 +49168,11 @@
     },
     "recCal20270102L97906": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T04:48:12Z",
-      "provider": "LiveScore — activité en direct confirmée",
-      "sourceUrl": "https://www.livescore.mobi/football/australia/a-league/wellington-phoenix-vs-newcastle-jets/1843543/",
+      "checkedAt": "2027-01-02T05:40:52Z",
+      "provider": "Futbol24 — suivi de match et chronologie consultés",
+      "sourceUrl": "https://www.futbol24.com/match/2027/01/02/national/australia/a-league/2026-2027/regular-season/wellington-pho/vs/newcastle-jets",
       "observedLive": true,
-      "statusBasis": "Direct confirmé par score et minute"
+      "statusBasis": "Dernier affichage consulté : 1-1 à 45+2 ; aucune fin confirmée"
     }
   }
 }
