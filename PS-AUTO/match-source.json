@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshotAt": "2027-01-01T03:06:58.787Z",
+  "snapshotAt": "2027-01-02T18:02:23.495Z",
   "matches": [
     {
       "id": "rec1ybDU0vG4J8E0m",
@@ -26521,7 +26521,7 @@
       "id": "recCal20270103L98709",
       "name": "Elise Mertens – Solana Sierra",
       "sport": "Tennis",
-      "kickoff": "2027-01-03T00:40:00.000Z",
+      "kickoff": "2027-01-03T01:30:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "United Cup"
     },
@@ -26796,6 +26796,606 @@
       "kickoff": "2027-01-03T20:30:00.000Z",
       "snapshotStatus": "À venir",
       "competition": "Liga Portugal"
+    },
+    {
+      "id": "recCal20270103P77238854",
+      "name": "SC Farense – Academica de Coimbra",
+      "sport": "Football",
+      "kickoff": "2027-01-03T15:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Coupe du Portugal"
+    },
+    {
+      "id": "recCal20270103P78388116",
+      "name": "Anastasia Potapova – Noma Noha Akugue",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T01:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103P78349648",
+      "name": "Kamilla Rakhimova – Daria Kasatkina",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T01:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103P78349642",
+      "name": "Ashlyn Krueger – Kimberly Birrell",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T02:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103P78349646",
+      "name": "Emerson Jones – Cristina Bucsa",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103P78388114",
+      "name": "Maya Joint – Aliaksandra Sasnovich",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T05:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103P78349644",
+      "name": "Alycia Parks – Elena-Gabriela Ruse",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T05:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103P78388112",
+      "name": "Jil Teichmann – Daria Snigur",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T07:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103P78349650",
+      "name": "Nikola Bartunkova – Magdalena Frech",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T07:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA Brisbane, Singles"
+    },
+    {
+      "id": "recCal20270103L99675",
+      "name": "USM Khenchela – Js El Biar",
+      "sport": "Football",
+      "kickoff": "2027-01-03T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20270103L99589",
+      "name": "Zr Temouchent – ES Ben Aknoun",
+      "sport": "Football",
+      "kickoff": "2027-01-03T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20270103L99590",
+      "name": "Aso Chlef – JS Saoura",
+      "sport": "Football",
+      "kickoff": "2027-01-03T16:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20270103L99687",
+      "name": "MC Alger – CR Belouizdad",
+      "sport": "Football",
+      "kickoff": "2027-01-03T19:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "Ligue 1 Algérie"
+    },
+    {
+      "id": "recCal20270103L99338",
+      "name": "Tamara Korpatsch – Belinda Bencic",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99878",
+      "name": "Gille S / Mertens E – Andreozzi G / Carle M L",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99898",
+      "name": "Krawietz K / Korpatsch T – Paul J / Bencic B",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T06:15:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99339",
+      "name": "Talia Gibson – Emma Raducanu",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T06:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99255",
+      "name": "Rinky Hijikata – Arthur Fery",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T08:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99340",
+      "name": "Victoria Mboko – Elisabetta Cocciaretto",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T09:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99256",
+      "name": "Felix Auger Aliassime – Flavio Cobolli",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T10:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99877",
+      "name": "Polmans M / Perez E – Skupski N / Nicholls O",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T10:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103L99836",
+      "name": "Auger-Aliassime F / Dabrowski G – Pellegrino A / Moratelli A",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T13:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "United Cup"
+    },
+    {
+      "id": "recCal20270103P78370026",
+      "name": "Selekhmeteva, Oksana – Dolehide, Caroline",
+      "sport": "Tennis",
+      "kickoff": "2027-01-02T23:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78374688",
+      "name": "Pigato, Lisa – Das, Aishi",
+      "sport": "Tennis",
+      "kickoff": "2027-01-02T23:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382932",
+      "name": "You, Xiaodi – Brantmeier, Reese",
+      "sport": "Tennis",
+      "kickoff": "2027-01-02T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382934",
+      "name": "Lamens, Suzan – Sebov, Katherine",
+      "sport": "Tennis",
+      "kickoff": "2027-01-02T23:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382916",
+      "name": "Ishii, Sayaka – Astakhova, Darya",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T00:40:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382924",
+      "name": "Alame, Renee – Brengle, Madison",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T00:40:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382926",
+      "name": "Grant, Tyra Caterina – Okamura, Kyoka",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T00:40:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78371204",
+      "name": "Purcell, Max – Rocha, Henrique",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T01:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78371640",
+      "name": "Travaglia, Stefano – Bu, Yunchaokete",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T01:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382922",
+      "name": "Falei, Aliona – Ma, Yexin",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T01:50:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382928",
+      "name": "Tan, Harmony – Ibragimova, Alevtina",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T01:50:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382930",
+      "name": "Galfi, Dalma – Avdeeva, Julia",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T01:50:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78347884",
+      "name": "Reynolds F / Watt J – Arnaldi M / Nakashima B",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T02:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Doubles"
+    },
+    {
+      "id": "recCal20270103P78383166",
+      "name": "Fearnley, Jacob – Bonzi, Benjamin",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T02:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78383168",
+      "name": "Dimitrov, Grigor – Harris, Lloyd",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T02:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382908",
+      "name": "Crawley, Fiona – Curmi, Francesca",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382910",
+      "name": "Fruhvirtova, Linda – Lansere, Sofya",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382920",
+      "name": "Thompson, Belle – Urhobo, Akasha",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382936",
+      "name": "Watson, Heather – Pridankina, Elena",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78386046",
+      "name": "Quinn, Ethan – Virtanen, Otto",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:20:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78386048",
+      "name": "Droguet, Titouan – Basavareddy, Nishesh",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T03:20:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78347526",
+      "name": "Dedura, Diego – Faria, Jaime",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia"
+    },
+    {
+      "id": "recCal20270103P78387028",
+      "name": "Thompson, Kai – Zheng, Michael",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78387032",
+      "name": "O'Connell, Christopher – Chidekh, Clement",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78387034",
+      "name": "Burruchaga, Roman Andres – Dietrich, Dylan",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382912",
+      "name": "Dudeney, Alicia – Iatcenko, Polina",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382914",
+      "name": "Valdmannova, Vendula – Sibai, Jizelle",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78382938",
+      "name": "Garland, Joanna – de Stefano, Samira",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA 125K - Canberra, Australia, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78351790",
+      "name": "Alexandrova EK / Potapova A – Kalinskaya A / Muchova K",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T04:30:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Brisbane, Australia, Doubles"
+    },
+    {
+      "id": "recCal20270103P78347882",
+      "name": "Borges N / Rinderknech A – de Minaur A / Hewitt C",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T05:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Brisbane, Australia, Doubles"
+    },
+    {
+      "id": "recCal20270103P78387024",
+      "name": "Boogaard, Thijs – Giron, Marcos",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T05:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78387026",
+      "name": "Jacquet, Kyrian – Passaro, Francesco",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T05:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78387030",
+      "name": "Kovacevic, Aleksandar – Sakellaridis, Stefanos",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T05:10:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78351792",
+      "name": "Andreeva M / Shnaider D – Errani S / Paolini J",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T06:20:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Brisbane, Australia, Doubles"
+    },
+    {
+      "id": "recCal20270103P78387020",
+      "name": "Sakamoto, Rei – Sonego, Lorenzo",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T06:20:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78387022",
+      "name": "Brooksby, Jenson – Mmoh, Michael",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T06:20:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "ATP - Hong Kong, Hong Kong, Qualifying"
+    },
+    {
+      "id": "recCal20270103P78369928",
+      "name": "Jakupovic D / Radisic N – Kozyreva M / Lumsden M",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369930",
+      "name": "Hozumi E / Ninomiya M – Bhosale R / Smith A",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369932",
+      "name": "Eala A / Jovic I – Neel I / Olmos G",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369934",
+      "name": "Podoroska N / Stephens S – Kenin S / Khromacheva I",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369936",
+      "name": "Rogers A / Zamarripa A – Cho I-H / Cho Y T",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369938",
+      "name": "Eikeri U / Wu F-S – Detiuc A / Skoch M",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369940",
+      "name": "Tararudee L / Tjen J – Barry M / Tse E",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369942",
+      "name": "Chan H / Kato M – Haverlag I / Tang Q",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand, Doubles"
+    },
+    {
+      "id": "recCal20270103P78369982",
+      "name": "Liu, Claire – Jovic, Iva",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78369984",
+      "name": "Volynets, Katie – Kenin, Sofia",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78369986",
+      "name": "Linette, Magda – Wang, Xiyu",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78369988",
+      "name": "Ruzic, Antonia – Valentova, Tereza",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78369992",
+      "name": "Kraus, Sinja – Vidmanova, Darja",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78369994",
+      "name": "Wang, Xinyu – Pareja, Julieta",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78369996",
+      "name": "Quevedo, Kaitlin – Tararudee, Lanlana",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78369998",
+      "name": "Stephens, Sloane – Blinkova, Anna",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
+    },
+    {
+      "id": "recCal20270103P78370000",
+      "name": "Svitolina, Elina – Andreescu, Bianca",
+      "sport": "Tennis",
+      "kickoff": "2027-01-03T22:00:00.000Z",
+      "snapshotStatus": "À venir",
+      "competition": "WTA - Auckland, New Zealand"
     }
   ]
 }
