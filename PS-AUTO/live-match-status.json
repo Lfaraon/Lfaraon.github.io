@@ -50011,84 +50011,130 @@
       "checkedAt": "2027-01-02T16:46:59Z"
     },
     "recCal20270102P71945522": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T17:41:22Z",
-      "sourceUrl": "https://livesoccer.planetsport.com/backserver/api/api/application/getApplicationAbstract",
-      "provider": "PlanetSport — jeu effectif confirmé",
-      "observedLive": true,
-      "statusBasis": "PlanetSport — jeu effectif confirmé"
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "sourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/roma-frosinone/video-highlights",
+      "provider": "Sky Sport — fin confirmée",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "2-1",
+      "regulationScore": "2-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "Frosinone Calcio",
+          "minute": 23
+        },
+        {
+          "team": "AS Roma",
+          "minute": 48
+        },
+        {
+          "team": "AS Roma",
+          "minute": 52
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-17/roma-frosinone/video-highlights"
     },
     "recCal20270102P72478822": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "sourceUrl": "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-ca-osasuna-18",
-      "provider": "LaLiga — événements du match confirmés",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "sourceUrl": "https://www.mundodeportivo.com/futbol/laliga/20270102/1004268070/real-sociedad-osasuna-directo-sigue-partido-laliga-ea-sports-vivo.html",
+      "provider": "Mundo Deportivo — fin confirmée",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "CA Osasuna",
+          "minute": 11
+        },
+        {
+          "team": "Real Sociedad San Sebastian",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-ea-sports-real-sociedad-ca-osasuna-18"
     },
     "recCal20270102P72221558": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "sourceUrl": "https://www.sofascore.com/football/match/bournemouth-aston-villa/Pkb",
-      "provider": "Sofascore — événements du match confirmés",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/bournemouth-v-aston-villa-premier-league-live",
+      "provider": "The Guardian — fin confirmée",
+      "observedLive": false,
+      "statusBasis": "Score confirmé dans le temps réglementaire",
+      "score": "1-1",
+      "regulationScore": "1-1",
+      "statusCode": "FT",
+      "regulationGoals": [
+        {
+          "team": "AFC Bournemouth",
+          "minute": 17
+        },
+        {
+          "team": "Aston Villa",
+          "minute": 59
+        }
+      ],
+      "regulationGoalsSourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/bournemouth-v-aston-villa-premier-league-live"
     },
     "recCal20270102P72477734": {
-      "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "sourceUrl": "https://www.flashscore.fr/match/football/burgos-cf-vTxTEFi6/valladolid-zkpajjvm/",
-      "provider": "Flashscore — événements du match confirmés",
-      "observedLive": true,
-      "statusBasis": "Début réel confirmé"
+      "status": "Terminé",
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "observedLive": false,
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
     },
     "recCal20270102P72037512": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "provider": "RMC Sport — coup d'envoi et événements confirmés",
+      "sourceUrl": "https://rmcsport.bfmtv.com/football/ligue-2/live/2026/match-dunkerque-boulogne-journee-16_FM-260610600509.html",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270102P72037510": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "provider": "Eurosport — mi-temps confirmée",
+      "sourceUrl": "https://www.eurosport.fr/football/ligue-2/2026-2027/dijon-fco-fc-nantes_mtc21875385/live.shtml",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270102P72037508": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "provider": "TNT Sports — deuxième mi-temps confirmée",
+      "sourceUrl": "https://www.tntsports.co.uk/football/ligue-2-bkt/2026-2027/clermont-foot-pau-fc_mtc21875301/live-stats.shtml",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270102P72037518": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "provider": "Sofascore — jeu effectif confirmé sur tableau collectif",
+      "sourceUrl": "https://www.sofascore.com/fr/football/france/2027-01-02",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270102P72037514": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "provider": "Flashscore — mi-temps et événements confirmés",
+      "sourceUrl": "https://www.flashscore.fr/match/football/grenoble-UgPj1p1N/sochaux-jPojkLXK/?mid=AcNS4j3k",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270102P72037522": {
       "status": "En cours",
-      "checkedAt": "2027-01-02T18:44:52Z",
-      "provider": "Règle horaire PS-AUTO (statut présumé)",
-      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
-      "observedLive": false,
-      "statusBasis": "Règle horaire PS-AUTO (statut présumé)"
+      "checkedAt": "2027-01-02T19:48:26Z",
+      "provider": "Sofascore — jeu effectif confirmé sur tableau collectif",
+      "sourceUrl": "https://www.sofascore.com/fr/football/france/2027-01-02",
+      "observedLive": true,
+      "statusBasis": "Début réel confirmé"
     },
     "recCal20270103P78388116": {
       "status": "À venir",
@@ -50169,6 +50215,14 @@
       "checkedAt": "2027-01-02T18:48:03.176Z",
       "observedLive": false,
       "reversed": false
+    },
+    "recCal20270102P71945518": {
+      "status": "En cours",
+      "provider": "Règle horaire PS-AUTO (statut présumé)",
+      "statusBasis": "Règle horaire PS-AUTO (statut présumé)",
+      "sourceUrl": "https://lfaraon.github.io/PS-AUTO/match-source.json",
+      "observedLive": false,
+      "checkedAt": "2027-01-02T19:48:26Z"
     }
   }
 }
