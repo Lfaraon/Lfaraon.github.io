@@ -48026,20 +48026,24 @@
     },
     "recCal20270102L98706": {
       "status": "Annulé",
-      "provider": "Live Tennis API",
+      "provider": "WTA — forfait de Noskova, remplacée par Laura Samson",
       "providerId": "235025",
-      "checkedAt": "2027-01-02T08:48:05.149Z",
+      "checkedAt": "2027-01-02T09:48:49Z",
       "observedLive": false,
       "reversed": true,
-      "statusCode": "cancelled"
+      "statusCode": "cancelled",
+      "sourceUrl": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+      "statusBasis": "Forfait confirmé"
     },
     "recCal20270102L98707": {
       "status": "En cours",
-      "provider": "Live Tennis API",
+      "provider": "Onlajny — jeux et points confirmés, troisième set, consultation sans cache",
       "providerId": "235029",
-      "checkedAt": "2027-01-02T08:48:05.149Z",
+      "checkedAt": "2027-01-02T09:48:49Z",
       "observedLive": true,
-      "reversed": false
+      "reversed": false,
+      "sourceUrl": "https://m.onlajny.com/match/index/date/2027-01-02/id/560131",
+      "statusBasis": "Direct réel confirmé (7-6(4), 4-6, troisième set débutant)"
     },
     "recCal20270102L99246": {
       "status": "À venir",
@@ -49202,12 +49206,20 @@
     },
     "recCal20270102L97904": {
       "status": "En cours",
-      "provider": "Sofascore — première mi-temps confirmée",
+      "provider": "Sofascore — deuxième mi-temps et chronomètre confirmés sans cache",
       "sourceUrl": "https://www.sofascore.com/football/match/sydney-fc-brisbane-roar/tucswuc",
       "observedLive": true,
-      "statusBasis": "Début réel confirmé par chronomètre et commentaire",
-      "checkedAt": "2027-01-02T08:44:14Z",
+      "statusBasis": "Direct réel confirmé en deuxième mi-temps",
+      "checkedAt": "2027-01-02T09:48:49Z",
       "providerId": "16541585"
+    },
+    "recCal20270102P72741026": {
+      "status": "À venir",
+      "provider": "Woking FC — inspection du terrain favorable",
+      "sourceUrl": "https://wokingfc.co.uk/01/02/scunthorpe-united-fixture-confirmed-to-go-ahead/",
+      "observedLive": false,
+      "statusBasis": "Maintien officiel du coup d'envoi à 15:00 UTC après inspection",
+      "checkedAt": "2027-01-02T09:48:49Z"
     }
   }
 }
